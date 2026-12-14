@@ -3,13 +3,13 @@
  "days": [
   {
    "date": "2026-12-14",
-   "label": "Monday 14 December 2026 — interim X pilot (partial day)",
-   "context": "Interim entry from the X access test on the morning of 14 December, not a full day's scan. The first full daily social scan covers 14 December and is prepared on 15 December for approval before publishing.",
+   "label": "Monday 14 December 2026 — X + Meta Content Library census (to mid-afternoon, partial day)",
+   "context": "Whole picture so far for 14 December: morning X pilot (Politis, UNFICYP) plus Meta Content Library producer census to mid-afternoon. Dominant story: Holguín's Politis interview warning leaders must deliver more within three months, and Erhürman's New York briefing across Turkish Cypriot media — crossings agreed, direct-trade/port proposal rejected. Greek Cypriot media carried Holguín, distrust/federal-vision analysis and opinion; Turkish Cypriot media carried Erhürman, Hasipoğlu on Direct Trade and Kabaalioğlu on federation. Partial day: the full 14 December scan is prepared on 15 December.",
    "counts": {
-    "GC": 3,
-    "TC": 0,
+    "GC": 10,
+    "TC": 7,
     "INTL": 2,
-    "total": 5
+    "total": 19
    },
    "items": [
     {
@@ -91,9 +91,286 @@
      ],
      "engagement": "87 views",
      "tags": []
+    },
+    {
+     "community": "GC",
+     "tier": "core",
+     "platform": "Facebook",
+     "account": "Dialogos",
+     "time": "14:42",
+     "title": "Holguín warns of new deadlock risk in Cyprus issue",
+     "summary": {
+      "en": "Dialogos: UN envoy María Ángela Holguín warns of risk of a new deadlock; leaders must agree more in the next three months.",
+      "el": "Dialogos: η Ολγκίν προειδοποιεί για κίνδυνο νέου αδιεξόδου· οι ηγέτες πρέπει να συμφωνήσουν περισσότερα εντός τριών μηνών.",
+      "tr": "Dialogos: Holguín yeni bir çıkmaz riski uyarısı yapıyor; liderler üç ay içinde daha fazlasında anlaşmalı."
+     },
+     "urls": [],
+     "engagement": "1 comment · 1 share",
+     "tags": [
+      "Holguín",
+      "negotiations",
+      "mcl-census"
+     ]
+    },
+    {
+     "community": "GC",
+     "tier": "core",
+     "platform": "Facebook",
+     "account": "Politis.com.cy - Εφημερίδα Πολίτης",
+     "time": "14:13",
+     "title": "Erhürman: discussion on four crossing points completed",
+     "summary": {
+      "en": "Politis reports Erhürman saying discussion on four crossing points was completed, with proposals accepted or rejected."
+     },
+     "urls": [],
+     "engagement": "",
+     "tags": [
+      "crossings",
+      "Erhürman",
+      "mcl-census"
+     ]
+    },
+    {
+     "community": "GC",
+     "tier": "core",
+     "platform": "Facebook",
+     "account": "Politis.com.cy - Εφημερίδα Πολίτης",
+     "time": "13:17",
+     "title": "Holguín interview: welcomes crossings, warns leaders must deliver more",
+     "summary": {
+      "en": "Politis interview: Holguín welcomes agreement on new crossing points but warns leaders must deliver more for the process to continue.",
+      "el": "Συνέντευξη Ολγκίν στον Πολίτη: χαιρετίζει τα οδοφράγματα, προειδοποιεί ότι οι ηγέτες πρέπει να παραδώσουν περισσότερα.",
+      "tr": "Holguín Politis'e: kapıları memnuniyetle karşılıyor, liderlerin daha fazlasını yapması gerektiğini söylüyor."
+     },
+     "urls": [],
+     "engagement": "",
+     "tags": [
+      "Holguín",
+      "crossings",
+      "mcl-census"
+     ]
+    },
+    {
+     "community": "GC",
+     "tier": "core",
+     "platform": "Facebook",
+     "account": "Politis.com.cy - Εφημερίδα Πολίτης",
+     "time": "13:33",
+     "title": "Schengen, Green Line crossings and security balance",
+     "summary": {
+      "en": "Politis on occupation (its term), not disturbing Green Line crossings and not undermining security of other member states in Schengen context."
+     },
+     "urls": [],
+     "engagement": "",
+     "tags": [
+      "Schengen",
+      "Green Line",
+      "mcl-census"
+     ]
+    },
+    {
+     "community": "GC",
+     "tier": "core",
+     "platform": "Facebook",
+     "account": "Politis.com.cy - Εφημερίδα Πολίτης",
+     "time": "11:38",
+     "title": "Opinion: Turkish Cypriot influence on Türkiye policy",
+     "summary": {
+      "en": "Politis opinion arguing energy spent debating whether Turkish Cypriots can influence Türkiye's policy would be better used elsewhere."
+     },
+     "urls": [],
+     "engagement": "",
+     "tags": [
+      "opinion",
+      "Türkiye",
+      "mcl-census"
+     ]
+    },
+    {
+     "community": "GC",
+     "tier": "core",
+     "platform": "Facebook",
+     "account": "Politis.com.cy - Εφημερίδα Πολίτης",
+     "time": "10:01",
+     "title": "Oikonomidou: lost opportunity and tactical game by both leaders",
+     "summary": {
+      "en": "Marina Oikonomidou analysis in Politis: lost opportunity on Cyprus issue and tactical game by the two leaders."
+     },
+     "urls": [],
+     "engagement": "1 reaction · 1 comment",
+     "tags": [
+      "analysis",
+      "negotiations",
+      "mcl-census"
+     ]
+    },
+    {
+     "community": "GC",
+     "tier": "core",
+     "platform": "Facebook",
+     "account": "Politis.com.cy - Εφημερίδα Πολίτης",
+     "time": "09:14",
+     "title": "Deep distrust and weakening federal vision block talks restart",
+     "summary": {
+      "en": "Politis: deep distrust between the two communities and weakening of federal-solution vision prevent resumption of negotiations, per political scientist cited.",
+      "el": "Πολίτης: βαθιά δυσπιστία και εξασθένηση οράματος ομοσπονδιακής λύσης εμποδίζουν επανέναρξη διαπραγματεύσεων.",
+      "tr": "Politis: derin güvensizlik ve federal çözüm vizyonunun zayıflaması müzakerelerin yeniden başlamasını engelliyor."
+     },
+     "urls": [],
+     "engagement": "8 reactions · 6 comments · 926 views",
+     "tags": [
+      "trust",
+      "federation",
+      "mcl-census"
+     ]
+    },
+    {
+     "community": "TC",
+     "tier": "core",
+     "platform": "Facebook / Instagram",
+     "account": "Kıbrıs Gazetesi / Kıbrıs Postası / Yenidüzen",
+     "time": "10:44–14:39",
+     "title": "Holguín interview coverage: leaders must progress in three months",
+     "summary": {
+      "en": "Turkish Cypriot media cover Holguín welcoming crossings agreement and stressing leaders must make progress within three months for process/UN mission to continue.",
+      "el": "Τουρκοκυπριακά ΜΜΕ για Ολγκίν: οι ηγέτες πρέπει να σημειώσουν πρόοδο εντός τριών μηνών.",
+      "tr": "Kıbrıs Türk medyası Holguín'i aktarıyor: liderler üç ay içinde ilerleme sağlamalı."
+     },
+     "urls": [
+      "https://www.kibrispostasi.com/c58-GUNEY_KIBRIS/n622719-holguin-muzakerelerin-devami-ve-bm-misyonunun-surmesi-liderlerin-atacagi-adimlara-bagli",
+      "https://www.yeniduzen.com/daha-fazlasi-yapilmali-202721h.htm"
+     ],
+     "engagement": "FB/IG, low engagement at export",
+     "tags": [
+      "Holguín",
+      "negotiations",
+      "mcl-census"
+     ]
+    },
+    {
+     "community": "TC",
+     "tier": "core",
+     "platform": "Facebook / Instagram",
+     "account": "Kıbrıs / Kıbrıs Postası / Yenidüzen / Detay",
+     "time": "12:51–13:51",
+     "title": "Erhürman New York briefing: two proposals, crossings accepted, direct trade rejected",
+     "summary": {
+      "en": "Erhürman briefs on New York trilateral across TC media: two concrete proposals, crossing-points proposal accepted as presented (Haspolat and Kiracıköy–Gaziler–Eylence named by Yenidüzen; Postası headline says four crossing points agreed — attributed), Direct Trade Regulation/port proposal rejected. Titles reproduced as attributed claims, implying no recognition.",
+      "el": "Ενημέρωση Ερχιουρμάν για Νέα Υόρκη: δύο προτάσεις, οδοφράγματα αποδεκτά, απευθείας εμπόριο απορρίφθηκε.",
+      "tr": "Erhürman New York bilgilendirmesi: iki öneri, kapılar kabul, Doğrudan Ticaret reddedildi."
+     },
+     "urls": [
+      "https://kibrisgazetesi.com/erhurmandan-new-york-bilgilendirmesi-adim-adim-ilerlemeye-devam-ediyoruz/",
+      "https://www.yeniduzen.com/dort-yeni-gecis-noktasi-konusunda-uzlastik-202729h.htm",
+      "https://www.kibrisdetay.com/2026/12/14/cumhurbaskani-erhurman-adim-adim-ilerlemeye-devam-ediyoruz/"
+     ],
+     "engagement": "Multiple posts, low–moderate engagement",
+     "tags": [
+      "Erhürman",
+      "crossings",
+      "direct trade",
+      "mcl-census"
+     ]
+    },
+    {
+     "community": "TC",
+     "tier": "core",
+     "platform": "Facebook",
+     "account": "Yenidüzen Gazetesi",
+     "time": "10:30",
+     "title": "Schengen proposal: special status for mixed-marriage children",
+     "summary": {
+      "en": "Yenidüzen on European Commission Schengen proposal: special status via Schengen for children of mixed marriages / Turkish Cypriot family members without Republic of Cyprus citizenship, Green Line context."
+     },
+     "urls": [
+      "https://www.yeniduzen.com/karma-evlilik-cocuklarina-schengen-araciligiyla-ozel-statu-onerisi-202720h.htm"
+     ],
+     "engagement": "3 reactions · 2 shares",
+     "tags": [
+      "Schengen",
+      "Green Line",
+      "mcl-census"
+     ]
+    },
+    {
+     "community": "TC",
+     "tier": "core",
+     "platform": "Facebook / Instagram",
+     "account": "Kıbrıs Gazetesi / Kıbrıs Postası",
+     "time": "09:30–09:39",
+     "title": "Hasipoğlu: Direct Trade Regulation still unfulfilled",
+     "summary": {
+      "en": "Hasipoğlu evaluates Erhürman's Direct Trade proposal: expecting Greek Cypriot side to step for Direct Trade Regulation to enter into force is unrealistic (attributed)."
+     },
+     "urls": [
+      "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n622684-oguzhan-hasipoglu-dogrudan-ticaret-tuzugunde-rum-tarafinin-adim-atmasini-beklemek-gercekci-degil"
+     ],
+     "engagement": "FB 403 views (Postası) · IG 474 views",
+     "tags": [
+      "direct trade",
+      "mcl-census"
+     ]
+    },
+    {
+     "community": "TC",
+     "tier": "core",
+     "platform": "Facebook / Instagram",
+     "account": "Kıbrıs Gazetesi",
+     "time": "08:30",
+     "title": "Kabaalioğlu: EU membership changed ground for federation model",
+     "summary": {
+      "en": "Prof. Halûk Kabaalioğlu argues legal/institutional ground of federation model in Cyprus fundamentally changed with Greek Cypriot EU membership (attributed).",
+      "el": "Καμπααλίογλου: η ένταξη στην ΕΕ άλλαξε το έδαφος για το μοντέλο ομοσπονδίας.",
+      "tr": "Kabaalioğlu: AB üyeliği federasyon modelinin zeminini kökten değiştirdi."
+     },
+     "urls": [],
+     "engagement": "FB 1,994 views · IG 1,951 views",
+     "tags": [
+      "federation",
+      "EU",
+      "mcl-census"
+     ]
+    },
+    {
+     "community": "TC",
+     "tier": "core",
+     "platform": "Facebook",
+     "account": "Kıbrıs Postası",
+     "time": "08:25",
+     "title": "Front page: Fidan, Kapalı Maraş, Mersin port",
+     "summary": {
+      "en": "Kıbrıs Postası front-page post hashtagged Christodoulides, Fidan, closed Varosha/Maraş (its term), Mersin port, EU."
+     },
+     "urls": [],
+     "engagement": "3 reactions · 2 shares · 3,266 views",
+     "tags": [
+      "Varosha",
+      "front page",
+      "mcl-census"
+     ]
+    },
+    {
+     "community": "TC",
+     "tier": "core",
+     "platform": "Facebook",
+     "account": "Kıbrıs Postası",
+     "time": "07:53",
+     "title": "Şahmaran opinion: one proposal, two gates, implementation matters more",
+     "summary": {
+      "en": "Erçin Şahmaran opinion on proposal/crossings implementation."
+     },
+     "urls": [
+      "https://www.kibrispostasi.com/c1-KIBRIS_POSTASI_GAZETESI/j159/a43921-bir-oneri-iki-kapi-uygulama-daha-onemli"
+     ],
+     "engagement": "4 shares · 189 views",
+     "tags": [
+      "opinion",
+      "crossings",
+      "mcl-census"
+     ]
     }
    ],
-   "coverageNote": "X test via a logged-in browser session: 11 curated accounts checked. No Cyprus-issue posts surfaced 13–14 December from @Christodulides, @CyprusMFA or @EUCYPRUS; @tufanerhurman appears inactive since July and @HavadisGazetesi since November.\n\n@TRNC_Presidency (the active office account; reproducing its title implies no recognition) posted nothing on 13–14 December; its latest posts were 11 December, including the port-for-direct-trade “game changer” proposal. #Cyprob had no posts on 13–14 December — a low-volume, high-signal hashtag dominated by one analyst account, useful as a supplementary check, not a daily signal on its own."
+   "coverageNote": "Meta Content Library census (rolling last 24 hours at export, ~13 December midday–14 December ~15:00 Nicosia): GC Facebook 231 rows (9 of 20 producers), TC Facebook 373 (8 of 10), GC Instagram 16 (6 of 23 — severe downloadable-eligibility gap; connector Instagram remains primary), TC Instagram 96 (3 of 16). Keyword searches caught only ~16% of relevant census items, confirming census + local filtering.\n\n11 of 20 GC Facebook producers were absent from the census CSV, including Policypress, Neophytos Loizides and the observatory's own Page — silence vs CSV ineligibility is indistinguishable; connector checks still cover them. CSVs carry no public post URLs (researcher links are not published); article links are shown where present in the CSV.\n\nX via a logged-in browser session: @TRNC_Presidency and #Cyprob were silent on 13–14 December. Each side's terms are attributed; reproducing non-recognised institution names/titles implies no recognition. “None surfaced” is not proof that nothing was published."
   },
   {
    "date": "2026-12-13",
@@ -101,8 +378,9 @@
    "context": "Pilot social scan (Facebook + Instagram, plus two X posts found in the access test): reactions to the 10 December New York trilateral — two new crossing points agreed, no agreement to resume negotiations. Greek Cypriot official/party accounts were largely silent; Turkish Cypriot volume was carried by media and aggregator quote graphics, especially on Varosha and direct trade.",
    "counts": {
     "GC": 6,
-    "TC": 19,
-    "total": 25
+    "TC": 22,
+    "INTL": 0,
+    "total": 28
    },
    "items": [
     {
@@ -517,9 +795,68 @@
      ],
      "engagement": "0 likes",
      "tags": []
+    },
+    {
+     "community": "TC",
+     "tier": "core",
+     "platform": "Facebook",
+     "account": "Yenidüzen Gazetesi",
+     "time": "17:02",
+     "title": "Analysis: diplomatic movement restarted, not yet a solution process",
+     "summary": {
+      "en": "Yenidüzen analysis: most striking result is diplomatic movement on Cyprus issue restarted but has not yet turned into a solution process."
+     },
+     "urls": [],
+     "engagement": "5 reactions · 1 share · 1,112 views",
+     "tags": [
+      "analysis",
+      "negotiations",
+      "mcl-census"
+     ]
+    },
+    {
+     "community": "TC",
+     "tier": "core",
+     "platform": "Facebook",
+     "account": "Kıbrıs Postası",
+     "time": "14:14",
+     "title": "China ambassador: Cyprus ≠ Taiwan, bizonal bicommunal federation",
+     "summary": {
+      "en": "China's ambassador Yang Yundong says Cyprus issue differs historically/legally from Taiwan; solution is bizonal bicommunal federation (attributed).",
+      "el": "Πρέσβης Κίνας: Κύπρος ≠ Ταϊβάν, λύση διζωνική δικοινοτική ομοσπονδία.",
+      "tr": "Çin Büyükelçisi: Kıbrıs ≠ Tayvan, çözüm iki bölgeli iki toplumlu federasyon."
+     },
+     "urls": [
+      "https://www.kibrispostasi.com/c58-GUNEY_KIBRIS/n622649-cinin-guney-kibris-buyukelcisi-kibris-ile-tayvan-meselesi-karsilastirilamaz-cozum-2-bolgeli-olmali"
+     ],
+     "engagement": "3 reactions · 648 views",
+     "tags": [
+      "federation",
+      "China",
+      "mcl-census"
+     ]
+    },
+    {
+     "community": "TC",
+     "tier": "core",
+     "platform": "Facebook",
+     "account": "Kıbrıs Postası",
+     "time": "15:28",
+     "title": "Kyprianou: Christodoulides further shook trust between communities",
+     "summary": {
+      "en": "Former AKEL leader Andros Kyprianou argues Christodoulides took no step on substance in four years and shook trust between two communities (attributed). Facebook version of X/Detay items already filed."
+     },
+     "urls": [
+      "https://www.kibrispostasi.com/c58-GUNEY_KIBRIS/n622654-andros-kiprianu-hristodulidis-iki-toplum-arasindaki-guveni-daha-da-sarsti"
+     ],
+     "engagement": "5 reactions · 1 share · 1,041 views",
+     "tags": [
+      "trust",
+      "mcl-census"
+     ]
     }
    ],
-   "coverageNote": "Facebook + Instagram pilot counts were 5 Greek Cypriot + 18 Turkish Cypriot entries (12 core, 6 aggregator); the two X posts above bring the seeded day to 6 + 19. Engagement counts are as at retrieval on 14 December and will have moved.\n\nInstagram coverage is good (~58 accounts checked); Facebook coverage is topic-search only for Pages not managed by the observatory, so Facebook counts are a floor, not a census, and Turkish Cypriot official/party Pages largely did not surface. Stories (24-hour expiry) were not scanned. X is read via a logged-in browser session over a curated account list; if that session is unavailable on a given morning, X is recorded as an access gap that day.\n\nNo Cyprus-issue posts surfaced from most Greek Cypriot official, party and NGO accounts checked, nor on Instagram from Turkish Cypriot leader, party and NGO accounts checked. “None surfaced” is not proof that nothing was published. Aggregator items are a separate lower-weight tier; unconfirmed claims are flagged as such."
+   "coverageNote": "Facebook + Instagram pilot counts were 5 Greek Cypriot + 18 Turkish Cypriot entries (12 core, 6 aggregator); the two X posts above bring the seeded day to 6 + 19. Engagement counts are as at retrieval on 14 December and will have moved.\n\nInstagram coverage is good (~58 accounts checked); Facebook coverage is topic-search only for Pages not managed by the observatory, so Facebook counts are a floor, not a census, and Turkish Cypriot official/party Pages largely did not surface. Stories (24-hour expiry) were not scanned. X is read via a logged-in browser session over a curated account list; if that session is unavailable on a given morning, X is recorded as an access gap that day.\n\nNo Cyprus-issue posts surfaced from most Greek Cypriot official, party and NGO accounts checked, nor on Instagram from Turkish Cypriot leader, party and NGO accounts checked. “None surfaced” is not proof that nothing was published. Aggregator items are a separate lower-weight tier; unconfirmed claims are flagged as such.\n\nUpdated 14 December with three Turkish Cypriot items from the Meta Content Library census (Yenidüzen analysis, China ambassador, Kyprianou Facebook version), bringing the day to 6 GC + 22 TC = 28. Researcher links are not published; article links shown where present."
   }
  ]
 }
