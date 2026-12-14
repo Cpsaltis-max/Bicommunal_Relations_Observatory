@@ -4,15 +4,15 @@
     en: { gc: "Greek Cypriot press", tc: "Turkish Cypriot press", latest: "Latest covered day",
       archive: "Archive — choose a day", source: "Source", gaps: "Coverage and access gaps",
       loading: "Loading the latest scan…", none: "No items surfaced for this community on this day (not proof that none were published).",
-      original: "Original / source link", note: "Summaries in English, Greek and Turkish. Each side's own terms are reported as attributed claims; the observatory's own voice is neutral. “None surfaced” is not proof that nothing was published." },
+      original: "Original / source link", note: "Summaries in English, Greek and Turkish. Each side's own terms — including names and titles used for institutions that are not internationally recognised — are reported as attributed claims; reproducing them does not imply acceptance or recognition by the observatory, whose own voice is neutral. “None surfaced” is not proof that nothing was published." },
     el: { gc: "Ελληνοκυπριακός Τύπος", tc: "Τουρκοκυπριακός Τύπος", latest: "Τελευταία ημέρα κάλυψης",
       archive: "Αρχείο — επιλέξτε ημέρα", source: "Πηγή", gaps: "Κενά κάλυψης και πρόσβασης",
       loading: "Φόρτωση της τελευταίας σάρωσης…", none: "Δεν εντοπίστηκαν δημοσιεύματα για αυτή την κοινότητα αυτή την ημέρα (δεν αποδεικνύει ότι δεν δημοσιεύτηκαν).",
-      original: "Σύνδεσμος πηγής", note: "Περιλήψεις στα αγγλικά, ελληνικά και τουρκικά. Οι όροι κάθε πλευράς αναφέρονται ως αποδιδόμενοι ισχυρισμοί· η φωνή του παρατηρητηρίου είναι ουδέτερη. Το «δεν εντοπίστηκαν» δεν αποδεικνύει ότι δεν δημοσιεύτηκε τίποτα." },
+      original: "Σύνδεσμος πηγής", note: "Περιλήψεις στα αγγλικά, ελληνικά και τουρκικά. Οι όροι κάθε πλευράς — συμπεριλαμβανομένων ονομάτων και τίτλων που χρησιμοποιούνται για θεσμούς που δεν αναγνωρίζονται διεθνώς — αναφέρονται ως αποδιδόμενοι ισχυρισμοί· η αναπαραγωγή τους δεν συνεπάγεται αποδοχή ή αναγνώριση από το παρατηρητήριο, του οποίου η φωνή είναι ουδέτερη. Το «δεν εντοπίστηκαν» δεν αποδεικνύει ότι δεν δημοσιεύτηκε τίποτα." },
     tr: { gc: "Kıbrıslı Rum basını", tc: "Kıbrıslı Türk basını", latest: "Kapsanan son gün",
       archive: "Arşiv — bir gün seçin", source: "Kaynak", gaps: "Kapsama ve erişim boşlukları",
       loading: "Son tarama yükleniyor…", none: "Bu gün bu toplum için öğe bulunamadı (hiçbir şey yayımlanmadığının kanıtı değildir).",
-      original: "Kaynak bağlantısı", note: "İngilizce, Yunanca ve Türkçe özetler. Her tarafın kendi terimleri atfedilen iddialar olarak aktarılır; gözlemevinin kendi sesi tarafsızdır. “Bulunamadı”, hiçbir şey yayımlanmadığının kanıtı değildir." }
+      original: "Kaynak bağlantısı", note: "İngilizce, Yunanca ve Türkçe özetler. Her tarafın kendi terimleri — uluslararası alanda tanınmayan kurumlar için kullanılan ad ve unvanlar dahil — atfedilen iddialar olarak aktarılır; bunların aktarılması, kendi sesi tarafsız olan gözlemevi tarafından kabul veya tanıma anlamına gelmez. “Bulunamadı”, hiçbir şey yayımlanmadığının kanıtı değildir." }
   };
   var state = { lang: "en", days: [], selected: null };
   function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = String(text).replace(/\*\*/g, ""); return n; }
