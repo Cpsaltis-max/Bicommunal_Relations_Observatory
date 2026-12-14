@@ -15,7 +15,7 @@
       original: "Kaynak bağlantısı", note: "İngilizce, Yunanca ve Türkçe özetler. Her tarafın kendi terimleri atfedilen iddialar olarak aktarılır; gözlemevinin kendi sesi tarafsızdır. “Bulunamadı”, hiçbir şey yayımlanmadığının kanıtı değildir." }
   };
   var state = { lang: "en", days: [], selected: null };
-  function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; }
+  function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = String(text).replace(/\*\*/g, ""); return n; }
   function card(item, lang, L) {
     var a = el("article", "mm-card");
     a.appendChild(el("span", "status", item.category || ""));

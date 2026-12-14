@@ -812,3 +812,7 @@ h3 {
 .mm-gaps{margin-top:8px;border-top:1px solid var(--line);padding-top:12px}
 .mm-gaps summary{cursor:pointer;font-weight:900;color:var(--accent-strong)}
 .mm-gaps p{color:var(--muted);font-size:.92rem}
+
+#media-monitoring {
+  scroll-margin-top: 110px;
+}
