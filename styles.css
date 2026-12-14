@@ -792,3 +792,23 @@ h3 {
     padding-block: 56px;
   }
 }
+
+/* Daily Bicommunal Media Monitoring */
+.mm-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:14px}
+.mm-archive{color:var(--muted);font-weight:700;font-size:.9rem}
+.mm-archive select{margin-left:6px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
+.mm-context{max-width:900px;color:var(--muted)}
+.mm-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+@media(max-width:820px){.mm-grid{grid-template-columns:1fr}}
+.mm-col>h3{margin:6px 0 14px}
+.mm-card{border:1px solid var(--line);border-radius:8px;background:var(--panel);padding:18px;margin-bottom:14px}
+.mm-card h4{margin:0 0 8px}
+.mm-headline{font-style:italic;color:var(--muted);margin:0 0 8px}
+.mm-meta{font-size:.85rem;color:var(--muted);margin:0 0 10px}
+.mm-tags{font-size:.8rem;color:var(--muted)}
+.mm-link{display:inline-block;margin-right:14px;color:var(--ucy-green);font-weight:900;text-decoration:none}
+.mm-link:hover{text-decoration:underline}
+.mm-none,.mm-note{color:var(--muted)}
+.mm-gaps{margin-top:8px;border-top:1px solid var(--line);padding-top:12px}
+.mm-gaps summary{cursor:pointer;font-weight:900;color:var(--accent-strong)}
+.mm-gaps p{color:var(--muted);font-size:.92rem}

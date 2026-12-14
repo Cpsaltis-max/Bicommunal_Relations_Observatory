@@ -22,6 +22,7 @@
 
       <div class="header-controls">
         <nav class="top-nav" aria-label="Main navigation">
+          <a href="#media-monitoring" data-i18n="nav_monitoring">Media Monitoring</a>
           <a href="#tools" data-i18n="nav_tools">Research Tools</a>
           <a href="#projects" data-i18n="nav_projects">Projects</a>
           <a href="#publications" data-i18n="nav_publications">Publications</a>
@@ -167,6 +168,15 @@
             </tbody>
           </table>
         </div>
+      </section>
+
+      <section id="media-monitoring" class="section" aria-labelledby="mm-title">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="mm_eyebrow">Bicommunal Relations Observatory</p>
+          <h2 id="mm-title" data-i18n="mm_title">Daily Bicommunal Media Monitoring</h2>
+          <p data-i18n="mm_text">Each morning, Cyprus-issue and bicommunal-relations material from Greek Cypriot and Turkish Cypriot newspaper portals — leaders' and politicians' statements, editorials and opinion — collated side by side with summaries in English, Greek and Turkish.</p>
+        </div>
+        <div id="mm-root"></div>
       </section>
 
       <section id="tools" class="section" aria-labelledby="tools-title">
@@ -537,11 +547,12 @@
     </footer>
 
     <script src="publications.js"></script>
+    <script src="media-monitoring.js"></script>
     <script>
       const translations = {
         en: {
           brand_subtitle: "Research tools and digital resources",
-          nav_tools: "Research Tools",
+          nav_monitoring: "Media Monitoring", mm_eyebrow: "Bicommunal Relations Observatory", mm_title: "Daily Bicommunal Media Monitoring", mm_text: "Each morning, Cyprus-issue and bicommunal-relations material from Greek Cypriot and Turkish Cypriot newspaper portals, collated side by side with summaries in English, Greek and Turkish.", nav_tools: "Research Tools",
           nav_projects: "Projects",
           nav_publications: "Publications",
           nav_datasets: "Datasets",
@@ -634,7 +645,7 @@
         },
         el: {
           brand_subtitle: "Ερευνητικά εργαλεία και ψηφιακοί πόροι",
-          nav_tools: "Ερευνητικά Εργαλεία",
+          nav_monitoring: "Παρακολούθηση ΜΜΕ", mm_eyebrow: "Παρατηρητήριο Δικοινοτικών Σχέσεων", mm_title: "Καθημερινή Δικοινοτική Παρακολούθηση ΜΜΕ", mm_text: "Κάθε πρωί, υλικό για το Κυπριακό και τις δικοινοτικές σχέσεις από ελληνοκυπριακές και τουρκοκυπριακές ειδησεογραφικές πύλες, συγκεντρωμένο δίπλα-δίπλα με περιλήψεις στα αγγλικά, ελληνικά και τουρκικά.", nav_tools: "Ερευνητικά Εργαλεία",
           nav_projects: "Έργα",
           nav_publications: "Δημοσιεύσεις",
           nav_datasets: "Δεδομένα",
@@ -727,7 +738,7 @@
         },
         tr: {
           brand_subtitle: "Araştırma araçları ve dijital kaynaklar",
-          nav_tools: "Araştırma Araçları",
+          nav_monitoring: "Medya İzleme", mm_eyebrow: "İki Toplumlu İlişkiler Gözlemevi", mm_title: "Günlük İki Toplumlu Medya İzleme", mm_text: "Her sabah, Kıbrıslı Rum ve Kıbrıslı Türk haber portallarından Kıbrıs sorunu ve iki toplumlu ilişkilerle ilgili malzeme, İngilizce, Yunanca ve Türkçe özetlerle yan yana derlenir.", nav_tools: "Araştırma Araçları",
           nav_projects: "Projeler",
           nav_publications: "Yayınlar",
           nav_datasets: "Veri Setleri",
@@ -833,6 +844,7 @@
           button.classList.toggle("active", button.dataset.lang === lang);
         });
         renderPublications(lang);
+        if (window.renderMediaMonitoring) window.renderMediaMonitoring(lang);
         localStorage.setItem("site-language", lang);
       }
 

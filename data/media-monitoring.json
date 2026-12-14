@@ -1,0 +1,247 @@
+{
+  "generated": "2026-12-14",
+  "days": [
+    {
+      "date": "2026-12-13",
+      "label": "Sunday 13 December 2026",
+      "context": "Coverage was dominated by reactions and analysis following the 10 December New York trilateral meeting between Nikos Christodoulides, Tufan Erhürman and UN Secretary-General António Guterres, especially the agreement to advance two new crossing points, alongside competing arguments over federation, political equality and a two-state position. **Counts: 7 Greek Cypriot entries (8 source appearances, one merged duplicate) and 2 Turkish Cypriot entries; 9 entries in total.**",
+      "counts": {
+        "GC": 7,
+        "TC": 2,
+        "total": 9
+      },
+      "items": [
+        {
+          "community": "GC",
+          "title": "Paulo Raimundo interview on reunification",
+          "date": "13 December 2026, 09:11 (as shown on the aggregator page attributing the item to Dialogos)",
+          "source": "Dialogos / Haravgi (joint item; Haravgi hosted via Dialogos)",
+          "category": "Statement / interview",
+          "actor": "Paulo Raimundo, general secretary of the Portuguese Communist Party Central Committee; byline Μπισάν Ιμπραχήμ",
+          "headline": "«Πάουλο Ραϊμούντο στη «Χ»: Οι μικρές μεταρρυθμίσεις δεν αρκούν όταν ο πλούτος συγκεντρώνεται σε λίγους»",
+          "urls": [
+            "https://www.oulla.cy/en/news/article/%CF%80%CE%AC%CE%BF%CF%85%CE%BB%CE%BF-%CF%81%CE%B1%CE%8A%CE%BC%CE%BF%CF%8D%CE%BD%CF%84%CE%BF-%CF%83%CF%84%CE%B7-%CF%87-%CE%BF%CE%B9-%CE%BC%CE%B9%CE%BA%CF%81%CE%AD%CF%82-%CE%BC%CE%B5%CF%84%CE%81%CF%81%CF%85%CF%88%CE%BC%CE%AF%CF%83%CE%B5%CE%B9%CF%82-%CE%B4%CE%B5%CE%BD-%CE%B1%CF%81%CE%BA%CE%BF%CF%8D%CE%BD-%CF%8C%CF%84%CE%B1%CE%BD-%CE%BF-%CF%80%CE%BB%CE%BF%CF%8D%CF%84%CE%BF%CF%82-%CF%83%CF%85%CE%B3%CE%BA%CE%B5%CE%BD%CF%84%CF%81%CF%8E%CE%BD%CE%B5%CF%84%CE%B1%CE%B9-%CF%83%CE%B5-%CE%BB%CE%AF%CE%B3%CE%BF%CF%85%CF%82/"
+          ],
+          "summary": {
+            "en": "The wider interview concerns left politics, wealth concentration, EU rearmament and Gaza, with a distinct section on Cyprus reunification. Raimundo pledged communist and progressive support for AKEL and Cypriots in reunification, backed resuming the process from where it stopped on the basis of what had emerged, and described reunification as a unifying struggle.",
+            "el": "Η ευρύτερη συνέντευξη αφορά την αριστερή πολιτική, τη συγκέντρωση πλούτου, τον επανεξοπλισμό της ΕΕ και τη Γάζα, με ξεχωριστή ενότητα για την επανένωση της Κύπρου. Ο Ραϊμούντο δεσμεύθηκε για κομμουνιστική και προοδευτική στήριξη στο ΑΚΕΛ και στους Κυπρίους για την επανένωση, τάχθηκε υπέρ της επανέναρξης της διαδικασίας από εκεί που σταμάτησε, στη βάση όσων είχαν προκύψει, και χαρακτήρισε την επανένωση ενωτικό αγώνα.",
+            "tr": "Daha geniş söyleşi sol siyaseti, servet yoğunlaşmasını, AB'nin yeniden silahlanmasını ve Gazze'yi konu alıyor; Kıbrıs'ın yeniden birleşmesine ayrılmış ayrı bir bölüm de içeriyor. Raimundo, AKEL'e ve Kıbrıslılara yeniden birleşme konusunda komünist ve ilerici destek sözü verdi, sürecin ortaya çıkanlar temelinde kaldığı yerden yeniden başlamasını destekledi ve yeniden birleşmeyi birleştirici bir mücadele olarak nitelendirdi."
+          },
+          "tags": [
+            "reunification",
+            "AKEL",
+            "negotiations",
+            "international solidarity"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "“Tales from the Coffeeshop” opinion on the Cyprus problem",
+          "date": "13 December 2026, 08:30 (as shown on the aggregator page reproducing the Cyprus Mail preview)",
+          "source": "Cyprus Mail",
+          "category": "Opinion",
+          "actor": "Not verified from the retrieved preview",
+          "headline": "“Tales from the Coffeeshop: Govt seeks a bewilderingly array of top brass in the army”",
+          "urls": [
+            "https://hermesnews.app/en/article/cmxlgyl6x08un211ze90dmg3z/tales-from-the-coffeeshop-govt-seeks-a-bewilderingly-array-of-top-brass-in-the-a"
+          ],
+          "summary": {
+            "en": "Despite the army headline, the retrieved text is substantially about the Cyprus problem, mocking President Christodoulides’ “cautiously optimistic” line at the EDEK congress. It argues his Cyprus policy has failed to resume talks despite the EU envoy, EU–Turkey linkage, Holguín and a proposed 5+1, leaving him as far from resumption as in March 2023. It suggests politicians blame Turkish intransigence while a process going nowhere may still serve presentational purposes.",
+            "el": "Παρά τον τίτλο για τον στρατό, το ανακτημένο κείμενο αφορά ουσιαστικά το Κυπριακό και ειρωνεύεται τη γραμμή του Προέδρου Χριστοδουλίδη περί «συγκρατημένης αισιοδοξίας» στο συνέδριο της ΕΔΕΚ. Υποστηρίζει ότι η πολιτική του δεν πέτυχε επανέναρξη συνομιλιών παρά την απεσταλμένη της ΕΕ, τη σύνδεση ΕΕ–Τουρκίας, την Ολγκίν και την προτεινόμενη 5+1, αφήνοντάς τον το ίδιο μακριά από την επανέναρξη όσο τον Μάρτιο του 2023. Υπονοεί ότι οι πολιτικοί αποδίδουν ευθύνες στην τουρκική αδιαλλαξία, ενώ μια διαδικασία χωρίς προοπτική μπορεί να εξυπηρετεί επικοινωνιακούς σκοπούς.",
+            "tr": "Ordu başlığına rağmen elde edilen metin büyük ölçüde Kıbrıs sorunuyla ilgili ve Cumhurbaşkanı Christodoulides'in EDEK kongresindeki “temkinli iyimserlik” çizgisini alaya alıyor. AB elçisine, AB–Türkiye bağlantısına, Holguín'e ve önerilen 5+1'e rağmen Kıbrıs politikasının görüşmeleri yeniden başlatamadığını, onu Mart 2023'teki kadar yeniden başlamaktan uzak bıraktığını savunuyor. Siyasetçilerin Türk uzlaşmazlığını suçladığını, ilerlemeyen bir sürecin ise sunum amaçlarına hizmet edebileceğini öne sürüyor."
+          },
+          "tags": [
+            "opinion",
+            "negotiations",
+            "EU envoy",
+            "UN envoy",
+            "Turkey–EU relations"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Greece reaffirms commitment after the New York trilateral",
+          "date": "13 December 2026 (SigmaLive version listed 09:25; CNA 11:57, updated 12:02; Greek MFA statement issued evening of 12 December)",
+          "source": "SigmaLive and CNA (merged duplicate, counted once)",
+          "category": "Statement / news",
+          "actor": "Greek Ministry of Foreign Affairs",
+          "headline": "“Athens steadfastly committed to a Cyprus solution, Greek Foreign Ministry says” (SigmaLive original Greek headline not retrieved)",
+          "urls": [
+            "https://cna.org.cy/cna-news-headlines/article/11349607/athens-steadfastly-committed-to-a-cyprus-solution-greek-foreign-ministry-says",
+            "https://www.oulla.cy/en/news/article/athens-message-after-trilateral-meeting-steady-commitment-to-the-cyprus-solution/"
+          ],
+          "summary": {
+            "en": "Greece welcomed agreement at the New York trilateral to advance confidence-building measures and hoped they would help create conditions to resume negotiations from where they stopped. Athens said that, in full coordination with the Republic of Cyprus, it remains committed to a comprehensive, just and viable settlement and reunification on the basis of bizonal bicommunal federation with political equality, in line with UN Security Council resolutions and the EU acquis. It also reaffirmed support for UN auspices.",
+            "el": "Η Ελλάδα χαιρέτισε τη συμφωνία στην τριμερή της Νέας Υόρκης για προώθηση μέτρων οικοδόμησης εμπιστοσύνης και εξέφρασε την ελπίδα ότι θα βοηθήσουν στη δημιουργία συνθηκών επανέναρξης των διαπραγματεύσεων από εκεί που σταμάτησαν. Η Αθήνα δήλωσε ότι, σε πλήρη συντονισμό με την Κυπριακή Δημοκρατία, παραμένει δεσμευμένη σε συνολική, δίκαιη και βιώσιμη λύση και επανένωση στη βάση διζωνικής δικοινοτικής ομοσπονδίας με πολιτική ισότητα, σύμφωνα με τα ψηφίσματα του Συμβουλίου Ασφαλείας του ΟΗΕ και το κοινοτικό κεκτημένο. Επαναβεβαίωσε επίσης τη στήριξη στις καλές υπηρεσίες του ΟΗΕ.",
+            "tr": "Yunanistan, New York üçlü görüşmesinde güven artırıcı önlemlerin ilerletilmesi konusunda varılan anlaşmayı memnuniyetle karşıladı ve bunların görüşmelerin kaldığı yerden yeniden başlaması için koşulların oluşmasına yardım etmesini umdu. Atina, Kıbrıs Cumhuriyeti ile tam koordinasyon içinde, BM Güvenlik Konseyi kararlarına ve AB müktesebatına uygun olarak, siyasi eşitlik içeren iki bölgeli, iki toplumlu federasyon temelinde kapsamlı, adil ve uygulanabilir bir çözüme ve yeniden birleşmeye bağlı kaldığını söyledi. BM himayesine desteğini de yineledi."
+          },
+          "tags": [
+            "Greece",
+            "UN",
+            "confidence-building measures",
+            "federation",
+            "political equality",
+            "negotiations"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Andros Kyprianou defends a DISY–AKEL understanding on Cyprus",
+          "date": "13 December 2026, 09:41 UTC (English Politis frontend)",
+          "source": "Politis",
+          "category": "Statement / interview",
+          "actor": "Andros Kyprianou, former AKEL general secretary",
+          "headline": "“Former Akel Leader Defends Kasoulides' Call for Disy-Akel Understanding on Cyprus”",
+          "urls": [
+            "https://english-politis-frontend-5ck.pages.dev/news/politics/1083105/former-akel-leader-defends-kasoulides-call-for-disy-akel-understanding-on-cyprus"
+          ],
+          "summary": {
+            "en": "Kyprianou said primary responsibility for the deadlock lies with Turkey’s demands, but that Greek Cypriot mistakes and expediency made intransigence easier, and criticised Christodoulides for allegedly not engaging with the substance of the Cyprus problem, seeking support from anti-federation parties, tightening crossing procedures and pursuing Schengen. He defended Ioannis Kasoulides’ call for a DISY–AKEL understanding on the Cyprus problem if substantive developments occur. He said bizonal bicommunal federation is now far away but remains the only meeting point, and mentioned AKEL’s hydrocarbons incentives proposal.",
+            "el": "Ο Κυπριανού είπε ότι η κύρια ευθύνη για το αδιέξοδο βαρύνει τις απαιτήσεις της Τουρκίας, αλλά τα ελληνοκυπριακά λάθη και η σκοπιμότητα διευκόλυναν την αδιαλλαξία, και επέκρινε τον Χριστοδουλίδη ότι δήθεν δεν ασχολείται με την ουσία του Κυπριακού, αναζητεί στήριξη από κόμματα κατά της ομοσπονδίας, αυστηροποιεί τις διαδικασίες στα οδοφράγματα και επιδιώκει Σένγκεν. Υπερασπίστηκε την έκκληση του Ιωάννη Κασουλίδη για συνεννόηση ΔΗΣΥ–ΑΚΕΛ στο Κυπριακό αν υπάρξουν ουσιαστικές εξελίξεις. Είπε ότι η διζωνική δικοινοτική ομοσπονδία είναι πλέον μακριά αλλά παραμένει το μόνο σημείο συνάντησης, και αναφέρθηκε στην πρόταση του ΑΚΕΛ για κίνητρα στους υδρογονάνθρακες.",
+            "tr": "Kyprianou, çıkmazın başlıca sorumluluğunun Türkiye'nin taleplerinde olduğunu, ancak Kıbrıslı Rum hatalarının ve fırsatçılığın uzlaşmazlığı kolaylaştırdığını söyledi; Christodoulides'i Kıbrıs sorununun özüyle ilgilenmemekle, federasyon karşıtı partilerden destek aramakla, geçiş prosedürlerini sıkılaştırmakla ve Schengen'i izlemekle eleştirdi. Özlü gelişmeler olursa Kıbrıs sorununda DISY–AKEL uzlaşması yönündeki Ioannis Kasoulides çağrısını savundu. İki bölgeli, iki toplumlu federasyonun artık uzak olduğunu ama tek buluşma noktası kaldığını söyledi ve AKEL'in hidrokarbon teşvikleri önerisine değindi."
+          },
+          "tags": [
+            "AKEL",
+            "DISY",
+            "federation",
+            "negotiations",
+            "crossings",
+            "Schengen",
+            "hydrocarbons",
+            "partition risk"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Agriculture minister warns against normalising division",
+          "date": "13 December 2026, 13:12 (aggregator listing)",
+          "source": "Cyprus Mail",
+          "category": "Statement / news",
+          "actor": "Agriculture Minister Christos Senekis",
+          "headline": "“Growing up with occupation should not mean acceptance, minster says” [sic]",
+          "urls": [
+            "https://hermesnews.app/en/article/cmxlqymyc09b0211zvrzrqfo5/growing-up-with-occupation-should-not-mean-acceptance-minster-says"
+          ],
+          "summary": {
+            "en": "Speaking at the 71st anniversary of the Battle of Spilia, Senekis said the Greek Cypriot side is using every diplomatic opportunity to overcome the Cyprus-issue deadlock. He warned against younger generations normalising division — “occupation” is the minister’s/headline’s term — invoked displaced residents, churches and missing persons’ families, and said resolving the issue remains a government priority.",
+            "el": "Μιλώντας στην 71η επέτειο της Μάχης της Σπηλιάς, ο Σενέκης είπε ότι η ελληνοκυπριακή πλευρά αξιοποιεί κάθε διπλωματική ευκαιρία για να ξεπεραστεί το αδιέξοδο στο Κυπριακό. Προειδοποίησε κατά της κανονικοποίησης της διαίρεσης από τις νεότερες γενιές — ο όρος «κατοχή» είναι του υπουργού/τίτλου — αναφέρθηκε σε εκτοπισμένους, εκκλησίες και οικογένειες αγνοουμένων, και είπε ότι η επίλυση παραμένει κυβερνητική προτεραιότητα.",
+            "tr": "Spilia Muharebesi'nin 71. yıldönümünde konuşan Senekis, Kıbrıslı Rum tarafın Kıbrıs sorunundaki çıkmazı aşmak için her diplomatik fırsatı kullandığını söyledi. Genç kuşakların bölünmeyi normalleştirmesine karşı uyardı — “işgal” bakanın/başlığın terimidir — yerinden edilmiş sakinlere, kiliselere ve kayıp kişilerin ailelerine değindi ve çözümün hükümet önceliği olmaya devam ettiğini söyledi."
+          },
+          "tags": [
+            "ministerial statement",
+            "missing persons",
+            "memory/normalisation",
+            "negotiations"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Analysis: Turkey’s shadow over the New York trilateral",
+          "date": "13 December 2026 (English version 13:00)",
+          "source": "Philenews / Phileleftheros",
+          "category": "News / analysis",
+          "actor": "Andreas Pimbishis (Ανδρέας Πιμπίσιης)",
+          "headline": "«Το αόρατο τουρκικό χέρι στην τριμερή της Νέας Υόρκης – Ο Έρχιουρμαν πήγε στις συναντήσεις με Χριστοδουλίδη και Γκουτέρες προσέχοντας να μην εκτεθεί στην Άγκυρα»",
+          "urls": [
+            "https://www.philenews.com/politiki/article/1807603/to-aorato-tourkiko-cheri-stin-trimeri-tis-neas-iorkis-o-erchiourman-pige-stis-sinantisis-me-christodoulidi-ke-gkouteres-prosechontas-na-min-ektethi-stin-agkira/",
+            "https://en.cyprusnews.com.cy/other/article/703697-turkeys-shadow-over-cyprus-talks-in-new-york-as-two-christodoulides-proposals-rejected"
+          ],
+          "summary": {
+            "en": "The analysis argues Turkey’s influence shaped Tufan Erhürman’s positions in New York on crossings, Famagusta/Varosha and the settlement model, and that reference to previous convergences effectively preserves federation as the framework while the UN convergences document remains withheld until agreement. It reports Erhürman initially sought to defer the Athienou–Pyroi–Aglantzia crossing and that Guterres insisted on announcing agreement. It also covers port-for-port proposals, Pyla, buffer-zone policing, the three-month progress report, guarantor powers, political equality, Christodoulides’ rejected convergences-circulation and Varosha package, and Schengen.",
+            "el": "Η ανάλυση υποστηρίζει ότι η επιρροή της Τουρκίας διαμόρφωσε τις θέσεις του Τουφάν Έρχιουρμαν στη Νέα Υόρκη για τα οδοφράγματα, την Αμμόχωστο/Βαρώσια και το μοντέλο λύσης, και ότι η αναφορά στις προηγούμενες συγκλίσεις διατηρεί ουσιαστικά την ομοσπονδία ως πλαίσιο, ενώ το έγγραφο συγκλίσεων του ΟΗΕ παραμένει αδημοσίευτο μέχρι συμφωνίας. Αναφέρει ότι ο Έρχιουρμαν επιδίωξε αρχικά αναβολή του οδοφράγματος Αθηαίνου–Πυροΐου–Αγλαντζιάς και ότι ο Γκουτέρες επέμεινε στην ανακοίνωση συμφωνίας. Καλύπτει επίσης προτάσεις λιμάνι έναντι λιμανιού, την Πύλα, την αστυνόμευση της νεκρής ζώνης, την τρίμηνη έκθεση προόδου, τις εγγυήτριες δυνάμεις, την πολιτική ισότητα, τις απορριφθείσες προτάσεις Χριστοδουλίδη για κυκλοφορία συγκλίσεων και πακέτο Βαρωσίων, και το Σένγκεν.",
+            "tr": "Analiz, Türkiye'nin etkisinin Tufan Erhürman'ın New York'ta geçişler, Mağusa/Kapalı Maraş ve çözüm modeli konusundaki tutumlarını şekillendirdiğini ve önceki yakınlaşmalara atfın, BM yakınlaşmalar belgesi anlaşmaya kadar saklı tutulurken federasyonu fiilen çerçeve olarak koruduğunu savunuyor. Erhürman'ın başlangıçta Athienou–Pyroi–Aglantzia geçişini ertelemeye çalıştığını ve Guterres'in anlaşmanın duyurulmasında ısrar ettiğini aktarıyor. Limana karşı liman önerilerini, Pile'yi, tampon bölge polisliğini, üç aylık ilerleme raporunu, garantör güçleri, siyasi eşitliği, Christodoulides'in reddedilen yakınlaşmaların dolaşımı ve Kapalı Maraş paketini ve Schengen'i de ele alıyor."
+          },
+          "tags": [
+            "negotiations",
+            "UN",
+            "convergences",
+            "crossings",
+            "Varosha/Famagusta",
+            "Turkey",
+            "political equality",
+            "guarantees",
+            "Pyla",
+            "Schengen"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Analysis: crossings policing, jurisdiction and sovereignty",
+          "date": "13 December 2026 (original URL dated 2026/12/13; no time/author shown on reprint)",
+          "source": "Simerini",
+          "category": "Opinion / analysis (unsigned in retrieved evidence)",
+          "actor": "Not shown",
+          "headline": "«Βάζει τρικλοποδιά στον Πρόεδρο ο Ερχιουρμάν» — subheading: «Ισχυρισμοί για χωριστές δικαιοδοσίες μέσω οδοφραγμάτων, επιμονή Άγκυρας σε δύο κράτη και οφειλόμενες διευκρινίσεις Χριστοδουλίδη»",
+          "urls": [
+            "https://simerini.sigmalive.com/article/2026/12/13/analuseis-politikes-semerine-arthro-13-dekembriou-2026/",
+            "https://www.onisilos.gr/?p=52211"
+          ],
+          "summary": {
+            "en": "The piece argues Erhürman’s post-trilateral claims about separate police jurisdiction in the buffer zone challenge Republic of Cyprus sovereignty and UN Security Council resolutions 541/550, detailing the claimed mechanism for incidents involving Greek Cypriots, Turkish Cypriots or both. It says presidential associates dispute Erhürman’s version and demands Christodoulides clarify jurisdiction, arrests, applicable law and courts. It links Ankara’s sovereign-equality/two-state position (as characterised by the piece), Varosha/port proposals, Green Line products and healthcare for Turkish Cypriots.",
+            "el": "Το άρθρο υποστηρίζει ότι οι ισχυρισμοί του Έρχιουρμαν μετά την τριμερή για χωριστή αστυνομική δικαιοδοσία στη νεκρή ζώνη αμφισβητούν την κυριαρχία της Κυπριακής Δημοκρατίας και τα ψηφίσματα 541/550 του Συμβουλίου Ασφαλείας, περιγράφοντας τον ισχυριζόμενο μηχανισμό για περιστατικά με Ελληνοκυπρίους, Τουρκοκυπρίους ή και τους δύο. Λέει ότι συνεργάτες του Προέδρου αμφισβητούν την εκδοχή Έρχιουρμαν και ζητεί διευκρινίσεις από τον Χριστοδουλίδη για δικαιοδοσία, συλλήψεις, εφαρμοστέο δίκαιο και δικαστήρια. Συνδέει τη θέση της Άγκυρας για κυριαρχική ισότητα/δύο κράτη (όπως τη χαρακτηρίζει το άρθρο), προτάσεις για Βαρώσια/λιμάνια, προϊόντα της Πράσινης Γραμμής και υγειονομική περίθαλψη Τουρκοκυπρίων.",
+            "tr": "Yazı, Erhürman'ın üçlü görüşme sonrası tampon bölgede ayrı polis yargı yetkisi iddialarının Kıbrıs Cumhuriyeti egemenliğine ve BM Güvenlik Konseyi'nin 541/550 sayılı kararlarına meydan okuduğunu savunuyor; Kıbrıslı Rumları, Kıbrıslı Türkleri veya her ikisini içeren olaylar için iddia edilen mekanizmayı ayrıntılandırıyor. Cumhurbaşkanlığı çevresinin Erhürman'ın anlatımına itiraz ettiğini söylüyor ve Christodoulides'ten yargı yetkisi, tutuklamalar, uygulanacak hukuk ve mahkemeler konusunda açıklama istiyor. Ankara'nın egemen eşitlik/iki devlet tutumunu (yazının nitelendirmesiyle), Kapalı Maraş/liman önerilerini, Yeşil Hat ürünlerini ve Kıbrıslı Türkler için sağlık hizmetini birbirine bağlıyor."
+          },
+          "tags": [
+            "crossings",
+            "buffer zone",
+            "sovereignty",
+            "policing/jurisdiction",
+            "UN resolutions",
+            "two-state position",
+            "Varosha",
+            "Green Line trade"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Greek Cypriot press reaction to the New York trilateral",
+          "date": "13 December 2026, 04:43 (aggregator listing)",
+          "source": "Diyalog (via aggregator summary/translation; original portal page not retrieved)",
+          "category": "News",
+          "actor": "Not bylined in retrieved text; reports Erhürman, Christodoulides, Guterres; Athienou mayor Kiriakos Kareklas; Nicosia mayor Haralambos Pruncos",
+          "headline": "Not verified — aggregator English title: “Northern Cyprus: Erhürman, Christodoulides and Guterres meeting yields only two new crossing points”",
+          "urls": [
+            "https://weareturks.com/en/news/296408-northern-cyprus-erhurman-christodoulides-and-guterres-meeting-yields-only-two-ne"
+          ],
+          "summary": {
+            "en": "Diyalog reported Greek Cypriot media’s assessment that the 10 December New York trilateral produced agreement on two new crossing points but no other decision, with Politis and Alithia noting no implementation timetable, no date for an enlarged meeting and no agreement on a convergences list. It also reported local mayors welcoming the Athienou–Pyroi–Aglantzia route for cutting travel time and easing pressure at Metehan/Ayios Dhometios.",
+            "el": "Η Diyalog μετέδωσε την εκτίμηση ελληνοκυπριακών μέσων ότι η τριμερής της Νέας Υόρκης στις 10 Δεκεμβρίου παρήγαγε συμφωνία για δύο νέα οδοφράγματα αλλά καμία άλλη απόφαση, με την Politis και την Alithia να σημειώνουν απουσία χρονοδιαγράμματος εφαρμογής, ημερομηνίας διευρυμένης συνάντησης και συμφωνίας για κατάλογο συγκλίσεων. Μετέδωσε επίσης δημάρχους να χαιρετίζουν τη διαδρομή Αθηαίνου–Πυροΐου–Αγλαντζιάς για μείωση χρόνου ταξιδιού και αποσυμφόρηση του Αγίου Δομετίου.",
+            "tr": "Diyalog, Kıbrıslı Rum medyasının 10 Aralık New York üçlü görüşmesinin iki yeni geçiş noktası anlaşması ürettiği ancak başka karar çıkarmadığı değerlendirmesini aktardı; Politis ve Alithia uygulama takvimi, genişletilmiş toplantı tarihi ve yakınlaşmalar listesi anlaşması olmadığını not etti. Yerel belediye başkanlarının Athienou–Pyroi–Aglantzia güzergâhını seyahat süresini kısaltacağı ve Metehan/Ayios Dhometios'taki baskıyı hafifleteceği için memnuniyetle karşıladığını da aktardı."
+          },
+          "tags": [
+            "negotiations",
+            "crossings",
+            "UN",
+            "confidence-building measures"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Deniz Ilgaz: no guarantee of political equality in a federation",
+          "date": "13 December 2026, 13:38",
+          "source": "Kıbrıs (as stated on the republication page opened)",
+          "category": "Opinion (as reported)",
+          "actor": "Deniz Ilgaz, described as an international-relations academic",
+          "headline": "“Ilgaz: Federasyonda siyasi eşitliğin güvencesi yok”",
+          "urls": [
+            "https://www.kktcmedya.com/ilgaz-federasyonda-siyasi-esitligin-guvencesi-yok-h53042.html"
+          ],
+          "summary": {
+            "en": "Ilgaz argued, as reported by Kıbrıs, that a federation would leave Turkish Cypriots without a legal guarantee of political equality inside the EU, exposing them to disadvantage in representation, security, law and the economy, and that Greek Cypriot interest in federation is driven by a Schengen-accession aim rather than reconciliation. She attributed to the Greek Cypriot side an aim of keeping Turkish Cypriots a permanent minority and warned against abandoning the Turkish Cypriot administration’s separate status. She invoked Turkey’s security interests and Eastern Mediterranean energy routes.",
+            "el": "Η Ιλγκάζ υποστήριξε, όπως μετέδωσε η Kıbrıs, ότι μια ομοσπονδία θα άφηνε τους Τουρκοκυπρίους χωρίς νομική εγγύηση πολιτικής ισότητας εντός ΕΕ, εκθέτοντάς τους σε μειονέκτημα σε εκπροσώπηση, ασφάλεια, δίκαιο και οικονομία, και ότι το ελληνοκυπριακό ενδιαφέρον για ομοσπονδία οδηγείται από στόχο ένταξης στο Σένγκεν και όχι συμφιλίωσης. Απέδωσε στην ελληνοκυπριακή πλευρά στόχο να κρατήσει τους Τουρκοκυπρίους μόνιμη μειονότητα και προειδοποίησε κατά της εγκατάλειψης του χωριστού καθεστώτος της τουρκοκυπριακής διοίκησης. Επικαλέστηκε τα συμφέροντα ασφαλείας της Τουρκίας και τις ενεργειακές διαδρομές της Ανατολικής Μεσογείου.",
+            "tr": "Kıbrıs'ın aktardığına göre Ilgaz, bir federasyonun Kıbrıslı Türkleri AB içinde siyasi eşitliğin hukuki güvencesi olmadan bırakacağını, temsil, güvenlik, hukuk ve ekonomide dezavantaja maruz bırakacağını ve Kıbrıslı Rumların federasyon ilgisinin uzlaşmadan çok Schengen'e katılım hedefiyle yönlendirildiğini savundu. Kıbrıslı Rum tarafa Kıbrıslı Türkleri kalıcı azınlık tutma hedefi atfetti ve Kıbrıslı Türk yönetiminin ayrı statüsünün terk edilmesine karşı uyardı. Türkiye'nin güvenlik çıkarlarına ve Doğu Akdeniz enerji güzergâhlarına atıf yaptı."
+          },
+          "tags": [
+            "federation",
+            "political equality",
+            "EU",
+            "Schengen",
+            "security",
+            "settlement model"
+          ]
+        }
+      ],
+      "coverageNote": "with no relevant item surfaced / access gaps\n\nGreek Cypriot: Alithia — none surfaced for 13 December (not proof of none). Kathimerini Cyprus — none surfaced (not proof of none). Dialogos/Haravgi, Cyprus Mail and SigmaLive items verified via aggregators; original URLs/headlines not all retrieved. Philenews Greek original and Simerini original direct fetches failed; verified via full reprints citing original URLs (plus Philenews English version). CNA full text paywalled; headline, timestamp and lead visible. Search indexing lagged (`site:` searches returned no results for several portals), so direct politics/opinion section coverage was incomplete. A provisional SigmaLive/Cyprus Mail-attributed report on Greek fighter rotation at Paphos was not counted because the original headline, URL and timestamp were not verified.\n\nTurkish Cypriot: Kıbrıs Postası, Havadis, Detay Kıbrıs, Halkın Sesi, Güneş/Star Kıbrıs, TAK and BRT — no relevant 13 December item surfaced (not proof of none; Sunday editorials/opinion may exist unindexed). Yenidüzen surfaced only a CTP leader Ankara-visit item with no Cyprus-issue content in retrieved text, excluded. A Kıbrıs-reported Hakan Fidan budget speech contained only a brief Cyprus passage and was excluded as a passing mention. Direct portal politics/opinion sections could not be opened through available tools; `site:` searches returned no results and indexing is thin, so Diyalog/Yenidüzen evidence rests on dated aggregator pages and Kıbrıs on a republication stating its source; original headlines/URLs for Diyalog remain unverified. TAK full text sits behind a subscription wall. Significant 13 December stories in non-listed Turkish Cypriot outlets (e.g. Haber Kıbrıs, Gündem Kıbrıs) were not counted and may indicate unretrieved duplicates in listed sources."
+    }
+  ]
+}
