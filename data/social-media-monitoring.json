@@ -4,12 +4,12 @@
     {
       "date": "2026-12-14",
       "label": "Monday 14 December 2026 — full day (replaces partial)",
-      "context": "Four days after the 10 December New York trilateral, both presses centred on UN envoy María Ángela Holguín's Politis interview: the leaders must agree a negotiating methodology and next steps in the first three months of 2027 or risk a new deadlock, with a further trilateral and the UN good-offices mission not guaranteed. Turkish Cypriot coverage led with Tufan Erhürman's own New York briefing — four crossings agreed, direct-trade/port proposal rejected — while Greek Cypriot coverage stressed crossings implementation delays, party-leader positions in the budget debate, and the Lapithos missing-persons recovery. Counts: press 8 Greek Cypriot + 8 Turkish Cypriot merged entries; social 35 entries (20 GC incl. 1 own-page, 11 TC incl. 2 aggregator, 4 INTL; 33 core + 2 aggregator).",
+      "context": "Four days after the 10 December New York trilateral, both presses centred on UN envoy María Ángela Holguín's Politis interview: the leaders must agree a negotiating methodology and next steps in the first three months of 2027 or risk a new deadlock, with a further trilateral and the UN good-offices mission not guaranteed. Turkish Cypriot coverage led with Tufan Erhürman's own New York briefing — four crossings agreed, direct-trade/port proposal rejected — while Greek Cypriot coverage stressed crossings implementation delays, party-leader positions in the budget debate, and the Lapithos missing-persons recovery. Counts: press 8 Greek Cypriot + 8 Turkish Cypriot merged entries; social 33 entries (18 GC incl. 1 own-page, 11 TC incl. 2 aggregator, 4 INTL; 33 core + 2 aggregator).",
       "counts": {
-        "GC": 20,
+        "GC": 18,
         "TC": 11,
         "INTL": 4,
-        "total": 35
+        "total": 33
       },
       "items": [
         {
@@ -42,38 +42,6 @@
             "https://x.com/UN_CYPRUS/status/2132399660438356361"
           ],
           "engagement": "1 repost · 3 likes · 189 views",
-          "tags": []
-        },
-        {
-          "community": "GC",
-          "tier": "core",
-          "platform": "X",
-          "account": "@politis_news",
-          "time": "~09:00",
-          "title": "Tsipras: Cyprus issue must not be forgotten",
-          "summary": {
-            "en": "Politis post on Tsipras amid regional crises."
-          },
-          "urls": [
-            "https://x.com/politis_news/status/2132385562131044723"
-          ],
-          "engagement": "134 views",
-          "tags": []
-        },
-        {
-          "community": "GC",
-          "tier": "core",
-          "platform": "X",
-          "account": "@politis_news",
-          "time": "~10:00",
-          "title": "Dendias message to Türkiye on Cyprus issue and Aegean",
-          "summary": {
-            "en": "Politis post."
-          },
-          "urls": [
-            "https://x.com/politis_news/status/2132393300839915700"
-          ],
-          "engagement": "117 views",
           "tags": []
         },
         {
