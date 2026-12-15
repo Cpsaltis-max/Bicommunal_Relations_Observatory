@@ -1,6 +1,385 @@
 {
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "days": [
+    {
+      "date": "2026-12-14",
+      "label": "Monday 14 December 2026",
+      "context": "Four days after the 10 December New York trilateral, both presses centred on UN envoy María Ángela Holguín's Politis interview: the leaders must agree a negotiating methodology and next steps in the first three months of 2027 or risk a new deadlock, with a further trilateral and the UN good-offices mission not guaranteed. Turkish Cypriot coverage led with Tufan Erhürman's own New York briefing — four crossings agreed, direct-trade/port proposal rejected — while Greek Cypriot coverage stressed crossings implementation delays, party-leader positions in the budget debate, and the Lapithos missing-persons recovery. Counts: press 8 Greek Cypriot + 8 Turkish Cypriot merged entries; social 35 entries (20 GC incl. 1 own-page, 11 TC incl. 2 aggregator, 4 INTL; 33 core + 2 aggregator).",
+      "counts": {
+        "GC": 8,
+        "TC": 8,
+        "total": 16
+      },
+      "items": [
+        {
+          "community": "GC",
+          "title": "Holguín interview: three months for progress or new deadlock",
+          "date": "14 December 2026, 06:06 (Politis); Dialogos 14:36/14:40; Cyprus Mail 11:43",
+          "source": "Politis / Dialogos / Cyprus Mail (merged)",
+          "category": "Interview / statement",
+          "actor": "María Ángela Holguín, UN Secretary-General's Personal Envoy (Politis interviewer Stefanos Evripidou, per secondary coverage)",
+          "headline": "«Ολγκίν στον \"Π\": Προειδοποιεί για τον κίνδυνο αδιεξόδου στο Κυπριακό – Τα επόμενα βήματα της διαπραγμάτευσης» (Politis); Dialogos and Cyprus Mail headlines in document notes",
+          "urls": [
+            "https://hermesnews.app/en/article/cmxn36w4c0aq0211z4fax29w1/holguin-future-of-un-mission-in-cyprus-rests-on-leaders-next-steps",
+            "https://vpress.news/2026/12/14/olgkin-treis-mines-gia-ousiastiki-proodo-sto-kypriako-choris-dedomeni-nea-trimeri/"
+          ],
+          "summary": {
+            "en": "Holguín welcomed the New York agreement on two further crossings as proof the leaders can compromise, but warned of a new deadlock unless in the first three months of 2027 they agree a negotiating methodology and next steps. A further trilateral with the incoming Secretary-General is not guaranteed, and the successor will decide whether the UN good-offices mission continues; the UN compilation of past convergences is complete and will be handed over when both sides agree. Original Politis/Dialogos/Cyprus Mail URLs were not retrieved (egress-blocked); links are the aggregator/analysis pages actually read.",
+            "el": "Η Ολγκίν χαιρέτισε τη συμφωνία της Νέας Υόρκης για δύο ακόμη οδοφράγματα ως απόδειξη ότι οι ηγέτες μπορούν να συμβιβαστούν, αλλά προειδοποίησε για νέο αδιέξοδο αν στους πρώτους τρεις μήνες του 2027 δεν συμφωνήσουν μεθοδολογία διαπραγμάτευσης και επόμενα βήματα. Νέα τριμερής με τον επόμενο Γενικό Γραμματέα δεν είναι δεδομένη, και ο διάδοχος θα αποφασίσει για τη συνέχιση της αποστολής καλών υπηρεσιών· η καταγραφή προηγούμενων συγκλίσεων ολοκληρώθηκε. Τα πρωτότυπα URL δεν ανακτήθηκαν· οι σύνδεσμοι είναι οι σελίδες που διαβάστηκαν.",
+            "tr": "Holguín, New York'ta iki yeni geçiş noktası anlaşmasını liderlerin uzlaşabileceğinin kanıtı olarak memnuniyetle karşıladı, ancak 2027'nin ilk üç ayında müzakere metodolojisi ve sonraki adımlarda anlaşamazlarsa yeni bir çıkmaz riski konusunda uyardı. Yeni Genel Sekreter ile yeni bir üçlü görüşme garanti değil; iyi niyet misyonunun devamına halef karar verecek; geçmiş yakınlaşmalar derlemesi tamamlandı. Özgün URL'ler alınamadı; bağlantılar okunan sayfalardır."
+          },
+          "tags": [
+            "UN",
+            "Holguín",
+            "negotiations methodology",
+            "crossings",
+            "good offices"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Why no 5+1 meeting — Turkey, guarantees, next step (Dialogos analysis)",
+          "date": "14 December 2026, 15:30",
+          "source": "Dialogos",
+          "category": "News analysis",
+          "actor": "Author not retrieved",
+          "headline": "«Κυπριακό: Γιατί δεν προχωρά η συνάντηση 5+1 – Η Τουρκία, οι εγγυήσεις και το επόμενο βήμα»",
+          "urls": [],
+          "summary": {
+            "en": "Dialogos examines why an expanded 5+1 conference is not advancing after New York, linking it to Turkey's position and to guarantees/security as substantive issues for a later stage, consistent with Holguín's reported line that the leaders can progress between themselves first. Thin verification: headline and timestamp only, no article copy surfaced and original URL not retrieved.",
+            "el": "Ο Διάλογος εξετάζει γιατί δεν προχωρά διευρυμένη συνάντηση 5+1 μετά τη Νέα Υόρκη, συνδέοντάς το με τη θέση της Τουρκίας και με εγγυήσεις/ασφάλεια ως ουσιαστικά ζητήματα μεταγενέστερου σταδίου. Περιορισμένη επαλήθευση: μόνο τίτλος και ώρα, χωρίς κείμενο ή πρωτότυπο URL.",
+            "tr": "Dialogos, New York sonrası genişletilmiş 5+1 toplantısının neden ilerlemediğini inceliyor; bunu Türkiye'nin tutumu ve garantiler/güvenliğin sonraki aşamanın özlü konuları olmasıyla bağlıyor. Zayıf doğrulama: yalnızca başlık ve zaman damgası."
+          },
+          "tags": [
+            "5+1",
+            "guarantees/security",
+            "Turkey",
+            "UN"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Four new crossings: up to a year for studies alone",
+          "date": "14 December 2026, 18:01 (Kathimerini Cyprus); 19:54 (Dialogos)",
+          "source": "Kathimerini Cyprus / Dialogos (merged)",
+          "category": "News",
+          "actor": "No named actor retrieved",
+          "headline": "«Τι απαιτείται και ποιες οι δυσκολίες για τη διάνοιξη των 4 νέων οδοφραγμάτων» (Kathimerini); «Νέα οδοφράγματα: Μέχρι έναν χρόνο μόνο για τις μελέτες» (Dialogos)",
+          "urls": [
+            "https://efimeris.com/s/2026-12-14/s84"
+          ],
+          "summary": {
+            "en": "Implementation of the four agreed crossings moves to studies and site visits, with Dialogos reporting up to a year needed for studies alone and no clear operating timetable; Kampos–Karavostasi is reported hardest technically. This tempers earlier statements that the New York pair would operate within 2027. Originals not retrieved; link is corroborating cluster page.",
+            "el": "Η υλοποίηση των τεσσάρων συμφωνημένων οδοφραγμάτων περνά σε μελέτες και επιτόπιες επισκέψεις, με τον Διάλογο να αναφέρει έως έναν χρόνο μόνο για μελέτες και χωρίς σαφές χρονοδιάγραμμα λειτουργίας· δυσκολότερο τεχνικά το Κάμπος–Καραβοστάσι. Τα πρωτότυπα δεν ανακτήθηκαν.",
+            "tr": "Dört geçiş noktasının uygulanması etüt ve saha ziyaretlerine geçiyor; Dialogos yalnızca etütler için bir yıla kadar süre gerektiğini ve net işletme takvimi olmadığını aktarıyor; en zor olan Kampos–Karavostasi. Özgünler alınamadı."
+          },
+          "tags": [
+            "crossings",
+            "CBMs",
+            "implementation"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Remains of four more Greek Cypriot soldiers found in Lapithos",
+          "date": "14 December 2026, 14:59 (SigmaLive); 15:19 (Cyprus Mail)",
+          "source": "SigmaLive / Cyprus Mail (merged)",
+          "category": "News / statement",
+          "actor": "Marios Hartsiotis, Presidential Commissioner",
+          "headline": "«Αγνοούμενοι: Ανευρέθηκαν τα οστά 4 Ελληνοκυπρίων στρατιωτών στη Λάπηθο» (SigmaLive); “Remains of four more Greek Cypriot soldiers found in Lapithos” (Cyprus Mail)",
+          "urls": [
+            "https://hermesnews.app/en/article/cmxnb1tvz0bd1211zrwoa39cg/remains-of-four-more-greek-cypriot-soldiers-found-in-lapithos",
+            "https://english-politis-frontend-5ck.pages.dev/news/politics/1083798/four-more-missing-soldiers-found-in-lapithos-as-2026-identifications-reach-25"
+          ],
+          "summary": {
+            "en": "Hartsiotis said remains of four more Greek Cypriot soldiers missing since 1974 were found in the Lapithos area, bringing 2026 recoveries to 13 with 25 identifications completed this year, and reported early encouraging results on chemically treated remains. Around five to six excavation teams work in the north in an area he said the leaders agreed to extend. Originals not retrieved; links are aggregator/mirror pages read.",
+            "el": "Ο Χαρτσιώτης είπε ότι βρέθηκαν στη Λάπηθο λείψανα τεσσάρων ακόμη Ελληνοκυπρίων στρατιωτών αγνοουμένων από το 1974, ανεβάζοντας τις ανευρέσεις του 2026 σε 13 με 25 ταυτοποιήσεις φέτος, με ενθαρρυντικά πρώτα αποτελέσματα σε χημικά επεξεργασμένα λείψανα. Τα πρωτότυπα δεν ανακτήθηκαν.",
+            "tr": "Hartsiotis, 1974'ten kayıp dört Kıbrıslı Rum askerin daha kalıntılarının Lapithos bölgesinde bulunduğunu, 2026'da bulunanların 13'e, kimlik tespitlerinin 25'e ulaştığını söyledi. Özgünler alınamadı."
+          },
+          "tags": [
+            "missing persons",
+            "CMP",
+            "Lapithos",
+            "1974"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "GSI surveys paused for weather; vessel to Skaramangas",
+          "date": "14 December 2026, 09:01 (SigmaLive); 15:38 (CNA); 16:34 (Kathimerini Cyprus)",
+          "source": "SigmaLive / CNA / Kathimerini Cyprus (merged)",
+          "category": "News",
+          "actor": "Unnamed GSI sources (CNA)",
+          "headline": "«GSI: Αναστολή ερευνών στην κυπριακή ΑΟΖ λόγω καιρού – Στον Σκαραμαγκά το πλοίο» (SigmaLive)",
+          "urls": [
+            "https://energypress.gr/news/ston-skaramagka-gia-ergasies-anabathmisis-abeille-marengo-meta-tin-anastoli-ereynon-logo"
+          ],
+          "summary": {
+            "en": "Seabed surveys for the Great Sea Interconnector in Cyprus's EEZ were temporarily suspended for weather and the vessel Abeille Marengo went to Skaramangas for 10–15 days of upgrading; sources said the timetable is unchanged, surveys to finish around late March 2027 feeding the EIB study expected Q2 2027. EEZ/energy-security relevance; no Turkish reaction in retrieved material. Originals not retrieved (CNA paywalled).",
+            "el": "Οι έρευνες για τον Great Sea Interconnector στην κυπριακή ΑΟΖ ανεστάλησαν προσωρινά λόγω καιρού και το σκάφος Abeille Marengo πήγε Σκαραμαγκά για αναβάθμιση 10–15 ημερών· το χρονοδιάγραμμα παραμένει, με έρευνες έως τέλη Μαρτίου 2027. Τα πρωτότυπα δεν ανακτήθηκαν.",
+            "tr": "Great Sea Interconnector için Kıbrıs MEB'indeki deniz tabanı araştırmaları hava nedeniyle geçici durduruldu; Abeille Marengo 10–15 günlük yükseltme için Skaramangas'a gitti; takvim değişmedi. Özgünler alınamadı."
+          },
+          "tags": [
+            "GSI",
+            "EEZ",
+            "energy",
+            "Greece-Cyprus"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Philenews print: Cyprus issue awaits Guterres's successor",
+          "date": "14 December 2026 (print edition, via RIK press review)",
+          "source": "Philenews/Phileleftheros (print)",
+          "category": "News analysis",
+          "actor": "Author not retrieved",
+          "headline": "Headline not retrieved (print item via RIK Greek Cypriot press review)",
+          "urls": [
+            "https://tr.news.rik.cy/tr/article/2026/12/14/kibris-rum-gazetelerinden-14122026/"
+          ],
+          "summary": {
+            "en": "The paper reports Nicosia ready to work immediately once the new UN Secretary-General is chosen, unwilling to lose post-trilateral momentum, framing the next three months as critical. Print-only verification via RIK press review; original URL not retrieved.",
+            "el": "Η εφημερίδα αναφέρει τη Λευκωσία έτοιμη να εργαστεί αμέσως μόλις επιλεγεί ο νέος Γενικός Γραμματέας του ΟΗΕ, χωρίς να χαθεί η δυναμική μετά την τριμερή, με τους επόμενους τρεις μήνες κρίσιμους. Επαλήθευση μόνο από έντυπη έκδοση μέσω επισκόπησης ΡΙΚ.",
+            "tr": "Gazete, Lefkoşa'nın yeni BM Genel Sekreteri seçilir seçilmez çalışmaya hazır olduğunu, üçlü görüşme sonrası ivmenin kaybedilmek istenmediğini ve önümüzdeki üç ayın kritik olduğunu aktarıyor. Doğrulama yalnızca RIK basın özeti üzerinden."
+          },
+          "tags": [
+            "UN succession",
+            "negotiations"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Party leaders' Cyprus-issue positions in budget debate",
+          "date": "14 December 2026, 23:30",
+          "source": "Politis",
+          "category": "Statement / news",
+          "actor": "Annita Demetriou (DISY), Stefanos Stefanou (AKEL), Christos Christou (ELAM), Nikolas Papadopoulos (DIKO), Odysseas Michaelides, Diana Konstantinidou",
+          "headline": "English mirror: “From poverty to the GSI: what party leaders said on day one of the budget debate” (original Greek headline not retrieved)",
+          "urls": [
+            "https://english-politis-frontend-5ck.pages.dev/news/1083988/from-poverty-to-the-gsi-what-party-leaders-said-on-day-one-of-the-budget-debate"
+          ],
+          "summary": {
+            "en": "Demetriou said 2026 ends without resumed substantive talks; Stefanou called reunification the greatest strategic investment, rejected two states and backed property arrests; Christou rejected bizonal bicommunal federation for a unitary state and EU sanctions on Turkey. Papadopoulos cited property cases, Michaelides objected to buffer-zone road policing arrangements, Konstantinidou proposed a UN-backed truth commission. Found by fallback after the Google News 429 stop.",
+            "el": "Η Δημητρίου είπε ότι το 2026 κλείνει χωρίς επανέναρξη ουσιαστικών συνομιλιών· ο Στεφάνου χαρακτήρισε την επανένωση μεγαλύτερη στρατηγική επένδυση και απέρριψε δύο κράτη· ο Χρίστου απέρριψε διζωνική δικοινοτική ομοσπονδία υπέρ ενιαίου κράτους. Αναφέρθηκαν επίσης περιουσιακές υποθέσεις, αστυνόμευση δρόμου νεκρής ζώνης και πρόταση επιτροπής αλήθειας.",
+            "tr": "Demetriou 2026'nın özlü görüşmeler yeniden başlamadan bittiğini söyledi; Stefanou yeniden birleşmeyi en büyük stratejik yatırım sayıp iki devleti reddetti; Christou iki bölgeli iki toplumlu federasyonu reddedip üniter devleti savundu. Mülkiyet davaları, tampon bölge yolu polisliği ve hakikat komisyonu önerisi de gündeme geldi."
+          },
+          "tags": [
+            "party leaders",
+            "federation",
+            "property",
+            "crossings policing",
+            "missing"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "US Congress bill to extend Cyprus arms-embargo waiver to five years",
+          "date": "14 December 2026, 15:40",
+          "source": "Cyprus Mail",
+          "category": "News",
+          "actor": "US lawmakers (as reported)",
+          "headline": "“US Congress renews bill to lift Cyprus arms embargo to five years” (aggregator headline)",
+          "urls": [
+            "https://hermesnews.app/en/article/cmxnbrh4m0bf1211z6rw6s529/us-congress-renews-bill-to-lift-cyprus-arms-embargo-to-five-years"
+          ],
+          "summary": {
+            "en": "US lawmakers were to retry the defence authorisation bill after a procedural defeat; it would replace the annual Cyprus arms-embargo waiver with a five-year waiver, giving Nicosia more planning certainty. Adjacent US/security item, not a negotiations development. Original not retrieved.",
+            "el": "Αμερικανοί νομοθέτες θα επιχειρούσαν εκ νέου το νομοσχέδιο αμυντικής εξουσιοδότησης, που θα αντικαθιστούσε την ετήσια εξαίρεση εμπάργκο όπλων για την Κύπρο με πενταετή. Παρακείμενο θέμα ΗΠΑ/ασφάλειας. Το πρωτότυπο δεν ανακτήθηκε.",
+            "tr": "ABD'li yasa koyucular savunma yetkilendirme tasarısını yeniden deneyecekti; tasarı Kıbrıs silah ambargosu muafiyetini yıllık yerine beş yıllık yapacak. Komşu ABD/güvenlik konusu. Özgün alınamadı."
+          },
+          "tags": [
+            "US",
+            "arms embargo",
+            "security"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Erhürman New York summary: four crossings agreed, direct-trade/port proposal not accepted",
+          "date": "14 December 2026 (Kıbrıs/Yenidüzen/Kıbrıs Postası/TAK)",
+          "source": "TAK / Kıbrıs / Yenidüzen / Kıbrıs Postası (merged)",
+          "category": "Statement / news",
+          "actor": "Tufan Erhürman, Turkish Cypriot leader (outlets' title attributed)",
+          "headline": "“Erhürman’dan New York bilgilendirmesi: Adım adım ilerlemeye devam ediyoruz” (Kıbrıs); “Dört yeni geçiş noktası konusunda uzlaştık” (Yenidüzen)",
+          "urls": [
+            "https://kibrisgazetesi.com/erhurmandan-new-york-bilgilendirmesi-adim-adim-ilerlemeye-devam-ediyoruz/",
+            "https://www.yeniduzen.com/dort-yeni-gecis-noktasi-konusunda-uzlastik-202729h.htm",
+            "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n622709-erhurmandan-new-york-ozeti-4-gecis-noktasinda-uzlasildi-dogrudan-ticaret-tuzugu-reddedildi",
+            "https://tak.gov.ct.tr/haber-detay/erhurmandan-new-york-degerlendirmesi-adim-adim-ilerlemeye-devam-ediyoruz-1"
+          ],
+          "summary": {
+            "en": "Erhürman said his Haspolat (Mia Milia) and Kiracıköy–Eğlence (Athienou–Aglantzia) crossing proposals were accepted, bringing agreed new crossings to four, conditional on equal police powers in buffer-zone sections without sovereignty claims. His Direct Trade Regulation/port proposal was not accepted by Christodoulides, he said. TAK page date not independently confirmed (fetch failed).",
+            "el": "Ο Έρχιουρμαν είπε ότι οι προτάσεις του για οδοφράγματα Μιας Μηλιάς και Αθηαίνου–Αγλαντζιάς έγιναν αποδεκτές, ανεβάζοντας τα συμφωνημένα νέα οδοφράγματα σε τέσσερα, με ίσες αστυνομικές εξουσίες στη νεκρή ζώνη χωρίς διεκδικήσεις κυριαρχίας. Η πρόταση άμεσου εμπορίου/λιμανιού δεν έγινε αποδεκτή, είπε.",
+            "tr": "Erhürman, Haspolat ve Kiracıköy–Eğlence geçiş önerilerinin kabul edildiğini, anlaşılan yeni geçişlerin dörde çıktığını, tampon bölge bölümlerinde egemenlik iddiası olmadan eşit polis yetkilerinde uzlaşıldığını söyledi. Doğrudan Ticaret/liman önerisinin kabul edilmediğini belirtti."
+          },
+          "tags": [
+            "negotiations",
+            "crossings",
+            "direct trade",
+            "EU",
+            "Türkiye"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Holguín warning: new trilateral and UN good offices not guaranteed",
+          "date": "14 December 2026",
+          "source": "TAK / Kıbrıs / Yenidüzen / Kıbrıs Postası (merged)",
+          "category": "News (press review)",
+          "actor": "María Ángela Holguín, UN envoy, Politis interview",
+          "headline": "“Holguin’den Kıbrıs sorununa ilişkin uyarı: Yeni üçlü görüşme kesin değil” (Kıbrıs)",
+          "urls": [
+            "https://www.yeniduzen.com/daha-fazlasi-yapilmali-202721h.htm",
+            "https://www.kibrispostasi.com/c58-GUNEY_KIBRIS/n622719-holguin-muzakerelerin-devami-ve-bm-misyonunun-surmesi-liderlerin-atacagi-adimlara-bagli",
+            "https://tak.gov.ct.tr/haber-detay/holguin-politise-konustu-surecle-ilgili-uyarida-bulundu-1"
+          ],
+          "summary": {
+            "en": "Turkish Cypriot outlets reported Holguín welcoming the crossings agreement while warning leaders must agree methodology and next steps within three months; a further trilateral and continuation of UN good offices should not be taken for granted. Kıbrıs original URL unresolved; no Google redirect cited.",
+            "el": "Τουρκοκυπριακά μέσα μετέδωσαν την Ολγκίν να χαιρετίζει τα οδοφράγματα αλλά να προειδοποιεί ότι οι ηγέτες πρέπει σε τρεις μήνες να συμφωνήσουν μεθοδολογία και επόμενα βήματα· νέα τριμερής και καλές υπηρεσίες δεν είναι δεδομένες.",
+            "tr": "Kıbrıslı Türk medyası, Holguín'in geçiş anlaşmasını memnuniyetle karşılarken liderlerin üç ay içinde metodoloji ve sonraki adımlarda anlaşması gerektiği uyarısını aktardı; yeni üçlü görüşme ve iyi niyet misyonu garanti değil."
+          },
+          "tags": [
+            "UN",
+            "negotiations",
+            "methodology",
+            "crossings"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Kabaalioğlu: EU membership changed federation's ground",
+          "date": "14 December 2026",
+          "source": "Kıbrıs",
+          "category": "Opinion / analysis",
+          "actor": "Prof. Halûk Kabaalioğlu",
+          "headline": "“Prof. Dr. Kabaalioğlu: AB üyeliği federasyonun zeminini değiştirdi”",
+          "urls": [
+            "http://www.kktcmedya.com/prof-dr-kabaalioglu-ab-uyeligi-federasyonun-zeminini-degistirdi-h53110.html"
+          ],
+          "summary": {
+            "en": "Kabaalioğlu argues Republic of Cyprus EU membership fundamentally changed a federal model's legal/institutional basis, so constitutional guarantees would not translate into equal influence in EU institutions, advocating sovereign equality and two-state cooperation (his terms, attributed). Original Kıbrıs URL unresolved; link is republication crediting Kıbrıs.",
+            "el": "Ο Καμπααλίογλου υποστηρίζει ότι η ένταξη της Κυπριακής Δημοκρατίας στην ΕΕ άλλαξε θεμελιωδώς τη βάση ομοσπονδιακού μοντέλου και τάσσεται υπέρ κυριαρχικής ισότητας και συνεργασίας δύο κρατών (όροι του, αποδιδόμενοι). Το πρωτότυπο URL δεν επιλύθηκε.",
+            "tr": "Kabaalioğlu, Kıbrıs Cumhuriyeti'nin AB üyeliğinin federal modelin hukuki/kurumsal zeminini temelden değiştirdiğini savunuyor; egemen eşitlik ve iki devletli işbirliğini savunuyor (kendi terimleri). Özgün Kıbrıs URL'si çözülemedi."
+          },
+          "tags": [
+            "federation",
+            "two-state",
+            "EU",
+            "opinion"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Hasipoğlu: future cannot be left to Greek Cypriot side's discretion",
+          "date": "14 December 2026",
+          "source": "Kıbrıs Postası",
+          "category": "Statement",
+          "actor": "Oğuzhan Hasipoğlu (outlets' ministerial title attributed)",
+          "headline": "“Oğuzhan Hasipoğlu: Doğrudan Ticaret Tüzüğü’nde Rum tarafının adım atmasını beklemek gerçekçi değil”",
+          "urls": [
+            "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n622684-oguzhan-hasipoglu-dogrudan-ticaret-tuzugunde-rum-tarafinin-adim-atmasini-beklemek-gercekci-degil"
+          ],
+          "summary": {
+            "en": "Hasipoğlu called the direct-trade/port proposal important but a positive Greek Cypriot step unrealistic, recalled the EU's post-2004 pledge on isolation, and said the community's future would be left neither to the Greek Cypriot side nor the incoming Secretary-General, urging sovereignty recognition with Türkiye (his terms, attributed).",
+            "el": "Ο Χασίπογλου χαρακτήρισε σημαντική την πρόταση άμεσου εμπορίου αλλά μη ρεαλιστικό θετικό ελληνοκυπριακό βήμα και είπε ότι το μέλλον της κοινότητας δεν θα αφεθεί ούτε στην ελληνοκυπριακή πλευρά ούτε στον επόμενο Γενικό Γραμματέα (όροι του).",
+            "tr": "Hasipoğlu, Doğrudan Ticaret önerisini önemli ancak Kıbrıslı Rum tarafın olumlu adımını gerçekçi bulmadığını söyledi; toplumun geleceğinin ne Rum tarafına ne yeni Genel Sekreter'e bırakılmayacağını belirtti (kendi terimleri)."
+          },
+          "tags": [
+            "direct trade",
+            "EU",
+            "isolation",
+            "sovereignty claim"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Greek Cypriot ministers on Cyprus issue; incoming UN Secretary-General awaited",
+          "date": "14 December 2026",
+          "source": "TAK",
+          "category": "News (press review)",
+          "actor": "Greek Cypriot ministers as reported (one name unverified)",
+          "headline": "“Rum Basını: Yeni BM Genel Sekreter seçimi… Rum bakanlardan Kıbrıs sorunu açıklaması”",
+          "urls": [
+            "https://tak.gov.ct.tr/haber-detay/yeni-bm-genel-sekreter-secimirum-bakanlardan-kibris-sorunu-aciklamasi-1"
+          ],
+          "summary": {
+            "en": "TAK's press review reported Nicosia ready to work once the new Secretary-General is chosen and ministers pledging a lasting, just, functional settlement on the agreed basis (their terms attributed). Lower-weight press-review item; TAK page fetch failed, corroborated by republication.",
+            "el": "Η επισκόπηση της TAK ανέφερε Λευκωσία έτοιμη μόλις επιλεγεί ο νέος Γενικός Γραμματέας και υπουργούς να δεσμεύονται για διαρκή, δίκαιη, λειτουργική λύση στη συμφωνημένη βάση (όροι τους).",
+            "tr": "TAK basın özeti, yeni Genel Sekreter seçilince Lefkoşa'nın çalışmaya hazır olduğunu ve bakanların anlaşılan temelde kalıcı, adil, işlevsel çözüm sözü verdiğini aktardı (kendi terimleri)."
+          },
+          "tags": [
+            "UN",
+            "Greek Cypriot government statements"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Remains of four Greek Cypriot soldiers found in Lapta/Lapithos",
+          "date": "14 December 2026",
+          "source": "Yenidüzen",
+          "category": "News",
+          "actor": "Marios Hartsiotis, as reported",
+          "headline": "“Lapta’da 1974’ten kayıp dört Kıbrıslı Rum askerin kemik kalıntılarına ulaşıldı”",
+          "urls": [],
+          "summary": {
+            "en": "Yenidüzen reported remains believed to belong to four Greek Cypriot soldiers missing since 1974 were located in the Lapta/Lapithos area, bringing 2026 recoveries to 13 with 25 identifications, per Hartsiotis via Greek Cypriot press. Original URL unresolved; identification of the four not reported complete.",
+            "el": "Η Yenidüzen μετέδωσε ότι εντοπίστηκαν στη Λάπηθο λείψανα τεσσάρων Ελληνοκυπρίων στρατιωτών αγνοουμένων από το 1974, με 13 ανευρέσεις και 25 ταυτοποιήσεις το 2026. Το πρωτότυπο URL δεν επιλύθηκε.",
+            "tr": "Yenidüzen, 1974'ten kayıp dört Kıbrıslı Rum askere ait olduğu düşünülen kalıntıların Lapta bölgesinde bulunduğunu, 2026'da 13 buluntu ve 25 kimlik tespiti olduğunu aktardı. Özgün URL çözülemedi."
+          },
+          "tags": [
+            "missing persons",
+            "CMP",
+            "bicommunal"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Schengen proposal: special crossing status for mixed-marriage children",
+          "date": "14 December 2026",
+          "source": "Yenidüzen",
+          "category": "News (press review)",
+          "actor": "European Commission proposal",
+          "headline": "“Karma evlilik çocuklarına Schengen aracılığıyla özel statü önerisi”",
+          "urls": [
+            "https://www.yeniduzen.com/karma-evlilik-cocuklarina-schengen-araciligiyla-ozel-statu-onerisi-202720h.htm"
+          ],
+          "summary": {
+            "en": "Yenidüzen reported the Commission's Schengen proposal includes facilitated crossing status so children of mixed marriages and Turkish Cypriot family members without Republic of Cyprus citizenship keep Green Line arrangements for education, treatment, work or leisure.",
+            "el": "Η Yenidüzen μετέδωσε ότι η πρόταση Σένγκεν της Επιτροπής περιλαμβάνει διευκολυμένο καθεστώς διέλευσης για παιδιά μικτών γάμων και Τουρκοκύπριους συγγενείς χωρίς υπηκοότητα Κυπριακής Δημοκρατίας.",
+            "tr": "Yenidüzen, Komisyon'un Schengen önerisinin karma evlilik çocukları ve Kıbrıs Cumhuriyeti vatandaşlığı olmayan Kıbrıslı Türk aile üyeleri için kolaylaştırılmış geçiş statüsü içerdiğini aktardı."
+          },
+          "tags": [
+            "Schengen",
+            "EU",
+            "crossings",
+            "mixed marriages",
+            "citizenship"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Christodoulides: crossing preparations begin, operational in 2027",
+          "date": "Published 14 December 2026 (statement 12 December)",
+          "source": "Diyalog / Detay Kıbrıs (merged)",
+          "category": "News",
+          "actor": "Nikos Christodoulides",
+          "headline": "“Hazırlıklar başlıyor”",
+          "urls": [
+            "https://www.diyaloggazetesi.com/guney/hazirliklar-basliyor-h122913.html",
+            "https://www.kibrisdetay.com/2026/12/14/hazirliklar-basliyor/"
+          ],
+          "summary": {
+            "en": "Both outlets reported Christodoulides saying preparatory work on the two New York-agreed crossings would begin immediately and they would be fully operational in 2027, with a further leaders' meeting possible before year-end. Statement 12 Dec, Turkish Cypriot publication 14 Dec.",
+            "el": "Και τα δύο μέσα μετέδωσαν τον Χριστοδουλίδη να λέει ότι οι προετοιμασίες για τα δύο οδοφράγματα αρχίζουν αμέσως και θα λειτουργούν πλήρως το 2027, με πιθανή νέα συνάντηση ηγετών πριν το τέλος του έτους. Δήλωση 12 Δεκεμβρίου, δημοσίευση 14.",
+            "tr": "Her iki yayın da Christodoulides'in iki geçiş noktası hazırlıklarının hemen başlayacağını ve 2027'de tam faaliyete geçeceğini, yıl sonundan önce yeni liderler görüşmesi olabileceğini söylediğini aktardı. Açıklama 12 Aralık, yayın 14 Aralık."
+          },
+          "tags": [
+            "crossings",
+            "leaders' meeting"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "label": "Sunday 13 December 2026",
@@ -240,8 +619,7 @@
             "settlement model"
           ]
         }
-      ],
-      "coverageNote": "with no relevant item surfaced / access gaps\n\nGreek Cypriot: Alithia — none surfaced for 13 December (not proof of none). Kathimerini Cyprus — none surfaced (not proof of none). Dialogos/Haravgi, Cyprus Mail and SigmaLive items verified via aggregators; original URLs/headlines not all retrieved. Philenews Greek original and Simerini original direct fetches failed; verified via full reprints citing original URLs (plus Philenews English version). CNA full text paywalled; headline, timestamp and lead visible. Search indexing lagged (`site:` searches returned no results for several portals), so direct politics/opinion section coverage was incomplete. A provisional SigmaLive/Cyprus Mail-attributed report on Greek fighter rotation at Paphos was not counted because the original headline, URL and timestamp were not verified.\n\nTurkish Cypriot: Kıbrıs Postası, Havadis, Detay Kıbrıs, Halkın Sesi, Güneş/Star Kıbrıs, TAK and BRT — no relevant 13 December item surfaced (not proof of none; Sunday editorials/opinion may exist unindexed). Yenidüzen surfaced only a CTP leader Ankara-visit item with no Cyprus-issue content in retrieved text, excluded. A Kıbrıs-reported Hakan Fidan budget speech contained only a brief Cyprus passage and was excluded as a passing mention. Direct portal politics/opinion sections could not be opened through available tools; `site:` searches returned no results and indexing is thin, so Diyalog/Yenidüzen evidence rests on dated aggregator pages and Kıbrıs on a republication stating its source; original headlines/URLs for Diyalog remain unverified. TAK full text sits behind a subscription wall. Significant 13 December stories in non-listed Turkish Cypriot outlets (e.g. Haber Kıbrıs, Gündem Kıbrıs) were not counted and may indicate unretrieved duplicates in listed sources."
+      ]
     }
   ]
 }

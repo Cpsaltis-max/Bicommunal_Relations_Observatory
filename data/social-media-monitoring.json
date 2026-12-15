@@ -1,862 +1,1186 @@
 {
- "generated": "2026-12-14",
- "days": [
-  {
-   "date": "2026-12-14",
-   "label": "Monday 14 December 2026 — X + Meta Content Library census (to mid-afternoon, partial day)",
-   "context": "Whole picture so far for 14 December: morning X pilot (Politis, UNFICYP) plus Meta Content Library producer census to mid-afternoon. Dominant story: Holguín's Politis interview warning leaders must deliver more within three months, and Erhürman's New York briefing across Turkish Cypriot media — crossings agreed, direct-trade/port proposal rejected. Greek Cypriot media carried Holguín, distrust/federal-vision analysis and opinion; Turkish Cypriot media carried Erhürman, Hasipoğlu on Direct Trade and Kabaalioğlu on federation. Partial day: the full 14 December scan is prepared on 15 December.",
-   "counts": {
-    "GC": 10,
-    "TC": 7,
-    "INTL": 2,
-    "total": 19
-   },
-   "items": [
+  "generated": "2026-12-15",
+  "days": [
     {
-     "community": "INTL",
-     "tier": "core",
-     "platform": "X",
-     "account": "@UN_CYPRUS",
-     "time": "09:00",
-     "title": "UNFICYP: dialogue over division in the buffer zone",
-     "summary": {
-      "en": "UNFICYP works with local farmers to prevent tensions inside the buffer zone (year in review)."
-     },
-     "urls": [
-      "https://x.com/UN_CYPRUS/status/2132370212901028177"
-     ],
-     "engagement": "196 views",
-     "tags": []
+      "date": "2026-12-14",
+      "label": "Monday 14 December 2026 — full day (replaces partial)",
+      "context": "Four days after the 10 December New York trilateral, both presses centred on UN envoy María Ángela Holguín's Politis interview: the leaders must agree a negotiating methodology and next steps in the first three months of 2027 or risk a new deadlock, with a further trilateral and the UN good-offices mission not guaranteed. Turkish Cypriot coverage led with Tufan Erhürman's own New York briefing — four crossings agreed, direct-trade/port proposal rejected — while Greek Cypriot coverage stressed crossings implementation delays, party-leader positions in the budget debate, and the Lapithos missing-persons recovery. Counts: press 8 Greek Cypriot + 8 Turkish Cypriot merged entries; social 35 entries (20 GC incl. 1 own-page, 11 TC incl. 2 aggregator, 4 INTL; 33 core + 2 aggregator).",
+      "counts": {
+        "GC": 20,
+        "TC": 11,
+        "INTL": 4,
+        "total": 35
+      },
+      "items": [
+        {
+          "community": "INTL",
+          "tier": "core",
+          "platform": "X",
+          "account": "@UN_CYPRUS",
+          "time": "09:00",
+          "title": "UNFICYP: dialogue over division in the buffer zone",
+          "summary": {
+            "en": "UNFICYP works with local farmers to prevent tensions inside the buffer zone (year in review)."
+          },
+          "urls": [
+            "https://x.com/UN_CYPRUS/status/2132370212901028177"
+          ],
+          "engagement": "196 views",
+          "tags": []
+        },
+        {
+          "community": "INTL",
+          "tier": "core",
+          "platform": "X",
+          "account": "@UN_CYPRUS",
+          "time": "10:57",
+          "title": "Diagne briefs diplomats ahead of January Security Council briefing",
+          "summary": {
+            "en": "Khassim Diagne addressed negotiations, the buffer zone, crossings, demining, bicommunal technical committees and trust-building."
+          },
+          "urls": [
+            "https://x.com/UN_CYPRUS/status/2132399660438356361"
+          ],
+          "engagement": "1 repost · 3 likes · 189 views",
+          "tags": []
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "X",
+          "account": "@politis_news",
+          "time": "~09:00",
+          "title": "Tsipras: Cyprus issue must not be forgotten",
+          "summary": {
+            "en": "Politis post on Tsipras amid regional crises."
+          },
+          "urls": [
+            "https://x.com/politis_news/status/2132385562131044723"
+          ],
+          "engagement": "134 views",
+          "tags": []
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "X",
+          "account": "@politis_news",
+          "time": "~10:00",
+          "title": "Dendias message to Türkiye on Cyprus issue and Aegean",
+          "summary": {
+            "en": "Politis post."
+          },
+          "urls": [
+            "https://x.com/politis_news/status/2132393300839915700"
+          ],
+          "engagement": "117 views",
+          "tags": []
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "X",
+          "account": "@politis_news",
+          "time": "11:18",
+          "title": "Michaelidou: goal is return to dialogue and reunification",
+          "summary": {
+            "en": "Politis post on ending the deadlock."
+          },
+          "urls": [
+            "https://x.com/politis_news/status/2132404782358761983"
+          ],
+          "engagement": "87 views",
+          "tags": []
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Dialogos",
+          "time": "14:42",
+          "title": "Holguín warns of new deadlock risk in Cyprus issue",
+          "summary": {
+            "en": "Dialogos: UN envoy María Ángela Holguín warns of risk of a new deadlock; leaders must agree more in the next three months.",
+            "el": "Dialogos: η Ολγκίν προειδοποιεί για κίνδυνο νέου αδιεξόδου· οι ηγέτες πρέπει να συμφωνήσουν περισσότερα εντός τριών μηνών.",
+            "tr": "Dialogos: Holguín yeni bir çıkmaz riski uyarısı yapıyor; liderler üç ay içinde daha fazlasında anlaşmalı."
+          },
+          "urls": [],
+          "engagement": "1 comment · 1 share",
+          "tags": [
+            "Holguín",
+            "negotiations",
+            "mcl-census"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Politis.com.cy - Εφημερίδα Πολίτης",
+          "time": "14:13",
+          "title": "Erhürman: discussion on four crossing points completed",
+          "summary": {
+            "en": "Politis reports Erhürman saying discussion on four crossing points was completed, with proposals accepted or rejected."
+          },
+          "urls": [],
+          "engagement": "",
+          "tags": [
+            "crossings",
+            "Erhürman",
+            "mcl-census"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Politis.com.cy - Εφημερίδα Πολίτης",
+          "time": "13:17",
+          "title": "Holguín interview: welcomes crossings, warns leaders must deliver more",
+          "summary": {
+            "en": "Politis interview: Holguín welcomes agreement on new crossing points but warns leaders must deliver more for the process to continue.",
+            "el": "Συνέντευξη Ολγκίν στον Πολίτη: χαιρετίζει τα οδοφράγματα, προειδοποιεί ότι οι ηγέτες πρέπει να παραδώσουν περισσότερα.",
+            "tr": "Holguín Politis'e: kapıları memnuniyetle karşılıyor, liderlerin daha fazlasını yapması gerektiğini söylüyor."
+          },
+          "urls": [],
+          "engagement": "",
+          "tags": [
+            "Holguín",
+            "crossings",
+            "mcl-census"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Politis.com.cy - Εφημερίδα Πολίτης",
+          "time": "13:33",
+          "title": "Schengen, Green Line crossings and security balance",
+          "summary": {
+            "en": "Politis on occupation (its term), not disturbing Green Line crossings and not undermining security of other member states in Schengen context."
+          },
+          "urls": [],
+          "engagement": "",
+          "tags": [
+            "Schengen",
+            "Green Line",
+            "mcl-census"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Politis.com.cy - Εφημερίδα Πολίτης",
+          "time": "11:38",
+          "title": "Opinion: Turkish Cypriot influence on Türkiye policy",
+          "summary": {
+            "en": "Politis opinion arguing energy spent debating whether Turkish Cypriots can influence Türkiye's policy would be better used elsewhere."
+          },
+          "urls": [],
+          "engagement": "",
+          "tags": [
+            "opinion",
+            "Türkiye",
+            "mcl-census"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Politis.com.cy - Εφημερίδα Πολίτης",
+          "time": "10:01",
+          "title": "Oikonomidou: lost opportunity and tactical game by both leaders",
+          "summary": {
+            "en": "Marina Oikonomidou analysis in Politis: lost opportunity on Cyprus issue and tactical game by the two leaders."
+          },
+          "urls": [],
+          "engagement": "1 reaction · 1 comment",
+          "tags": [
+            "analysis",
+            "negotiations",
+            "mcl-census"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Politis.com.cy - Εφημερίδα Πολίτης",
+          "time": "09:14",
+          "title": "Deep distrust and weakening federal vision block talks restart",
+          "summary": {
+            "en": "Politis: deep distrust between the two communities and weakening of federal-solution vision prevent resumption of negotiations, per political scientist cited.",
+            "el": "Πολίτης: βαθιά δυσπιστία και εξασθένηση οράματος ομοσπονδιακής λύσης εμποδίζουν επανέναρξη διαπραγματεύσεων.",
+            "tr": "Politis: derin güvensizlik ve federal çözüm vizyonunun zayıflaması müzakerelerin yeniden başlamasını engelliyor."
+          },
+          "urls": [],
+          "engagement": "8 reactions · 6 comments · 926 views",
+          "tags": [
+            "trust",
+            "federation",
+            "mcl-census"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Facebook / Instagram",
+          "account": "Kıbrıs Gazetesi / Kıbrıs Postası / Yenidüzen",
+          "time": "10:44–14:39",
+          "title": "Holguín interview coverage: leaders must progress in three months",
+          "summary": {
+            "en": "Turkish Cypriot media cover Holguín welcoming crossings agreement and stressing leaders must make progress within three months for process/UN mission to continue.",
+            "el": "Τουρκοκυπριακά μέσα: η Ολγκίν ζητεί πρόοδο σε τρεις μήνες.",
+            "tr": "Kıbrıslı Türk medyası: Holguín üç ay içinde ilerleme istiyor."
+          },
+          "urls": [
+            "https://www.kibrispostasi.com/c58-GUNEY_KIBRIS/n622719-holguin-muzakerelerin-devami-ve-bm-misyonunun-surmesi-liderlerin-atacagi-adimlara-bagli",
+            "https://www.yeniduzen.com/daha-fazlasi-yapilmali-202721h.htm",
+            "https://www.instagram.com/p/Dg7LHr2KcfK/",
+            "https://www.instagram.com/p/Dg7eRkXihIu/"
+          ],
+          "engagement": "FB/IG, low engagement at export",
+          "tags": [
+            "Holguín",
+            "negotiations",
+            "mcl-census"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Facebook / Instagram",
+          "account": "Kıbrıs / Kıbrıs Postası / Yenidüzen / Detay",
+          "time": "12:51–13:51",
+          "title": "Erhürman New York briefing: two proposals, crossings accepted, direct trade rejected",
+          "summary": {
+            "en": "Erhürman briefs on New York trilateral across TC media: two concrete proposals, crossing-points proposal accepted as presented (Haspolat and Kiracıköy–Gaziler–Eylence named by Yenidüzen; Postası headline says four crossing points agreed — attributed), Direct Trade Regulation/port proposal rejected. Titles reproduced as attributed claims, implying no recognition. Primary source: Erhürman's own Facebook post (12:43) also raised mixed-marriage children's EU citizenship, sport and property, and the Guterres three-month horizon.",
+            "el": "Ο Έρχιουρμαν ενημέρωσε για τη Νέα Υόρκη: οι προτάσεις οδοφραγμάτων έγιναν αποδεκτές, η πρόταση άμεσου εμπορίου/λιμανιού απορρίφθηκε· η κύρια ανάρτησή του είχε 560 likes.",
+            "tr": "Erhürman New York bilgilendirmesi yaptı: geçiş önerileri kabul edildi, Doğrudan Ticaret/liman önerisi reddedildi; kendi paylaşımı 560 beğeni aldı."
+          },
+          "urls": [
+            "https://www.facebook.com/tufan.erhurman/posts/pfbid02faQC8v4ajSNLQ6T64jVumWmikwtYS7H9YshV8SQBmSrjgdET6qDLcKkhsGA7tKmul",
+            "https://kibrisgazetesi.com/erhurmandan-new-york-bilgilendirmesi-adim-adim-ilerlemeye-devam-ediyoruz/",
+            "https://www.yeniduzen.com/dort-yeni-gecis-noktasi-konusunda-uzlastik-202729h.htm",
+            "https://www.kibrisdetay.com/2026/12/14/cumhurbaskani-erhurman-adim-adim-ilerlemeye-devam-ediyoruz/",
+            "https://www.instagram.com/p/Dg7ZUoDqGSg/",
+            "https://www.instagram.com/p/Dg78HNAqu12/"
+          ],
+          "engagement": "Primary FB post 560 likes, 63 comments; media posts low–moderate",
+          "tags": [
+            "Erhürman",
+            "crossings",
+            "direct trade",
+            "mcl-census"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Yenidüzen Gazetesi",
+          "time": "10:30",
+          "title": "Schengen proposal: special status for mixed-marriage children",
+          "summary": {
+            "en": "Yenidüzen on European Commission Schengen proposal: special status via Schengen for children of mixed marriages / Turkish Cypriot family members without Republic of Cyprus citizenship, Green Line context."
+          },
+          "urls": [
+            "https://www.yeniduzen.com/karma-evlilik-cocuklarina-schengen-araciligiyla-ozel-statu-onerisi-202720h.htm"
+          ],
+          "engagement": "3 reactions · 2 shares",
+          "tags": [
+            "Schengen",
+            "Green Line",
+            "mcl-census"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Facebook / Instagram",
+          "account": "Kıbrıs Gazetesi / Kıbrıs Postası",
+          "time": "09:30–09:39",
+          "title": "Hasipoğlu: Direct Trade Regulation still unfulfilled",
+          "summary": {
+            "en": "Hasipoğlu evaluates Erhürman's Direct Trade proposal: expecting Greek Cypriot side to step for Direct Trade Regulation to enter into force is unrealistic (attributed)."
+          },
+          "urls": [
+            "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n622684-oguzhan-hasipoglu-dogrudan-ticaret-tuzugunde-rum-tarafinin-adim-atmasini-beklemek-gercekci-degil"
+          ],
+          "engagement": "FB 403 views (Postası) · IG 474 views",
+          "tags": [
+            "direct trade",
+            "mcl-census"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Facebook / Instagram",
+          "account": "Kıbrıs Gazetesi",
+          "time": "08:30",
+          "title": "Kabaalioğlu: EU membership changed ground for federation model",
+          "summary": {
+            "en": "Prof. Halûk Kabaalioğlu argues legal/institutional ground of federation model in Cyprus fundamentally changed with Greek Cypriot EU membership (attributed).",
+            "el": "Καμπααλίογλου: η ένταξη στην ΕΕ άλλαξε το έδαφος για το μοντέλο ομοσπονδίας.",
+            "tr": "Kabaalioğlu: AB üyeliği federasyon modelinin zeminini kökten değiştirdi."
+          },
+          "urls": [],
+          "engagement": "FB 1,994 views · IG 1,951 views",
+          "tags": [
+            "federation",
+            "EU",
+            "mcl-census"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Kıbrıs Postası",
+          "time": "08:25",
+          "title": "Front page: Fidan, Kapalı Maraş, Mersin port",
+          "summary": {
+            "en": "Kıbrıs Postası front-page post hashtagged Christodoulides, Fidan, closed Varosha/Maraş (its term), Mersin port, EU."
+          },
+          "urls": [],
+          "engagement": "3 reactions · 2 shares · 3,266 views",
+          "tags": [
+            "Varosha",
+            "front page",
+            "mcl-census"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Kıbrıs Postası",
+          "time": "07:53",
+          "title": "Şahmaran opinion: one proposal, two gates, implementation matters more",
+          "summary": {
+            "en": "Erçin Şahmaran opinion on proposal/crossings implementation."
+          },
+          "urls": [
+            "https://www.kibrispostasi.com/c1-KIBRIS_POSTASI_GAZETESI/j159/a43921-bir-oneri-iki-kapi-uygulama-daha-onemli"
+          ],
+          "engagement": "4 shares · 189 views",
+          "tags": [
+            "opinion",
+            "crossings",
+            "mcl-census"
+          ]
+        },
+        {
+          "community": "INTL",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@un.cyprus",
+          "time": "08:35",
+          "title": "UN bicommunal business luncheon",
+          "summary": {
+            "en": "UN Good Offices at German Embassy bicommunal business luncheon with Youth and Economic & Commercial Technical Committees; economic cooperation against prejudice."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg60s3cCG5X/"
+          ],
+          "engagement": "32 likes",
+          "tags": [
+            "bicommunal",
+            "technical committees"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@papadopoulosnicholas",
+          "time": "11:21",
+          "title": "Papadopoulos: EU as pressure tool on Türkiye",
+          "summary": {
+            "en": "Nikolas Papadopoulos (DIKO) called the EU the most practical pressure tool on Türkiye and welcomed geopolitical upgrading efforts."
+          },
+          "urls": [
+            "https://www.instagram.com/reel/Dg7HkCClF4y/"
+          ],
+          "engagement": "4 likes",
+          "tags": [
+            "EU",
+            "Türkiye",
+            "DIKO"
+          ]
+        },
+        {
+          "community": "INTL",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@ahdrcy",
+          "time": "11:55",
+          "title": "AHDR panel on stereotypes, AI and inclusion",
+          "summary": {
+            "en": "AHDR/OPEK panel announced for 15 Dec at Home for Cooperation on stereotypes, AI, identity and inclusion."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg7LnHmCkkT/"
+          ],
+          "engagement": "13 likes",
+          "tags": [
+            "bicommunal",
+            "AHDR"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@policypresscy",
+          "time": "12:24",
+          "title": "Policypress Poliscope: crossings and Agios Dometios queues",
+          "summary": {
+            "en": "Must-include Policypress: what two more crossings would mean for Agios Dometios queues, plus Vasiliko gas and Crete cable warnings.",
+            "el": "Policypress: τι θα σήμαιναν δύο ακόμη οδοφράγματα για τις ουρές Αγίου Δομετίου.",
+            "tr": "Policypress: iki yeni geçişin Agios Dometios kuyruklarına etkisi."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg7O7voiLEW/"
+          ],
+          "engagement": "3 likes",
+          "tags": [
+            "Policypress",
+            "crossings"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "TRNC Public Information Office†",
+          "time": "14:45",
+          "title": "Official-style trilateral readout (attributed)",
+          "summary": {
+            "en": "Readout (institution name/title attributed, no recognition implied): Erhürman meetings, port/Direct Trade proposal called a “game changer”, new Secretary-General expected to convene after three months."
+          },
+          "urls": [
+            "https://www.facebook.com/trncpio/posts/pfbid0gvAAjChBKeScXxe7FwEBq6ja9GzjRfKur1ZVep7AY85aYB6thb5GKwnwhx5tQvJZl"
+          ],
+          "engagement": "1 like",
+          "tags": [
+            "trilateral",
+            "direct trade"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@en.philenews / @cyprusmail_official",
+          "time": "15:03 / 16:47",
+          "title": "Greek Mirage jets at Paphos airbase",
+          "summary": {
+            "en": "Four Greek Mirage 2000-5 jets arrived at Andreas Papandreou airbase, Paphos, replacing returned F-16s, to remain indefinitely (attributed to Sigma/sources)."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg7hEhfClYN/",
+            "https://www.instagram.com/p/Dg7s6BMm6HA/"
+          ],
+          "engagement": "57 + 137 likes",
+          "tags": [
+            "Greece",
+            "security",
+            "Paphos"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@havadiskibris",
+          "time": "15:19",
+          "title": "Stelios bicommunal award",
+          "summary": {
+            "en": "Sir Stelios Haji-Ioannou received the Arif Hasan Tahsin Award for peace and bicommunal cooperation; 18 years of Bicommunal Awards quoted."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg7iwcMtNxo/"
+          ],
+          "engagement": "1 like",
+          "tags": [
+            "bicommunal",
+            "award"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram / Facebook",
+          "account": "@policypresscy / Policypress",
+          "time": "16:58",
+          "title": "Policypress: crossings could open within a year",
+          "summary": {
+            "en": "Must-include Policypress cross-post: new Green Line crossings could open within a year (Christodoulides); Erhürman outlined equal policing powers with UN oversight; timetable pending.",
+            "el": "Policypress: τα νέα οδοφράγματα θα μπορούσαν να ανοίξουν εντός έτους, με ίσες αστυνομικές εξουσίες και εποπτεία ΟΗΕ.",
+            "tr": "Policypress: yeni geçişler bir yıl içinde açılabilir; eşit polis yetkileri ve BM gözetimi."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg7uP68l-ov/",
+            "https://www.facebook.com/policypresscy/posts/pfbid0ru5iQnBaT6hDi6wcjzk96FaZRao1WEjN3nThqhFhEzhPT9wuaxUetrSapdGnScZsl"
+          ],
+          "engagement": "IG 7 likes; FB 1 like",
+          "tags": [
+            "Policypress",
+            "crossings",
+            "policing"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@voltcyprus",
+          "time": "18:27",
+          "title": "Volt welcomes TC federal parties' vote result",
+          "summary": {
+            "en": "Volt Cyprus welcomed the 6 Dec Turkish Cypriot vote (CTP success, TDP return — its federal-party framing) and said it will meet Turkish Cypriot parties for reunification on bizonal bicommunal federation with political equality.",
+            "el": "Το Volt χαιρέτισε το αποτέλεσμα της τουρκοκυπριακής ψηφοφορίας και θα συναντήσει τουρκοκυπριακά κόμματα για επανένωση με πολιτική ισότητα.",
+            "tr": "Volt, Kıbrıslı Türk seçim sonucunu memnuniyetle karşıladı; siyasi eşitlik temelinde yeniden birleşme için partilerle görüşecek."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg74cnUNIrb/"
+          ],
+          "engagement": "13 likes, 2 comments",
+          "tags": [
+            "Volt",
+            "federation",
+            "political equality"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@en.philenews",
+          "time": "18:49",
+          "title": "US defence cooperation assessment",
+          "summary": {
+            "en": "US House Armed Services Committee wants EUCOM to assess expanding defence cooperation with Cyprus, including counter-drone and air/missile defence."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg767tBjoJ6/"
+          ],
+          "engagement": "20 likes",
+          "tags": [
+            "US",
+            "security"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@politisnews",
+          "time": "21:20",
+          "title": "Four crossings simultaneously may delay all",
+          "summary": {
+            "en": "Plans to open all four crossings simultaneously in 2027 may delay all given the hardest project's difficulties."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg8MP5Nn98L/"
+          ],
+          "engagement": "1 like",
+          "tags": [
+            "crossings",
+            "implementation"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@politisnews",
+          "time": "21:36",
+          "title": "Budget debate: leaders assess trilateral",
+          "summary": {
+            "en": "Party leaders used the 2027 budget debate to assess the New York trilateral and trade blame over Vasiliko/interconnection."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg8OFKAm85W/"
+          ],
+          "engagement": "0 likes",
+          "tags": [
+            "party leaders",
+            "trilateral"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@politisnews",
+          "time": "23:35",
+          "title": "Schengen integration target 1 July 2027",
+          "summary": {
+            "en": "Target full Schengen integration 1 July 2027 under Greek EU Presidency (Green Line context)."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg8bnwJm1OH/"
+          ],
+          "engagement": "1 like",
+          "tags": [
+            "Schengen",
+            "Green Line"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook / Instagram",
+          "account": "Έρευνες για Δικοινοτικές Σχέσεις 2007-σήμερα/Bicommunal Research 2007-today (own page)",
+          "time": "09:00 / 13:00 / 18:00",
+          "title": "Own-page research series Day 2 (Yucel & Psaltis 2020)",
+          "summary": {
+            "en": "Own-page output, not external coverage: EN/EL/TR posts on contact, prejudice, trust and willingness to live in mixed areas, plus 4 managed cross-posts and IG @cpsaltis111 17:00. Greek post strongest: 180 views, 21 shares.",
+            "el": "Δική μας σελίδα: σειρά ερευνών ημέρα 2, ελληνική ανάρτηση 180 προβολές, 21 κοινοποιήσεις.",
+            "tr": "Kendi sayfamız: araştırma serisi 2. gün; Yunanca paylaşım 180 görüntülenme, 21 paylaşım."
+          },
+          "urls": [
+            "https://facebook.com/100063518044132/posts/pfbid0pXoeE2UsVEQpcLcABNmSe5XsrJxjeWYv2s8VUrxgqh2g5kGjJ1LEqaFohn6VNGjUl/",
+            "https://www.instagram.com/p/Dg4f6Aej1JL/"
+          ],
+          "engagement": "EN 5 views; EL 180 views/21 shares; TR 6 views; IG 11 likes",
+          "tags": [
+            "own-page",
+            "research series",
+            "contact"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "21 aggregator/graphic pages (merged wave)",
+          "time": "11:40–19:13",
+          "title": "Aggregator wave repeating Erhürman briefing (21 posts merged)",
+          "summary": {
+            "en": "Lower-weight tier: 21 graphic-page posts (Kıbrıs Press, Haberler KKTC ×3, Kanal T commentary unverified, others) repeated Erhürman's New York briefing into the evening; merged as one entry, claims not primary-source verified."
+          },
+          "urls": [
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid0BMT8kMErqAcePqFhujVr72amnEnFGTGeqxJnEDRjdDUiWtERpkwnngJ8rR3QeWFBl&id=61584870323829",
+            "https://www.facebook.com/reel/1509430697789701/"
+          ],
+          "engagement": "Low (mostly 0–8 likes)",
+          "tags": [
+            "aggregator",
+            "Erhürman"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Ada Telgraf Haber",
+          "time": "09:17",
+          "title": "Aggregator recycling: Christodoulides two-state line (date unverified)",
+          "summary": {
+            "en": "Aggregator graphic repeating Christodoulides “two-state solution and partition not an option” and Maraş/ports opposition; statement date unverified in post, similar content circulated 13 Dec — flagged unconfirmed as a 14 Dec statement."
+          },
+          "urls": [
+            "https://www.facebook.com/ada.telgraf.haber/posts/pfbid02rVP7SLsDiisbkCFfP4LuRfeGZA6PGdmGCYpGSs1BC3LZYHVbjuRyi8scbi7dck5Fl"
+          ],
+          "engagement": "5 likes, 7 comments",
+          "tags": [
+            "aggregator",
+            "unconfirmed"
+          ]
+        }
+      ]
     },
     {
-     "community": "INTL",
-     "tier": "core",
-     "platform": "X",
-     "account": "@UN_CYPRUS",
-     "time": "10:57",
-     "title": "Diagne briefs diplomats ahead of January Security Council briefing",
-     "summary": {
-      "en": "Khassim Diagne addressed negotiations, the buffer zone, crossings, demining, bicommunal technical committees and trust-building."
-     },
-     "urls": [
-      "https://x.com/UN_CYPRUS/status/2132399660438356361"
-     ],
-     "engagement": "1 repost · 3 likes · 189 views",
-     "tags": []
-    },
-    {
-     "community": "GC",
-     "tier": "core",
-     "platform": "X",
-     "account": "@politis_news",
-     "time": "~09:00",
-     "title": "Tsipras: Cyprus issue must not be forgotten",
-     "summary": {
-      "en": "Politis post on Tsipras amid regional crises."
-     },
-     "urls": [
-      "https://x.com/politis_news/status/2132385562131044723"
-     ],
-     "engagement": "134 views",
-     "tags": []
-    },
-    {
-     "community": "GC",
-     "tier": "core",
-     "platform": "X",
-     "account": "@politis_news",
-     "time": "~10:00",
-     "title": "Dendias message to Türkiye on Cyprus issue and Aegean",
-     "summary": {
-      "en": "Politis post."
-     },
-     "urls": [
-      "https://x.com/politis_news/status/2132393300839915700"
-     ],
-     "engagement": "117 views",
-     "tags": []
-    },
-    {
-     "community": "GC",
-     "tier": "core",
-     "platform": "X",
-     "account": "@politis_news",
-     "time": "11:18",
-     "title": "Michaelidou: goal is return to dialogue and reunification",
-     "summary": {
-      "en": "Politis post on ending the deadlock."
-     },
-     "urls": [
-      "https://x.com/politis_news/status/2132404782358761983"
-     ],
-     "engagement": "87 views",
-     "tags": []
-    },
-    {
-     "community": "GC",
-     "tier": "core",
-     "platform": "Facebook",
-     "account": "Dialogos",
-     "time": "14:42",
-     "title": "Holguín warns of new deadlock risk in Cyprus issue",
-     "summary": {
-      "en": "Dialogos: UN envoy María Ángela Holguín warns of risk of a new deadlock; leaders must agree more in the next three months.",
-      "el": "Dialogos: η Ολγκίν προειδοποιεί για κίνδυνο νέου αδιεξόδου· οι ηγέτες πρέπει να συμφωνήσουν περισσότερα εντός τριών μηνών.",
-      "tr": "Dialogos: Holguín yeni bir çıkmaz riski uyarısı yapıyor; liderler üç ay içinde daha fazlasında anlaşmalı."
-     },
-     "urls": [],
-     "engagement": "1 comment · 1 share",
-     "tags": [
-      "Holguín",
-      "negotiations",
-      "mcl-census"
-     ]
-    },
-    {
-     "community": "GC",
-     "tier": "core",
-     "platform": "Facebook",
-     "account": "Politis.com.cy - Εφημερίδα Πολίτης",
-     "time": "14:13",
-     "title": "Erhürman: discussion on four crossing points completed",
-     "summary": {
-      "en": "Politis reports Erhürman saying discussion on four crossing points was completed, with proposals accepted or rejected."
-     },
-     "urls": [],
-     "engagement": "",
-     "tags": [
-      "crossings",
-      "Erhürman",
-      "mcl-census"
-     ]
-    },
-    {
-     "community": "GC",
-     "tier": "core",
-     "platform": "Facebook",
-     "account": "Politis.com.cy - Εφημερίδα Πολίτης",
-     "time": "13:17",
-     "title": "Holguín interview: welcomes crossings, warns leaders must deliver more",
-     "summary": {
-      "en": "Politis interview: Holguín welcomes agreement on new crossing points but warns leaders must deliver more for the process to continue.",
-      "el": "Συνέντευξη Ολγκίν στον Πολίτη: χαιρετίζει τα οδοφράγματα, προειδοποιεί ότι οι ηγέτες πρέπει να παραδώσουν περισσότερα.",
-      "tr": "Holguín Politis'e: kapıları memnuniyetle karşılıyor, liderlerin daha fazlasını yapması gerektiğini söylüyor."
-     },
-     "urls": [],
-     "engagement": "",
-     "tags": [
-      "Holguín",
-      "crossings",
-      "mcl-census"
-     ]
-    },
-    {
-     "community": "GC",
-     "tier": "core",
-     "platform": "Facebook",
-     "account": "Politis.com.cy - Εφημερίδα Πολίτης",
-     "time": "13:33",
-     "title": "Schengen, Green Line crossings and security balance",
-     "summary": {
-      "en": "Politis on occupation (its term), not disturbing Green Line crossings and not undermining security of other member states in Schengen context."
-     },
-     "urls": [],
-     "engagement": "",
-     "tags": [
-      "Schengen",
-      "Green Line",
-      "mcl-census"
-     ]
-    },
-    {
-     "community": "GC",
-     "tier": "core",
-     "platform": "Facebook",
-     "account": "Politis.com.cy - Εφημερίδα Πολίτης",
-     "time": "11:38",
-     "title": "Opinion: Turkish Cypriot influence on Türkiye policy",
-     "summary": {
-      "en": "Politis opinion arguing energy spent debating whether Turkish Cypriots can influence Türkiye's policy would be better used elsewhere."
-     },
-     "urls": [],
-     "engagement": "",
-     "tags": [
-      "opinion",
-      "Türkiye",
-      "mcl-census"
-     ]
-    },
-    {
-     "community": "GC",
-     "tier": "core",
-     "platform": "Facebook",
-     "account": "Politis.com.cy - Εφημερίδα Πολίτης",
-     "time": "10:01",
-     "title": "Oikonomidou: lost opportunity and tactical game by both leaders",
-     "summary": {
-      "en": "Marina Oikonomidou analysis in Politis: lost opportunity on Cyprus issue and tactical game by the two leaders."
-     },
-     "urls": [],
-     "engagement": "1 reaction · 1 comment",
-     "tags": [
-      "analysis",
-      "negotiations",
-      "mcl-census"
-     ]
-    },
-    {
-     "community": "GC",
-     "tier": "core",
-     "platform": "Facebook",
-     "account": "Politis.com.cy - Εφημερίδα Πολίτης",
-     "time": "09:14",
-     "title": "Deep distrust and weakening federal vision block talks restart",
-     "summary": {
-      "en": "Politis: deep distrust between the two communities and weakening of federal-solution vision prevent resumption of negotiations, per political scientist cited.",
-      "el": "Πολίτης: βαθιά δυσπιστία και εξασθένηση οράματος ομοσπονδιακής λύσης εμποδίζουν επανέναρξη διαπραγματεύσεων.",
-      "tr": "Politis: derin güvensizlik ve federal çözüm vizyonunun zayıflaması müzakerelerin yeniden başlamasını engelliyor."
-     },
-     "urls": [],
-     "engagement": "8 reactions · 6 comments · 926 views",
-     "tags": [
-      "trust",
-      "federation",
-      "mcl-census"
-     ]
-    },
-    {
-     "community": "TC",
-     "tier": "core",
-     "platform": "Facebook / Instagram",
-     "account": "Kıbrıs Gazetesi / Kıbrıs Postası / Yenidüzen",
-     "time": "10:44–14:39",
-     "title": "Holguín interview coverage: leaders must progress in three months",
-     "summary": {
-      "en": "Turkish Cypriot media cover Holguín welcoming crossings agreement and stressing leaders must make progress within three months for process/UN mission to continue.",
-      "el": "Τουρκοκυπριακά ΜΜΕ για Ολγκίν: οι ηγέτες πρέπει να σημειώσουν πρόοδο εντός τριών μηνών.",
-      "tr": "Kıbrıs Türk medyası Holguín'i aktarıyor: liderler üç ay içinde ilerleme sağlamalı."
-     },
-     "urls": [
-      "https://www.kibrispostasi.com/c58-GUNEY_KIBRIS/n622719-holguin-muzakerelerin-devami-ve-bm-misyonunun-surmesi-liderlerin-atacagi-adimlara-bagli",
-      "https://www.yeniduzen.com/daha-fazlasi-yapilmali-202721h.htm"
-     ],
-     "engagement": "FB/IG, low engagement at export",
-     "tags": [
-      "Holguín",
-      "negotiations",
-      "mcl-census"
-     ]
-    },
-    {
-     "community": "TC",
-     "tier": "core",
-     "platform": "Facebook / Instagram",
-     "account": "Kıbrıs / Kıbrıs Postası / Yenidüzen / Detay",
-     "time": "12:51–13:51",
-     "title": "Erhürman New York briefing: two proposals, crossings accepted, direct trade rejected",
-     "summary": {
-      "en": "Erhürman briefs on New York trilateral across TC media: two concrete proposals, crossing-points proposal accepted as presented (Haspolat and Kiracıköy–Gaziler–Eylence named by Yenidüzen; Postası headline says four crossing points agreed — attributed), Direct Trade Regulation/port proposal rejected. Titles reproduced as attributed claims, implying no recognition.",
-      "el": "Ενημέρωση Ερχιουρμάν για Νέα Υόρκη: δύο προτάσεις, οδοφράγματα αποδεκτά, απευθείας εμπόριο απορρίφθηκε.",
-      "tr": "Erhürman New York bilgilendirmesi: iki öneri, kapılar kabul, Doğrudan Ticaret reddedildi."
-     },
-     "urls": [
-      "https://kibrisgazetesi.com/erhurmandan-new-york-bilgilendirmesi-adim-adim-ilerlemeye-devam-ediyoruz/",
-      "https://www.yeniduzen.com/dort-yeni-gecis-noktasi-konusunda-uzlastik-202729h.htm",
-      "https://www.kibrisdetay.com/2026/12/14/cumhurbaskani-erhurman-adim-adim-ilerlemeye-devam-ediyoruz/"
-     ],
-     "engagement": "Multiple posts, low–moderate engagement",
-     "tags": [
-      "Erhürman",
-      "crossings",
-      "direct trade",
-      "mcl-census"
-     ]
-    },
-    {
-     "community": "TC",
-     "tier": "core",
-     "platform": "Facebook",
-     "account": "Yenidüzen Gazetesi",
-     "time": "10:30",
-     "title": "Schengen proposal: special status for mixed-marriage children",
-     "summary": {
-      "en": "Yenidüzen on European Commission Schengen proposal: special status via Schengen for children of mixed marriages / Turkish Cypriot family members without Republic of Cyprus citizenship, Green Line context."
-     },
-     "urls": [
-      "https://www.yeniduzen.com/karma-evlilik-cocuklarina-schengen-araciligiyla-ozel-statu-onerisi-202720h.htm"
-     ],
-     "engagement": "3 reactions · 2 shares",
-     "tags": [
-      "Schengen",
-      "Green Line",
-      "mcl-census"
-     ]
-    },
-    {
-     "community": "TC",
-     "tier": "core",
-     "platform": "Facebook / Instagram",
-     "account": "Kıbrıs Gazetesi / Kıbrıs Postası",
-     "time": "09:30–09:39",
-     "title": "Hasipoğlu: Direct Trade Regulation still unfulfilled",
-     "summary": {
-      "en": "Hasipoğlu evaluates Erhürman's Direct Trade proposal: expecting Greek Cypriot side to step for Direct Trade Regulation to enter into force is unrealistic (attributed)."
-     },
-     "urls": [
-      "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n622684-oguzhan-hasipoglu-dogrudan-ticaret-tuzugunde-rum-tarafinin-adim-atmasini-beklemek-gercekci-degil"
-     ],
-     "engagement": "FB 403 views (Postası) · IG 474 views",
-     "tags": [
-      "direct trade",
-      "mcl-census"
-     ]
-    },
-    {
-     "community": "TC",
-     "tier": "core",
-     "platform": "Facebook / Instagram",
-     "account": "Kıbrıs Gazetesi",
-     "time": "08:30",
-     "title": "Kabaalioğlu: EU membership changed ground for federation model",
-     "summary": {
-      "en": "Prof. Halûk Kabaalioğlu argues legal/institutional ground of federation model in Cyprus fundamentally changed with Greek Cypriot EU membership (attributed).",
-      "el": "Καμπααλίογλου: η ένταξη στην ΕΕ άλλαξε το έδαφος για το μοντέλο ομοσπονδίας.",
-      "tr": "Kabaalioğlu: AB üyeliği federasyon modelinin zeminini kökten değiştirdi."
-     },
-     "urls": [],
-     "engagement": "FB 1,994 views · IG 1,951 views",
-     "tags": [
-      "federation",
-      "EU",
-      "mcl-census"
-     ]
-    },
-    {
-     "community": "TC",
-     "tier": "core",
-     "platform": "Facebook",
-     "account": "Kıbrıs Postası",
-     "time": "08:25",
-     "title": "Front page: Fidan, Kapalı Maraş, Mersin port",
-     "summary": {
-      "en": "Kıbrıs Postası front-page post hashtagged Christodoulides, Fidan, closed Varosha/Maraş (its term), Mersin port, EU."
-     },
-     "urls": [],
-     "engagement": "3 reactions · 2 shares · 3,266 views",
-     "tags": [
-      "Varosha",
-      "front page",
-      "mcl-census"
-     ]
-    },
-    {
-     "community": "TC",
-     "tier": "core",
-     "platform": "Facebook",
-     "account": "Kıbrıs Postası",
-     "time": "07:53",
-     "title": "Şahmaran opinion: one proposal, two gates, implementation matters more",
-     "summary": {
-      "en": "Erçin Şahmaran opinion on proposal/crossings implementation."
-     },
-     "urls": [
-      "https://www.kibrispostasi.com/c1-KIBRIS_POSTASI_GAZETESI/j159/a43921-bir-oneri-iki-kapi-uygulama-daha-onemli"
-     ],
-     "engagement": "4 shares · 189 views",
-     "tags": [
-      "opinion",
-      "crossings",
-      "mcl-census"
-     ]
+      "date": "2026-12-13",
+      "label": "Sunday 13 December 2026 — pilot",
+      "context": "Pilot social scan (Facebook + Instagram, plus two X posts found in the access test): reactions to the 10 December New York trilateral — two new crossing points agreed, no agreement to resume negotiations. Greek Cypriot official/party accounts were largely silent; Turkish Cypriot volume was carried by media and aggregator quote graphics, especially on Varosha and direct trade.",
+      "counts": {
+        "GC": 6,
+        "TC": 22,
+        "INTL": 0,
+        "total": 28
+      },
+      "items": [
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@politisnews / @politistothepoint",
+          "time": "06:08 / 09:35",
+          "title": "Politis: joy over two crossings, silence on a solution",
+          "summary": {
+            "en": "Politis analysis after the New York trilateral: citizens gain two crossing routes while a settlement remains unaddressed.",
+            "el": "Η Politis βλέπει χαρά για δύο οδοφράγματα και σιωπή για τη λύση μετά την τριμερή της Νέας Υόρκης.",
+            "tr": "Politis, New York üçlü görüşmesinin ardından iki kapı için sevinç, çözüm konusunda sessizlik görüyor."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg3_CjmIWg5/",
+            "https://www.instagram.com/p/Dg4Wu6SjIos/"
+          ],
+          "engagement": "",
+          "tags": []
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Dialogos",
+          "time": "08:29",
+          "title": "Dialogos: positive, but not enough",
+          "summary": {
+            "en": "Dialogos assesses the trilateral outcome as positive but not enough for a realistic prospect of solution."
+          },
+          "urls": [
+            "https://www.facebook.com/dialogoscy/posts/pfbid0cGdPy21Q76V1LGrLeM1mLmKoUAznRfWMK74cQK8ZCV4m8s3yvLxHGgVmF3uc2rCql"
+          ],
+          "engagement": "3 likes",
+          "tags": []
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@politistothepoint / @politisnews",
+          "time": "12:02 / 14:54",
+          "title": "CTP figures express confidence in Erhürman",
+          "summary": {
+            "en": "Politis reports CTP figures expressing confidence in Erhürman and intent to work with him toward a settlement."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg4ngxalanW/",
+            "https://www.instagram.com/p/Dg47Ma6GKWf/"
+          ],
+          "engagement": "8 + 4 likes",
+          "tags": []
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "X",
+          "account": "@philenewscy",
+          "time": "13:14",
+          "title": "Fikri Toros on a new dynamic (Philenews)",
+          "summary": {
+            "en": "Philenews post on CTP figure Fikri Toros, a new dynamic in the Cyprus issue and relations with Türkiye; headline uses the outlet's own terminology for the north."
+          },
+          "urls": [
+            "https://x.com/philenewscy/status/2132071715702464857"
+          ],
+          "engagement": "1 like · 399 views",
+          "tags": []
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@elam.2008cy",
+          "time": "18:28",
+          "title": "ELAM Christmas tree at Ledra Street crossing",
+          "summary": {
+            "en": "ELAM decorated a Christmas tree at the Ledra Street crossing with images of churches in areas the party describes as occupied, framed in its terms as national resistance/return. Highest Greek Cypriot engagement of the day."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg5TtKMFt2g/"
+          ],
+          "engagement": "101 likes · 1 comment",
+          "tags": []
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook / Instagram",
+          "account": "Nikolas Papadopoulos",
+          "time": "19:40",
+          "title": "Papadopoulos: Athienou crossing a 25-year request",
+          "summary": {
+            "en": "Vergina interview: opening the Athienou crossing was among the Greek Cypriot side's main requests for 25 years.",
+            "el": "Ο Νικόλας Παπαδόπουλος: το άνοιγμα του οδοφράγματος Αθηένου ήταν βασικό αίτημα εδώ και 25 χρόνια.",
+            "tr": "Nikolas Papadopoulos: Athienou kapısının açılması 25 yıldır temel taleplerden biriydi."
+          },
+          "urls": [
+            "https://www.facebook.com/reel/1777137260042081/",
+            "https://www.instagram.com/reel/Dg5b-PXjX6R/"
+          ],
+          "engagement": "FB 18 likes · IG 8 likes",
+          "tags": []
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@kibrisdetayhaber",
+          "time": "04:14",
+          "title": "Detay: “Guterres also failed”",
+          "summary": {
+            "en": "Headline on the New York trilateral."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg3x-BUil_8/"
+          ],
+          "engagement": "0 likes",
+          "tags": []
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Ada Telgraf",
+          "time": "10:12",
+          "title": "Aggregator claim: Varosha package offered and rejected (unconfirmed)",
+          "summary": {
+            "en": "Graphic claims Christodoulides offered a Varosha package in New York and Erhürman rejected it. Allegation; package details unconfirmed.",
+            "el": "Γραφικό ισχυρίζεται ότι ο Χριστοδουλίδης πρότεινε πακέτο για τα Βαρώσια στη Νέα Υόρκη και ο Ερχιουρμάν το απέρριψε· οι λεπτομέρειες δεν επιβεβαιώνονται.",
+            "tr": "Bir grafik, Christodoulides'in New York'ta Maraş paketi önerdiğini ve Erhürman'ın reddettiğini iddia ediyor; ayrıntılar doğrulanmadı."
+          },
+          "urls": [
+            "https://www.facebook.com/AdaTelgraf/posts/pfbid0c6udTkCMeGx1r5Ef74VJbHG8UiMJRBA2vy2yNzeZe7dHyonQQDaYizga2wSQT49bl"
+          ],
+          "engagement": "5 likes · 7 comments",
+          "tags": [
+            "unconfirmed claim"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@havadiskibris",
+          "time": "10:14",
+          "title": "Green Line facilitation for mixed-marriage children proposed",
+          "summary": {
+            "en": "Via Kathimerini: proposed Green Line facilitation for children of mixed marriages without Republic of Cyprus citizenship, in a Schengen-preparation context; eligibility unclear."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg4bKW3q6C5/"
+          ],
+          "engagement": "16 likes",
+          "tags": []
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Ada Telgraf",
+          "time": "10:26",
+          "title": "Quote graphic: direct-trade proposal “should not be disregarded”",
+          "summary": {
+            "en": "Quote graphic on Erhürman's direct-trade proposal."
+          },
+          "urls": [
+            "https://www.facebook.com/AdaTelgraf/posts/pfbid02ybkyUP77QQX8hnk4MKWjsbL8do7eKVAYqgNfdYoR3Dw59kabEmhkBHD8F9sEHxBsl"
+          ],
+          "engagement": "4 likes · 3 comments",
+          "tags": []
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "KTÖS",
+          "time": "11:35",
+          "title": "KTÖS evaluates the trilateral",
+          "summary": {
+            "en": "General secretary Burak Maviş evaluates the trilateral on Genç TV, with a property/citizenship focus."
+          },
+          "urls": [
+            "https://www.facebook.com/reel/1044074724665530/"
+          ],
+          "engagement": "1 like",
+          "tags": []
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@havadiskibris",
+          "time": "11:40",
+          "title": "Bicommunal Nicosia wastewater pipeline renewed",
+          "summary": {
+            "en": "Pipeline through the buffer zone renewed (EU-funded, UNDP); Greek Cypriot community to receive treated irrigation water for the first time."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg4lFr7qodc/"
+          ],
+          "engagement": "1 like",
+          "tags": []
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@yeniduzen",
+          "time": "13:23",
+          "title": "Kormakitis tulips and a shrinking Maronite community",
+          "summary": {
+            "en": "Interview with Maronite poet Napoleon Terzis."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg4w07aKeJR/"
+          ],
+          "engagement": "6 likes",
+          "tags": []
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Kıbrıs Press",
+          "time": "13:49",
+          "title": "Quote graphic: new crossings within 2027",
+          "summary": {
+            "en": "Quote graphic attributing to Christodoulides that new crossings will open within 2027."
+          },
+          "urls": [
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid0bMDxLgJWHzUMT3PQhNAxNUsWqoTRDE6FKYrdeQbJdW2jRUdtQByxCM3eW8nqYiBNl&id=61584870323829"
+          ],
+          "engagement": "",
+          "tags": []
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@kibris.gazetesi",
+          "time": "13:57",
+          "title": "Christodoulides: crossings in 2027; Varosha not exchangeable for Mersin port",
+          "summary": {
+            "en": "After New York: National Council this week, crossing preparations start now, operating 2027; Varosha cannot be exchanged for a Mersin port (attributed quote).",
+            "el": "Χριστοδουλίδης: τα οδοφράγματα λειτουργούν το 2027· τα Βαρώσια δεν ανταλλάσσονται με λιμάνι στη Μερσίνα.",
+            "tr": "Christodoulides: kapılar 2027'de açılacak; Maraş, Mersin limanıyla takas edilemez."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg40tVFiheH/"
+          ],
+          "engagement": "12 likes · 4 comments",
+          "tags": []
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@havadiskibris",
+          "time": "14:01",
+          "title": "Crossings named; Erhürman meeting expected before year-end",
+          "summary": {
+            "en": "Same statements, crossings named Haspolat and Kiracıköy–Gaziler–Eylence; new meeting within three months aimed at resuming talks (via Phileleftheros)."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg41KO3K7QE/"
+          ],
+          "engagement": "1 like",
+          "tags": []
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook / Instagram",
+          "account": "Ada Raporu",
+          "time": "14:12",
+          "title": "Quote graphic: “Closed Varosha cannot be exchanged with Mersin Port”",
+          "summary": {
+            "en": "Quote graphic repeating the attributed Christodoulides line."
+          },
+          "urls": [
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid0APReVunGu3gZJG9mkwnEFbmLuJBkqPLHbdryBpry4tvB14xwCFws92ZQ5QrUwCbrl&id=61572359821641"
+          ],
+          "engagement": "",
+          "tags": []
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@havadiskibris",
+          "time": "15:05",
+          "title": "Kormakitis candidate-list removals criticised",
+          "summary": {
+            "en": "Fair-election call (secondary item)."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg48fdNKPic/"
+          ],
+          "engagement": "12 likes",
+          "tags": []
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Kanal T Kıbrıs",
+          "time": "15:11",
+          "title": "Two new crossings to open in 2027",
+          "summary": {
+            "en": "Report on the agreed crossing points."
+          },
+          "urls": [
+            "https://www.facebook.com/kanalttelevizyonu/posts/pfbid0rzsNq3uRyXbTzzM4DQzH5z4vKZP4w8NXxJM2KGGucCHXzAdMPzsyyyNkYfZXNrJxl"
+          ],
+          "engagement": "6 likes · 13 comments",
+          "tags": []
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Kayıt Kıbrıs",
+          "time": "15:11",
+          "title": "Varosha/Mersin quote graphic — most-commented post",
+          "summary": {
+            "en": "Highest Facebook comment count of the day."
+          },
+          "urls": [
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid0etDGjZDgXBKBvrVFRmixnZYgoYbX6CFcyV61w1KQYim4thUghT1aicmzVq1oWXvxl&id=100054539855703"
+          ],
+          "engagement": "2 likes · 19 comments",
+          "tags": []
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@kibris.gazetesi",
+          "time": "16:52",
+          "title": "Fidan: two peoples, democracies and states (attributed)",
+          "summary": {
+            "en": "Turkish foreign minister Fidan in parliament calls Cyprus a “national cause” (attributed)."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg5Iw10CnEN/"
+          ],
+          "engagement": "7 likes",
+          "tags": []
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "X",
+          "account": "@kibris_postasi",
+          "time": "17:25",
+          "title": "Kyprianou: Christodoulides “further shook trust”",
+          "summary": {
+            "en": "Kıbrıs Postası quotes Andros Kyprianou saying Christodoulides further shook trust between the two communities."
+          },
+          "urls": [
+            "https://x.com/kibris_postasi/status/2132134857127911751"
+          ],
+          "engagement": "389 views",
+          "tags": []
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Dost Haber",
+          "time": "18:14",
+          "title": "Quote graphic: no agreement without Türkiye's approval (attributed)",
+          "summary": {
+            "en": "Commentator Georgiadis quoted (attributed)."
+          },
+          "urls": [
+            "https://www.facebook.com/dosthaber/posts/pfbid02y79RBHNAAtzKHnPSxRR4SsPkmwt7aigB9GNm8ttkf2726GM2HZuXTrD88JfSNG38l"
+          ],
+          "engagement": "10 likes · 1 comment",
+          "tags": []
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@kibrisdetayhaber",
+          "time": "19:31",
+          "title": "CTP leader İncirli to Ankara",
+          "summary": {
+            "en": "Sıla Usar İncirli to Ankara for a Yılmaz meeting and TEPAV talk; press conference 14 December (secondary)."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg5a9RKm2-K/"
+          ],
+          "engagement": "1 like",
+          "tags": []
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@kibrisdetayhaber",
+          "time": "22:49",
+          "title": "Headline: “Kiprianu: Christodoulides was never interested in a solution”",
+          "summary": {
+            "en": "Headline-only post."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg5xkf7G8j_/"
+          ],
+          "engagement": "0 likes",
+          "tags": []
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Yenidüzen Gazetesi",
+          "time": "17:02",
+          "title": "Analysis: diplomatic movement restarted, not yet a solution process",
+          "summary": {
+            "en": "Yenidüzen analysis: most striking result is diplomatic movement on Cyprus issue restarted but has not yet turned into a solution process."
+          },
+          "urls": [],
+          "engagement": "5 reactions · 1 share · 1,112 views",
+          "tags": [
+            "analysis",
+            "negotiations",
+            "mcl-census"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Kıbrıs Postası",
+          "time": "14:14",
+          "title": "China ambassador: Cyprus ≠ Taiwan, bizonal bicommunal federation",
+          "summary": {
+            "en": "China's ambassador Yang Yundong says Cyprus issue differs historically/legally from Taiwan; solution is bizonal bicommunal federation (attributed).",
+            "el": "Πρέσβης Κίνας: Κύπρος ≠ Ταϊβάν, λύση διζωνική δικοινοτική ομοσπονδία.",
+            "tr": "Çin Büyükelçisi: Kıbrıs ≠ Tayvan, çözüm iki bölgeli iki toplumlu federasyon."
+          },
+          "urls": [
+            "https://www.kibrispostasi.com/c58-GUNEY_KIBRIS/n622649-cinin-guney-kibris-buyukelcisi-kibris-ile-tayvan-meselesi-karsilastirilamaz-cozum-2-bolgeli-olmali"
+          ],
+          "engagement": "3 reactions · 648 views",
+          "tags": [
+            "federation",
+            "China",
+            "mcl-census"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Kıbrıs Postası",
+          "time": "15:28",
+          "title": "Kyprianou: Christodoulides further shook trust between communities",
+          "summary": {
+            "en": "Former AKEL leader Andros Kyprianou argues Christodoulides took no step on substance in four years and shook trust between two communities (attributed). Facebook version of X/Detay items already filed."
+          },
+          "urls": [
+            "https://www.kibrispostasi.com/c58-GUNEY_KIBRIS/n622654-andros-kiprianu-hristodulidis-iki-toplum-arasindaki-guveni-daha-da-sarsti"
+          ],
+          "engagement": "5 reactions · 1 share · 1,041 views",
+          "tags": [
+            "trust",
+            "mcl-census"
+          ]
+        }
+      ]
     }
-   ],
-   "coverageNote": "Meta Content Library census (rolling last 24 hours at export, ~13 December midday–14 December ~15:00 Nicosia): GC Facebook 231 rows (9 of 20 producers), TC Facebook 373 (8 of 10), GC Instagram 16 (6 of 23 — severe downloadable-eligibility gap; connector Instagram remains primary), TC Instagram 96 (3 of 16). Keyword searches caught only ~16% of relevant census items, confirming census + local filtering.\n\n11 of 20 GC Facebook producers were absent from the census CSV, including Policypress, Neophytos Loizides and the observatory's own Page — silence vs CSV ineligibility is indistinguishable; connector checks still cover them. CSVs carry no public post URLs (researcher links are not published); article links are shown where present in the CSV.\n\nX via a logged-in browser session: @TRNC_Presidency and #Cyprob were silent on 13–14 December. Each side's terms are attributed; reproducing non-recognised institution names/titles implies no recognition. “None surfaced” is not proof that nothing was published."
-  },
-  {
-   "date": "2026-12-13",
-   "label": "Sunday 13 December 2026 — pilot",
-   "context": "Pilot social scan (Facebook + Instagram, plus two X posts found in the access test): reactions to the 10 December New York trilateral — two new crossing points agreed, no agreement to resume negotiations. Greek Cypriot official/party accounts were largely silent; Turkish Cypriot volume was carried by media and aggregator quote graphics, especially on Varosha and direct trade.",
-   "counts": {
-    "GC": 6,
-    "TC": 22,
-    "INTL": 0,
-    "total": 28
-   },
-   "items": [
-    {
-     "community": "GC",
-     "tier": "core",
-     "platform": "Instagram",
-     "account": "@politisnews / @politistothepoint",
-     "time": "06:08 / 09:35",
-     "title": "Politis: joy over two crossings, silence on a solution",
-     "summary": {
-      "en": "Politis analysis after the New York trilateral: citizens gain two crossing routes while a settlement remains unaddressed.",
-      "el": "Η Politis βλέπει χαρά για δύο οδοφράγματα και σιωπή για τη λύση μετά την τριμερή της Νέας Υόρκης.",
-      "tr": "Politis, New York üçlü görüşmesinin ardından iki kapı için sevinç, çözüm konusunda sessizlik görüyor."
-     },
-     "urls": [
-      "https://www.instagram.com/p/Dg3_CjmIWg5/",
-      "https://www.instagram.com/p/Dg4Wu6SjIos/"
-     ],
-     "engagement": "",
-     "tags": []
-    },
-    {
-     "community": "GC",
-     "tier": "core",
-     "platform": "Facebook",
-     "account": "Dialogos",
-     "time": "08:29",
-     "title": "Dialogos: positive, but not enough",
-     "summary": {
-      "en": "Dialogos assesses the trilateral outcome as positive but not enough for a realistic prospect of solution."
-     },
-     "urls": [
-      "https://www.facebook.com/dialogoscy/posts/pfbid0cGdPy21Q76V1LGrLeM1mLmKoUAznRfWMK74cQK8ZCV4m8s3yvLxHGgVmF3uc2rCql"
-     ],
-     "engagement": "3 likes",
-     "tags": []
-    },
-    {
-     "community": "GC",
-     "tier": "core",
-     "platform": "Instagram",
-     "account": "@politistothepoint / @politisnews",
-     "time": "12:02 / 14:54",
-     "title": "CTP figures express confidence in Erhürman",
-     "summary": {
-      "en": "Politis reports CTP figures expressing confidence in Erhürman and intent to work with him toward a settlement."
-     },
-     "urls": [
-      "https://www.instagram.com/p/Dg4ngxalanW/",
-      "https://www.instagram.com/p/Dg47Ma6GKWf/"
-     ],
-     "engagement": "8 + 4 likes",
-     "tags": []
-    },
-    {
-     "community": "GC",
-     "tier": "core",
-     "platform": "X",
-     "account": "@philenewscy",
-     "time": "13:14",
-     "title": "Fikri Toros on a new dynamic (Philenews)",
-     "summary": {
-      "en": "Philenews post on CTP figure Fikri Toros, a new dynamic in the Cyprus issue and relations with Türkiye; headline uses the outlet's own terminology for the north."
-     },
-     "urls": [
-      "https://x.com/philenewscy/status/2132071715702464857"
-     ],
-     "engagement": "1 like · 399 views",
-     "tags": []
-    },
-    {
-     "community": "GC",
-     "tier": "core",
-     "platform": "Instagram",
-     "account": "@elam.2008cy",
-     "time": "18:28",
-     "title": "ELAM Christmas tree at Ledra Street crossing",
-     "summary": {
-      "en": "ELAM decorated a Christmas tree at the Ledra Street crossing with images of churches in areas the party describes as occupied, framed in its terms as national resistance/return. Highest Greek Cypriot engagement of the day."
-     },
-     "urls": [
-      "https://www.instagram.com/p/Dg5TtKMFt2g/"
-     ],
-     "engagement": "101 likes · 1 comment",
-     "tags": []
-    },
-    {
-     "community": "GC",
-     "tier": "core",
-     "platform": "Facebook / Instagram",
-     "account": "Nikolas Papadopoulos",
-     "time": "19:40",
-     "title": "Papadopoulos: Athienou crossing a 25-year request",
-     "summary": {
-      "en": "Vergina interview: opening the Athienou crossing was among the Greek Cypriot side's main requests for 25 years.",
-      "el": "Ο Νικόλας Παπαδόπουλος: το άνοιγμα του οδοφράγματος Αθηένου ήταν βασικό αίτημα εδώ και 25 χρόνια.",
-      "tr": "Nikolas Papadopoulos: Athienou kapısının açılması 25 yıldır temel taleplerden biriydi."
-     },
-     "urls": [
-      "https://www.facebook.com/reel/1777137260042081/",
-      "https://www.instagram.com/reel/Dg5b-PXjX6R/"
-     ],
-     "engagement": "FB 18 likes · IG 8 likes",
-     "tags": []
-    },
-    {
-     "community": "TC",
-     "tier": "core",
-     "platform": "Instagram",
-     "account": "@kibrisdetayhaber",
-     "time": "04:14",
-     "title": "Detay: “Guterres also failed”",
-     "summary": {
-      "en": "Headline on the New York trilateral."
-     },
-     "urls": [
-      "https://www.instagram.com/p/Dg3x-BUil_8/"
-     ],
-     "engagement": "0 likes",
-     "tags": []
-    },
-    {
-     "community": "TC",
-     "tier": "aggregator",
-     "platform": "Facebook",
-     "account": "Ada Telgraf",
-     "time": "10:12",
-     "title": "Aggregator claim: Varosha package offered and rejected (unconfirmed)",
-     "summary": {
-      "en": "Graphic claims Christodoulides offered a Varosha package in New York and Erhürman rejected it. Allegation; package details unconfirmed.",
-      "el": "Γραφικό ισχυρίζεται ότι ο Χριστοδουλίδης πρότεινε πακέτο για τα Βαρώσια στη Νέα Υόρκη και ο Ερχιουρμάν το απέρριψε· οι λεπτομέρειες δεν επιβεβαιώνονται.",
-      "tr": "Bir grafik, Christodoulides'in New York'ta Maraş paketi önerdiğini ve Erhürman'ın reddettiğini iddia ediyor; ayrıntılar doğrulanmadı."
-     },
-     "urls": [
-      "https://www.facebook.com/AdaTelgraf/posts/pfbid0c6udTkCMeGx1r5Ef74VJbHG8UiMJRBA2vy2yNzeZe7dHyonQQDaYizga2wSQT49bl"
-     ],
-     "engagement": "5 likes · 7 comments",
-     "tags": [
-      "unconfirmed claim"
-     ]
-    },
-    {
-     "community": "TC",
-     "tier": "core",
-     "platform": "Instagram",
-     "account": "@havadiskibris",
-     "time": "10:14",
-     "title": "Green Line facilitation for mixed-marriage children proposed",
-     "summary": {
-      "en": "Via Kathimerini: proposed Green Line facilitation for children of mixed marriages without Republic of Cyprus citizenship, in a Schengen-preparation context; eligibility unclear."
-     },
-     "urls": [
-      "https://www.instagram.com/p/Dg4bKW3q6C5/"
-     ],
-     "engagement": "16 likes",
-     "tags": []
-    },
-    {
-     "community": "TC",
-     "tier": "aggregator",
-     "platform": "Facebook",
-     "account": "Ada Telgraf",
-     "time": "10:26",
-     "title": "Quote graphic: direct-trade proposal “should not be disregarded”",
-     "summary": {
-      "en": "Quote graphic on Erhürman's direct-trade proposal."
-     },
-     "urls": [
-      "https://www.facebook.com/AdaTelgraf/posts/pfbid02ybkyUP77QQX8hnk4MKWjsbL8do7eKVAYqgNfdYoR3Dw59kabEmhkBHD8F9sEHxBsl"
-     ],
-     "engagement": "4 likes · 3 comments",
-     "tags": []
-    },
-    {
-     "community": "TC",
-     "tier": "core",
-     "platform": "Facebook",
-     "account": "KTÖS",
-     "time": "11:35",
-     "title": "KTÖS evaluates the trilateral",
-     "summary": {
-      "en": "General secretary Burak Maviş evaluates the trilateral on Genç TV, with a property/citizenship focus."
-     },
-     "urls": [
-      "https://www.facebook.com/reel/1044074724665530/"
-     ],
-     "engagement": "1 like",
-     "tags": []
-    },
-    {
-     "community": "TC",
-     "tier": "core",
-     "platform": "Instagram",
-     "account": "@havadiskibris",
-     "time": "11:40",
-     "title": "Bicommunal Nicosia wastewater pipeline renewed",
-     "summary": {
-      "en": "Pipeline through the buffer zone renewed (EU-funded, UNDP); Greek Cypriot community to receive treated irrigation water for the first time."
-     },
-     "urls": [
-      "https://www.instagram.com/p/Dg4lFr7qodc/"
-     ],
-     "engagement": "1 like",
-     "tags": []
-    },
-    {
-     "community": "TC",
-     "tier": "core",
-     "platform": "Instagram",
-     "account": "@yeniduzen",
-     "time": "13:23",
-     "title": "Kormakitis tulips and a shrinking Maronite community",
-     "summary": {
-      "en": "Interview with Maronite poet Napoleon Terzis."
-     },
-     "urls": [
-      "https://www.instagram.com/p/Dg4w07aKeJR/"
-     ],
-     "engagement": "6 likes",
-     "tags": []
-    },
-    {
-     "community": "TC",
-     "tier": "aggregator",
-     "platform": "Facebook",
-     "account": "Kıbrıs Press",
-     "time": "13:49",
-     "title": "Quote graphic: new crossings within 2027",
-     "summary": {
-      "en": "Quote graphic attributing to Christodoulides that new crossings will open within 2027."
-     },
-     "urls": [
-      "https://www.facebook.com/permalink.php?story_fbid=pfbid0bMDxLgJWHzUMT3PQhNAxNUsWqoTRDE6FKYrdeQbJdW2jRUdtQByxCM3eW8nqYiBNl&id=61584870323829"
-     ],
-     "engagement": "",
-     "tags": []
-    },
-    {
-     "community": "TC",
-     "tier": "core",
-     "platform": "Instagram",
-     "account": "@kibris.gazetesi",
-     "time": "13:57",
-     "title": "Christodoulides: crossings in 2027; Varosha not exchangeable for Mersin port",
-     "summary": {
-      "en": "After New York: National Council this week, crossing preparations start now, operating 2027; Varosha cannot be exchanged for a Mersin port (attributed quote).",
-      "el": "Χριστοδουλίδης: τα οδοφράγματα λειτουργούν το 2027· τα Βαρώσια δεν ανταλλάσσονται με λιμάνι στη Μερσίνα.",
-      "tr": "Christodoulides: kapılar 2027'de açılacak; Maraş, Mersin limanıyla takas edilemez."
-     },
-     "urls": [
-      "https://www.instagram.com/p/Dg40tVFiheH/"
-     ],
-     "engagement": "12 likes · 4 comments",
-     "tags": []
-    },
-    {
-     "community": "TC",
-     "tier": "core",
-     "platform": "Instagram",
-     "account": "@havadiskibris",
-     "time": "14:01",
-     "title": "Crossings named; Erhürman meeting expected before year-end",
-     "summary": {
-      "en": "Same statements, crossings named Haspolat and Kiracıköy–Gaziler–Eylence; new meeting within three months aimed at resuming talks (via Phileleftheros)."
-     },
-     "urls": [
-      "https://www.instagram.com/p/Dg41KO3K7QE/"
-     ],
-     "engagement": "1 like",
-     "tags": []
-    },
-    {
-     "community": "TC",
-     "tier": "aggregator",
-     "platform": "Facebook / Instagram",
-     "account": "Ada Raporu",
-     "time": "14:12",
-     "title": "Quote graphic: “Closed Varosha cannot be exchanged with Mersin Port”",
-     "summary": {
-      "en": "Quote graphic repeating the attributed Christodoulides line."
-     },
-     "urls": [
-      "https://www.facebook.com/permalink.php?story_fbid=pfbid0APReVunGu3gZJG9mkwnEFbmLuJBkqPLHbdryBpry4tvB14xwCFws92ZQ5QrUwCbrl&id=61572359821641"
-     ],
-     "engagement": "",
-     "tags": []
-    },
-    {
-     "community": "TC",
-     "tier": "core",
-     "platform": "Instagram",
-     "account": "@havadiskibris",
-     "time": "15:05",
-     "title": "Kormakitis candidate-list removals criticised",
-     "summary": {
-      "en": "Fair-election call (secondary item)."
-     },
-     "urls": [
-      "https://www.instagram.com/p/Dg48fdNKPic/"
-     ],
-     "engagement": "12 likes",
-     "tags": []
-    },
-    {
-     "community": "TC",
-     "tier": "core",
-     "platform": "Facebook",
-     "account": "Kanal T Kıbrıs",
-     "time": "15:11",
-     "title": "Two new crossings to open in 2027",
-     "summary": {
-      "en": "Report on the agreed crossing points."
-     },
-     "urls": [
-      "https://www.facebook.com/kanalttelevizyonu/posts/pfbid0rzsNq3uRyXbTzzM4DQzH5z4vKZP4w8NXxJM2KGGucCHXzAdMPzsyyyNkYfZXNrJxl"
-     ],
-     "engagement": "6 likes · 13 comments",
-     "tags": []
-    },
-    {
-     "community": "TC",
-     "tier": "aggregator",
-     "platform": "Facebook",
-     "account": "Kayıt Kıbrıs",
-     "time": "15:11",
-     "title": "Varosha/Mersin quote graphic — most-commented post",
-     "summary": {
-      "en": "Highest Facebook comment count of the day."
-     },
-     "urls": [
-      "https://www.facebook.com/permalink.php?story_fbid=pfbid0etDGjZDgXBKBvrVFRmixnZYgoYbX6CFcyV61w1KQYim4thUghT1aicmzVq1oWXvxl&id=100054539855703"
-     ],
-     "engagement": "2 likes · 19 comments",
-     "tags": []
-    },
-    {
-     "community": "TC",
-     "tier": "core",
-     "platform": "Instagram",
-     "account": "@kibris.gazetesi",
-     "time": "16:52",
-     "title": "Fidan: two peoples, democracies and states (attributed)",
-     "summary": {
-      "en": "Turkish foreign minister Fidan in parliament calls Cyprus a “national cause” (attributed)."
-     },
-     "urls": [
-      "https://www.instagram.com/p/Dg5Iw10CnEN/"
-     ],
-     "engagement": "7 likes",
-     "tags": []
-    },
-    {
-     "community": "TC",
-     "tier": "core",
-     "platform": "X",
-     "account": "@kibris_postasi",
-     "time": "17:25",
-     "title": "Kyprianou: Christodoulides “further shook trust”",
-     "summary": {
-      "en": "Kıbrıs Postası quotes Andros Kyprianou saying Christodoulides further shook trust between the two communities."
-     },
-     "urls": [
-      "https://x.com/kibris_postasi/status/2132134857127911751"
-     ],
-     "engagement": "389 views",
-     "tags": []
-    },
-    {
-     "community": "TC",
-     "tier": "aggregator",
-     "platform": "Facebook",
-     "account": "Dost Haber",
-     "time": "18:14",
-     "title": "Quote graphic: no agreement without Türkiye's approval (attributed)",
-     "summary": {
-      "en": "Commentator Georgiadis quoted (attributed)."
-     },
-     "urls": [
-      "https://www.facebook.com/dosthaber/posts/pfbid02y79RBHNAAtzKHnPSxRR4SsPkmwt7aigB9GNm8ttkf2726GM2HZuXTrD88JfSNG38l"
-     ],
-     "engagement": "10 likes · 1 comment",
-     "tags": []
-    },
-    {
-     "community": "TC",
-     "tier": "core",
-     "platform": "Instagram",
-     "account": "@kibrisdetayhaber",
-     "time": "19:31",
-     "title": "CTP leader İncirli to Ankara",
-     "summary": {
-      "en": "Sıla Usar İncirli to Ankara for a Yılmaz meeting and TEPAV talk; press conference 14 December (secondary)."
-     },
-     "urls": [
-      "https://www.instagram.com/p/Dg5a9RKm2-K/"
-     ],
-     "engagement": "1 like",
-     "tags": []
-    },
-    {
-     "community": "TC",
-     "tier": "core",
-     "platform": "Instagram",
-     "account": "@kibrisdetayhaber",
-     "time": "22:49",
-     "title": "Headline: “Kiprianu: Christodoulides was never interested in a solution”",
-     "summary": {
-      "en": "Headline-only post."
-     },
-     "urls": [
-      "https://www.instagram.com/p/Dg5xkf7G8j_/"
-     ],
-     "engagement": "0 likes",
-     "tags": []
-    },
-    {
-     "community": "TC",
-     "tier": "core",
-     "platform": "Facebook",
-     "account": "Yenidüzen Gazetesi",
-     "time": "17:02",
-     "title": "Analysis: diplomatic movement restarted, not yet a solution process",
-     "summary": {
-      "en": "Yenidüzen analysis: most striking result is diplomatic movement on Cyprus issue restarted but has not yet turned into a solution process."
-     },
-     "urls": [],
-     "engagement": "5 reactions · 1 share · 1,112 views",
-     "tags": [
-      "analysis",
-      "negotiations",
-      "mcl-census"
-     ]
-    },
-    {
-     "community": "TC",
-     "tier": "core",
-     "platform": "Facebook",
-     "account": "Kıbrıs Postası",
-     "time": "14:14",
-     "title": "China ambassador: Cyprus ≠ Taiwan, bizonal bicommunal federation",
-     "summary": {
-      "en": "China's ambassador Yang Yundong says Cyprus issue differs historically/legally from Taiwan; solution is bizonal bicommunal federation (attributed).",
-      "el": "Πρέσβης Κίνας: Κύπρος ≠ Ταϊβάν, λύση διζωνική δικοινοτική ομοσπονδία.",
-      "tr": "Çin Büyükelçisi: Kıbrıs ≠ Tayvan, çözüm iki bölgeli iki toplumlu federasyon."
-     },
-     "urls": [
-      "https://www.kibrispostasi.com/c58-GUNEY_KIBRIS/n622649-cinin-guney-kibris-buyukelcisi-kibris-ile-tayvan-meselesi-karsilastirilamaz-cozum-2-bolgeli-olmali"
-     ],
-     "engagement": "3 reactions · 648 views",
-     "tags": [
-      "federation",
-      "China",
-      "mcl-census"
-     ]
-    },
-    {
-     "community": "TC",
-     "tier": "core",
-     "platform": "Facebook",
-     "account": "Kıbrıs Postası",
-     "time": "15:28",
-     "title": "Kyprianou: Christodoulides further shook trust between communities",
-     "summary": {
-      "en": "Former AKEL leader Andros Kyprianou argues Christodoulides took no step on substance in four years and shook trust between two communities (attributed). Facebook version of X/Detay items already filed."
-     },
-     "urls": [
-      "https://www.kibrispostasi.com/c58-GUNEY_KIBRIS/n622654-andros-kiprianu-hristodulidis-iki-toplum-arasindaki-guveni-daha-da-sarsti"
-     ],
-     "engagement": "5 reactions · 1 share · 1,041 views",
-     "tags": [
-      "trust",
-      "mcl-census"
-     ]
-    }
-   ],
-   "coverageNote": "Facebook + Instagram pilot counts were 5 Greek Cypriot + 18 Turkish Cypriot entries (12 core, 6 aggregator); the two X posts above bring the seeded day to 6 + 19. Engagement counts are as at retrieval on 14 December and will have moved.\n\nInstagram coverage is good (~58 accounts checked); Facebook coverage is topic-search only for Pages not managed by the observatory, so Facebook counts are a floor, not a census, and Turkish Cypriot official/party Pages largely did not surface. Stories (24-hour expiry) were not scanned. X is read via a logged-in browser session over a curated account list; if that session is unavailable on a given morning, X is recorded as an access gap that day.\n\nNo Cyprus-issue posts surfaced from most Greek Cypriot official, party and NGO accounts checked, nor on Instagram from Turkish Cypriot leader, party and NGO accounts checked. “None surfaced” is not proof that nothing was published. Aggregator items are a separate lower-weight tier; unconfirmed claims are flagged as such.\n\nUpdated 14 December with three Turkish Cypriot items from the Meta Content Library census (Yenidüzen analysis, China ambassador, Kyprianou Facebook version), bringing the day to 6 GC + 22 TC = 28. Researcher links are not published; article links shown where present."
-  }
- ]
+  ]
 }
