@@ -1,6 +1,568 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "days": [
+    {
+      "date": "2026-12-15",
+      "label": "Tuesday 15 December 2026",
+      "context": "Social coverage followed the same two threads — Erhürman's port clarification (BRT core plus an 11-post Turkish Cypriot aggregator wave and a Politis Greek pickup) and the four-crossings simultaneous-opening debate — with Greek Cypriot party budget speeches carrying the negotiations/refugee-property content and UN/bicommunal accounts posting year-in-review and event material. Counts: 24 entries (12 GC incl. 1 own-page, 7 TC incl. 2 aggregator clusters, 5 INTL; core 21 + aggregator 2 + own-page 1), Facebook/Instagram only.",
+      "counts": {
+        "GC": 12,
+        "TC": 7,
+        "INTL": 5,
+        "total": 24
+      },
+      "items": [
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @politistothepoint",
+          "time": "05:11",
+          "title": "Four crossings simultaneously: hardest project could hold others hostage (Politis to the point)",
+          "summary": {
+            "en": "Plans to open all four crossings simultaneously in 2027 could let the hardest project hold the others hostage (English version of the 14 Dec evening Politis story).",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg9CFpEm1n8/"
+          ],
+          "engagement": "2 likes",
+          "tags": [
+            "crossings"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @politistothepoint",
+          "time": "05:30",
+          "title": "Ellinas opinion: has Cyprus learned to live with partition?",
+          "summary": {
+            "en": "Opinion, Dinos Ellinas: two decades after the first checkpoints opened, has Cyprus learned to live with partition?",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg9EVrfG5qG/"
+          ],
+          "engagement": "3 likes",
+          "tags": [
+            "crossings",
+            "partition",
+            "opinion"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @politistothepoint",
+          "time": "06:16",
+          "title": "ELAM: 2% defence spending and EU sanctions on Türkiye urged",
+          "summary": {
+            "en": "ELAM will support the 2027 budget, its president said, while urging defence spending of 2% of GDP and EU sanctions on Türkiye.",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg9JgCPmy2Q/"
+          ],
+          "engagement": "0 likes",
+          "tags": [
+            "ELAM",
+            "defence",
+            "EU",
+            "Türkiye"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @politistothepoint; @kathimerini_cy",
+          "time": "08:47 + 09:53 (+15:28)",
+          "title": "Schengen/Green Line: conditions met, political questions unresolved",
+          "summary": {
+            "en": "Schengen/Green Line: European Commission found on 1 Dec Cyprus meets the conditions (29→30 countries); Cyprus has fulfilled all 120 technical recommendations — what joining would mean for travellers and the Green Line is politically unresolved. Kathimerini opinion (Pavlos Xanthoulis): \"to secure the other half of Schengen, what must we give?\"",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg9a4abm5UG/",
+            "https://www.instagram.com/reel/Dg9iQMpxwyj/",
+            "https://www.instagram.com/p/Dg-IuJDDd0Z/"
+          ],
+          "engagement": "6; 21 likes/1 comment; 4 likes",
+          "tags": [
+            "Schengen",
+            "Green Line",
+            "EU"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @en.philenews + @cyprusmail_official",
+          "time": "09:20 + 10:49",
+          "title": "Knighton: UK military cooperation, bases role unstated",
+          "summary": {
+            "en": "UK Chief of the Defence Staff Sir Richard Knighton reaffirmed close military cooperation with Cyprus and Greece and unveiled plans for possible Russian aggression; asked what part the British bases in Cyprus would play, he did not say.",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg9emyTDD7x/",
+            "https://www.instagram.com/p/Dg9o05YG65M/"
+          ],
+          "engagement": "10; 28 likes",
+          "tags": [
+            "UK",
+            "bases",
+            "defence",
+            "NATO"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @disy1976",
+          "time": "10:02 (+10:38 reel, same speech)",
+          "title": "DISY Georgiadis: refugee support linked to property",
+          "summary": {
+            "en": "DISY Kyrenia MP Demos Georgiadis, budget debate: link state support for refugees substantively to property held in the areas not under government control (his terms attributed), so refugees are not forced to sell land there to house their children.",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg9jHbRh-3i/",
+            "https://www.instagram.com/reel/Dg9nKihh55P/"
+          ],
+          "engagement": "138; 174 likes/9 comments",
+          "tags": [
+            "DISY",
+            "property",
+            "refugees",
+            "budget"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @akel1926",
+          "time": "11:23 + 11:34",
+          "title": "AKEL Hasikou: refugee housing aid helps those who can pay",
+          "summary": {
+            "en": "AKEL MP Anastasia Hasikou, budget debate: 50+ years on, displacement still shapes later generations; refugee housing aid requires a bank loan and large own capital first, so it helps those already able to pay — AKEL asks for pre-approved grants counted as own contribution.",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg9ssq2DCqj/",
+            "https://www.instagram.com/reel/Dg9t6tnhtav/"
+          ],
+          "engagement": "69; 81 likes/2 comments",
+          "tags": [
+            "AKEL",
+            "refugees",
+            "housing",
+            "budget"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @ckombos",
+          "time": "12:58",
+          "title": "Kombos to London: Cyprus–UK Strategic Dialogue and 2+2",
+          "summary": {
+            "en": "Foreign Minister Constantinos Kombos travelling to London for the 4th Cyprus–UK Strategic Dialogue and inaugural 2+2 foreign/defence format, plus meetings with British counterparts.",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg93gP8Iiap/"
+          ],
+          "engagement": "49 likes",
+          "tags": [
+            "UK",
+            "foreign policy",
+            "defence"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @papadopoulosnicholas",
+          "time": "13:10",
+          "title": "Papadopoulos: Vasiliko investigation, terminal must be completed",
+          "summary": {
+            "en": "DIKO leader Nikolas Papadopoulos: full investigation of the Vasiliko affair with European authorities and zero tolerance for corruption, but the Vasiliko terminal must now be completed — \"no other choice\".",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://www.instagram.com/reel/Dg941JxFPTQ/"
+          ],
+          "engagement": "14 likes",
+          "tags": [
+            "DIKO",
+            "Vasiliko",
+            "energy (low)"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook/Instagram",
+          "account": "Instagram @annita.cy + Facebook Annita Demetriou - Αννίτα Δημητρίου",
+          "time": "13:16 IG / 13:17 FB (cross-post)",
+          "title": "Annita Demetriou: 2026 negotiations milestone lost",
+          "summary": {
+            "en": "DISY leader Annita Demetriou, budget debate: the major question — how close to resuming substantive negotiations — remains unanswered; the 2026 milestone was lost and the UN Secretary-General's term ends without resumed negotiations or an enlarged conference; expects National Council briefing on the New York trilateral; Türkiye's responsibilities and its \"unacceptable\" two-state demand (her terms) remain, but Türkiye is not being squeezed.",
+            "el": "Η Αννίτα Δημητρίου είπε ότι χάθηκε το ορόσημο του 2026 για επανέναρξη ουσιαστικών διαπραγματεύσεων και ζήτησε ενημέρωση στο Εθνικό Συμβούλιο για την τριμερή της Νέας Υόρκης.",
+            "tr": "Annita Demetriou, 2026'da esaslı müzakerelerin yeniden başlaması hedefinin kaçırıldığını söyledi ve New York üçlüsü hakkında Ulusal Konsey'de bilgilendirme istedi."
+          },
+          "urls": [
+            "https://www.instagram.com/reel/Dg95gRbtABT/",
+            "https://www.facebook.com/reel/4673671162864179/"
+          ],
+          "engagement": "IG 69 likes/1 comment; FB 32 likes/4 comments (search snapshot)",
+          "tags": [
+            "DISY",
+            "negotiations",
+            "two-state",
+            "UN",
+            "Türkiye",
+            "budget."
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook/Instagram",
+          "account": "Instagram @akel1926 + Facebook ΑΚΕΛ - AKEL",
+          "time": "18:59 IG / 18:58 FB (cross-post)",
+          "title": "AKEL: 'If the occupation had an invoice…'",
+          "summary": {
+            "en": "AKEL budget speech: \"If the occupation had an invoice, to whom would the government send it?\" — to those who have paid for 52 years, lost homes/property/businesses, and their children/grandchildren; asks when some prosperity will reach the refugee world (speaker's terms attributed).",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://www.instagram.com/reel/Dg-g0HOIrKa/",
+            "https://www.facebook.com/reel/1888255062208722/"
+          ],
+          "engagement": "IG 42 likes/1 comment; FB 31 likes/1 comment (search snapshot)",
+          "tags": [
+            "AKEL",
+            "refugees",
+            "property",
+            "budget"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @diyalog_gazetesi",
+          "time": "11:02",
+          "title": "Diyalog front page: İncirli lead, Mirage secondary headline",
+          "summary": {
+            "en": "Diyalog 15 Dec front page (empty caption; checked via media-understanding, machine summary): lead İncirli \"the situation is dire\" after Ankara; secondary items include France defence cooperation/Mirage jets at Andreas Papandreou airbase and the UN Secretary-General election.",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg9qQlLSVb5/"
+          ],
+          "engagement": "6 likes",
+          "tags": [
+            "front page",
+            "defence",
+            "France (low",
+            "secondary headline only)"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Facebook/Instagram",
+          "account": "Instagram @brt_haber + Facebook BRTK Haber; Instagram @politisnews",
+          "time": "12:12 IG+FB; 16:23 GC pickup",
+          "title": "Erhürman: port/Direct Trade proposal still on table, not linked to Varosha",
+          "summary": {
+            "en": "Erhürman: the proposal to open a Turkish port to the Greek Cypriot side in return for the Direct Trade Regulation entering into force is still on the table and could open direct trade with Europe for Turkish Cypriots; it is not to be linked to Varosha/Maraş; both sides' commitments are mutual and reversible. Politis (Greek) adds his point that Direct Trade was one of three regulations promised to Turkish Cypriots before 2004.",
+            "el": "Ο Ερχιουρμάν είπε ότι η πρόταση για λιμάνι έναντι του Κανονισμού για το Απευθείας Εμπόριο παραμένει στο τραπέζι και δεν συνδέεται με τα Βαρώσια.",
+            "tr": "Erhürman, Doğrudan Ticaret Tüzüğü karşılığında bir Türkiye limanının açılması önerisinin hâlâ masada olduğunu ve Maraş'la ilgisi olmadığını söyledi."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg9ySDyqbv9/",
+            "https://facebook.com/100063080538514/posts/pfbid0Gx8k8az8Po43WtmVyhdLMVsdbzYJ1i8oizEnSFfpAqN5gtXZz92V5C7u5C1oAWM7l/",
+            "https://www.instagram.com/p/Dg-O-LxG7Wo/"
+          ],
+          "engagement": "IG BRT 0 likes; Politis 1 like",
+          "tags": [
+            "Erhürman",
+            "Direct Trade",
+            "port",
+            "Varosha",
+            "EU."
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @kibris.gazetesi",
+          "time": "13:30",
+          "title": "Diagne briefs diplomatic community ahead of UNSC briefing",
+          "summary": {
+            "en": "Kıbrıs, citing Haravgi: UN Special Representative/UNFICYP head Khassim Diagne met diplomatic representatives in Cyprus ahead of his January New York visit to brief the Security Council; trust-building between the communities, preserving peace and reducing buffer-zone tension discussed.",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg97OF6Crvq/"
+          ],
+          "engagement": "2 likes",
+          "tags": [
+            "UN",
+            "Diagne",
+            "buffer zone",
+            "trust"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @kibris.gazetesi",
+          "time": "13:34",
+          "title": "Four crossings to open simultaneously, no firm timetable (Menelaou)",
+          "summary": {
+            "en": "Kıbrıs: Greek Cypriot side wants the four crossings the leaders agreed in the last two months to open simultaneously; negotiator Menelaos Menelaou said they will serve pedestrians and vehicles, technical preparations have begun, no firm timetable; routes listed Kambos–Gemikonağı, Limbiya–Akıncılar, Kiracıköy–Gaziler–Eylence, Haspolat–Kaymaklı; Crossings Technical Committee co-chair Yorgos Kasoulidis on Gemikonağı difficulties.",
+            "el": "Η ελληνοκυπριακή πλευρά θέλει ταυτόχρονο άνοιγμα των τεσσάρων νέων σημείων διέλευσης, χωρίς ακόμη σταθερό χρονοδιάγραμμα, σύμφωνα με τον Μενελάου.",
+            "tr": "Kıbrıs Rum tarafı, dört yeni geçiş noktasının eş zamanlı açılmasını istiyor; Menelaou henüz kesin takvim olmadığını belirtti."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg97oBbil1N/"
+          ],
+          "engagement": "28 likes/1 comment",
+          "tags": [
+            "crossings",
+            "Menelaou."
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @kibris.gazetesi + @brt_haber",
+          "time": "13:55 + 20:23",
+          "title": "Postal-propaganda exhibition announced",
+          "summary": {
+            "en": "Exhibition \"Postal Activities in Greek Cypriot Propaganda\" (title as given, attributed) from Prof. Ulvi Keser's archive opens 21 Dec for 21–25 December National Struggle and Martyrs' Week, with a talk on postal communication as political propaganda.",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg9-DpbCuQT/",
+            "https://www.instagram.com/p/Dg-qgi3wHVW/"
+          ],
+          "engagement": "7; 0 likes",
+          "tags": [
+            "history",
+            "narrative",
+            "exhibition (low)"
+          ]
+        },
+        {
+          "community": "INTL",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @un.cyprus",
+          "time": "09:23",
+          "title": "UN Good Offices year-in-review: leaders' meetings, CBMs, methodology",
+          "summary": {
+            "en": "UN Good Offices year-in-review: throughout the year it hosted meetings between Greek Cypriot leader Nikos Christodoulides and Turkish Cypriot leader Tufan Erhürman under UN auspices, including their first 2026 meeting in January with Personal Envoy María Ángela Holguín; later engagements focused on confidence-building measures, methodology and substance.",
+            "el": "Τα Ηνωμένα Έθνη συνόψισαν τις συναντήσεις Χριστοδουλίδη–Ερχιουρμάν υπό την αιγίδα τους, με έμφαση σε μέτρα οικοδόμησης εμπιστοσύνης, μεθοδολογία και ουσία.",
+            "tr": "BM, Christodoulides–Erhürman görüşmelerini özetledi; güven artırıcı önlemler, metodoloji ve esasa odaklanıldığını belirtti."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg9e_2Iu675/"
+          ],
+          "engagement": "55 likes/1 comment",
+          "tags": [
+            "UN",
+            "leaders",
+            "Holguín",
+            "CBMs."
+          ]
+        },
+        {
+          "community": "INTL",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @un.cyprus",
+          "time": "09:36",
+          "title": "UNFICYP welcomes British Forces Cyprus commander",
+          "summary": {
+            "en": "UNFICYP Force Commander Lt Gen Mohammad Asadullah Minhazul Alam welcomed British Forces Cyprus Commander Maj Gen Tom Bewick to the UN Protected Area for a brief on the mission's military work.",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg9geSTucMK/"
+          ],
+          "engagement": "74 likes/2 comments",
+          "tags": [
+            "UNFICYP",
+            "UK",
+            "buffer zone (low)"
+          ]
+        },
+        {
+          "community": "INTL",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @ahdrcy",
+          "time": "11:21",
+          "title": "AHDR parents' workshop at Home for Cooperation",
+          "summary": {
+            "en": "AHDR parents' workshop \"Beyond the Visible: Bullying Awareness\", Sat 19 Dec at Home for Cooperation, in English with Greek/Turkish translation, under Imagine Peace Academy (German Federal Foreign Office funded).",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg9sfbODK7P/"
+          ],
+          "engagement": "8 likes",
+          "tags": [
+            "AHDR",
+            "bicommunal event (low)"
+          ]
+        },
+        {
+          "community": "INTL",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @euacrosscy_h4c (via @home4cooperation collab)",
+          "time": "13:12",
+          "title": "Home for Cooperation: 'Language as a Bridge' discussion",
+          "summary": {
+            "en": "Home for Cooperation + Association for Bilingualism, 10 Dec open discussion \"Language as a Bridge\" on bilingualism, mutual understanding and intercultural connection (EUAcrossCY_H4C, EC Representation supported).",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg95MQ0G-AG/"
+          ],
+          "engagement": "26 likes",
+          "tags": [
+            "Home for Cooperation",
+            "bilingualism",
+            "bicommunal event"
+          ]
+        },
+        {
+          "community": "INTL",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @ahdrcy",
+          "time": "14:31",
+          "title": "AHDR Imagine peace-education reflections",
+          "summary": {
+            "en": "Reflections on AHDR's 'Imagine' programme: educators share experiences/perspectives on peace education in Cyprus.",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://www.instagram.com/reel/Dg-B7B1vujS/"
+          ],
+          "engagement": "120 likes/1 comment",
+          "tags": [
+            "AHDR",
+            "peace education"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "11 TC aggregator/graphic Pages (Ada Raporu, Kayıt Kıbrıs et al.)",
+          "time": "11:50–14:29",
+          "title": "Aggregator wave: Erhürman port clarification (11 posts)",
+          "summary": {
+            "en": "Eleven Turkish Cypriot aggregator/graphic Facebook posts repeated Erhürman's clarification that the port-for-Direct-Trade proposal names no port and carries no Varosha/Maraş condition, is reciprocity-based and reversible. Lower-weight tier; content corroborated by BRT core item. Sample links only.",
+            "el": "Έντεκα αναρτήσεις τουρκοκυπριακών σελίδων-συλλεκτών επανέλαβαν τη διευκρίνιση Ερχιουρμάν ότι η πρόταση λιμανιού δεν κατονομάζει λιμάνι ούτε συνδέεται με τα Βαρώσια.",
+            "tr": "On bir Kıbrıslı Türk toplayıcı/grafik Facebook sayfası, Erhürman’ın liman önerisinde liman tanımlanmadığı ve Maraş şartı bulunmadığı açıklamasını tekrarladı."
+          },
+          "urls": [
+            "https://facebook.com/61572359821641/posts/pfbid0kXJD71vtffje4jDniC2di4fACDPPsQCAsdqsPEEyndTjtXnBMpekprQcYzjmhzFSl/",
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid02V1x6ob9aGp1f1qBXyqHbjwR3KvwiAyTfWygFeY51omVbb1GZfMkt7xQQ46NY8LhZl&id=100054539855703"
+          ],
+          "engagement": "11 posts",
+          "tags": [
+            "Erhürman",
+            "Direct Trade",
+            "port",
+            "Varosha"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Haberler KKTC; Kıbrıs Haberci",
+          "time": "12:25; 13:57",
+          "title": "Aggregator wave: four crossings simultaneous opening (2 posts)",
+          "summary": {
+            "en": "Two aggregator posts mirrored the Kıbrıs simultaneous-opening story; one adds that about 2km of the Kampos–Gemikonağı route crosses the buffer zone with environmental-assessment calls. Lower-weight tier, corroborated by Kıbrıs core item.",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://facebook.com/100064117268651/posts/pfbid02HWTaY7r9vGAqhf5x81sBggekChHQUGmgvqdDfi715SMFjJduVGUBMMc963JXxuGHl/",
+            "https://facebook.com/61580067691417/posts/pfbid02PxB94QupxYGW4TkdzhPV8rLZ71KWHgwqAC5FMZziGvKS39y29nSTKotCwn9LgFvhl/"
+          ],
+          "engagement": "2 posts",
+          "tags": [
+            "crossings",
+            "Menelaou"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook/Instagram",
+          "account": "«Έρευνες για Δικοινοτικές Σχέσεις 2007-σήμερα/Bicommunal Research 2007-today» (own Page) + cross-posts + @cpsaltis111",
+          "time": "09:00 EN / 13:00 EL / 18:00 TR",
+          "title": "Own-page output Day 3: Donno, Psaltis & Zarpli (2021) extended contact",
+          "summary": {
+            "en": "Charis's own research series Day 3 (extended-contact stories reaching the sceptical; survey experiment, 514 Greek Cypriots), published EN 09:00 (9 views), EL 13:00 (10 views), TR 18:00 (5 views), with four Page cross-posts and Instagram @cpsaltis111 17:00 (2 likes). Own output, not external coverage.",
+            "el": "Ημέρα 3 της σειράς ερευνών του Χάρη (Donno, Psaltis & Zarpli 2021), EN 09:00, EL 13:00, TR 18:00 — δική του παραγωγή, όχι εξωτερική κάλυψη.",
+            "tr": "Charis’in araştırma serisinin 3. günü (Donno, Psaltis & Zarpli 2021), EN 09.00, EL 13.00, TR 18.00 — kendi üretimi, dış kapsama değil."
+          },
+          "urls": [
+            "https://facebook.com/100063518044132/posts/pfbid02xBrS7KcYVCGXgUSh7525U5BvyECGjqeP22ok8dCjxY5uDfaSUfUCGfaVnKKupQvEl/",
+            "https://www.instagram.com/p/Dg4f_cfDyMa/"
+          ],
+          "engagement": "EN 9 views; EL 10; TR 5; IG 2 likes",
+          "tags": [
+            "own-page",
+            "research series",
+            "extended contact"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "label": "Monday 14 December 2026 — full day (replaces partial)",

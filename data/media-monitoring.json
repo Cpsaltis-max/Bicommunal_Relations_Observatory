@@ -1,6 +1,299 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "days": [
+    {
+      "date": "2026-12-15",
+      "label": "Tuesday 15 December 2026",
+      "context": "Five days after the 10 December New York trilateral, the day centred on what happens next: Christodoulides convened the National Council for Friday 18 December to brief parties, EU enlargement conclusions again linked Turkey's European path to normalisation and a Cyprus settlement, and Erhürman insisted his port-for-Direct-Trade proposal has nothing to do with Varosha/Maraş and remains on the table — answered in Greek Cypriot reporting by Menelaou's 'inseparable' Varosha point and a crossings timetable dispute (simultaneous opening as the aim, but not all four within a year). Counts: press 7 Greek Cypriot + 5 Turkish Cypriot merged entries.",
+      "counts": {
+        "GC": 7,
+        "TC": 5,
+        "total": 12
+      },
+      "items": [
+        {
+          "community": "GC",
+          "title": "National Council convened for Friday 18 Dec to brief parties on New York trilateral",
+          "date": "15 Dec 2026; CNA updated 12:18–12:19; SigmaLive item 18:16 per aggregator listing (collector candidate)",
+          "source": "SigmaLive, CNA, Cyprus Mail (merged wire/announcement)",
+          "category": "news / statement (Government Spokesman Constantinos Letymbiotis, via X post)",
+          "actor": "President Nikos Christodoulides / Letymbiotis",
+          "headline": "«Συγκάλεσε Εθνικό Συμβούλιο ο ΠτΔ: Ενημερώνει για τις εξελίξεις στο Κυπριακό» (SigmaLive, collector); \"Νational Council to convene on Friday following tripartite meeting in NYC, Spokesman says\" (CNA, sic); \"National Council to meet on Friday to discuss Cyprus problem latest\" (Cyprus Mail)",
+          "urls": [
+            "https://www.cna.org.cy/article/11359183"
+          ],
+          "summary": {
+            "en": "Christodoulides will preside over the National Council on Friday 18 December at 09:00 to brief party leaders on the New York trilateral with the UN Secretary-General and Turkish Cypriot leader Tufan Erhürman. The aim, per reporting, is exchanging views on next steps towards resuming substantive negotiations from where they stopped at Crans-Montana.",
+            "el": "Ο Πρόεδρος Χριστοδουλίδης συγκαλεί το Εθνικό Συμβούλιο την Παρασκευή 18 Δεκεμβρίου στις 09:00 για ενημέρωση των πολιτικών αρχηγών για την τριμερή της Νέας Υόρκης. Στόχος η ανταλλαγή απόψεων για τα επόμενα βήματα προς επανέναρξη ουσιαστικών διαπραγματεύσεων από το σημείο του Κραν Μοντανά.",
+            "tr": "Cumhurbaşkanı Hristodulidis, New York üçlü görüşmesi hakkında parti liderlerini bilgilendirmek üzere Ulusal Konseyi 18 Aralık Cuma 09.00'da toplayacak. Amaç, Crans-Montana'da kaldığı yerden esaslı müzakerelerin yeniden başlamasına yönelik sonraki adımları görüşmek."
+          },
+          "tags": [
+            "negotiations",
+            "National Council",
+            "UN",
+            "New York trilateral"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "EU General Affairs Council enlargement conclusions link Turkey's EU path to Cyprus settlement; Nicosia welcomes",
+          "date": "15 Dec 2026, evening (MFA statement ~21:42–22:58 per aggregators)",
+          "source": "Cyprus Mail (headline via aggregator, opened); 4 articles on the story per Cyprus Beacon daily summary — other GC outlets not individually retrieved",
+          "category": "news / statement (EU Council; Republic of Cyprus Foreign Ministry)",
+          "actor": "",
+          "headline": "\"Cyprus welcomes EU Council position on Turkish accession\" (Cyprus Mail)",
+          "urls": [
+            "https://xplore.cy/news/cyprus-welcomes-eu-council-position-on-turkish-accession-1x6ge6"
+          ],
+          "summary": {
+            "en": "The EU General Affairs Council unanimously adopted enlargement conclusions stressing that Turkey's European prospects depend on normalising relations with all member states, respecting sovereignty and sovereign rights and international law, and engaging constructively in UN-led efforts for a Cyprus settlement. The Foreign Ministry welcomed the conclusions as clearly linking the Cyprus issue to EU–Turkey relations and keeping conditionality in place.",
+            "el": "Το Συμβούλιο Γενικών Υποθέσεων της ΕΕ ενέκρινε ομόφωνα συμπεράσματα διεύρυνσης που συνδέουν την ευρωπαϊκή προοπτική της Τουρκίας με εξομάλυνση σχέσεων με όλα τα κράτη μέλη, σεβασμό κυριαρχίας και διεθνούς δικαίου και εποικοδομητική εμπλοκή στις προσπάθειες του ΟΗΕ για λύση του Κυπριακού. Το Υπουργείο Εξωτερικών τα χαιρέτισε ως σαφή σύνδεση Κυπριακού και ευρωτουρκικών σχέσεων.",
+            "tr": "AB Genel İşler Konseyi, Türkiye'nin Avrupa perspektifini tüm üye devletlerle ilişkilerin normalleşmesine, egemenlik ve uluslararası hukuka saygıya ve BM öncülüğündeki Kıbrıs çözümü çabalarına yapıcı katılıma bağlayan genişleme sonuçlarını oybirliğiyle kabul etti. Dışişleri Bakanlığı, Kıbrıs sorununun AB-Türkiye ilişkileriyle açıkça ilişkilendirilmesini memnuniyetle karşıladı."
+          },
+          "tags": [
+            "EU",
+            "Turkey",
+            "enlargement",
+            "negotiations"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Strovilia home-repair grants up to €180,000 announced",
+          "date": "15 Dec 2026 (announced Tuesday; scheme 4 Jan 2027–31 Dec 2030)",
+          "source": "Philenews/Phileleftheros (collector candidate, CNA reporting per secondary source), SigmaLive (per aggregator listing)",
+          "category": "news / statement (Interior Minister Constantinos Ioannou)",
+          "actor": "",
+          "headline": "«Χορηγίες έως €180.000 για κατοικίες στα Στροβίλια – Ποιοι είναι οι δικαιούχοι και πότε αρχίζει το σχέδιο» (Philenews)",
+          "urls": [],
+          "summary": {
+            "en": "The cabinet-approved scheme will co-fund repairs to existing homes in Strovilia — within the Agios Nikolaos British base area and along Agios Nikolaos Avenue — with grants up to €180,000 per dwelling, applications from 4 January 2027 to 31 December 2030, including some works since 1 July 2025. It is presented as support for a community in one of the island's most constrained areas, adjacent to the buffer zone.",
+            "el": "Το εγκεκριμένο από το Υπουργικό σχέδιο συγχρηματοδοτεί επισκευές υφιστάμενων κατοικιών στα Στροβίλια, εντός της περιοχής των Βρετανικών Βάσεων Αγίου Νικολάου και επί της λεωφόρου Αγίου Νικολάου, με χορηγίες έως €180.000 ανά κατοικία, αιτήσεις 4 Ιανουαρίου 2027–31 Δεκεμβρίου 2030. Καλύπτει και εργασίες από 1 Ιουλίου 2025.",
+            "tr": "Bakanlar Kurulunca onaylanan plan, Ayios Nikolaos İngiliz üs bölgesi içindeki ve Ayios Nikolaos Caddesi boyunca Strovilia'daki mevcut evlerin onarımını konut başına 180.000 avroya kadar hibeyle destekleyecek; başvurular 4 Ocak 2027–31 Aralık 2030 arasında. 1 Temmuz 2025'ten sonraki bazı işler de kapsama giriyor."
+          },
+          "tags": [
+            "Strovilia",
+            "property",
+            "buffer zone",
+            "British bases"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Alithia (print): crossings timetable doubt — Menelaou says four crossings cannot all open within next year",
+          "date": "15 Dec 2026 print (via RIK Turkish-language press review of GC papers, opened); underlying statements Monday 14 Dec",
+          "source": "Alithia (print only retrieved; online original not retrieved)",
+          "category": "news",
+          "actor": "Greek Cypriot negotiator Menelaos Menelaou, also co-chair of bicommunal Technical Committee on Crossings (per RIK)",
+          "headline": "original Greek headline not retrieved; RIK Turkish rendering: \"Hristodulidis, Bütün Geçiş Noktalarının 2027'de Açılacağını Söylüyordu, Ancak Teknik Zorluklar 2-3 Yıllık Bir Süreye İşaret Ediyor\" / \"Menelau'dan Cumhurbaşkanına Ters Köşe\"",
+          "urls": [
+            "https://tr.news.rik.cy/tr/article/2026/12/15/kibris-rum-gazetelerinden-15122026/"
+          ],
+          "summary": {
+            "en": "Alithia reports Menelaou saying it is not possible to open all four agreed crossings within the coming year, despite Christodoulides saying in New York/the weekend that the two new crossings would operate in 2027; some crossings are technically easier, others harder, pointing to a 2–3 year horizon for some. This tempers the simultaneous-opening goal reported by Politis on 14 December.",
+            "el": "Η Αλήθεια μεταφέρει ότι ο διαπραγματευτής Μενέλαος Μενελάου είπε πως δεν είναι δυνατό να ανοίξουν και τα τέσσερα συμφωνηθέντα σημεία διέλευσης εντός του επόμενου έτους, παρά τις δηλώσεις Χριστοδουλίδη για λειτουργία εντός 2027, με τεχνικές δυσκολίες να δείχνουν ορίζοντα 2–3 ετών για ορισμένα.",
+            "tr": "Alithia, müzakereci Menelaos Menelaou'nun, Hristodulidis'in 2027'de açılacakları yönündeki açıklamalarına rağmen, üzerinde anlaşılan dört geçiş noktasının tamamının gelecek yıl içinde açılmasının mümkün olmadığını, teknik zorlukların bazıları için 2-3 yıllık bir süreye işaret ettiğini söylediğini aktarıyor."
+          },
+          "tags": [
+            "crossings",
+            "Mia Milia",
+            "Athienou-Pyroi-Aglantzia",
+            "Kampos-Karavostasi",
+            "Lympia-Louroujina"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Politis editorial: \"Holguín warns — is anyone listening?\"",
+          "date": "15 Dec 2026 print editorial per RIK review (opened); comments on Holguín's Politis interview published 14 Dec — date verification thin (print review only)",
+          "source": "Politis (print)",
+          "category": "editorial",
+          "actor": "",
+          "headline": "original Greek headline not retrieved; RIK Turkish rendering: \"Holguin Uyarıyor, Onu Duyan Var mı?\"",
+          "urls": [
+            "https://tr.news.rik.cy/tr/article/2026/12/15/kibris-rum-gazetelerinden-15122026/"
+          ],
+          "summary": {
+            "en": "Politis reads UN Personal Envoy María Ángela Holguín's interview as a warning that neither a new trilateral nor continuation of the UN good-offices mission is guaranteed: in the next three months the two leaders must show the incoming Secretary-General, with concrete steps, that Cyprus merits time and political capital. It also warns against reopening past convergences and notes her point that public joy over two crossings raises the question why bigger issues remain unsolved.",
+            "el": "Ο Πολίτης διαβάζει τη συνέντευξη της προσωπικής απεσταλμένης του ΟΗΕ Μαρία Άνχελα Ολγκίν ως προειδοποίηση ότι ούτε νέα τριμερής ούτε συνέχιση της αποστολής καλών υπηρεσιών είναι δεδομένες: οι δύο ηγέτες πρέπει εντός τριμήνου να αποδείξουν με συγκεκριμένα βήματα στον νέο Γενικό Γραμματέα ότι αξίζει η επένδυση στο Κυπριακό. Προειδοποιεί επίσης κατά της επαναδιαπραγμάτευσης συγκλίσεων.",
+            "tr": "Politis, BM Kişisel Temsilcisi María Ángela Holguín'in röportajını, ne yeni bir üçlü görüşmenin ne de BM iyi niyet misyonunun devamının garanti olduğu uyarısı olarak okuyor: iki lider, önümüzdeki üç ayda somut adımlarla yeni Genel Sekretere Kıbrıs'a zaman ve siyasi sermaye ayırmaya değer olduğunu kanıtlamalı. Geçmiş yakınlaşmaların yeniden açılmasına karşı da uyarıyor."
+          },
+          "tags": [
+            "UN",
+            "Holguín",
+            "negotiations",
+            "convergences",
+            "crossings"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Haravgi (print): GSI seabed surveys in Cyprus EEZ paused",
+          "date": "15 Dec 2026 print per RIK review; underlying CNA sources spoke Monday 14 Dec",
+          "source": "Haravgi (print), CNA (English headline retrieved)",
+          "category": "news",
+          "actor": "",
+          "headline": "",
+          "urls": [
+            "https://cna.org.cy/cna-news-headlines/article/11355575/bad-weather-temporarily-halts-gsi-seabed-surveys-in-cyprus-eez-sources-tell-cna"
+          ],
+          "summary": {
+            "en": "Seabed surveys in Cyprus's EEZ for the Great Sea Interconnector electricity link with Greece were temporarily suspended, attributed to adverse weather; the survey vessel Abeille Marengo went to Greece (Skaramangas) for a planned 10–15 day equipment upgrade/crew change. Sources said the survey completion timetable (end-March 2027) is unaffected; surveys had resumed in November after a suspension since March 2025 following Turkish objections, per reporting.",
+            "el": "Οι έρευνες βυθού στην ΑΟΖ της Κύπρου για τον ηλεκτρικό σύνδεσμο GSI με την Ελλάδα ανεστάλησαν προσωρινά λόγω δυσμενών καιρικών συνθηκών, με το σκάφος Abeille Marengo να μεταβαίνει στη Σκαραμαγκά για προγραμματισμένη αναβάθμιση 10–15 ημερών. Πηγές λένε ότι το χρονοδιάγραμμα ολοκλήρωσης (τέλος Μαρτίου 2027) δεν επηρεάζεται.",
+            "tr": "Yunanistan ile elektrik bağlantısı GSI için Kıbrıs'ın MEB'inde yürütülen deniz tabanı araştırmaları olumsuz hava koşulları gerekçesiyle geçici olarak durduruldu; araştırma gemisi Abeille Marengo planlı 10-15 günlük ekipman yenilemesi için Yunanistan'a gitti. Kaynaklar, Mart 2027 sonu tamamlama takviminin etkilenmediğini söyledi."
+          },
+          "tags": [
+            "GSI",
+            "EEZ",
+            "energy",
+            "Greece",
+            "Turkey"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Cypriot MEPs raise 1974 women/sexual-violence recognition in European Parliament — THIN VERIFICATION",
+          "date": "15 Dec 2026 evening per aggregators (21:33–21:49); no GC outlet original retrieved; aggregators say 3–4 articles. Note: a separate EP resolution on this theme was adopted in July 2026 — this item is the 15 Dec plenary debate on EU priorities for the UN Commission on the Status of Women, per aggregator reporting; do not merge with the July vote.",
+          "source": "CNA reporting attributed by aggregators (not directly retrieved); GC outlets not individually confirmed",
+          "category": "news / statement (MEPs Geadis Geadi, ELAM; Giorgos Georgiou, AKEL)",
+          "actor": "",
+          "headline": "",
+          "urls": [],
+          "summary": {
+            "en": "In a Strasbourg plenary debate, Cypriot MEPs Geadi and Georgiou pressed for recognition of Cypriot women affected by war and sexual violence in 1974, including through amendments, ahead of a 16 December vote on EU priorities for the UN women's commission session. Terms such as \"invasion\" are the speakers'/outlets' attributed terms.",
+            "el": "Σε συζήτηση της Ολομέλειας στο Στρασβούργο, οι Κύπριοι ευρωβουλευτές Γεάδη και Γεωργίου ζήτησαν αναγνώριση των Κυπρίων γυναικών που επλήγησαν από πόλεμο και σεξουαλική βία το 1974, ενόψει ψηφοφορίας 16 Δεκεμβρίου για τις προτεραιότητες της ΕΕ στην Επιτροπή του ΟΗΕ για τη Θέση της Γυναίκας.",
+            "tr": "Strazburg genel kurul görüşmesinde Kıbrıslı AP üyeleri Geadi ve Georgiou, BM Kadının Statüsü Komisyonu oturumu için AB önceliklerine ilişkin 16 Aralık oylaması öncesinde, 1974'te savaş ve cinsel şiddetten etkilenen Kıbrıslı kadınların tanınmasını istedi."
+          },
+          "tags": [
+            "European Parliament",
+            "1974",
+            "women",
+            "sexual violence"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Erhürman: port proposal has nothing to do with Maraş/Varosha",
+          "date": "15 Dec 2026 (Kıbrıs Gazetesi listing 13:17; TAK candidate date-unconfirmed in collector but same-day Anadolu Agency interview corroborated by dated mirrors)",
+          "source": "",
+          "category": "statement / news",
+          "actor": "Tufan Erhürman (Turkish Cypriot leader; title as used by the outlets)",
+          "headline": "",
+          "urls": [
+            "https://tak.gov.ct.tr/haber-detay/cumhurbaskani-erhurman-liman-onerisinin-maras-ile-ilgisi-olmadigini-soyledi-1"
+          ],
+          "summary": {
+            "en": "Erhürman told Anadolu Agency that his proposal — Türkiye opening one of its ports to the Greek Cypriot side in exchange for the EU Direct Trade Regulation entering into force — contains no reference to Maraş/Varosha, which he said he had told the UN Secretary-General was, in his side's view, null and void as a demand. He said no port (including Mersin) is named, both steps would be reversible, the proposal was prepared in full and continuing consultation with Türkiye, and he does not regard it as dead or off the table. He expected talks with Christodoulides to resume probably from January, within a three-month interim for confidence-building measures, methodology and substance before a meeting with the new Secretary-General.",
+            "el": "Ο Τουφάν Έρχιουρμαν δήλωσε στο πρακτορείο Anadolu ότι η πρότασή του — άνοιγμα ενός τουρκικού λιμανιού στην ελληνοκυπριακή πλευρά με αντάλλαγμα την εφαρμογή του Κανονισμού για το Απευθείας Εμπόριο — δεν περιέχει καμία αναφορά στα Βαρώσια, τα οποία, όπως είπε, είχε δηλώσει στον Γενικό Γραμματέα του ΟΗΕ ότι για την πλευρά του είναι ανυπόστατα ως αίτημα. Είπε ότι δεν κατονομάζεται κανένα λιμάνι (ούτε η Μερσίνη), ότι και τα δύο βήματα είναι αναστρέψιμα, ότι η πρόταση ετοιμάστηκε σε πλήρη και συνεχή συνεννόηση με την Τουρκία και ότι δεν τη θεωρεί νεκρή ή εκτός τραπεζιού. Εκτίμησε ότι οι συνομιλίες με τον Πρόεδρο Χριστοδουλίδη θα επαναληφθούν πιθανότατα από τον Ιανουάριο, στο πλαίσιο τριμήνου για μέτρα οικοδόμησης εμπιστοσύνης, μεθοδολογία και ουσία πριν από συνάντηση με τον νέο Γενικό Γραμματέα.",
+            "tr": "Erhürman, Anadolu Ajansı'na, Türkiye'nin bir limanını Rum tarafına açması karşılığında Doğrudan Ticaret Tüzüğü'nün yürürlüğe girmesini öngören önerisinde Maraş'a ilişkin hiçbir tanımlama bulunmadığını, Maraş taleplerinin kendi açılarından yok hükmünde olduğunu Genel Sekreter'e de söylediğini belirtti. Mersin dahil hiçbir limanın tanımlanmadığını, iki adımın da geri döndürülebilir olduğunu, önerinin Türkiye ile tam ve anlık istişareyle hazırlandığını ve öneriyi masadan kalkmış görmediğini söyledi. Hristodulidis ile görüşmelerin büyük ihtimalle ocak ayından itibaren, yeni Genel Sekreterle buluşma öncesi güven yaratıcı önlemler, metodoloji ve içerik için öngörülen üç aylık ara süreçte yeniden başlamasını beklediğini kaydetti."
+          },
+          "tags": [
+            "direct-trade",
+            "port-proposal",
+            "Varosha/Maraş",
+            "Türkiye",
+            "EU",
+            "UN",
+            "negotiations"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "TAK Rum Basını: Guterres and Holguín read developments differently",
+          "date": "15 Dec 2026, 12:29 Asia/Nicosia (collector timestamp 10:29 UTC, date confirmed)",
+          "source": "",
+          "category": "news (press review)",
+          "actor": "António Guterres / María Ángela Holguín, as reported by Fileleftheros via TAK",
+          "headline": "",
+          "urls": [
+            "https://tak.gov.ct.tr/haber-detay/guterres-ile-holguin-kibris-sorunundaki-gelismeleri-farkli-okuyor-1"
+          ],
+          "summary": {
+            "en": "TAK's Greek Cypriot press review reported Fileleftheros's assessment that Guterres and his personal envoy Holguín emphasise different things: Guterres presented himself as handing over a “live process” and urged his successor to stay fully committed, while Holguín tied continuation of the good-offices mission to concrete progress by the leaders within three months. Both were reported to agree the next three months are critical, that the UN compilation of past convergences should be communicated only with the parties' consent at the appropriate time, and to invoke the relevant Security Council resolutions; Holguín additionally stressed that not every compiled document is a convergence and that nothing is agreed until everything is agreed.",
+            "el": "Η επισκόπηση ελληνοκυπριακού Τύπου του TAK μετέφερε την εκτίμηση του Φιλελευθέρου ότι ο Γκουτέρες και η προσωπική του απεσταλμένη Ολγκίν δίνουν έμφαση σε διαφορετικά σημεία: ο Γκουτέρες παρουσιάστηκε να παραδίδει μια «ζωντανή διαδικασία» και κάλεσε τον διάδοχό του να παραμείνει πλήρως δεσμευμένος, ενώ η Ολγκίν συνέδεσε τη συνέχιση της αποστολής καλών υπηρεσιών με συγκεκριμένη πρόοδο των ηγετών εντός τριών μηνών. Και οι δύο, σύμφωνα με το δημοσίευμα, συμφωνούν ότι οι επόμενοι τρεις μήνες είναι κρίσιμοι, ότι η καταγραφή των συγκλίσεων από τον ΟΗΕ πρέπει να κοινοποιηθεί μόνο με τη συναίνεση των πλευρών στον κατάλληλο χρόνο, και επικαλούνται τα σχετικά ψηφίσματα του Συμβουλίου Ασφαλείας· η Ολγκίν τόνισε επιπλέον ότι δεν αποτελεί σύγκλιση κάθε καταγεγραμμένο έγγραφο και ότι τίποτα δεν συμφωνείται μέχρι να συμφωνηθούν όλα.",
+            "tr": "TAK'ın Rum Basını derlemesi, Fileleftheros'un, Guterres ile kişisel temsilcisi Holguin'in farklı noktaları vurguladığı değerlendirmesini aktardı: Guterres “canlı bir süreç” teslim ettiğini söyleyip halefini Kıbrıs sorununa tam bağlı kalmaya çağırırken, Holguin iyi niyet misyonunun devamını liderlerin üç ay içinde somut ilerleme göstermesine bağladı. İkisinin de önümüzdeki üç ayın kritik olduğunda, BM'nin geçmiş görüş birlikleri derlemesinin ancak tarafların rızasıyla uygun zamanda tebliğ edilmesinde hemfikir olduğu ve ilgili Güvenlik Konseyi kararlarına atıf yaptığı; Holguin'in ayrıca derlenen her belgenin görüş birliği sayılamayacağını ve her şey üzerinde anlaşılmadan hiçbir şey üzerinde anlaşılmış olmayacağını vurguladığı belirtildi."
+          },
+          "tags": [
+            "UN",
+            "Guterres",
+            "Holguín",
+            "convergences",
+            "press-review"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Greek Cypriot side wants all four new crossings opened simultaneously",
+          "date": "15 Dec 2026 (Kıbrıs Gazetesi listing 13:55; mirror published 16:43)",
+          "source": "",
+          "category": "news",
+          "actor": "Menelaos Menelaou (Greek Cypriot negotiator), via Politis/Fileleftheros reporting; also Georgos Kasoulidis (crossings technical committee co-chair)",
+          "headline": "",
+          "urls": [
+            "https://www.kktcmedya.com/rum-tarafi-dort-yeni-gecis-noktasinin-es-zamanli-acilmasini-istiyor-h53230.html"
+          ],
+          "summary": {
+            "en": "Kıbrıs reported, citing Politis and other Greek Cypriot papers, that negotiator Menelaos Menelaou said the aim is to open together all four crossings agreed by the leaders in the last two months — Kampos–Karavostasi/Gemikonağı, Louroutzina/Akıncılar–Lympia, Athienou/Kiracıköy–Pyroi/Gaziler–Aglantzia/Eğlence and Mia Milia/Haspolat — with work proceeding simultaneously but no timetable yet, and the position to be reassessed if one crossing would delay the others. Menelaou also answered Erhürman's port proposal, arguing Türkiye is obliged under the Customs Union to open not one but all its ports, that every framework must contain each side's “inseparable” elements — for Greek Cypriots, the fenced-off area of Varosha — and that Ankara remains decisive on critical issues. Technical committee co-chair Kasoulidis said soil surveys and cost estimates were under way, with Kampos a geographically difficult project needing environmental examination.",
+            "el": "Η Kıbrıs μετέφερε, επικαλούμενη τον Πολίτη και άλλες ελληνοκυπριακές εφημερίδες, ότι ο διαπραγματευτής Μενέλαος Μενελάου δήλωσε πως στόχος είναι να ανοίξουν μαζί και τα τέσσερα οδοφράγματα που συμφώνησαν οι ηγέτες τους τελευταίους δύο μήνες — Κάμπος–Καραβοστάσι, Λουρουτζίνα–Λύμπια, Αθηένου–Πυροΐ–Αγλαντζιά και Μια Μηλιά — με τις εργασίες να προχωρούν ταυτόχρονα αλλά χωρίς ακόμη χρονοδιάγραμμα, και τη θέση να επανεξετάζεται αν ένα σημείο καθυστερεί τα άλλα. Ο Μενελάου απάντησε επίσης στην πρόταση λιμανιού του Έρχιουρμαν, υποστηρίζοντας ότι η Τουρκία υποχρεούται λόγω Τελωνειακής Ένωσης να ανοίξει όχι ένα αλλά όλα τα λιμάνια της, ότι κάθε πλαίσιο πρέπει να περιέχει τα «αδιαχώριστα» στοιχεία κάθε πλευράς — για τους Ελληνοκυπρίους την περίκλειστη περιοχή των Βαρωσίων — και ότι η Άγκυρα παραμένει καθοριστική στα κρίσιμα ζητήματα. Ο συμπρόεδρος της τεχνικής επιτροπής Γιώργος Κασουλίδης είπε ότι γίνονται εδαφολογικές μελέτες και εκτιμήσεις κόστους, με τον Κάμπο δύσκολο γεωγραφικά έργο που χρειάζεται περιβαλλοντική εξέταση.",
+            "tr": "Kıbrıs, Politis ve diğer Rum gazetelerine dayanarak, müzakereci Menelaos Menelau'nun hedefin liderlerin son iki ayda uzlaştığı dört sınır kapısının — Kambos-Karavostasi (Gemikonağı), Limbiya-Luricina (Akıncılar), Athienu (Kiracıköy)-Piroi (Gaziler)-Eylence ve Mia Milia (Haspolat) — hep birlikte açılması olduğunu, çalışmaların eş zamanlı ilerleyeceğini ancak henüz takvim bulunmadığını ve bir kapının diğerlerini geciktirmesi halinde durumun yeniden değerlendirileceğini söylediğini aktardı. Menelau, Erhürman'ın liman önerisine de yanıt vererek Türkiye'nin Gümrük Birliği nedeniyle bir limanı değil tüm limanlarını açmakla yükümlü olduğunu, her çerçevenin taraflar için “ayrılmaz” unsurları içermesi gerektiğini — Kıbrıslı Rumlar için bunun kapalı bölge Maraş olduğunu — ve kritik konularda belirleyici rolün Ankara'da kaldığını savundu. Teknik Komite Eş Başkanı Yorgos Kasulidis, toprak etütleri ve maliyet tahminlerinin sürdüğünü, Kambos'un çevresel inceleme gerektiren zor bir proje olduğunu söyledi."
+          },
+          "tags": [
+            "crossings",
+            "Menelaou",
+            "Varosha/Maraş",
+            "port-proposal",
+            "technical-committee"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "UN envoy Diagne briefs diplomatic community",
+          "date": "15 Dec 2026, 14:18 (aggregator listing of Kıbrıs Gazetesi; briefing itself held the previous morning, 14 Dec)",
+          "source": "",
+          "category": "news",
+          "actor": "Khassim Diagne (UN Secretary-General's Special Representative / UNFICYP head)",
+          "headline": "not retrieved (aggregator headline, verbatim: “UN Cyprus envoy Khassim Diagne briefs diplomatic community in Cyprus”)",
+          "urls": [
+            "https://weareturks.com/en/news/308595-un-cyprus-envoy-khassim-diagne-briefs-diplomatic-community-in-cyprus"
+          ],
+          "summary": {
+            "en": "Kıbrıs reported, citing Haravgi, that Diagne briefed the diplomatic community in Cyprus on recent developments in the Cyprus issue and the buffer-zone situation ahead of travelling to New York in January to brief the UN Security Council. UNFICYP's own post, as reported, pointed to ongoing UN Police, military and Civil Affairs work to build trust between the two communities, preserve calm and reduce tension in the buffer zone.",
+            "el": "Η Kıbrıs μετέφερε, επικαλούμενη τη Χαραυγή, ότι ο Ντιανιέ ενημέρωσε το διπλωματικό σώμα στην Κύπρο για τις πρόσφατες εξελίξεις στο Κυπριακό και την κατάσταση στη νεκρή ζώνη, πριν ταξιδέψει τον Ιανουάριο στη Νέα Υόρκη για ενημέρωση του Συμβουλίου Ασφαλείας του ΟΗΕ. Η ανάρτηση της UNFICYP, όπως μεταφέρθηκε, αναφέρθηκε στη συνεχιζόμενη εργασία της Αστυνομίας του ΟΗΕ, του στρατιωτικού σκέλους και του Τμήματος Πολιτικών Υποθέσεων για οικοδόμηση εμπιστοσύνης μεταξύ των δύο κοινοτήτων, διατήρηση της ηρεμίας και μείωση της έντασης στη νεκρή ζώνη.",
+            "tr": "Kıbrıs, Haravgi'ye dayanarak, Diagne'nin ocak ayında BM Güvenlik Konseyi'ne brifing vermek üzere New York'a gitmeden önce Kıbrıs'taki diplomatik topluluğu Kıbrıs sorunundaki son gelişmeler ve ara bölge durumu hakkında bilgilendirdiğini aktardı. UNFICYP'in aktarılan paylaşımında, BM Polisi, askerî unsur ve Sivil İşler biriminin iki toplum arasında güven inşa etmek, sükûneti korumak ve ara bölgedeki gerilimi azaltmak için çalışmalarının sürdüğüne işaret edildi."
+          },
+          "tags": [
+            "UN",
+            "UNFICYP",
+            "Diagne",
+            "buffer-zone",
+            "Security-Council"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "US House committee wants wider defence cooperation with Cyprus examined",
+          "date": "15 Dec 2026 (Kıbrıs Gazetesi listing 14:10; mirror published 16:39)",
+          "source": "",
+          "category": "news",
+          "actor": "US House Armed Services Committee (language attributed to Rep. Wesley Bell), via Fileleftheros reporting",
+          "headline": "",
+          "urls": [
+            "https://www.kktcmedya.com/abd-guney-kibris-ile-olan-savunma-is-birligini-gelistirmek-istiyor-h53232.html"
+          ],
+          "summary": {
+            "en": "Kıbrıs reported, citing Fileleftheros, that the US House Armed Services Committee asked for a review of expanding US defence cooperation with Cyprus (referred to in the outlet's terms as “Güney Kıbrıs”) in counter-drone, air-defence and missile-defence areas, in language on page 346 of the report accompanying the US defence bill, attributed to Democratic Rep. Wesley Bell. The report linked the move to the provision extending the suspension of defence-equipment export restrictions to five-year periods, which would give Cyprus a longer horizon for planning armaments programmes if enacted and conditions met.",
+            "el": "Η Kıbrıs μετέφερε, επικαλούμενη τον Φιλελεύθερο, ότι η Επιτροπή Ενόπλων Υπηρεσιών της αμερικανικής Βουλής των Αντιπροσώπων ζήτησε εξέταση της επέκτασης της αμυντικής συνεργασίας ΗΠΑ–Κύπρου (αναφερόμενης με τον όρο του μέσου ως «Νότια Κύπρος») στους τομείς αντιμετώπισης drones, αεράμυνας και αντιπυραυλικής άμυνας, σε διατύπωση στη σελίδα 346 της έκθεσης που συνοδεύει το αμερικανικό αμυντικό νομοσχέδιο, αποδιδόμενη στον Δημοκρατικό βουλευτή Wesley Bell. Το δημοσίευμα συνέδεσε την κίνηση με τη διάταξη που επεκτείνει την άρση των περιορισμών εξαγωγής αμυντικού εξοπλισμού σε πενταετείς περιόδους, δίνοντας στην Κύπρο μεγαλύτερο ορίζοντα σχεδιασμού εξοπλιστικών προγραμμάτων εφόσον θεσπιστεί και πληρωθούν οι προϋποθέσεις.",
+            "tr": "Kıbrıs, Fileleftheros'a dayanarak, ABD Temsilciler Meclisi Silahlı Kuvvetler Komitesi'nin, ABD savunma yasa tasarısına ilişkin ek raporun 346'ncı sayfasında yer alan ve Demokrat Parti Milletvekili Wesley Bell tarafından hazırlandığı belirtilen ifadeyle, ABD ile Güney Kıbrıs arasındaki savunma iş birliğinin drone ile mücadele, hava savunması ve füze savunması alanlarında genişletilmesi imkanlarının gözden geçirilmesini istediğini aktardı. Haber, bu gelişmeyi savunma teçhizatı ihracatına yönelik kısıtlamaların beş yıllık dönemlerle askıya alınmasına ilişkin düzenlemeyle ilişkilendirerek, yasalaşması ve ön koşulların yerine getirilmesi halinde Güney Kıbrıs'ın silahlanma programlarını planlamada daha uzun zamana sahip olacağını kaydetti."
+          },
+          "tags": [
+            "US",
+            "defence",
+            "security",
+            "arms-embargo"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "label": "Monday 14 December 2026",
