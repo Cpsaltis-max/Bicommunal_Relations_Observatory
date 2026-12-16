@@ -4,12 +4,12 @@
     {
       "date": "2026-12-15",
       "label": "Tuesday 15 December 2026",
-      "context": "Social coverage followed the same two threads — Erhürman's port clarification (BRT core plus an 11-post Turkish Cypriot aggregator wave and a Politis Greek pickup) and the four-crossings simultaneous-opening debate — with Greek Cypriot party budget speeches carrying the negotiations/refugee-property content and UN/bicommunal accounts posting year-in-review and event material. Counts: 24 entries (12 GC incl. 1 own-page, 7 TC incl. 2 aggregator clusters, 5 INTL; core 21 + aggregator 2 + own-page 1), Facebook/Instagram only.",
+      "context": "Social coverage followed the same two threads — Erhürman's port clarification (BRT core plus an 11-post Turkish Cypriot aggregator wave and a Politis Greek pickup) and the four-crossings simultaneous-opening debate — with Greek Cypriot party budget speeches carrying the negotiations/refugee-property content and UN/bicommunal accounts posting year-in-review and event material. Counts: 40 entries (22 GC incl. 2 own-page, 11 TC incl. 2 aggregator clusters, 7 INTL; core 38 + aggregator 2).",
       "counts": {
-        "GC": 12,
-        "TC": 7,
-        "INTL": 5,
-        "total": 24
+        "GC": 22,
+        "TC": 11,
+        "INTL": 7,
+        "total": 40
       },
       "items": [
         {
@@ -559,6 +559,322 @@
             "own-page",
             "research series",
             "extended contact"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Cyprus MFA",
+          "time": "15 Dec 16:31",
+          "title": "MFA welcomes EU enlargement conclusions on Türkiye",
+          "summary": {
+            "en": "Foreign Ministry welcomed EU General Affairs Council enlargement conclusions linking Türkiye normalisation and Cyprus settlement. Census route.",
+            "el": "Το ΥΠΕΞ χαιρέτισε τα συμπεράσματα διεύρυνσης ΕΕ.",
+            "tr": "Dışişleri AB genişleme sonuçlarını memnuniyetle karşıladı."
+          },
+          "urls": [],
+          "engagement": "1,305 views",
+          "tags": [
+            "EU",
+            "Turkey"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Dialogos",
+          "time": "15 Dec 12:54",
+          "title": "Dialogos: four crossings, simultaneous opening aim, no timetable",
+          "summary": {
+            "en": "Dialogos reported no timetable, simultaneous opening of four crossings as aim. Census route.",
+            "el": "Διάλογος: χωρίς χρονοδιάγραμμα, στόχος ταυτόχρονη διάνοιξη.",
+            "tr": "Dialogos: takvim yok, eş zamanlı açılış hedefi."
+          },
+          "urls": [],
+          "engagement": "235 views",
+          "tags": [
+            "crossings"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Dialogos",
+          "time": "15 Dec 12:53",
+          "title": "Kasoulides: full disappointment on Cyprus issue",
+          "summary": {
+            "en": "Kasoulides criticised communication approach and expressed disappointment on Cyprus issue. Census route.",
+            "el": "Κασουλίδης: πλήρης απογοήτευση για Κυπριακό.",
+            "tr": "Kasoulides: Kıbrıs konusunda hayal kırıklığı."
+          },
+          "urls": [],
+          "engagement": "316 views",
+          "tags": [
+            "negotiations"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Cyprus Mail",
+          "time": "15 Dec 17:31",
+          "title": "Poland no serious concerns over Cyprus Schengen",
+          "summary": {
+            "en": "Cyprus Mail reported Poland has no serious concerns over Cyprus joining Schengen. Census route.",
+            "el": "Πολωνία χωρίς σοβαρές ανησυχίες για Σένγκεν.",
+            "tr": "Polonya Schengen konusunda ciddi endişe taşımıyor."
+          },
+          "urls": [],
+          "engagement": "36,422 views, 21 comments",
+          "tags": [
+            "Schengen"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Cyprus Mail",
+          "time": "15 Dec 19:45",
+          "title": "Strovilia homeowners offered up to €180,000",
+          "summary": {
+            "en": "Strovilia repair grants up to €180,000 reported. Census route.",
+            "el": "Στροβίλια: χορηγίες έως €180.000.",
+            "tr": "Strovilia: 180.000 avroya kadar hibe."
+          },
+          "urls": [],
+          "engagement": "3,717 views",
+          "tags": [
+            "Strovilia",
+            "property"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Yenidüzen",
+          "time": "15 Dec 15:04",
+          "title": "Yenidüzen: National Council Friday on New York outcome",
+          "summary": {
+            "en": "Yenidüzen reported Christodoulides convening National Council Friday to assess New York trilateral and next steps. Census route.",
+            "el": "Εθνικό Συμβούλιο Παρασκευή για Νέα Υόρκη.",
+            "tr": "Ulusal Konsey Cuma New York sonucunu değerlendirecek."
+          },
+          "urls": [],
+          "engagement": "726 views",
+          "tags": [
+            "National Council"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Kıbrıs Postası",
+          "time": "15 Dec 12:49",
+          "title": "Phileleftheros via Postası: Guterres kept process alive, Holguín tied continuation to progress",
+          "summary": {
+            "en": "Turkish Cypriot pickup of GC press on Guterres/Holguín three-month progress test. Census route.",
+            "el": "Γκουτέρες/Holguín: πρόοδος τριμήνου.",
+            "tr": "Guterres/Holguin: üç aylık ilerleme testi."
+          },
+          "urls": [],
+          "engagement": "508 views",
+          "tags": [
+            "UN",
+            "Holguin"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Kıbrıs Postası",
+          "time": "15 Dec 10:40",
+          "title": "Erhürman written statement after New York trilateral",
+          "summary": {
+            "en": "Postası carried Erhürman written assessment after trilateral. Census route.",
+            "el": "Γραπτή δήλωση Erhürman μετά τριμερή.",
+            "tr": "Erhürman üçlü sonrası yazılı açıklama."
+          },
+          "urls": [],
+          "engagement": "1,699 views",
+          "tags": [
+            "Erhurman",
+            "New York"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "X",
+          "account": "@nloizide",
+          "time": "15 Dec 18:35",
+          "title": "X post by @nloizide",
+          "summary": {
+            "en": "Cyprus-issue X post retrieved in Charis Chrome completion check. Link verified as supplied status ID.",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://x.com/nloizide/status/2132877182514893220"
+          ],
+          "engagement": "",
+          "tags": [
+            "X",
+            "Cyprus issue"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "X",
+          "account": "@nloizide",
+          "time": "15 Dec 18:06",
+          "title": "X post by @nloizide",
+          "summary": {
+            "en": "Cyprus-issue X post retrieved in Charis Chrome completion check. Link verified as supplied status ID.",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://x.com/nloizide/status/2132869793464111120"
+          ],
+          "engagement": "",
+          "tags": [
+            "X",
+            "Cyprus issue"
+          ]
+        },
+        {
+          "community": "INTL",
+          "tier": "core",
+          "platform": "X",
+          "account": "@UN_CYPRUS",
+          "time": "15 Dec 09:22",
+          "title": "X post by @UN_CYPRUS",
+          "summary": {
+            "en": "Cyprus-issue X post retrieved in Charis Chrome completion check. Link verified as supplied status ID.",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://x.com/UN_CYPRUS/status/2132738108533731627"
+          ],
+          "engagement": "",
+          "tags": [
+            "X",
+            "Cyprus issue"
+          ]
+        },
+        {
+          "community": "INTL",
+          "tier": "core",
+          "platform": "X",
+          "account": "@UN_CYPRUS",
+          "time": "15 Dec 09:36",
+          "title": "X post by @UN_CYPRUS",
+          "summary": {
+            "en": "Cyprus-issue X post retrieved in Charis Chrome completion check. Link verified as supplied status ID.",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://x.com/UN_CYPRUS/status/2132741502992261573"
+          ],
+          "engagement": "",
+          "tags": [
+            "X",
+            "Cyprus issue"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "X",
+          "account": "@politis_news",
+          "time": "15 Dec 12:29",
+          "title": "X post by @politis_news",
+          "summary": {
+            "en": "Cyprus-issue X post retrieved in Charis Chrome completion check. Link verified as supplied status ID.",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://x.com/politis_news/status/2132785135665684488"
+          ],
+          "engagement": "",
+          "tags": [
+            "X",
+            "Cyprus issue"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "X",
+          "account": "@politis_news",
+          "time": "15 Dec 00:56",
+          "title": "X post by @politis_news",
+          "summary": {
+            "en": "Cyprus-issue X post retrieved in Charis Chrome completion check. Link verified as supplied status ID.",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://x.com/politis_news/status/2132610636815159607"
+          ],
+          "engagement": "",
+          "tags": [
+            "X",
+            "Cyprus issue"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "X",
+          "account": "@kibris_postasi",
+          "time": "15 Dec 10:28",
+          "title": "X post by @kibris_postasi",
+          "summary": {
+            "en": "Cyprus-issue X post retrieved in Charis Chrome completion check. Link verified as supplied status ID.",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://x.com/kibris_postasi/status/2132754610888859707"
+          ],
+          "engagement": "",
+          "tags": [
+            "X",
+            "Cyprus issue"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "X",
+          "account": "Charis Psaltis #Cyprob own",
+          "time": "15 Dec 13:15",
+          "title": "X post by Charis Psaltis #Cyprob own",
+          "summary": {
+            "en": "Cyprus-issue X post retrieved in Charis Chrome completion check. Link verified as supplied status ID.",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://x.com/CharisPsaltis/status/2132796733239226647"
+          ],
+          "engagement": "",
+          "tags": [
+            "X",
+            "own-page"
           ]
         }
       ]
