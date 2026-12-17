@@ -1,6 +1,307 @@
 {
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "days": [
+    {
+      "date": "2026-12-16",
+      "label": "Wednesday 16 December 2026",
+      "context": "Six days after the 10 December New York trilateral, Greek Cypriot coverage argued over what the EU enlargement conclusions and Erhürman’s port-for-Direct-Trade proposal really mean: Christodoulides in Brussels called the conclusions a strong message to Ankara, ALMA dismissed them as repeated wishful thinking, Menelaou insisted Varosha must be in any direct-trade discussion and the Security Council will decide on continuation, and Philenews framed Erhürman as seeking direct trade while “forgetting” Varosha. Turkish Cypriot press surfaced was thinner: former leader Tatar warned in Kahramanmaraş that federation would leave Turkish Cypriots alone without Türkiye’s guarantee, and business leader Mamülcü said federation is “off the table” for the incoming CTP government. The Afik/Aykout family’s €394.6m ICSID property claim, the European Parliament vote on Cypriot women raped in 1974, and the UK–Cyprus strategic dialogue completed the day. Counts: press 10 Greek Cypriot + 2 Turkish Cypriot merged entries.",
+      "counts": {
+        "GC": 10,
+        "TC": 2,
+        "total": 12
+      },
+      "items": [
+        {
+          "community": "GC",
+          "title": "Philenews analysis: Erhürman seeks direct trade and \"forgets\" Varosha",
+          "date": "16 Dec 2026 (collector candidate, published 2026-12-16T04:10:59Z); underlying Erhürman Anadolu statements reported by Philenews 15 Dec 14:38",
+          "source": "Philenews/Phileleftheros",
+          "category": "analysis/opinion (headline framing; author not retrieved)",
+          "actor": "Turkish Cypriot leader Tufan Erhürman (subject)",
+          "headline": "«Πώς ο Έρχιουρμαν ζητά απευθείας εμπόριο και «ξεχνά» τα Βαρώσια»",
+          "urls": [],
+          "summary": {
+            "en": "Philenews analyses Erhürman's insistence that his proposal — Turkey opens a port to the Greek Cypriot side in return for the EU Direct Trade Regulation taking effect — has no connection to Varosha, which he said is not even an issue and whose related demands he called non-existent. He said both steps would be reversible, the proposal was prepared in full consultation with Ankara and remains on the table, and talks with President Christodoulides will likely resume in January. The headline's \"forgets\" is Philenews' attributed framing.",
+            "el": "Ο Φιλελεύθερος αναλύει την επιμονή του Έρχιουρμαν ότι η πρότασή του — άνοιγμα τουρκικού λιμανιού έναντι εφαρμογής του Κανονισμού για το Απευθείας Εμπόριο — δεν συνδέεται με τα Βαρώσια, τα οποία είπε ότι δεν τίθενται καν ως ζήτημα. Είπε ότι και τα δύο βήματα είναι αναστρέψιμα, η πρόταση ετοιμάστηκε σε πλήρη συνεννόηση με την Άγκυρα και παραμένει στο τραπέζι, με συνομιλίες πιθανότατα από τον Ιανουάριο.",
+            "tr": "Fileleftheros, Erhürman'ın Türkiye'nin bir limanını açması karşılığında Doğrudan Ticaret Tüzüğü'nün yürürlüğe girmesi önerisinin Maraş'la ilgisi olmadığında, Maraş'ın konu bile olmadığında ısrarını inceliyor. Erhürman her iki adımın da geri döndürülebilir olduğunu, önerinin Ankara ile tam istişareyle hazırlandığını ve masada kaldığını, Hristodulidis ile görüşmelerin muhtemelen Ocak'ta yeniden başlayacağını söyledi."
+          },
+          "tags": [
+            "direct trade",
+            "Varosha",
+            "port proposal",
+            "negotiations",
+            "Turkey"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Negotiator Menelaou: Security Council will decide continuation; Varosha must be in any direct-trade discussion",
+          "date": "16 Dec 2026 (statements to RIK and Alpha TV; Phileleftheros featured the remarks, per secondary reporting; aggregator version updated 16 Dec)",
+          "source": "Philenews/Phileleftheros (original headline/URL not retrieved)",
+          "category": "statement / news",
+          "actor": "Greek Cypriot negotiator Menelaos Menelaou",
+          "headline": "original Philenews headline not retrieved; aggregator (Oulla, labelled as such) English title: \"Cyprus negotiations: Positive signs following New York meeting\"",
+          "urls": [
+            "https://www.oulla.cy/en/news/article/%CF%84%CE%B9-%CE%AC%CE%BB%CE%BB%CE%B1%CE%BE%CE%B5-%CF%83%CF%84%CE%BF-%CE%BA%CF%85%CF%80%CF%81%CE%B9%CE%BA%CF%8C-%CE%BC%CE%B5%CF%84%CE%AC-%CF%84%CE%B7-%CE%BD%CE%AD%CE%B1-%CF%85%CF%8C%CF%81%CE%BA%CE%B7-%CF%84%CE%B1-%CE%BD%CE%AD%CE%B1-%CE%BF%CE%B4%CE%BF%CF%86%CF%81%CE%AC%CE%B3%CE%BC%CE%B1%CF%84%CE%B1-%CF%84%CE%B1-%CE%B2%CE%81%CF%8E%CF%83%CE%B9%CE%B1-%CF%84%CE%B1-%CE%BA%CE%B5%CE%BA%CF%84%CE%B7%CE%BC%CE%AD%CE%BD%CE%B1-%CE%BA%CE%B1%CE%B9-%CE%BF%CE%B9-%CE%B5%CF%80%CF%8C%CE%BC%CE%B5%CE%BD%CE%BF%CE%B9-%CF%84%CF%81%CE%B5%CE%B9%CF%82-%CE%BC%CE%AE%CE%BD%CE%B5%CF%82/"
+          ],
+          "summary": {
+            "en": "Menelaou gave the New York trilateral a positive sign — two more crossings and the Secretary-General's references to the settlement basis and convergences — while stressing substance remains the goal, the UN convergences record must be preserved and reaffirmed up to Crans-Montana, and the Security Council, not only the incoming Secretary-General, will decide continuation. He said Ankara's stance slows progress, no timetable can yet be given for the new crossings (the Greek Cypriot approach is that both operate together), and Varosha is a fundamental Greek Cypriot position that must be included in any discussion of Erhürman's direct-trade/port proposal, which he said Turkey is in any case obliged on ports under the customs union.",
+            "el": "Ο Μενελάου έδωσε θετικό πρόσημο στην τριμερή της Νέας Υόρκης — δύο νέα σημεία διέλευσης και αναφορές του Γενικού Γραμματέα στη βάση λύσης και τις συγκλίσεις — τονίζοντας ότι ζητούμενο παραμένει η ουσία, οι συγκλίσεις έως το Κραν Μοντανά πρέπει να διαφυλαχθούν και για τη συνέχεια θα αποφασίσει το Συμβούλιο Ασφαλείας. Είπε ότι η στάση της Άγκυρας φρενάρει την πρόοδο, χρονοδιάγραμμα για τα οδοφράγματα δεν μπορεί ακόμη να δοθεί και τα Βαρώσια αποτελούν θεμελιώδη θέση που πρέπει να περιλαμβάνεται σε κάθε συζήτηση για απευθείας εμπόριο.",
+            "tr": "Menelaou, New York üçlü görüşmesine — iki yeni geçiş noktası ve Genel Sekreterin çözüm temeline ve yakınlaşmalara atıfları nedeniyle — olumlu işaret verdi; esasın hâlâ hedef olduğunu, Crans-Montana'ya kadarki yakınlaşmaların korunması gerektiğini ve devama yalnızca yeni Genel Sekreterin değil Güvenlik Konseyinin karar vereceğini vurguladı. Ankara'nın tutumunun ilerlemeyi yavaşlattığını, geçiş noktaları için henüz takvim verilemeyeceğini ve Maraş'ın doğrudan ticaret tartışmasına mutlaka dahil edilmesi gereken temel bir Rum pozisyonu olduğunu söyledi."
+          },
+          "tags": [
+            "negotiations",
+            "convergences",
+            "UN Security Council",
+            "crossings",
+            "Varosha",
+            "direct trade"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Christodoulides in Brussels: EU enlargement conclusions send strong message to Ankara",
+          "date": "16 Dec 2026, evening (Cyprus Beacon: 6 articles on the story; official announcement 22:32 per aggregator)",
+          "source": "Cyprus Mail (headline via aggregator, opened); other GC outlets not individually retrieved",
+          "category": "statement / news",
+          "actor": "President Nikos Christodoulides",
+          "headline": "\"EU Council position on Turkey accession sends ‘message to Ankara’, Christodoulides says\" (Cyprus Mail)",
+          "urls": [
+            "https://xplore.cy/news/eu-council-position-on-turkey-accession-sends-message-to-ankara-christodoulides--k2nokf"
+          ],
+          "summary": {
+            "en": "Arriving in Brussels for the European Council, Christodoulides said the General Affairs Council enlargement conclusions reaffirm \"in the most categorical terms\" the connection between EU–Turkey relations and developments on the Cyprus problem, including an explicit reference to the form of a settlement — a strong message to Ankara. If Turkey wishes progress in EU–Turkey relations, he said, it must make specific moves on the Cyprus problem. He also noted ten Turkish companies were included in the EU's 22nd Russia sanctions package with evidence Cyprus submitted.",
+            "el": "Φτάνοντας στις Βρυξέλλες για το Ευρωπαϊκό Συμβούλιο, ο Χριστοδουλίδης είπε ότι τα συμπεράσματα διεύρυνσης επιβεβαιώνουν με τον πιο κατηγορηματικό τρόπο τη σύνδεση ευρωτουρκικών σχέσεων και Κυπριακού, με ρητή αναφορά στη μορφή λύσης — ισχυρό μήνυμα προς την Άγκυρα. Αν η Τουρκία θέλει πρόοδο στις ευρωτουρκικές σχέσεις, είπε, πρέπει να κάνει συγκεκριμένες κινήσεις στο Κυπριακό.",
+            "tr": "Avrupa Konseyi için Brüksel'e varan Hristodulidis, genişleme sonuçlarının AB-Türkiye ilişkileri ile Kıbrıs sorunundaki gelişmeler arasındaki bağı, çözüm biçimine açık atıfla birlikte en kesin ifadelerle teyit ettiğini, bunun Ankara'ya güçlü bir mesaj olduğunu söyledi. Türkiye AB ilişkilerinde ilerleme istiyorsa Kıbrıs sorununda somut adımlar atmalı, dedi."
+          },
+          "tags": [
+            "EU",
+            "Turkey",
+            "enlargement",
+            "negotiations"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "ALMA: instead of recording Turkish intransigence, repetition of wishful thinking",
+          "date": "16 Dec 2026, 16:11",
+          "source": "CNA (press-release wire, opened in full)",
+          "category": "statement (ALMA – Citizens for Cyprus movement)",
+          "actor": "",
+          "headline": "«ΑΝΑΚΟΙΝΩΣΗ ΤΥΠΟΥ - ΚΙΝΗΜΑ ΑΛΜΑ - ΠΟΛΙΤΕΣ ΓΙΑ ΤΗΝ ΚΥΠΡΟ»; statement heading: «Αντί για καταγραφή της τουρκικής αδιαλλαξίας, επανάληψη ευχολογίων»",
+          "urls": [
+            "https://cna.org.cy/press-release/article/11365331/anakoinosi-typoy-kinima-alma-polites-gia-tin-kypro"
+          ],
+          "summary": {
+            "en": "ALMA attacked the government for celebrating the General Affairs Council conclusions, arguing they merely repeat the April 2024 call for Turkey's constructive engagement after a full UN cycle produced no resumption of substantive negotiations. It said the conclusions contain no reference to Turkey's negative stance and omit even the European Commission's November finding that the Turkish two-state demand contravenes Security Council resolutions, and called on Cypriot diplomacy to highlight Turkey's responsibilities rather than celebrate. Terms such as \"intransigence\" are ALMA's attributed terms.",
+            "el": "Το Άλμα επέκρινε την κυβέρνηση για πανηγυρισμούς για τα συμπεράσματα του Συμβουλίου Γενικών Υποθέσεων, λέγοντας ότι επαναλαμβάνουν την έκκληση του Απριλίου 2024 για εποικοδομητική εμπλοκή της Τουρκίας, μετά από πλήρη κύκλο του ΟΗΕ χωρίς επανέναρξη ουσιαστικών διαπραγματεύσεων. Είπε ότι τα συμπεράσματα δεν αναφέρονται στην αρνητική στάση της Τουρκίας ούτε στη διαπίστωση της Επιτροπής ότι η αξίωση δύο κρατών αντιβαίνει στα ψηφίσματα του Συμβουλίου Ασφαλείας.",
+            "tr": "ALMA, hükümeti Genel İşler Konseyi sonuçlarını kutladığı için eleştirdi; sonuçların, BM'nin tam bir döngüsünün esaslı müzakerelerin yeniden başlamasını sağlamamasının ardından, Türkiye'nin yapıcı katılımı yönündeki Nisan 2024 çağrısını yalnızca tekrarladığını söyledi. Sonuçların Türkiye'nin olumsuz tutumuna ve iki devlet talebinin Güvenlik Konseyi kararlarına aykırı olduğu yönündeki Komisyon tespitine değinmediğini belirtti."
+          },
+          "tags": [
+            "EU",
+            "Turkey",
+            "negotiations",
+            "party statement"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "DISY's Demetriou: opening crossings cannot be considered a major success",
+          "date": "16 Dec 2026, 13:04 (Cyprus Mail, via aggregator opened)",
+          "source": "Cyprus Mail",
+          "category": "statement / news (budget-debate speech with specific Cyprus-issue content)",
+          "actor": "DISY MP Demetris Demetriou",
+          "headline": "\"Demetriou: ‘opening crossings cannot be considered a major success’\"",
+          "urls": [
+            "https://hermesnews.app/en/article/cmxq13tw30flq211z42q2v7k2/demetriou-opening-crossings-cannot-be-considered-a-major-success"
+          ],
+          "summary": {
+            "en": "In the 2027 budget debate, Demetriou warned against portraying additional crossings as a major political achievement, arguing the status quo is not neutral or sustainable and works against Cyprus every day, and that resolving the Cyprus problem would be the most radical reform. He reaffirmed DISY's commitment to a bizonal, bicommunal federation as the only internationally legitimised, European-compatible formula, describing alternatives as euphemisms for partition (attributed terms).",
+            "el": "Στη συζήτηση του προϋπολογισμού 2027, ο Δημητρίου προειδοποίησε να μην παρουσιάζεται το άνοιγμα οδοφραγμάτων ως μεγάλη πολιτική επιτυχία, λέγοντας ότι το στάτους κβο δεν είναι ουδέτερο ούτε βιώσιμο και λειτουργεί καθημερινά εις βάρος της Κύπρου. Επανεπιβεβαίωσε τη δέσμευση του ΔΗΣΥ στη διζωνική δικοινοτική ομοσπονδία ως μόνη διεθνώς νομιμοποιημένη και ευρωπαϊκά συμβατή φόρμουλα.",
+            "tr": "Demetriou, 2027 bütçe görüşmesinde ek geçiş noktalarının açılmasının büyük bir siyasi başarı olarak sunulmaması uyarısında bulundu; statükonun tarafsız ya da sürdürülebilir olmadığını ve her gün Kıbrıs'ın aleyhine işlediğini söyledi. DİSİ'nin iki bölgeli, iki toplumlu federasyona, uluslararası meşruiyeti olan ve Avrupa ile uyumlu tek formül olarak bağlılığını yineledi."
+          },
+          "tags": [
+            "crossings",
+            "federation",
+            "status quo",
+            "DISY"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Charalambidou warns over Turkish F-35 acquisition, defends Keravnos on GSI",
+          "date": "16 Dec 2026, 11:14 (Cyprus Mail, via aggregator opened); Greek-language version of the speech also surfaced via aggregator (09:50, outlet not confirmed)",
+          "source": "Cyprus Mail",
+          "category": "statement / news (budget-debate speech)",
+          "actor": "MP Irini Charalambidou (ALMA)",
+          "headline": "\"Charalambidou warns over Turkish F-35 acquisition, defends Keravnos\"",
+          "urls": [
+            "https://hermesnews.app/en/article/cmxpx0jsa0f8x211zypw3a09g/charalambidou-warns-over-turkish-f-35-acquisition-defends-keravnos"
+          ],
+          "summary": {
+            "en": "Charalambidou warned that Turkey acquiring F-35s under President Trump could shift regional balances, argued Washington cannot afford to downgrade relations with Ankara and congressional approval may come faster than hoped, and cautioned against a false sense of security given the extensive Turkish military presence in the north (attributed framing). On the Great Sea Interconnector she defended Finance Minister Keravnos against DIKO leader Papadopoulos's suggestion that opposition to the project could amount to national betrayal, and criticised pressure over the €25m payment.",
+            "el": "Η Χαραλαμπίδου προειδοποίησε ότι η απόκτηση F-35 από την Τουρκία μπορεί να αλλάξει τις περιφερειακές ισορροπίες, ότι η Ουάσινγκτον δεν μπορεί να υποβαθμίσει τις σχέσεις με την Άγκυρα και ότι δεν πρέπει να καλλιεργείται ψευδαίσθηση ασφάλειας. Για τον GSI υπερασπίστηκε τον υπουργό Οικονομικών Κεραυνό έναντι της αναφοράς Παπαδόπουλου περί εθνικής προδοσίας και επέκρινε τις πιέσεις για τα 25 εκατ. ευρώ.",
+            "tr": "Charalambidou, Türkiye'nin F-35 edinmesinin bölgesel dengeleri değiştirebileceği, Washington'ın Ankara ile ilişkileri geriletmesinin mümkün olmadığı ve sahte bir güvenlik duygusu yaratılmaması gerektiği uyarısında bulundu. GSI konusunda Maliye Bakanı Keravnos'u, projeye karşı çıkmanın ulusal ihanet sayılabileceği yönündeki Papadopoulos ifadesine karşı savundu ve 25 milyon avroluk ödeme baskısını eleştirdi."
+          },
+          "tags": [
+            "security",
+            "F-35",
+            "Turkey",
+            "US",
+            "GSI",
+            "energy"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Aykut family launches €394m arbitration claim against Cyprus over property conviction",
+          "date": "16 Dec 2026 (en.philenews 11:53; Philenews 12:29; Cyprus Mail 14:18; SigmaLive 20:13, per aggregator cluster opened)",
+          "source": "Philenews/Phileleftheros, Cyprus Mail, SigmaLive (merged; cluster lists 9 sources including non-listed outlets)",
+          "category": "news (property / legal development)",
+          "actor": "Simon/Shimon Aykut/Aykout family, Afik Group; Justice Ministry spokesperson Nikoleta Tyrimou; Legal Service",
+          "headline": "\"Aykut family seeks €394m from Cyprus in World Bank arbitration\" (en.philenews); «Αποζημίωση €394 εκατομμυρίων ζητά από την Κυπριακή Δημοκρατία η οικογένεια Αϊκούτ για την υπόθεση σφετερισμού – Τι αναφέρεται σε ανακοίνωση στο Ισραήλ» (Philenews); \"Aykut family launches €394m claim against Cyprus\" (Cyprus Mail); «Αποζημίωση €394 εκατ. ζητά από την Κυπριακή Δημοκρατία η οικογένεια Αϊκούτ» (SigmaLive)",
+          "urls": [
+            "https://cyprusnewsdigest.com/cluster/41179/aykut-family-seeks-over-394-million-euros-from-cyprus-through-international-arbitration"
+          ],
+          "summary": {
+            "en": "The family of Israeli developer Simon Aykut announced it is seeking at least €394.6m from the Republic of Cyprus at ICSID (World Bank arbitration) under the 1998 Cyprus–Israel investment agreement, alleging criminal proceedings were used for political purposes and discriminatory treatment of Afik Group investments in the north; the full case was filed 30 November and Cyprus has yet to file its defence. Aykut was sentenced in October 2025 to five years after admitting 40 charges relating to Greek Cypriot properties in the north, was transferred to Israel in April 2026 and released in November; the Justice Ministry said there is no official notification yet and his arrest/detention were completely legal, and the Legal Service said the case is being handled. \"Usurpation\" wording is the outlets' attributed term.",
+            "el": "Η οικογένεια του Ισραηλινού επιχειρηματία Σιμόν Αϊκούτ ανακοίνωσε ότι διεκδικεί τουλάχιστον 394,6 εκατ. ευρώ από την Κυπριακή Δημοκρατία στο ICSID βάσει της συμφωνίας Κύπρου–Ισραήλ του 1998, καταγγέλλοντας ποινικές διώξεις για πολιτικούς σκοπούς· η πλήρης υπόθεση κατατέθηκε 30 Νοεμβρίου και η Κύπρος δεν έχει ακόμη καταθέσει υπεράσπιση. Ο Αϊκούτ είχε καταδικαστεί τον Οκτώβριο 2025 σε πέντε χρόνια, παραδεχόμενος 40 κατηγορίες για ελληνοκυπριακές περιουσίες στα κατεχόμενα· το Υπουργείο Δικαιοσύνης είπε ότι δεν υπάρχει ακόμη επίσημη ειδοποίηση και η σύλληψη/κράτησή του ήταν απολύτως νόμιμες.",
+            "tr": "İsrailli geliştirici Simon Aykut'un ailesi, 1998 Kıbrıs-İsrail yatırım anlaşması kapsamında ICSID'de Kıbrıs Cumhuriyeti'nden en az 394,6 milyon avro talep ettiğini, ceza sürecinin siyasi amaçlarla kullanıldığını iddia ederek duyurdu; tam dava 30 Kasım'da sunuldu ve Kıbrıs henüz savunmasını vermedi. Aykut, kuzeydeki Kıbrıslı Rum mülklerine ilişkin 40 suçlamayı kabul ettikten sonra Ekim 2025'te beş yıl hapse mahkûm edilmişti; Adalet Bakanlığı henüz resmî bildirim olmadığını ve tutukluluğunun tamamen yasal olduğunu söyledi."
+          },
+          "tags": [
+            "property",
+            "arbitration",
+            "ICSID",
+            "north",
+            "legal"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "European Parliament votes to call for greater recognition of Cypriot women raped in 1974",
+          "date": "16 Dec 2026, 17:28 (Cyprus Mail, via aggregator opened)",
+          "source": "Cyprus Mail",
+          "category": "news (EU vote; follows 15 Dec plenary debate reported yesterday)",
+          "actor": "MEP Geadis Geadi (ELAM) and co-signatories",
+          "headline": "\"EU Parliament votes to call for ‘greater recognition’ of Cypriot women raped in 1974\"",
+          "urls": [
+            "https://hermesnews.app/en/article/cmxqae7gs0gj0211z9osj3ofq/eu-parliament-votes-to-call-for-greater-recognition-of-cypriot-women-raped-in-19"
+          ],
+          "summary": {
+            "en": "The European Parliament voted recommendations to the Council ahead of the UN Commission on the Status of Women session next March, including a Geadi-tabled amendment calling for greater international recognition of and accountability for wartime sexual violence, including women subjected to rape in 1974 (the amendment's attributed wording). This is distinct from the July 2026 EP resolution on the same theme.",
+            "el": "Το Ευρωπαϊκό Κοινοβούλιο ψήφισε συστάσεις προς το Συμβούλιο ενόψει της συνόδου της Επιτροπής του ΟΗΕ για τη Θέση της Γυναίκας τον Μάρτιο, περιλαμβάνοντας τροπολογία του Γεάδη που ζητά μεγαλύτερη διεθνή αναγνώριση και λογοδοσία για τη σεξουαλική βία σε καιρό πολέμου, συμπεριλαμβανομένων των γυναικών που υπέστησαν βιασμό το 1974.",
+            "tr": "Avrupa Parlamentosu, gelecek Mart'taki BM Kadının Statüsü Komisyonu oturumu öncesinde Konseye tavsiyeleri oyladı; Geadi'nin sunduğu değişiklik, 1974'te tecavüze uğrayan kadınlar dahil savaş zamanı cinsel şiddet için daha fazla uluslararası tanınma ve hesap verebilirlik çağrısı içeriyor."
+          },
+          "tags": [
+            "European Parliament",
+            "1974",
+            "women",
+            "sexual violence"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "UK–Cyprus strategic dialogue: defence programme signed, federation commitment reiterated",
+          "date": "16 Dec 2026 (London; Philenews English/In-Cyprus report same day; Cyprus Beacon: 2 articles)",
+          "source": "Philenews/Phileleftheros (en.philenews/In-Cyprus; original headline/URL not retrieved — headline as listed by aggregator: \"Cyprus and UK sign defence cooperation programme for 2027\")",
+          "category": "news / statement (Foreign Minister Constantinos Kombos, Defence Minister Vasilis Palmas, Lord Wood of Anfield, Louise Sandher-Jones)",
+          "actor": "",
+          "headline": "",
+          "urls": [
+            "https://www.gov.cy/en/foreign-policy/joint-summary-of-the-fourth-uk-cyprus-strategic-dialogue/"
+          ],
+          "summary": {
+            "en": "At the fourth UK–Cyprus Strategic Dialogue in London, in its first 2+2 foreign/defence format, the two sides signed a Bilateral Defence Cooperation Programme for 2027, committed to a multi-year Defence Roadmap, and reiterated commitment to a just and lasting Cyprus settlement within the UN-agreed framework of a bizonal, bicommunal federation with political equality, supporting the UN-led process. Priorities for 2027 cover foreign-policy coordination, defence/security, and education/research links.",
+            "el": "Στον τέταρτο Στρατηγικό Διάλογο Ηνωμένου Βασιλείου–Κύπρου στο Λονδίνο, στην πρώτη μορφή 2+2 εξωτερικών/άμυνας, οι δύο πλευρές υπέγραψαν Πρόγραμμα Αμυντικής Συνεργασίας για το 2027, δεσμεύθηκαν για πολυετή αμυντικό οδικό χάρτη και επανεπιβεβαίωσαν τη δέσμευση σε δίκαιη και διαρκή λύση στο πλαίσιο διζωνικής δικοινοτικής ομοσπονδίας με πολιτική ισότητα, στηρίζοντας τη διαδικασία του ΟΗΕ.",
+            "tr": "Londra'daki dördüncü Birleşik Krallık-Kıbrıs Stratejik Diyaloğunda, ilk 2+2 dışişleri/savunma formatında, iki taraf 2027 için İkili Savunma İşbirliği Programı imzaladı, çok yıllı bir Savunma Yol Haritasına bağlandı ve BM öncülüğündeki süreci destekleyerek siyasi eşitliğe sahip iki bölgeli, iki toplumlu federasyon çerçevesinde adil ve kalıcı bir çözüme bağlılığını yineledi."
+          },
+          "tags": [
+            "UK",
+            "defence",
+            "federation",
+            "UN",
+            "guarantor"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "İncirli begins talks to form new Turkish Cypriot coalition",
+          "date": "16 Dec 2026, 23:55 (Cyprus Mail, via aggregator opened); Greek-language headline on CTP contacts also surfaced via aggregator (outlet not confirmed)",
+          "source": "Cyprus Mail",
+          "category": "news (Turkish Cypriot government formation as reported in GC press)",
+          "actor": "CTP leader Sıla Usar İncirli; TDP leader Zeki Çeler",
+          "headline": "\"Incirli begins talks to form new Turkish Cypriot coalition\"",
+          "urls": [
+            "https://hermesnews.app/en/article/cmxqobpm40h14211zt8vrf58j/incirli-begins-talks-to-form-new-turkish-cypriot-coalition"
+          ],
+          "summary": {
+            "en": "CTP leader Sıla Usar İncirli began coalition talks after her party won 25 of 50 seats in this month's Turkish Cypriot legislative election, meeting first TDP leader Zeki Çeler (3 seats), the likeliest partner. She said they discussed overlapping manifesto points, left differences and portfolios for later, and stressed social consensus and a government serving people without discrimination. Titles/institutions reproduced from reporting imply no recognition.",
+            "el": "Η ηγέτιδα του CTP Σιλά Ουσάρ Ιντζιρλί άρχισε επαφές για σχηματισμό κυβέρνησης αφού το κόμμα της κέρδισε 25 από 50 έδρες στις τουρκοκυπριακές εκλογές, συναντώντας πρώτα τον ηγέτη του TDP Ζεκί Τσελέρ (3 έδρες). Είπε ότι συζήτησαν τα κοινά σημεία των προγραμμάτων, άφησαν διαφορές και χαρτοφυλάκια για αργότερα και τόνισε την κοινωνική συναίνεση.",
+            "tr": "CTP lideri Sıla Usar İncirli, partisinin bu ayki Kıbrıslı Türk yasama seçiminde 50 sandalyenin 25'ini kazanmasının ardından koalisyon görüşmelerine başladı ve ilk olarak en olası ortak TDP lideri Zeki Çeler (3 sandalye) ile görüştü. Programların örtüşen noktalarını konuştuklarını, farklılıkları ve bakanlıkları sonraya bıraktıklarını ve toplumsal uzlaşıyı vurguladığını söyledi."
+          },
+          "tags": [
+            "Turkish Cypriot politics",
+            "coalition",
+            "CTP",
+            "TDP"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Tatar in Kahramanmaraş: federal model would leave Turkish Cypriots alone; EU/NATO cannot replace Türkiye's guarantee",
+          "date": "16 Dec 2026 (Anadolu Agency wire timestamped 16:47; TAK candidate date-unconfirmed in collector, date verified from the dated AA mirror below)",
+          "source": "TAK",
+          "category": "statement / news",
+          "actor": "Ersin Tatar (former Turkish Cypriot leader; title as used by the outlet, “5. Cumhurbaşkanı”)",
+          "headline": "“5. Cumhurbaşkanı Tatar, Kahramanmaraş'ta \"Mavi Vatan ve Kıbrıs\" konferansına katıldı”",
+          "urls": [
+            "https://tak.gov.ct.tr/haber-detay/5-cumhurbaskani-tatar-kahramanmarasta-mavi-vatan-ve-kibris-konferansina-katildi-1",
+            "https://www.ensondakika.com.tr/kktc-nin-5-cumhurbaskani-tatar-kahramanmaras-ta-mavi-vatan-ve-kibris-konferansina-katildi/763868/"
+          ],
+          "summary": {
+            "en": "Speaking at a “Mavi Vatan ve Kıbrıs” (Blue Homeland and Cyprus) conference at Kahramanmaraş Sütçü İmam University, Tatar argued that the state structure established in Cyprus (in his side's terms) must be preserved and that yielding to others' impositions would dismantle it by their own hands. He said a united Cyprus under a federal roof, proposed in the name of a better future and EU civilisation, would leave the Turkish Cypriot people alone on the island because Türkiye would leave and withdraw its troops, and that EU or NATO guarantee options raised in place of Türkiye's guarantee could not, in his view, provide a real guarantee. He also stressed the growing importance of the “Mavi Vatan” concept — undersea resources, energy, fisheries, ports and logistics centres — and described the north, in his terms, as sacred homeland and heritage.",
+            "el": "Μιλώντας σε συνέδριο με τίτλο «Mavi Vatan ve Kıbrıs» (Γαλάζια Πατρίδα και Κύπρος) στο Πανεπιστήμιο Sütçü İmam του Καχραμάνμαρας, ο Ερσίν Τατάρ υποστήριξε ότι η κρατική δομή που εγκαθιδρύθηκε στην Κύπρο (με τους όρους της πλευράς του) πρέπει να διαφυλαχθεί και ότι η υποχώρηση σε επιβολές άλλων θα τη διέλυε με τα ίδια τους τα χέρια. Είπε ότι μια ενωμένη Κύπρος υπό ομοσπονδιακή στέγη, προτεινόμενη στο όνομα ενός καλύτερου μέλλοντος και του ευρωπαϊκού πολιτισμού, θα άφηνε τον τουρκοκυπριακό λαό μόνο στο νησί, επειδή η Τουρκία θα αποχωρούσε και θα απέσυρε τα στρατεύματά της, και ότι οι επιλογές εγγύησης της ΕΕ ή του ΝΑΤΟ που προβάλλονται αντί της τουρκικής εγγύησης δεν θα μπορούσαν, κατά την άποψή του, να παράσχουν πραγματική εγγύηση. Τόνισε επίσης τη σημασία της έννοιας «Mavi Vatan» — υποθαλάσσιοι πόροι, ενέργεια, αλιεία, λιμάνια και κέντρα logistics — και περιέγραψε τον βορρά, με τους όρους του, ως ιερή πατρίδα και κληρονομιά.",
+            "tr": "Kahramanmaraş Sütçü İmam Üniversitesi'ndeki “Mavi Vatan ve Kıbrıs” konferansında konuşan Tatar, Kıbrıs'ta kurulan devletin (kendi tarafının terimleriyle) korunması gerektiğini, başkalarının dayatmalarına teslim olunursa yıllar içinde kurulan devletin kendi elleriyle ortadan kaldırılmış olacağını savundu. Daha iyi bir gelecek ve Avrupa Birliği medeniyeti adına önerilen federal çatı altında birleşik Kıbrıs modelinin, Türkiye adadan ayrılıp askerini çekeceği için Kıbrıs Türk halkını adada yalnız bırakacağını, Türkiye'nin garantörlüğünün yerine gündeme getirilen AB veya NATO garantörlüğü seçeneklerinin de gerçek anlamda garantörlük sağlayamayacağını söyledi. Deniz altı kaynakları, enerji, balıkçılık, limanlar ve lojistik merkezler bakımından “Mavi Vatan” kavramının önemine de değinen Tatar, kuzeyi kendi terimleriyle kutsal vatan toprağı ve miras olarak nitelendirdi."
+          },
+          "tags": [
+            "Tatar",
+            "federation",
+            "two-state",
+            "guarantees",
+            "Türkiye",
+            "EU",
+            "NATO",
+            "Mavi-Vatan",
+            "hydrocarbons"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "İŞAD head Mamülcü: “the federation issue is now off the table”",
+          "date": "16 Dec 2026, 11:30 (mirror listing of Kıbrıs Gazetesi)",
+          "source": "Kıbrıs (original URL not retrieved; mirror labelled below)",
+          "category": "statement / news (interview remarks on KIBRIS TV, reported by Kıbrıs)",
+          "actor": "Enver Mamülcü (president of İŞAD, the Turkish Cypriot Businesspeople's Association)",
+          "headline": "“İŞAD Genel Başkanı Mamülcü: Gelen gideni aratmasın”",
+          "urls": [
+            "https://www.kktcmedya.com/i-sad-genel-baskani-mamulcu-gelen-gideni-aratmasin-h53309.html"
+          ],
+          "summary": {
+            "en": "Mamülcü said the incoming CTP-led government should not get stuck between Türkiye's two-state solution policy and the CTP's federation-based policies, arguing that “the federation issue is now off the table” and that voters had signalled parties should produce policy taking real-world conditions into account. He noted Erhürman had in the past spoken in favour of federation but, since taking office, had begun acting within the existing dynamics, and said he expected the CTP to adopt a similar approach. The wider interview concerned government formation and the economy; he also said making the Green Line Regulation more functional and supporting export and niche products had been discussed with CTP leader Sıla Usar İncirli, and urged acting in harmony with Türkiye rather than in confrontation.",
+            "el": "Ο Ενβέρ Μαμούλτζου δήλωσε ότι η επερχόμενη κυβέρνηση υπό το CTP δεν πρέπει να παγιδευτεί ανάμεσα στην πολιτική της Τουρκίας για λύση δύο κρατών και στις πολιτικές του CTP με βάση την ομοσπονδία, υποστηρίζοντας ότι «το ζήτημα της ομοσπονδίας έχει πλέον φύγει από το τραπέζι» και ότι οι ψηφοφόροι έστειλαν μήνυμα τα κόμματα να παράγουν πολιτική λαμβάνοντας υπόψη τις πραγματικές συνθήκες. Σημείωσε ότι ο Έρχιουρμαν είχε στο παρελθόν μιλήσει υπέρ της ομοσπονδίας, αλλά από την ανάληψη των καθηκόντων του άρχισε να κινείται εντός της υπάρχουσας δυναμικής, και είπε ότι αναμένει παρόμοια προσέγγιση και από το CTP. Η ευρύτερη συνέντευξη αφορούσε τον σχηματισμό κυβέρνησης και την οικονομία· ανέφερε επίσης ότι με την ηγέτιδα του CTP Σίλα Ουζάρ Ιντζιρλί συζητήθηκαν η αποτελεσματικότερη λειτουργία του Κανονισμού για την Πράσινη Γραμμή και η στήριξη εξαγώγιμων και εξειδικευμένων προϊόντων, και κάλεσε σε δράση σε αρμονία με την Τουρκία αντί για αντιπαράθεση.",
+            "tr": "Mamülcü, kurulacak CTP öncülüğündeki hükümetin Türkiye'nin iki devletli çözüm siyaseti ile CTP'nin federasyon temelinde sürdürdüğü politikalar arasında sıkışıp kalmaması gerektiğini, “federasyon meselesinin artık ortadan kalktığını” ve halkın partilere gerçek dünya koşullarını dikkate alarak politika üretmeleri yönünde mesaj verdiğini söyledi. Cumhurbaşkanının geçmişte federasyon yönünde açıklamalar yaptığını ancak göreve geldikten sonra mevcut dinamikler çerçevesinde hareket etmeye başladığını belirten Mamülcü, CTP'nin de benzer bir yaklaşım sergileyeceğini düşündüğünü ifade etti. Hükümet kurma ve ekonomiye odaklanan söyleşide, Yeşil Hat Tüzüğü'nün daha işlevsel hâle getirilmesi ile ihracata yönelik ve niş ürünlerin desteklenmesinin CTP Genel Başkanı Sıla Usar İncirli ile görüşüldüğünü de aktaran Mamülcü, Türkiye ile zıtlaşma değil uyum içinde hareket edilmesi gerektiğini vurguladı."
+          },
+          "tags": [
+            "federation",
+            "two-state",
+            "CTP",
+            "Türkiye",
+            "Green-Line-Regulation",
+            "government-formation"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "label": "Tuesday 15 December 2026",

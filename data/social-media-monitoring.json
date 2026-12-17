@@ -1,6 +1,583 @@
 {
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "days": [
+    {
+      "date": "2026-12-16",
+      "label": "Wednesday 16 December 2026",
+      "context": "Social coverage centred on the Afik/Aykout €394.6m ICSID property claim (Greek and Turkish Cypriot core posts plus a six-post aggregator wave), Policypress’s “majority for peace” analysis co-authored by Charis (79% Greek Cypriot / 71% Turkish Cypriot acceptance or tolerance of a bizonal, bicommunal federation in 2025, not yet translating electorally), Menelaou’s assessment of Erhürman’s proposal, Schengen/Green Line developments, and the UN Technical Committees’ year-end gathering at Ledra Palace. Counts: 24 entries (16 GC incl. 1 own-page and 1 aggregator cluster, 5 TC incl. 1 aggregator cluster, 3 INTL; core 21 + aggregator 2 + own-page 1), Facebook/Instagram only.",
+      "counts": {
+        "GC": 16,
+        "TC": 5,
+        "INTL": 3,
+        "total": 24
+      },
+      "items": [
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @politistothepoint",
+          "time": "04:53",
+          "title": "President to brief party leaders on New York meetings",
+          "summary": {
+            "en": "Christodoulides will brief party leaders on his New York meetings with the UN Secretary-General and discuss next steps towards resuming Cyprus talks.",
+            "el": "Ο Πρόεδρος θα ενημερώσει τους αρχηγούς των κομμάτων για τις συναντήσεις του στη Νέα Υόρκη και τα επόμενα βήματα για επανέναρξη των συνομιλιών.",
+            "tr": "Cumhurbaşkanı, parti liderlerini New York görüşmeleri ve Kıbrıs müzakerelerinin yeniden başlaması için atılacak adımlar hakkında bilgilendirecek."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg_k3WciDJG/"
+          ],
+          "engagement": "1 like",
+          "tags": [
+            "Christodoulides",
+            "negotiations",
+            "UN"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @politistothepoint",
+          "time": "05:30",
+          "title": "UN envoy: next three months crucial for reunification efforts",
+          "summary": {
+            "en": "the UN envoy (unnamed in caption) says the next three months will be crucial in determining whether international efforts to reunify Cyprus can continue.",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg_pHkTm6Z_/"
+          ],
+          "engagement": "3 likes",
+          "tags": [
+            "UN",
+            "negotiations",
+            "reunification"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @kathimerini_cy; @politisnews; @decodedpress (via @policypresscy collab)",
+          "time": "08:49 + 10:55 + 15:09",
+          "title": "Schengen process restarting; Green Line question open",
+          "summary": {
+            "en": "Kathimerini: authorities working to restart the Schengen process; Politis: European Commission officially confirmed Cyprus has fulfilled all 120 technical recommendations, target date 1 July 2027; Decoded/Policypress reel: Cyprus is the only EU member legally required to join Schengen that has not yet — the Green Line, 120 recommendations and a target date.",
+            "el": "Η Ευρωπαϊκή Επιτροπή επιβεβαίωσε ότι η Κύπρος εκπλήρωσε και τις 120 τεχνικές συστάσεις για τη Σένγκεν, με στόχο την 1η Ιουλίου 2027· το ζήτημα της Πράσινης Γραμμής παραμένει.",
+            "tr": "Avrupa Komisyonu, Kıbrıs'ın Schengen için 120 teknik tavsiyenin tamamını yerine getirdiğini doğruladı; hedef 1 Temmuz 2027, Yeşil Hat sorusu açık."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg__6KnDZgG/",
+            "https://www.instagram.com/reel/DhAOLGutO6P/",
+            "https://www.instagram.com/reel/DhArMHcPvLT/"
+          ],
+          "engagement": "38 likes/1 comment; 30/1; 48/2",
+          "tags": [
+            "Schengen",
+            "Green Line",
+            "EU"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @disy1976",
+          "time": "09:13 (+09:30 reel, same speech)",
+          "title": "DISY Karoullas: Loss of Use Fund, defence resources, Cyprus issue and Schengen",
+          "summary": {
+            "en": "Famagusta MP Giorgos Karoullas, budget debate: calls on government to institutionalise and substantially fund the National Loss of Use Fund, secure stable national resources for defence and intensify the diplomatic effort on the Cyprus issue and Schengen.",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhAClDnhmQf/",
+            "https://www.instagram.com/reel/DhAEcIUBteo/"
+          ],
+          "engagement": "31 likes; reel 47 likes, 1,273 plays",
+          "tags": [
+            "DISY",
+            "property",
+            "defence",
+            "Schengen",
+            "budget"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @policypresscy; @politisnews; @politistothepoint",
+          "time": "10:52 + 17:59 + 19:13",
+          "title": "Türkiye F-35/S-400 moves",
+          "summary": {
+            "en": "Policypress: Türkiye's return to the F-35 programme back on agenda, significant obstacles remain, Ankara yet to confirm a deal after Trump–Erdoğan talks in Miami; Politis (Greek and English): Erdoğan confirmed contacts with Indonesia on Russian S-400 systems and said political will to rejoin F-35 has strengthened.",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhAN4iahBiK/",
+            "https://www.instagram.com/p/DhA-1BUm86X/",
+            "https://www.instagram.com/p/DhBHQ_rCMCz/"
+          ],
+          "engagement": "4; 2; 0 likes",
+          "tags": [
+            "Türkiye",
+            "F-35",
+            "S-400",
+            "US"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @en.philenews",
+          "time": "11:10",
+          "title": "Maccabi–Efes game moved from Limassol; Efes travel via north refused",
+          "summary": {
+            "en": "EuroLeague moved Maccabi Tel Aviv v Anadolu Efes (23 Dec) from Limassol to Belgrade, no reason given; police said last week Efes had asked to travel through the north (outlet's term: \"occupied north\") and had been refused.",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhAP_nhDKZH/"
+          ],
+          "engagement": "23 likes/4 comments",
+          "tags": [
+            "crossings",
+            "Türkiye",
+            "sport"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook/Instagram",
+          "account": "Instagram @en.philenews; @kibris.gazetesi; @yeniduzen; Facebook OMEGAlive",
+          "time": "12:10 GC + 13:44/16:58 TC pickup + 13:08 FB",
+          "title": "Afik/Aykout family seeks €394.6m from Cyprus at ICSID over property case",
+          "summary": {
+            "en": "Yaacov Afik, Shimon Mistriel Aykout and Michael Mistriel Aykout seek over €394m at the World Bank arbitration body (ICSID), alleging Cyprus used criminal process against them for political purposes in breach of international law; Cyprus yet to file a defence (family statement). Shimon Aykout was sentenced to five years in Oct 2025 after admitting 40 charges over Greek Cypriot properties in the north. TC coverage adds: claim based on 1998 Cyprus–Israel investment treaty; family accuses authorities of undermining the Immovable Property Commission (TMK†, their framing) and says the company operated within the legal framework there (attributed).",
+            "el": "Η οικογένεια Αφίκ/Αϊκούτ διεκδικεί τουλάχιστον €394,6 εκατ. από την Κύπρο στο ICSID, ισχυριζόμενη πολιτική δίωξη· η Κύπρος δεν έχει ακόμη καταθέσει υπεράσπιση, σύμφωνα με την οικογένεια.",
+            "tr": "Afik/Aykut ailesi, ICSID'de Kıbrıs'tan en az 394,6 milyon euro tazminat istiyor; aile, ceza sürecinin siyasi amaçla yürütüldüğünü iddia ediyor."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhAW3k4Chtv/",
+            "https://www.instagram.com/p/DhAhkxHirQ7/",
+            "https://www.instagram.com/p/DhA3y0dK8bP/",
+            "https://www.facebook.com/omegalivecy/posts/pfbid02qcVUnqieThtVGoMsg2WwWMrdJhVyrKniWEjQ376Jshz79UVHBx5dEqZgScuqCiWl"
+          ],
+          "engagement": "IG 51 likes/15 comments; Kıbrıs 34/1; Yenidüzen 37/1; FB OMEGA 39/43 (search snapshot; post-read failed)",
+          "tags": [
+            "property",
+            "ICSID",
+            "Afik",
+            "TMK"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @elam.2008cy",
+          "time": "13:27",
+          "title": "ELAM: \"Once we fought for return, now we count checkpoints\"",
+          "summary": {
+            "en": "budget speech reel (transcript checked): speaker raised in refugeehood with the desire for return; says Türkiye does not even discuss what it imposed half a century ago (his terms attributed), common ground is said to require accepting sovereignty; opening new checkpoints (13 in total, his figure) risks normalising the division (his term); refugees do not want to visit Morphou as tourists/strangers but return as free citizens to homes/property; road is strengthening the Republic with deterrent power, economic/social cohesion and active European role, Greece alongside.",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://www.instagram.com/reel/DhAfn65jImv/"
+          ],
+          "engagement": "30 likes, 1,546 plays",
+          "tags": [
+            "ELAM",
+            "crossings",
+            "return",
+            "refugees"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook/Instagram",
+          "account": "Instagram @policypresscy + Facebook Policypress",
+          "time": "13:43 IG/FB + 15:52/15:53 reel",
+          "title": "\"Cyprus has a majority for peace. But can it translate that majority into electoral success?\"",
+          "summary": {
+            "en": "Loizides, Ioannidis and Psaltis (Charis co-author — own-authored, flagged): in 2025, 79% of Greek Cypriots and 71% of Turkish Cypriots expressed acceptance/tolerance of a bizonal, bicommunal federation, yet communities differ in translating preferences into electoral outcomes; carousel (FB spot-checked) covers CTP's Dec 2026 result as electoral potential for federal-settlement forces, the mobilisation gap, GC pro-reunification voters split across AKEL/DISY, the second-round trap, and a possible shared pre-first-round commitment.",
+            "el": "Το 2025, 79% των Ελληνοκυπρίων και 71% των Τουρκοκυπρίων αποδέχονταν ή ανέχονταν διζωνική δικοινοτική ομοσπονδία, αλλά η πλειοψηφία αυτή δεν μεταφράζεται εξίσου σε εκλογικά αποτελέσματα.",
+            "tr": "2025'te Kıbrıslı Rumların %79'u ve Kıbrıslı Türklerin %71'i iki bölgeli, iki toplumlu federasyonu kabul veya tolere ediyordu; ancak bu çoğunluk seçim sonuçlarına aynı ölçüde yansımıyor."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhAhc80hztU/",
+            "https://www.instagram.com/reel/DhAwPebSc6D/",
+            "https://www.facebook.com/policypresscy/posts/pfbid0T9chQEdWSd898Xv62r6m5ap3JySSF7a2TgasFDmPJi8LY3k5uTbDbvrZCEDkJUw3l",
+            "https://www.facebook.com/reel/997216683136762/"
+          ],
+          "engagement": "IG 66 likes/1 comment; reel 25 likes, 1,162 plays; FB 3/1; FB reel 6 likes",
+          "tags": [
+            "federation",
+            "public opinion",
+            "elections",
+            "Policypress",
+            "must-include"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @cyprusmail_official; @en.philenews",
+          "time": "13:25 + 15:30",
+          "title": "Israeli IWI takes 51% of Limassol drone maker Swarmly",
+          "summary": {
+            "en": "Israel Weapon Industries acquired majority control; Swarmly keeps developing/building in Cyprus, deliveries to comply with Cyprus/EU law (companies' statements); makes VTOL/FPV attack drones, unmanned surface vessels, counter-drone systems.",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhAfdOIG62f/",
+            "https://www.instagram.com/p/DhAtxjIAoG1/"
+          ],
+          "engagement": "196 likes/33 comments; 108/9",
+          "tags": [
+            "defence",
+            "Israel",
+            "drones"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @phileleftheros",
+          "time": "14:46",
+          "title": "Charalambidou attacks Gerapetritis over EuroAsia interconnector",
+          "summary": {
+            "en": "ALMA MP Irini Charalambidou, budget debate, questioned presentation of Greece–Cyprus interconnector (GSI) finances, citing a report of cost over €3bn, and demanded public answers from Greek Foreign Minister Giorgos Gerapetritis on press reports about a relative's business involvement (allegations as reported, unconfirmed here).",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://www.instagram.com/reel/DhAol7zPobE/"
+          ],
+          "engagement": "85 likes/4 comments, 10,631 plays",
+          "tags": [
+            "EuroAsia",
+            "GSI",
+            "Greece",
+            "energy"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook/Instagram",
+          "account": "Instagram @ckombos (5 posts); Facebook Ant1 Live News - Κύπρος; Ministry of Defence Cyprus",
+          "time": "15:48–16:09 IG; 15:36/19:11 FB",
+          "title": "Kombos in London: inaugural Cyprus–UK 2+2 and 4th Strategic Dialogue",
+          "summary": {
+            "en": "Foreign Minister Constantinos Kombos met UK Under-Secretary for Europe Stewart Wood; inaugural 2+2 foreign/defence ministerial with Vasilis Palmas, Wood and Louise Sandher-Jones discussed enhancing defence/security cooperation, Ukraine, Middle East and EU–UK relations; opened 4th Strategic Dialogue, stocktake and 2027 deliverables; statement reel (transcript checked) calls the 2+2 a significant development to be institutionalised, with security at the dialogue's base. Ant1 FB frames talks as covering tuition fees and British bases status (its framing).",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhAv3C6DW8h/",
+            "https://www.instagram.com/p/DhAwEH-IN-7/",
+            "https://www.instagram.com/reel/DhAwOkIIpc8/",
+            "https://www.instagram.com/p/DhAxHifIod2/",
+            "https://www.instagram.com/reel/DhAx0jAoGvi/",
+            "https://www.facebook.com/ant1livenews/posts/pfbid0yx5KKUariEEeQUx9bFQ7SyiVy4r8hw9tVnjAkFNRmjVo3oddiVQd9QZ2MUJkQ8fYl",
+            "https://www.facebook.com/reel/6260178857563459/"
+          ],
+          "engagement": "IG 42; 37; 50; 26; 46 likes (reel 1,207 plays); FB MoD 42 likes/3 comments (search snapshot)",
+          "tags": [
+            "UK",
+            "defence",
+            "bases",
+            "foreign policy"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook/Instagram",
+          "account": "Facebook ΑΚΕΛ - AKEL + Instagram @akel1926",
+          "time": "18:30 FB / 18:31 IG",
+          "title": "AKEL: \"Not one euro for promoting Grivas's memory\" — amendment defeated",
+          "summary": {
+            "en": "AKEL budget amendment to cut any funds for activities/events/memorials/monuments/publications concerning the EOKA B leader was defeated by DISY, DIKO, ELAM and individual MPs (AKEL's account; FB graphic spot-checked: 19 for, 32 against); AKEL calls it choosing falsification of history and heroisation of betrayal (its terms).",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://www.facebook.com/AKEL1926/posts/pfbid02ZePc3TCuj5nWgFMNtkXFeEt6aUgstbHwN3CBXq8V5mrxb46S4iWmaZjuKjeX9giCl",
+            "https://www.instagram.com/p/DhBCauJHF3r/"
+          ],
+          "engagement": "FB 560 likes/100 comments (search snapshot; post-read showed 68 comments); IG 436/32",
+          "tags": [
+            "AKEL",
+            "Grivas",
+            "history",
+            "budget"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @elam.2008cy",
+          "time": "20:10",
+          "title": "ELAM: stricter penalties and property confiscation for \"all usurpers\"",
+          "summary": {
+            "en": "budget speech reel (transcript checked, co-author Sotiris Ioannou): zero tolerance for those living in \"my house\" in Famagusta/Pentadaktylos (speaker's terms); ELAM bill to toughen penal code, raise prison terms, allow multi-million fines and confiscation to remove economic benefit; argues prosecution should apply to every \"usurper\" wherever from, and criticises others for not seeking prosecution of those in the north (his framing).",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://www.instagram.com/reel/DhBNsLLFZ7Y/"
+          ],
+          "engagement": "77 likes/1 comment, 2,428 plays",
+          "tags": [
+            "ELAM",
+            "property",
+            "penalties"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @kibrisdetayhaber",
+          "time": "10:08",
+          "title": "Menelaou assessed Erhürman's proposal; UN succession and Holguín",
+          "summary": {
+            "en": "Detay Kıbrıs citing Phileleftheros: GC negotiator Menelaos Menelaou told RIK radio he viewed positively Guterres/Holguín's assessment as reported in GC press, because Holguín signalled the process will continue under new UN leadership; reference to UNSC resolutions gives same message; next steps will be decided not by the new Secretary-General alone but the Security Council; whether Holguín stays depends on new UN leadership. To Alpha, Menelaou said Guterres's evaluation of his Cyprus involvement since 2017 contained no self-criticism on Crans-Montana, and Guterres remained consistent, focusing in July and at the trilateral on preserving past negotiation gains.",
+            "el": "Ο Μενελάου αξιολόγησε θετικά το σήμα συνέχειας της διαδικασίας υπό τη νέα ηγεσία του ΟΗΕ και είπε ότι τα επόμενα βήματα θα αποφασιστούν από το Συμβούλιο Ασφαλείας, όχι μόνο από τον νέο Γενικό Γραμματέα.",
+            "tr": "Menelaou, sürecin yeni BM liderliğiyle devam edeceği işaretini olumlu bulduğunu ve sonraki adımlara yalnızca yeni Genel Sekreter'in değil Güvenlik Konseyi'nin karar vereceğini söyledi."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhAI6_EiXQ4/"
+          ],
+          "engagement": "0 likes",
+          "tags": [
+            "Menelaou",
+            "Erhürman proposal",
+            "Holguín",
+            "UN",
+            "Crans-Montana"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @kibris.gazetesi",
+          "time": "10:30",
+          "title": "Larnaca martyrs/missing commemoration announced for 23 Dec",
+          "summary": {
+            "en": "ceremony at Larnaca Martyrs' Monument in İskele/Trikomo for Turkish Cypriots killed/missing in the struggle years and 1974 clashes in Larnaca district (organisers' terms); mayor Sermet Nereli and Şehit Aileleri ve Malul Gaziler Derneği president Gürsel Benan to speak, students to read poems.",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhALXH9CpWc/"
+          ],
+          "engagement": "10 likes",
+          "tags": [
+            "commemoration",
+            "missing",
+            "1974"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @kibris.gazetesi; @brt_haber",
+          "time": "11:09 + 11:53",
+          "title": "Erhürman post-election statement: presidency ready to work with all",
+          "summary": {
+            "en": "after local/general elections, Erhürman congratulated those elected, said a new, difficult period begins, called for inclusive mindset change, merit and education, and said the presidency† is ready to work in solidarity with government, opposition, municipalities, mukhtars, institutions and NGOs regardless of political view. No Cyprus-issue content in captions.",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhAP1hCiss1/",
+            "https://www.instagram.com/p/DhAU-Gxl5cy/"
+          ],
+          "engagement": "24; 0 likes",
+          "tags": [
+            "Erhürman",
+            "elections"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @kibris.gazetesi",
+          "time": "16:48",
+          "title": "Shirvanna \"GÖÇ\" (Migration) collection reinterprets Cyprus social memory",
+          "summary": {
+            "en": "Mert Özyürekliler's 12 Dec Girne/Kyrenia show, inspired by his grandmother's migration stories, used keys, wedding dresses, stamps, old sheets and olive leaves; Lapta Hesap İşi and Lefkara lace reinterpreted; sold-out sessions; designer frames fashion as reshaping cultural memory.",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhA2uLPjcvf/"
+          ],
+          "engagement": "542 likes/19 comments",
+          "tags": [
+            "memory",
+            "displacement",
+            "bicommunal crafts"
+          ]
+        },
+        {
+          "community": "INTL",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @un.cyprus",
+          "time": "08:50",
+          "title": "UNFICYP Peace Day festival in Kalopanayiotis (year-in-review)",
+          "summary": {
+            "en": "to mark International Day of Peace in September, UNFICYP joined the Kalopanayiotis festival celebrating unity, dialogue and shared hope for peace across Cyprus.",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dg__8sju5Ql/"
+          ],
+          "engagement": "10 likes",
+          "tags": [
+            "UNFICYP",
+            "peace"
+          ]
+        },
+        {
+          "community": "INTL",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @un.cyprus; @politisnews",
+          "time": "12:51 + 15:21 GC pickup",
+          "title": "All 13 Technical Committees gathered at Ledra Palace",
+          "summary": {
+            "en": "UN Good Offices brought together members of all 13 Technical Committees for a year-end celebration; head Sergiy Illarionov thanked members for unwavering commitment, noting dedication to dialogue makes a tangible difference in daily lives of Greek Cypriots and Turkish Cypriots alike. Politis Greek pickup same.",
+            "el": "Τα Ηνωμένα Έθνη συγκέντρωσαν τα μέλη και των 13 Τεχνικών Επιτροπών στο Λήδρα Πάλας· ο Ιλαριόνοφ ευχαρίστησε τα μέλη για τη δέσμευσή τους στον διάλογο.",
+            "tr": "BM, 13 Teknik Komite'nin tüm üyelerini Ledra Palace'ta bir araya getirdi; Illarionov, üyelerin diyaloğa bağlılığı için teşekkür etti."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhAbmj6Eadd/",
+            "https://www.instagram.com/p/DhAsrarCN8e/"
+          ],
+          "engagement": "81; 1 likes",
+          "tags": [
+            "UN",
+            "Technical Committees",
+            "Ledra Palace",
+            "trust"
+          ]
+        },
+        {
+          "community": "INTL",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram @un.cyprus",
+          "time": "13:22",
+          "title": "Diagne and Force Commander join Sector 2 foot patrol",
+          "summary": {
+            "en": "top UN official in Cyprus Khassim Diagne and Force Commander Lt Gen Mohammad Asadullah Minhazul Alam joined UK UNFICYP peacekeepers for a 7km foot patrol in Sector 2 in heavy rain; patrols across the 180km buffer zone prevent tensions/maintain stability (UN framing).",
+            "el": "",
+            "tr": ""
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhAfJwqkY6I/"
+          ],
+          "engagement": "205 likes/1 comment",
+          "tags": [
+            "UNFICYP",
+            "buffer zone",
+            "UK"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "6 aggregator/graphic Pages (ink.com, Kıbrıs Press, Cyprusnews247, young.turkish.cypriots, MoneyMatters.cy, cyprusnews.com.cy)",
+          "time": "14:36–20:36",
+          "title": "Aggregator wave: Afik/Aykout €394.6m ICSID property claim (6 posts)",
+          "summary": {
+            "en": "Six aggregator/graphic Facebook posts repeated the Afik/Aykout family €394.6m ICSID arbitration claim against Cyprus over the property case, with no new verified facts beyond the core coverage. Lower-weight tier; sample links in document.",
+            "el": "Έξι αναρτήσεις σελίδων-συλλεκτών επανέλαβαν την απαίτηση 394,6 εκατ. ευρώ της οικογένειας Αφίκ/Αϊκούτ στο ICSID για την υπόθεση περιουσιών.",
+            "tr": "Altı toplayıcı/grafik Facebook sayfası, Afik/Aykout ailesinin mülk davasına ilişkin ICSID’de 394,6 milyon avroluk talebini tekrarladı."
+          },
+          "urls": [
+            "https://www.facebook.com/ink.com.official/posts/pfbid02Ez5fLzjyFFk5JF7M73HcQzVbbsFJCp1drUytVAjPVgENYh7mbGvx7iPB4sRXKwml",
+            "https://www.facebook.com/young.turkish.cypriots/posts/pfbid02zLkdodGXkw28V9MwTEvnSyPSMaJ5Viea3HrDoV7p4Ys5rXQuyFH1pXctrSa29HUl"
+          ],
+          "engagement": "6 posts",
+          "tags": [
+            "property",
+            "ICSID",
+            "Afik"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Dış Gündem",
+          "time": "17:25",
+          "title": "Aggregator explainer: Erhürman port/Direct Trade proposal recap",
+          "summary": {
+            "en": "A Türkiye-focused explainer page recapped Erhürman’s New York port-for-Direct-Trade proposal (simultaneous/reversible, no named port, prepared with Ankara), Christodoulides linking it to Varosha/Maraş and Erhürman’s reply that Maraş is nowhere in the proposal, with leaders’ talks expected to restart in January. Lower-weight tier, spot-checked; claims as attributed there.",
+            "el": "Σελίδα-συλλέκτης συνόψισε την πρόταση Ερχιουρμάν για λιμάνι έναντι απευθείας εμπορίου και τη διαφωνία για τα Βαρώσια.",
+            "tr": "Türkiye odaklı bir açıklayıcı sayfa, Erhürman’ın liman karşılığı Doğrudan Ticaret önerisini ve Maraş tartışmasını özetledi."
+          },
+          "urls": [
+            "https://www.facebook.com/reel/3534087060102858/"
+          ],
+          "engagement": "1 post (1 comment)",
+          "tags": [
+            "Erhürman",
+            "Direct Trade",
+            "port",
+            "Varosha"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook/Instagram",
+          "account": "«Έρευνες για Δικοινοτικές Σχέσεις 2007-σήμερα/Bicommunal Research 2007-today» (own Page) + cross-posts + @cpsaltis111",
+          "time": "09:00 EN / 13:00 EL / 18:00 TR",
+          "title": "Own-page output Day 4: today’s contact can close yesterday’s trust gap",
+          "summary": {
+            "en": "Charis’s own research series Day 4 (802 Greek Cypriots and 718 Turkish Cypriots from 54 formerly mixed villages; present-day contact linked to more positive attitudes and higher trust whatever past contact/conflict experiences), published EN 09:00 (6 views), EL 13:00 (11 views), TR 18:00 (3 views), with four Page cross-posts and Instagram @cpsaltis111 17:00 (4 likes). Own output, not external coverage.",
+            "el": "Ημέρα 4 της σειράς ερευνών του Χάρη (802 Ελληνοκύπριοι και 718 Τουρκοκύπριοι από 54 πρώην μικτά χωριά), EN 09:00, EL 13:00, TR 18:00 — δική του παραγωγή, όχι εξωτερική κάλυψη.",
+            "tr": "Charis’in araştırma serisinin 4. günü (54 eski karma köyden 802 Kıbrıslı Rum ve 718 Kıbrıslı Türk), EN 09.00, EL 13.00, TR 18.00 — kendi üretimi, dış kapsama değil."
+          },
+          "urls": [
+            "https://facebook.com/100063518044132/posts/pfbid027pMa7TWMHE9FMbm9qf2KXCw1NgBZNc3iq1gSMpEzFRXdDGLadNmUgd2C494Lqn5Rl/",
+            "https://www.instagram.com/p/Dg4gJG3jzNO/"
+          ],
+          "engagement": "EN 6 views; EL 11; TR 3; IG 4 likes",
+          "tags": [
+            "own-page",
+            "research series",
+            "contact",
+            "trust"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "label": "Tuesday 15 December 2026",
