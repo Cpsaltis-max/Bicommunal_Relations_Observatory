@@ -6,10 +6,10 @@
       "label": "Thursday 17 December 2026",
       "context": "Social coverage centred on the Atlılar funeral of the 12 Turkish Cypriots identified by the Committee on Missing Persons and on Schengen/Green Line arrangements — Turkish Cypriot reporting that crossing easements for family members would be preserved, Greek Cypriot coverage of Annita Demetriou’s Cyprus-issue briefing of Slovakia’s Raši and Slovak Schengen support — with the Aykout property aftershock, AKEL on refugees selling northern property, MEPs on 1974 sexual violence, the US Eastern Mediterranean Gateway Act, UN Holguín Consultative Body year-in-review and an EU–Türkiye/Cyprus-condition aggregator wave. Counts: 23 entries (11 GC incl. 1 own-page, 9 TC incl. 3 aggregator clusters, 3 INTL; core 19 + aggregator 3 + own-page 1), Facebook/Instagram only.",
       "counts": {
-        "GC": 11,
-        "TC": 9,
+        "GC": 13,
+        "TC": 10,
         "INTL": 3,
-        "total": 23
+        "total": 26
       },
       "items": [
         {
@@ -553,6 +553,67 @@
             "memory",
             "mixed villages"
           ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Facebook · Cyprus Mail",
+          "time": "12:03",
+          "title": "Cyprus Mail: new expropriation law, faster compensation",
+          "summary": {
+            "en": "Cyprus Mail reports a new expropriation law promising faster compensation for property owners.",
+            "el": "Η Cyprus Mail αναφέρει νέο νόμο απαλλοτριώσεων με ταχύτερη αποζημίωση ιδιοκτητών.",
+            "tr": "Cyprus Mail, mülk sahiplerine daha hızlı tazminat vaat eden yeni kamulaştırma yasasını aktarıyor."
+          },
+          "urls": [],
+          "engagement": "2,975 views",
+          "tags": [
+            "property",
+            "mcl-census"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Facebook · Dialogos",
+          "time": "15:27",
+          "title": "Dialogos: refugee rent allowance proof and backdating",
+          "summary": {
+            "en": "Dialogos explains proof accepted for refugee rent allowance and when backdated payments are made.",
+            "el": "Ο Διάλογος εξηγεί αποδείξεις για προσφυγικό επίδομα ενοικίου και αναδρομικές πληρωμές.",
+            "tr": "Dialogos, mülteci kira yardımı için kabul edilen kanıtı ve geriye dönük ödemeleri açıklıyor."
+          },
+          "urls": [],
+          "engagement": "757 views",
+          "tags": [
+            "refugees",
+            "property",
+            "mcl-census"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Facebook · Kıbrıs Detay",
+          "time": "10:08",
+          "title": "Kıbrıs Detay opinion: what matters is a permanent solution",
+          "summary": {
+            "en": "Kıbrıs Detay opinion argues what matters is a permanent solution.",
+            "el": "Άρθρο γνώμης στη Kıbrıs Detay υποστηρίζει ότι σημασία έχει η μόνιμη λύση.",
+            "tr": "Kıbrıs Detay yorumu, önemli olanın kalıcı çözüm olduğunu savunuyor."
+          },
+          "urls": [
+            "https://www.kibrisdetay.com/2026/12/17/onemli-olan-kalici-cozum/"
+          ],
+          "engagement": "",
+          "tags": [
+            "opinion",
+            "settlement",
+            "mcl-census"
+          ]
         }
       ]
     },
@@ -561,10 +622,10 @@
       "label": "Wednesday 16 December 2026",
       "context": "Social coverage centred on the Afik/Aykout €394.6m ICSID property claim (Greek and Turkish Cypriot core posts plus a six-post aggregator wave), Policypress’s “majority for peace” analysis co-authored by Charis (79% Greek Cypriot / 71% Turkish Cypriot acceptance or tolerance of a bizonal, bicommunal federation in 2025, not yet translating electorally), Menelaou’s assessment of Erhürman’s proposal, Schengen/Green Line developments, and the UN Technical Committees’ year-end gathering at Ledra Palace. Counts: 24 entries (16 GC incl. 1 own-page and 1 aggregator cluster, 5 TC incl. 1 aggregator cluster, 3 INTL; core 21 + aggregator 2 + own-page 1), Facebook/Instagram only.",
       "counts": {
-        "GC": 16,
-        "TC": 5,
+        "GC": 18,
+        "TC": 8,
         "INTL": 3,
-        "total": 24
+        "total": 29
       },
       "items": [
         {
@@ -1129,6 +1190,106 @@
             "research series",
             "contact",
             "trust"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Facebook · Politis",
+          "time": "07:00",
+          "title": "Politis: proposals made knowing the other side cannot accept them",
+          "summary": {
+            "en": "Politis notes a negotiating side sometimes tables a proposal knowing the other could never accept it.",
+            "el": "Ο Πολίτης σημειώνει ότι μια πλευρά υποβάλλει πρόταση γνωρίζοντας ότι η άλλη δεν θα μπορούσε να την αποδεχτεί.",
+            "tr": "Politis, bir tarafın bazen diğer tarafın kabul edemeyeceğini bilerek öneri sunduğunu belirtiyor."
+          },
+          "urls": [],
+          "engagement": "5,344 views; 6 reactions; 2 comments",
+          "tags": [
+            "negotiations",
+            "opinion",
+            "mcl-census"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Facebook · Philenews",
+          "time": "15:13",
+          "title": "Philenews: Kastro height above Pyroi, near new Athienou crossing route",
+          "summary": {
+            "en": "Philenews profiles the strategic Kastro height 1.5 km from the new Athienou–Pyroi–Aglantzia route.",
+            "el": "Ο Φιλελεύθερος παρουσιάζει το στρατηγικό ύψωμα Κάστρο, 1,5 χλμ από τη νέα διαδρομή Αθηένου–Πυροΐου–Αγλαντζιάς.",
+            "tr": "Philenews, yeni Athienou–Pyroi–Aglantzia güzergâhına 1,5 km mesafedeki stratejik Kastro tepesini tanıtıyor."
+          },
+          "urls": [],
+          "engagement": "17,014 views; 25 reactions; 5 shares",
+          "tags": [
+            "crossings",
+            "Pyroi",
+            "mcl-census"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Facebook · Kıbrıs Postası",
+          "time": "07:43",
+          "title": "Şahmaran: who missed the opportunities in the Cyprus problem?",
+          "summary": {
+            "en": "Erçin Şahmaran asks who missed opportunities in the Cyprus problem.",
+            "el": "Ο Erçin Şahmaran ρωτά ποιος έχασε τις ευκαιρίες στο Κυπριακό.",
+            "tr": "Erçin Şahmaran, Kıbrıs sorununda fırsatları kimin kaçırdığını soruyor."
+          },
+          "urls": [],
+          "engagement": "386 views; 8 shares",
+          "tags": [
+            "opinion",
+            "negotiations",
+            "mcl-census"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Facebook · Kıbrıs Gazetesi",
+          "time": "18:24",
+          "title": "Tatar at “Blue Homeland and Cyprus” conference, Kahramanmaraş",
+          "summary": {
+            "en": "Former Turkish Cypriot leader Ersin Tatar attended the “Blue Homeland and Cyprus” conference in Kahramanmaraş.",
+            "el": "Ο πρώην Τουρκοκύπριος ηγέτης Ερσίν Τατάρ συμμετείχε στο συνέδριο «Γαλάζια Πατρίδα και Κύπρος» στο Καχραμάνμαρας.",
+            "tr": "Eski Kıbrıslı Türk lider Ersin Tatar, Kahramanmaraş’taki “Mavi Vatan ve Kıbrıs” konferansına katıldı."
+          },
+          "urls": [],
+          "engagement": "333 views",
+          "tags": [
+            "Tatar",
+            "Mavi Vatan",
+            "mcl-census"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Facebook · Kıbrıs Gazetesi",
+          "time": "20:11",
+          "title": "Guterres final press conference: strong states ignoring law licence others",
+          "summary": {
+            "en": "Kıbrıs reports Guterres warning powerful states violating international law licence others to do the same.",
+            "el": "Η Kıbrıs μεταφέρει προειδοποίηση Γκουτέρες ότι ισχυρά κράτη που παραβιάζουν το διεθνές δίκαιο δίνουν άδεια και σε άλλα.",
+            "tr": "Kıbrıs, Guterres’in güçlü devletlerin uluslararası hukuku ihlalinin başkalarına da ruhsat verdiği uyarısını aktarıyor."
+          },
+          "urls": [],
+          "engagement": "1,098 views",
+          "tags": [
+            "UN",
+            "Guterres",
+            "mcl-census"
           ]
         }
       ]
