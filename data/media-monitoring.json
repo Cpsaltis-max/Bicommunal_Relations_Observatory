@@ -1,6 +1,366 @@
 {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "days": [
+    {
+      "date": "2026-12-17",
+      "label": "Thursday 17 December 2026",
+      "context": "A week after the 10 December New York trilateral, Greek Cypriot coverage turned from the leaders’ exchange to its European and domestic aftershocks: Philenews opinion linked the Cyprus problem to EU–Turkey relations, Politis columns marked the end of the Guterres era as a decade lost and refused to call habituation to division peace, and the Schengen file dominated news — Karsera Christodoulides insisting Cyprus will not join “half of Schengen” with Green Line checks continuing, and Slovakia reiterating support for a settlement and Schengen accession. Both sides’ press carried the funeral of 12 Turkish Cypriots killed in 1974 and identified by the Committee on Missing Persons, with Erhürman calling the missing issue humanitarian and above politics; Turkish Cypriot coverage also carried UN praise for the bicommunal technical committees and CTP’s Candan backing the four crossings while expecting no friction with Ankara despite the federation-versus-two-state divide. Property (Fitiris: rights non-negotiable; DISY questioning the Aykut transfer), the US House Eastern Mediterranean Gateway Act, Kronos gas works and a buffer-zone planetarium festival completed the day. Counts: press 11 Greek Cypriot + 3 Turkish Cypriot merged entries.",
+      "counts": {
+        "GC": 11,
+        "TC": 3,
+        "total": 14
+      },
+      "items": [
+        {
+          "community": "GC",
+          "title": "Philenews opinion: the EU and the linkage of the Cyprus problem with EU–Turkey relations",
+          "date": "17 Dec 2026 (collector candidate, published 2026-12-17T05:03:43Z)",
+          "source": "Philenews/Phileleftheros",
+          "category": "opinion/analysis (headline framing; author not retrieved)",
+          "actor": "author not retrieved; subject EU–Turkey relations and the Cyprus problem",
+          "headline": "«Η Ε.Ε. και η διασύνδεση Κυπριακού με τα ευρωτουρκικά»",
+          "urls": [],
+          "summary": {
+            "en": "Philenews publishes an opinion/analysis piece on the EU and the linkage between the Cyprus problem and EU–Turkey relations, following the 15 December enlargement conclusions that reaffirmed that link and President Christodoulides's 16 December description of them as a strong message to Ankara. The piece's own argument and author were not retrieved, so no position is attributed to it beyond its headline framing.",
+            "el": "Ο Φιλελεύθερος δημοσιεύει άρθρο άποψης/ανάλυσης για την Ε.Ε. και τη διασύνδεση του Κυπριακού με τα ευρωτουρκικά, μετά τα συμπεράσματα διεύρυνσης της 15ης Δεκεμβρίου που επιβεβαίωσαν τη σύνδεση αυτή και τον χαρακτηρισμό τους από τον Πρόεδρο Χριστοδουλίδη στις 16 Δεκεμβρίου ως ισχυρό μήνυμα προς την Άγκυρα. Το επιχείρημα και ο συγγραφέας του άρθρου δεν ανακτήθηκαν, οπότε δεν του αποδίδεται θέση πέραν του τίτλου.",
+            "tr": "Fileleftheros, 15 Aralık'ta bu bağı teyit eden genişleme sonuçlarının ve Cumhurbaşkanı Hristodulidis'in 16 Aralık'ta bunları Ankara'ya güçlü bir mesaj olarak nitelendirmesinin ardından, AB ve Kıbrıs sorunu ile AB-Türkiye ilişkileri arasındaki bağ üzerine bir görüş/analiz yazısı yayımlıyor. Yazının argümanı ve yazarı elde edilemediğinden, başlığının ötesinde kendisine bir tutum atfedilmiyor."
+          },
+          "tags": [
+            "EU",
+            "Turkey",
+            "enlargement",
+            "opinion"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Planetarium in the Nicosia buffer zone: bicommunal Under One Sky festival",
+          "date": "17 Dec 2026 (collector candidate, published 2026-12-17T06:47:31Z); festival 19 Dec 2026",
+          "source": "Philenews/Phileleftheros",
+          "category": "news (bicommunal event)",
+          "actor": "Under One Sky organising team; UN Youth Champions for Environment and Peace (UNFICYP/British Council); Goethe-Institut Cyprus",
+          "headline": "«Πλανητάριο στη νεκρή ζώνη της Λευκωσίας»",
+          "urls": [
+            "https://www.goethe.de/ins/cy/el/ver.cfm?event_id=27404232"
+          ],
+          "summary": {
+            "en": "Philenews reports a planetarium being set up in the Nicosia buffer zone for the bicommunal Under One Sky astronomy festival on 19 December at the Goethe-Institut Cyprus/Ledra Palace area, created by seven young people from across Cyprus under the UN Youth Champions for Environment and Peace 2026 programme. The programme includes a light-pollution talk, a Technical Committee on Environment contribution, planetarium shows and night-sky stories in English, Greek and Turkish.",
+            "el": "Ο Φιλελεύθερος αναφέρει πλανητάριο στη νεκρή ζώνη της Λευκωσίας για το δικοινοτικό φεστιβάλ αστρονομίας Under One Sky στις 19 Δεκεμβρίου στο Ινστιτούτο Γκαίτε Κύπρου/Λήδρα Πάλας, που δημιούργησαν επτά νέοι από όλη την Κύπρο στο πλαίσιο του προγράμματος UN Youth Champions for Environment and Peace 2026. Το πρόγραμμα περιλαμβάνει ομιλία για τη φωτορύπανση, συμβολή της Τεχνικής Επιτροπής για το Περιβάλλον, προβολές πλανηταρίου και ιστορίες για τον νυχτερινό ουρανό στα αγγλικά, ελληνικά και τουρκικά.",
+            "tr": "Fileleftheros, UN Youth Champions for Environment and Peace 2026 programı kapsamında Kıbrıs'ın dört yanından yedi gencin oluşturduğu, 19 Aralık'ta Goethe-Institut Kıbrıs/Ledra Palace bölgesinde düzenlenecek iki toplumlu Under One Sky astronomi festivali için Lefkoşa ara bölgesinde bir planetaryum kurulduğunu bildiriyor. Programda ışık kirliliği konuşması, Çevre Teknik Komitesinin katkısı, planetaryum gösterimleri ve İngilizce, Yunanca ve Türkçe gece gökyüzü hikâyeleri yer alıyor."
+          },
+          "tags": [
+            "bicommunal event",
+            "buffer zone",
+            "youth",
+            "environment",
+            "UNFICYP"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Marios Dimitriou (Philenews): the houses behind the fence",
+          "date": "17 Dec 2026 (print column, via RIK press review opened in full)",
+          "source": "Philenews/Phileleftheros",
+          "category": "opinion (personal column)",
+          "actor": "Marios Dimitriou",
+          "headline": "original Greek headline not retrieved; English aggregator title: \"The houses behind the fence\"; RIK Turkish rendering: «Çitin Ardındaki Evler»",
+          "urls": [
+            "https://tr.news.rik.cy/tr/article/2026/12/17/kibris-rum-gazetelerinden-17122026/"
+          ],
+          "summary": {
+            "en": "Dimitriou recalls meeting displaced former neighbours from Kato Deryneia and revisiting, after the Deryneia crossing opened in November 2018, ruined family homes cut through by barbed wire on the corridor towards fenced-off Varosha. He describes the road and fences as new and only the houses old and abandoned, and the unresolved question of what his generation is to do with the homes its parents built.",
+            "el": "Ο Δημητρίου θυμάται συνάντηση με εκτοπισμένους πρώην γείτονες από την Κάτω Δερύνεια και την επίσκεψη, μετά το άνοιγμα του οδοφράγματος Δερύνειας τον Νοέμβριο 2018, σε ερειπωμένα σπίτια που διαπερνά συρματόπλεγμα στον διάδρομο προς τα περίκλειστα Βαρώσια. Περιγράφει τον δρόμο και τα συρματοπλέγματα καινούργια και μόνο τα σπίτια παλιά και εγκαταλελειμμένα, και το άλυτο ερώτημα τι θα κάνει η γενιά του με τα σπίτια που έχτισαν οι γονείς τους.",
+            "tr": "Dimitriu, Aşağı Derinya'dan yerinden edilmiş eski komşularla buluşmayı ve Derinya geçiş noktasının Kasım 2018'de açılmasının ardından, kapalı Maraş'a uzanan koridorda dikenli tellerin içinden geçtiği yıkık aile evlerini yeniden ziyaret etmeyi anlatıyor. Yolun ve tellerin yeni, yalnızca evlerin eski ve terk edilmiş olduğunu ve kuşağının ebeveynlerinin inşa ettiği evlerle ne yapacağı sorusunun çözümsüz kaldığını yazıyor."
+          },
+          "tags": [
+            "opinion",
+            "displacement",
+            "Deryneia",
+            "Varosha",
+            "crossings"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Kyriakos Pieridis (Politis): Guterres departs, a decade lost",
+          "date": "17 Dec 2026 (print guest column, via RIK press review opened in full)",
+          "source": "Politis",
+          "category": "opinion",
+          "actor": "Kyriakos Pieridis",
+          "headline": "original Greek headline not retrieved; English Politis-frontend title: \"Guterres Departs, a Decade Lost\"; RIK Turkish rendering: «Guterres Gidiyor, Bir on yıl daha kaybettik»",
+          "urls": [
+            "https://tr.news.rik.cy/tr/article/2026/12/17/kibris-rum-gazetelerinden-17122026/",
+            "https://english-politis-frontend-5ck.pages.dev/opinion/1082989/guterres-departs-a-decade-lost"
+          ],
+          "summary": {
+            "en": "Pieridis argues Guterres leaves a merely \"living process\" — two more crossings with no opening deadline and a three-month progress report to his successor — and asks who bears responsibility for almost a decade of stagnation since Crans-Montana. He says no substantial development is likely before the February 2028 presidential election, accuses President Christodoulides of avoiding commitment to the Guterres Framework's six points and to timetables (attributed criticism), and urges the next Secretary-General to demand full ownership of result-oriented negotiations from the leaders.",
+            "el": "Ο Πιερίδης υποστηρίζει ότι ο Γκουτέρες αφήνει απλώς μια «ζωντανή διαδικασία» — δύο ακόμη οδοφράγματα χωρίς προθεσμία ανοίγματος και έκθεση προόδου σε τρεις μήνες προς τον διάδοχό του — και ρωτά ποιος φέρει την ευθύνη για σχεδόν μία δεκαετία στασιμότητας από το Κραν Μοντανά. Λέει ότι ουσιαστική εξέλιξη είναι απίθανη πριν από τις προεδρικές του Φεβρουαρίου 2028, κατηγορεί τον Πρόεδρο Χριστοδουλίδη ότι αποφεύγει δέσμευση στα έξι σημεία του Πλαισίου Γκουτέρες και σε χρονοδιαγράμματα, και καλεί τον επόμενο Γενικό Γραμματέα να απαιτήσει πλήρη ανάληψη ευθύνης από τους ηγέτες για διαπραγματεύσεις με στόχο το αποτέλεσμα.",
+            "tr": "Pieridis, Guterres'in yalnızca \"yaşayan bir süreç\" — açılış tarihi olmayan iki yeni geçiş noktası ve halefine üç ay içinde ilerleme raporu — bıraktığını savunuyor ve Crans-Montana'dan bu yana yaklaşık on yıllık durgunluğun sorumluluğunu kimin taşıdığını soruyor. Şubat 2028 cumhurbaşkanlığı seçiminden önce esaslı bir gelişmenin olası olmadığını, Cumhurbaşkanı Hristodulidis'in Guterres Çerçevesinin altı noktasına ve takvimlere bağlanmaktan kaçındığını söylüyor ve bir sonraki Genel Sekreteri liderlerden sonuç odaklı müzakerelerin tam sorumluluğunu üstlenmelerini istemeye çağırıyor."
+          },
+          "tags": [
+            "opinion",
+            "UN",
+            "Guterres",
+            "negotiations",
+            "crossings",
+            "convergences"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Giorgos Tzivas (Politis): crossings, and refusing to call habituation to division peace",
+          "date": "17 Dec 2026 (print column, via RIK press review opened in full)",
+          "source": "Politis",
+          "category": "opinion",
+          "actor": "Giorgos Tzivas, quoting Fidias Hadjicharalambou (Cyprus Astronomy Organisation)",
+          "headline": "original Greek headline not retrieved; RIK Turkish rendering: «Sesin Olduğu Yerde Çöl Olmaz» (\"Where there is a voice, there is no desert\")",
+          "urls": [
+            "https://tr.news.rik.cy/tr/article/2026/12/17/kibris-rum-gazetelerinden-17122026/"
+          ],
+          "summary": {
+            "en": "Tzivas endorses Hadjicharalambou's text warning that celebrating new crossing points risks treating easier management of division as progress: confidence-building measures open roads for the communities to meet, he argues, but nobody answers who will demolish the walls separating them. The quoted text rejects a more humane, better-connected status quo (its attributed terms include partition and occupation) and says its author dreamed not of a Cyprus with more crossings but of one with none.",
+            "el": "Ο Τζίβας προσυπογράφει κείμενο του Χατζηχαραλάμπους που προειδοποιεί ότι ο πανηγυρισμός για νέα οδοφράγματα κινδυνεύει να θεωρεί πρόοδο την ευκολότερη διαχείριση της διαίρεσης: τα μέτρα οικοδόμησης εμπιστοσύνης ανοίγουν δρόμους για να συναντιούνται οι κοινότητες, υποστηρίζει, αλλά κανείς δεν απαντά ποιος θα γκρεμίσει τα τείχη που τις χωρίζουν. Το παρατιθέμενο κείμενο απορρίπτει ένα πιο ανθρώπινο, καλύτερα συνδεδεμένο στάτους κβο και λέει ότι ο συγγραφέας του ονειρεύτηκε όχι Κύπρο με περισσότερα οδοφράγματα αλλά χωρίς κανένα.",
+            "tr": "Tzivas, yeni geçiş noktalarını kutlamanın bölünmüşlüğün daha kolay yönetilmesini ilerleme sayma riski taşıdığı uyarısında bulunan Haciharalambus'un metnini destekliyor: güven artırıcı önlemler toplulukların buluşması için yollar açıyor, ancak onları ayıran duvarları kimin yıkacağını kimse yanıtlamıyor, diyor. Alıntılanan metin daha insani, daha iyi bağlantılı bir statükoyu reddediyor ve yazarının daha çok geçiş noktası olan bir Kıbrıs değil, hiç geçiş noktası olmayan bir Kıbrıs hayal ettiğini söylüyor."
+          },
+          "tags": [
+            "opinion",
+            "crossings",
+            "confidence-building measures",
+            "division"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Karsera Christodoulides: Cyprus will not join \"half of Schengen\"; Green Line checks to continue",
+          "date": "17 Dec 2026 (Cyprus Mail 17:02 via aggregator opened; CNA 16:04, updated 17:15)",
+          "source": "Cyprus Mail, CNA (merged)",
+          "category": "statement / news (House foreign affairs committee)",
+          "actor": "Philippa Karsera Christodoulides, Foreign Ministry Schengen and Consular Affairs director; AKEL MP Giorgos Loukaides; committee chair Giorgos Karoullas",
+          "headline": "\"Cyprus will not join ‘half of Schengen’, Karsera insists\" (Cyprus Mail); \"No EU member state objects to Cyprus joining Schengen, Foreign Ministry official tells the parliament\" (CNA)",
+          "urls": [
+            "https://hermesnews.app/en/article/cmxroxx6p0iwj211zuelk0hwz/cyprus-will-not-join-half-of-schengen-karsera-insists",
+            "https://www.cna.org.cy/en/politics/article/11371443/no-eu-member-state-objects-to-cyprus-joining-schengen-foreign-ministry-official-tells-the-parliament"
+          ],
+          "summary": {
+            "en": "Karsera Christodoulides told MPs no EU member state has raised a political objection to Cyprus joining Schengen, the technical assessment is complete and the file is with member states for a final, unanimous decision, with no date set. Pre-departure identity checks would preserve Green Line flexibility — simple identification for EU citizens, legality-of-entry checks for third-country nationals, who arriving via Tymbou (Ercan) or the Kyrenia/Famagusta ports would generally be unable to travel onward into Schengen — so no entry/exit system would be needed at the nine, soon 14, crossing points; a supplementary legal instrument would record existing Green Line checks until a settlement, without making the Line an external border. AKEL's Loukaides warned additional checks could turn the ceasefire line into a de facto external border and spoke of \"half Schengen\" (attributed terms).",
+            "el": "Η Καρσερά Χριστοδουλίδη είπε στους βουλευτές ότι κανένα κράτος μέλος δεν έχει διατυπώσει πολιτική ένσταση για την ένταξη της Κύπρου στο Σένγκεν, η τεχνική αξιολόγηση ολοκληρώθηκε και ο φάκελος βρίσκεται στα κράτη μέλη για τελική ομόφωνη απόφαση, χωρίς ημερομηνία. Οι έλεγχοι ταυτότητας πριν την αναχώρηση θα διατηρήσουν την ευελιξία της Πράσινης Γραμμής — απλή ταυτοποίηση για πολίτες ΕΕ, έλεγχος νομιμότητας εισόδου για υπηκόους τρίτων χωρών, οι οποίοι φθάνοντας μέσω Τύμπου (Ercan) ή των λιμανιών Κερύνειας/Αμμοχώστου γενικά δεν θα μπορούν να ταξιδέψουν στο Σένγκεν — ώστε να μη χρειάζεται σύστημα εισόδου/εξόδου στα εννέα, σύντομα 14, σημεία διέλευσης· συμπληρωματικό νομικό εργαλείο θα καταγράφει τους υφιστάμενους ελέγχους μέχρι τη λύση, χωρίς η Γραμμή να γίνεται εξωτερικό σύνορο. Ο Λουκαΐδης του ΑΚΕΛ προειδοποίησε ότι οι πρόσθετοι έλεγχοι μπορεί να καταστήσουν τη γραμμή κατάπαυσης του πυρός ντε φάκτο εξωτερικό σύνορο και μίλησε για «μισό Σένγκεν».",
+            "tr": "Karsera Hristodulidis milletvekillerine hiçbir AB üyesi ülkenin Kıbrıs'ın Schengen'e katılımına siyasi itiraz yükseltmediğini, teknik değerlendirmenin tamamlandığını ve dosyanın nihai oybirliği kararı için üye ülkelerde olduğunu, tarih belirlenmediğini söyledi. Kalkış öncesi kimlik kontrolleri Yeşil Hat esnekliğini koruyacak — AB vatandaşları için basit kimlik tespiti, üçüncü ülke vatandaşları için giriş yasallığı kontrolü; Tymbou (Ercan) veya Girne/Mağusa limanlarından gelenler genellikle Schengen'e devam edemeyecek — böylece dokuz, yakında 14 geçiş noktasında giriş/çıkış sistemine gerek kalmayacak; tamamlayıcı bir hukuki araç, Hat'ı dış sınır yapmadan, çözüme kadar mevcut kontrolleri kaydedecek. AKEL'li Loukaides ek kontrollerin ateşkes hattını fiilen dış sınıra çevirebileceği uyarısında bulundu ve \"yarım Schengen\"den söz etti."
+          },
+          "tags": [
+            "Schengen",
+            "Green Line",
+            "crossings",
+            "EU",
+            "AKEL"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Slovakia reiterates support for Cyprus settlement and Schengen accession",
+          "date": "17 Dec 2026 (Cyprus Mail 17:16 via aggregator opened; CNA 14:31, updated 15:13)",
+          "source": "Cyprus Mail, CNA (merged)",
+          "category": "statement / news",
+          "actor": "Slovak National Council president Richard Raši; House president Annita Demetriou",
+          "headline": "\"Slovakia reiterates support for Cyprus solution, Schengen accession\" (Cyprus Mail); \"Slovakia's National Council Speaker expresses support to Cyprus's Schengen membership\" (CNA)",
+          "urls": [
+            "https://hermesnews.app/en/article/cmxrph5mj0ixp211z15dfbfel/slovakia-reiterates-support-for-cyprus-solution-schengen-accession",
+            "https://www.cna.org.cy/en/politics/article/11370699/slovakia-s-national-council-speaker-expresses-support-to-cyprus-s-schengen-membership"
+          ],
+          "summary": {
+            "en": "After meeting in Nicosia, Raši reaffirmed Slovakia's support for the Republic of Cyprus's sovereignty and territorial integrity, a settlement in accordance with UN Security Council resolutions, international law and EU law, and Cyprus's Schengen accession. Demetriou said the partnership rests on shared values and called the visit a strong political message of unity and determination to work together.",
+            "el": "Μετά τη συνάντηση στη Λευκωσία, ο Ράσι επανεπιβεβαίωσε τη στήριξη της Σλοβακίας στην κυριαρχία και εδαφική ακεραιότητα της Κυπριακής Δημοκρατίας, σε λύση σύμφωνα με τα ψηφίσματα του Συμβουλίου Ασφαλείας, το διεθνές δίκαιο και το δίκαιο της ΕΕ, και στην ένταξη της Κύπρου στο Σένγκεν. Η Δημητρίου είπε ότι η εταιρική σχέση βασίζεται σε κοινές αξίες και χαρακτήρισε την επίσκεψη ισχυρό πολιτικό μήνυμα ενότητας.",
+            "tr": "Lefkoşa'daki görüşmenin ardından Raši, Slovakya'nın Kıbrıs Cumhuriyeti'nin egemenliğine ve toprak bütünlüğüne, BM Güvenlik Konseyi kararlarına, uluslararası hukuka ve AB hukukuna uygun bir çözüme ve Kıbrıs'ın Schengen katılımına desteğini yineledi. Dimitriu ortaklığın paylaşılan değerlere dayandığını söyledi ve ziyareti güçlü bir birlik mesajı olarak nitelendirdi."
+          },
+          "tags": [
+            "Slovakia",
+            "settlement",
+            "Schengen",
+            "EU",
+            "UN Security Council"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Fitiris: property rights non-negotiable; DISY questions Aykut transfer",
+          "date": "17 Dec 2026 (Cyprus Mail 14:02 via aggregator opened; CNA item 15:36 same statements)",
+          "source": "Cyprus Mail, CNA (merged)",
+          "category": "statement / news (property / legal follow-up)",
+          "actor": "Justice Minister Costas Fitiris; DISY",
+          "headline": "\"Property rights non-negotiable says Fitiris, Disy questions Aykut transfer\" (Cyprus Mail)",
+          "urls": [
+            "https://hermesnews.app/en/article/cmxriiglr0if3211zwo23s20y/property-rights-non-negotiable-says-fitiris-disy-questions-aykut-transfer",
+            "https://cna.org.cy/ar/article/11371203/وزير-العدل-يؤكد-أن-حماية-حقوق-الملكية-للمواطنين-واجب-أساسي-على-الدولة"
+          ],
+          "summary": {
+            "en": "Amid the Aykut family's almost €400m arbitration claim, Fitiris said protecting citizens' property rights and supporting those who report usurpation (attributed term) is a fundamental obligation of a rule-of-law state, which the Republic fulfils with determination and legal consistency, and that arrest warrants against Simon Aykut's sons remain in force. DISY questioned whether the government had adequately safeguarded the Republic's interests before consenting to Aykut's transfer to Israel.",
+            "el": "Εν μέσω της διεκδίκησης σχεδόν 400 εκατ. ευρώ της οικογένειας Αϊκούτ μέσω διαιτησίας, ο Φυτιρής είπε ότι η προστασία των περιουσιακών δικαιωμάτων των πολιτών και η στήριξη όσων καταγγέλλουν σφετερισμό αποτελούν θεμελιώδη υποχρέωση κράτους δικαίου, την οποία η Δημοκρατία εκπληρώνει με αποφασιστικότητα και νομική συνέπεια, και ότι τα εντάλματα σύλληψης κατά των γιων του Σιμόν Αϊκούτ παραμένουν σε ισχύ. Ο ΔΗΣΥ αμφισβήτησε αν η κυβέρνηση διασφάλισε επαρκώς τα συμφέροντα της Δημοκρατίας πριν συναινέσει στη μεταφορά του Αϊκούτ στο Ισραήλ.",
+            "tr": "Aykut ailesinin yaklaşık 400 milyon avroluk tahkim talebi ortasında Fitiris, vatandaşların mülkiyet haklarını korumanın ve gaspı bildirenleri desteklemenin hukuk devletinin temel yükümlülüğü olduğunu, Cumhuriyetin bunu kararlılık ve hukuki tutarlılıkla yerine getirdiğini ve Simon Aykut'un oğullarına yönelik tutuklama emirlerinin yürürlükte kaldığını söyledi. DİSİ, hükümetin Aykut'un İsrail'e nakline onay vermeden önce Cumhuriyetin çıkarlarını yeterince koruyup korumadığını sorguladı."
+          },
+          "tags": [
+            "property",
+            "Aykut",
+            "arbitration",
+            "DISY",
+            "justice"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Funeral held for 12 Turkish Cypriots killed in 1974",
+          "date": "17 Dec 2026, 19:55 (Cyprus Mail, via aggregator opened; collector candidate published 2026-12-17T17:55:02Z)",
+          "source": "Cyprus Mail",
+          "category": "news (missing persons)",
+          "actor": "Committee on Missing Persons; Turkish Cypriot leader Tufan Erhürman and CTP leader Sıla Usar İncirli attended (per reporting)",
+          "headline": "\"Funeral held for 12 Turkish Cypriots killed in 1974\"",
+          "urls": [
+            "https://hermesnews.app/en/article/cmxrv70530j94211zzllm14ta/funeral-held-for-12-turkish-cypriots-killed-in-1974"
+          ],
+          "summary": {
+            "en": "A funeral was held in Aloa for 12 Turkish Cypriots, five of them children aged three to 17, killed by the Greek Cypriot EOKA-B paramilitary group in Aloa, Maratha and Santalaris in August 1974, after their remains were exhumed and identified by the Committee on Missing Persons. The 12, from the Hasan, Mehmet Naci and related families, were laid to rest in Aloa; a total of 126 Turkish Cypriots were killed in the three villages on 14 August 1974, the report notes.",
+            "el": "Τελέστηκε στην Αλόα κηδεία 12 Τουρκοκυπρίων, πέντε από αυτούς παιδιά ηλικίας τριών έως 17 ετών, που σκοτώθηκαν από την ελληνοκυπριακή παραστρατιωτική οργάνωση ΕΟΚΑ Β στην Αλόα, τη Μαράθα και τους Σανταλάρηδες τον Αύγουστο 1974, αφού τα λείψανά τους εκτάφηκαν και ταυτοποιήθηκαν από τη Διερευνητική Επιτροπή Αγνοουμένων. Οι 12 ενταφιάστηκαν στην Αλόα· συνολικά 126 Τουρκοκύπριοι σκοτώθηκαν στα τρία χωριά στις 14 Αυγούστου 1974, σημειώνει το ρεπορτάζ.",
+            "tr": "Ağustos 1974'te Atlılar, Muratağa ve Sandallar'da Kıbrıslı Rum EOKA-B paramiliter grubu tarafından öldürülen, beşi üç ila 17 yaşlarında çocuk 12 Kıbrıslı Türk için, kalıntıları Kayıp Şahıslar Komitesi tarafından çıkarıp kimlikleri belirlendikten sonra Atlılar'da cenaze töreni düzenlendi. On iki kişi Atlılar'da toprağa verildi; haberde 14 Ağustos 1974'te üç köyde toplam 126 Kıbrıslı Türkün öldürüldüğü belirtiliyor."
+          },
+          "tags": [
+            "missing persons",
+            "CMP",
+            "1974",
+            "Aloa",
+            "funeral"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "US House passes Eastern Mediterranean Gateway Act; Bilirakis welcomes it",
+          "date": "17 Dec 2026 (Cyprus Mail 17:40 via aggregator/search; Politis English version published 2026-12-17T11:13:00Z)",
+          "source": "Cyprus Mail, Politis (merged)",
+          "category": "news / statement (US involvement, energy/defence)",
+          "actor": "US Congressman Gus Bilirakis; bill led with Congressman Brad Schneider",
+          "headline": "\"‘Stronger eastern Mediterranean means stronger America’\" (Cyprus Mail); \"US House Approves Eastern Mediterranean Gateway Act\" (Politis English)",
+          "urls": [
+            "https://hermesnews.app/en/article/cmxrqdctg0izx211zr66jq9r7/stronger-eastern-mediterranean-means-stronger-america",
+            "https://english-politis-frontend-5ck.pages.dev/news/world/1085381/us-house-approves-eastern-mediterranean-gateway-act"
+          ],
+          "summary": {
+            "en": "Bilirakis welcomed House passage of the bipartisan Eastern Mediterranean Gateway Act, saying US engagement must become a long-term strategic priority and deepening energy, economic and defence cooperation with Cyprus, Greece, Israel and Egypt. The bill would require the Secretary of State to prioritise the region, supports reviving the 3+1 format, names the Great Sea Interconnector among energy projects without funding them, and calls for assessment of Cyprus's CYCLOPS centre as a cooperation model; Senate approval and presidential signature are still required.",
+            "el": "Ο Μπιλιράκης χαιρέτισε την έγκριση από τη Βουλή των Αντιπροσώπων του δικομματικού Eastern Mediterranean Gateway Act, λέγοντας ότι η αμερικανική εμπλοκή πρέπει να γίνει μακροπρόθεσμη στρατηγική προτεραιότητα, εμβαθύνοντας την ενεργειακή, οικονομική και αμυντική συνεργασία με Κύπρο, Ελλάδα, Ισραήλ και Αίγυπτο. Το νομοσχέδιο θα απαιτεί από τον υπουργό Εξωτερικών να δίνει προτεραιότητα στην περιοχή, στηρίζει την επανενεργοποίηση του σχήματος 3+1, κατονομάζει τον Great Sea Interconnector χωρίς χρηματοδότηση και ζητά αξιολόγηση του κυπριακού κέντρου CYCLOPS ως μοντέλου συνεργασίας· απαιτούνται ακόμη έγκριση Γερουσίας και υπογραφή προέδρου.",
+            "tr": "Bilirakis, Temsilciler Meclisinin iki partili Doğu Akdeniz Geçit Yasasını kabul etmesini memnuniyetle karşıladı; ABD katılımının uzun vadeli stratejik öncelik olması ve Kıbrıs, Yunanistan, İsrail ve Mısır ile enerji, ekonomi ve savunma işbirliğinin derinleştirilmesi gerektiğini söyledi. Tasarı Dışişleri Bakanının bölgeye öncelik vermesini gerektirecek, 3+1 formatının yeniden canlandırılmasını destekliyor, Great Sea Interconnector'ı finansman sağlamadan anıyor ve Kıbrıs'ın CYCLOPS merkezinin işbirliği modeli olarak değerlendirilmesini istiyor; Senato onayı ve başkan imzası hâlâ gerekli."
+          },
+          "tags": [
+            "US",
+            "energy",
+            "defence",
+            "GSI",
+            "3+1",
+            "IMEC"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Work begins on floating control unit for Cyprus' Kronos gas field",
+          "date": "17 Dec 2026, 15:49 (Cyprus Mail, via aggregator/search)",
+          "source": "Cyprus Mail",
+          "category": "news (hydrocarbons)",
+          "actor": "Eni, TotalEnergies; Cyprus ambassador to Beijing Koula Sofianou; Energy Ministry",
+          "headline": "\"Work begins on floating control unit for Cyprus’ Kronos gas field\"",
+          "urls": [
+            "https://hermesnews.app/en/article/cmxrmfuxo0iqt211zl5b1kw5n/work-begins-on-floating-control-unit-for-cyprus-kronos-gas-field"
+          ],
+          "summary": {
+            "en": "Construction has begun in Jiangsu, China, on the floating control unit to be placed above the Kronos field in Block 6 of Cyprus's exclusive economic zone, after Eni signed $1.8bn of infrastructure contracts in October. Sofianou said Kronos is moving from contractual commitments to physical implementation, with the government working with Eni and Total to maintain momentum towards production in the first half of 2028, at up to 500 million cubic feet per day via Egypt.",
+            "el": "Άρχισε στην Τζιανγκσού της Κίνας η κατασκευή της πλωτής μονάδας ελέγχου που θα τοποθετηθεί πάνω από το κοίτασμα Κρόνος στο τεμάχιο 6 της κυπριακής ΑΟΖ, μετά την υπογραφή από την Eni συμβολαίων υποδομής 1,8 δισ. δολαρίων τον Οκτώβριο. Η Σοφιανού είπε ότι ο Κρόνος περνά από τις συμβατικές δεσμεύσεις στη φυσική υλοποίηση, με την κυβέρνηση να συνεργάζεται με Eni και Total για παραγωγή το πρώτο εξάμηνο του 2028, έως 500 εκατ. κυβικά πόδια ημερησίως μέσω Αιγύπτου.",
+            "tr": "Eni'nin Ekim'de 1,8 milyar dolarlık altyapı sözleşmeleri imzalamasının ardından, Kıbrıs'ın münhasır ekonomik bölgesinin 6. Bloğundaki Kronos sahasının üzerine yerleştirilecek yüzer kontrol ünitesinin inşası Çin'in Jiangsu kentinde başladı. Sofianou, Kronos'un sözleşme taahhütlerinden fiziksel uygulamaya geçtiğini, hükümetin Mısır üzerinden günde 500 milyon fitküpe kadar üretimle 2028'in ilk yarısında üretime başlamak için Eni ve Total ile çalıştığını söyledi."
+          },
+          "tags": [
+            "hydrocarbons",
+            "Kronos",
+            "EEZ",
+            "energy",
+            "Egypt"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "UN's Illarionov praises the bicommunal technical committees (TAK Rum Basını press review)",
+          "date": "17 Dec 2026 (collector date-confirmed, published_utc 2026-12-17T09:29Z; the year-end event reported was held 15 Dec at Ledra Palace)",
+          "source": "TAK (Rum Basını / Greek Cypriot press review section)",
+          "category": "news (press review)",
+          "actor": "Sergiy Illarionov (head of the UN Good Offices Mission in Cyprus; TAK headline spells the first name “Sergei”)",
+          "headline": "“Sergei Illarionov’dan iki toplumlu teknik komitelere övgü”",
+          "urls": [
+            "https://tak.gov.ct.tr/haber-detay/sergei-illarionovdan-iki-toplumlu-teknik-komitelere-ovgu-1",
+            "https://uncyprustalks.unmissions.org/en/news",
+            "https://Haberkibris.com/-1549-2026-12-16.html"
+          ],
+          "summary": {
+            "en": "TAK's Greek Cypriot press review reported praise by the head of the UN Good Offices Mission, Sergiy Illarionov, for the 13 bicommunal technical committees, whose members the UN brought together for a year-end gathering at Ledra Palace. Illarionov thanked members for their determination and dedication through the year and said their commitment to dialogue, much of it carried on away from public attention, makes a tangible difference to the daily lives of both Greek Cypriots and Turkish Cypriots. The item is a press-review report of the UN event rather than a new negotiation development.",
+            "el": "Η επισκόπηση ελληνοκυπριακού Τύπου του TAK μετέδωσε τον έπαινο του επικεφαλής της Αποστολής Καλών Υπηρεσιών του ΟΗΕ, Σεργκίι Ιλαριόνοφ, για τις 13 δικοινοτικές τεχνικές επιτροπές, των οποίων τα μέλη συγκέντρωσε ο ΟΗΕ σε εκδήλωση τέλους έτους στο Λήδρα Πάλας. Ο Ιλαριόνοφ ευχαρίστησε τα μέλη για την αποφασιστικότητα και την αφοσίωσή τους κατά τη διάρκεια του έτους και είπε ότι η δέσμευσή τους στον διάλογο, μεγάλο μέρος της οποίας διεξάγεται μακριά από τη δημοσιότητα, κάνει απτή διαφορά στην καθημερινή ζωή τόσο των Ελληνοκυπρίων όσο και των Τουρκοκυπρίων. Το θέμα είναι ρεπορτάζ επισκόπησης Τύπου για την εκδήλωση του ΟΗΕ και όχι νέα εξέλιξη στις διαπραγματεύσεις.",
+            "tr": "TAK'ın Rum Basını bölümünde, BM İyi Niyet Misyonu Başkanı Sergiy Illarionov'un 13 iki toplumlu teknik komiteye övgüsü aktarıldı; BM, komite üyelerini Ledra Palace'ta düzenlenen yıl sonu etkinliğinde bir araya getirmişti. Illarionov, üyelere yıl boyunca gösterdikleri kararlılık ve özveri için teşekkür ederek, çoğu kamuoyunun dikkatinden uzakta yürütülen diyalog çalışmalarına bağlılıklarının hem Kıbrıslı Rumların hem de Kıbrıslı Türklerin günlük yaşamlarında somut fark yarattığını söyledi. Haber, yeni bir müzakere gelişmesinden çok BM etkinliğine ilişkin bir basın özeti niteliğindedir."
+          },
+          "tags": [
+            "UN",
+            "technical-committees",
+            "bicommunal",
+            "Ledra-Palace",
+            "Illarionov",
+            "press-review"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Twelve identified Turkish Cypriots killed in 1974 buried at Atlılar; Erhürman: missing persons is a humanitarian issue above politics",
+          "date": "17 Dec 2026 (TAK dateline “Atlılar, 17 Aralık 26”; mirror published 2026-12-17T12:46Z; Anadolu Agency version timestamped 17.12.2026 15:30)",
+          "source": "TAK (wire; original TAK URL not retrieved — see URL note)",
+          "category": "news / statement",
+          "actor": "Tufan Erhürman (Turkish Cypriot leader; title as used by the outlet, “Cumhurbaşkanı”); Gürsel Benan (head of the Martyrs' Families and Disabled Veterans Association, in the outlet's terms); Committee on Missing Persons (CMP/KŞK)",
+          "headline": "“Kimlik tespiti tamamlanan 12 şehit Atlılar Şehitliği’nde devlet töreniyle defnedildi”",
+          "urls": [
+            "https://www.manset24.org/2026/12/17/kimlik-tespiti-tamamlanan-12-sehit-atlilar-sehitliginde-devlet-toreniyle-defnedildi/",
+            "https://www.ensondakika.com.tr/kibris-ta-52-yil-once-rumlar-tarafindan-sehit-edilen-12-turk-torenle-defnedildi/764514/"
+          ],
+          "summary": {
+            "en": "Twelve Turkish Cypriots, five of them children, whose remains were identified by the Committee on Missing Persons from excavations at Atlılar in 2023–2024, were buried with a state ceremony (in the outlet's terms) at the Atlılar cemetery; they were among 37 Turkish Cypriots killed at Atlılar on 14 August 1974, of whom 15 identified earlier were buried in August. Erhürman said the pain of what happened at Atlılar, Muratağa and Sandallar remains fresh and will never be erased from Turkish Cypriot memory, stressed that the missing-persons issue is humanitarian and above politics, and said Turkish Cypriots will never give up their rights, equality and security on the island. Benan said they want justice, not revenge, and that real peace requires facing historical truths and delivering justice. Note: name/age lists differ slightly between the TAK-wire list and the Anadolu Agency list (e.g. ages of some victims); the TAK list is the one filed here.",
+            "el": "Δώδεκα Τουρκοκύπριοι, πέντε από αυτούς παιδιά, των οποίων τα λείψανα ταυτοποιήθηκαν από τη Διερευνητική Επιτροπή Αγνοουμένων από ανασκαφές στα Άτλιλαρ το 2023–2024, ενταφιάστηκαν με κρατική τελετή (με τους όρους του μέσου) στο κοιμητήριο των Άτλιλαρ· ήταν μεταξύ 37 Τουρκοκυπρίων που σκοτώθηκαν στα Άτλιλαρ στις 14 Αυγούστου 1974, από τους οποίους 15 που ταυτοποιήθηκαν νωρίτερα ενταφιάστηκαν τον Αύγουστο. Ο Έρχιουρμαν είπε ότι ο πόνος για όσα συνέβησαν στα Άτλιλαρ, τη Μουράταγα και τα Σάνταλαρ παραμένει νωπός και δεν θα σβηστεί ποτέ από την τουρκοκυπριακή μνήμη, τόνισε ότι το θέμα των αγνοουμένων είναι ανθρωπιστικό και υπεράνω πολιτικής, και είπε ότι οι Τουρκοκύπριοι δεν θα εγκαταλείψουν ποτέ τα δικαιώματα, την ισότητα και την ασφάλειά τους στο νησί. Ο Μπενάν είπε ότι θέλουν δικαιοσύνη, όχι εκδίκηση, και ότι η πραγματική ειρήνη απαιτεί αντιμετώπιση των ιστορικών αληθειών και απονομή δικαιοσύνης. Σημείωση: οι κατάλογοι ονομάτων/ηλικιών διαφέρουν ελαφρώς μεταξύ του καταλόγου του TAK και εκείνου του Anadolu· εδώ καταχωρείται ο κατάλογος του TAK.",
+            "tr": "Kayıp Şahıslar Komitesinin 2023–2024 yıllarında Atlılar'da yürüttüğü kazılarda çıkarılan kalıntılardan kimlikleri belirlenen, 5'i çocuk 12 Kıbrıslı Türk, Atlılar Şehitliği'nde devlet töreniyle (haberin terimleriyle) toprağa verildi; 14 Ağustos 1974'te Atlılar'da öldürülen 37 Kıbrıslı Türkten kimliği daha önce belirlenen 15'i ağustos ayında defnedilmişti. Erhürman, Atlılar, Muratağa ve Sandallar'da yaşananların acısının taze olduğunu ve Kıbrıs Türk halkının hafızasından hiçbir zaman silinmeyeceğini, kayıplar konusunun insani bir konu ve siyaset üstü olduğunu belirterek Kıbrıs Türklerinin adadaki haklarından, eşitliğinden ve güvenliğinden asla vazgeçmeyeceğini söyledi. Benan ise intikam değil adalet istediklerini, gerçek barışın tarihi gerçeklerle yüzleşmek ve adaleti sağlamakla mümkün olacağını ifade etti. Not: İsim/yaş listeleri TAK listesi ile Anadolu Ajansı listesi arasında kısmen farklıdır; buraya TAK listesi işlenmiştir."
+          },
+          "tags": [
+            "missing-persons",
+            "CMP",
+            "Atlılar",
+            "Muratağa",
+            "Sandallar",
+            "1974",
+            "Erhürman",
+            "funeral"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "CTP MP Candan: opening the four crossings matters; no friction expected with Türkiye despite federation line versus Ankara's two-state position",
+          "date": "17 Dec 2026 (Star Kıbrıs page itself shows no date in the fetched text; same-day mirrors of the identical report are timestamped 17 Dec 2026, e.g. 12:50 +02:00 — date verified from those)",
+          "source": "Star Kıbrıs (report of remarks on Kıbrıs Postası TV's “Sabah Postası” programme; no Kıbrıs Postası article version retrieved)",
+          "category": "statement / news (TV interview remarks)",
+          "actor": "Armağan Candan (CTP MP)",
+          "headline": "“Armağan Candan: Kabine oluşturulurken toplumu birleştirici bir yaklaşım sergileyeceğiz”",
+          "urls": [
+            "https://www.starkibris.net/index.asp?haberID=352915"
+          ],
+          "summary": {
+            "en": "Candan called the opening of the four agreed crossing points an important matter, said Türkiye's close involvement in Cyprus-issue developments after many years was noteworthy, expected talks to continue in the coming period, and noted that expanded visa-free arrangements and customs issues were also on the agenda. Asked how relations would work given that the CTP advocates federation while Türkiye speaks of a two-state solution, he said there had been no difficulty with Türkiye since Erhürman's election and he expected none, that foreign policy would be pursued in harmony with Erhürman, and that Türkiye had repeatedly declared support for Erhürman's goals and confidence-building measures, including after the New York meeting. The wider interview concerned the 13th-salary dispute, the election result and cabinet formation.",
+            "el": "Ο Τζαντάν χαρακτήρισε σημαντικό ζήτημα το άνοιγμα των τεσσάρων συμφωνημένων σημείων διέλευσης, είπε ότι η στενή εμπλοκή της Τουρκίας στις εξελίξεις του Κυπριακού μετά από πολλά χρόνια είναι αξιοσημείωτη, εκτίμησε ότι οι συνομιλίες θα συνεχιστούν το επόμενο διάστημα και σημείωσε ότι στην ατζέντα βρίσκονται επίσης η διεύρυνση ρυθμίσεων χωρίς βίζα και τελωνειακά ζητήματα. Ερωτηθείς πώς θα λειτουργήσουν οι σχέσεις δεδομένου ότι το CTP υποστηρίζει την ομοσπονδία ενώ η Τουρκία μιλά για λύση δύο κρατών, είπε ότι δεν υπήρξε καμία δυσκολία με την Τουρκία από την εκλογή του Έρχιουρμαν και δεν αναμένει καμία, ότι η εξωτερική πολιτική θα ασκείται σε αρμονία με τον Έρχιουρμαν και ότι η Τουρκία έχει επανειλημμένα δηλώσει στήριξη στους στόχους και τα μέτρα οικοδόμησης εμπιστοσύνης του Έρχιουρμαν, μεταξύ άλλων και μετά τη συνάντηση της Νέας Υόρκης. Η ευρύτερη συνέντευξη αφορούσε τη διαμάχη για τον 13ο μισθό, το εκλογικό αποτέλεσμα και τον σχηματισμό κυβέρνησης.",
+            "tr": "Candan, dört kapının açılmasının önemli bir konu olduğunu, uzun yıllardan sonra Türkiye'nin Kıbrıs meselesindeki gelişmelere bu denli dahil olmasının dikkat çekici olduğunu, önümüzdeki dönemde görüşmelerin devam edeceğini düşündüğünü ve vize serbestisinin genişletilmesi ile gümrük konularının da gündemde olduğunu söyledi. CTP'nin federasyonu savunan bir parti olmasına karşın Türkiye'nin iki devletli çözüm yönündeki açıklamalarının yeni dönemde nasıl bir ilişki doğuracağı sorusuna, Erhürman'ın seçilmesinin ardından Türkiye ile ilişkilerde herhangi bir sıkıntı yaşanmadığını ve bundan sonra da beklemediğini, dış politikada Erhürman ile uyumlu bir yaklaşım izleneceğini, Türkiye'nin Erhürman'ın hedefleri ve güven yaratıcı önlemler konusundaki desteğini New York görüşmelerinin ardından da her fırsatta açıkladığını ifade etti. Söyleşinin geri kalanı 13'üncü maaş tartışması, seçim sonuçları ve kabine oluşumuna ilişkindi."
+          },
+          "tags": [
+            "CTP",
+            "crossings",
+            "federation",
+            "two-state",
+            "Türkiye",
+            "Erhürman",
+            "confidence-building"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "label": "Wednesday 16 December 2026",
