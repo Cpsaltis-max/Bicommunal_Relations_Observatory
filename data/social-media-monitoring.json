@@ -1,6 +1,660 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "days": [
+    {
+      "date": "2026-12-18",
+      "label": "Friday 18 December 2026",
+      "context": "Social coverage mirrored the press split: Greek Cypriot party reactions to the National Council (Papadopoulos on quarterly UN reports and two new crossings including Athienou but no enlarged conference; Demetriou and ELAM from opposite poles on confidence-building measures; Alma on after-the-fact briefing and EU–Türkiye linkage; Volt excluded), DISY’s 9-point Schengen plan, ELAM demanding Imagine funding be cut on the day AHDR announced Imagine had won the 2026 Cyprus Peace Award, and Volt linking the Aloda burials to state funding honouring Grivas. Turkish Cypriot core centred on Erhürman’s completed consultations and Monday mandate to İncirli, Detay on the National Council and the 10 Turkish companies in the EU sanctions package, and Kızılyürek saying the search for ground for meaningful negotiations is postponed until after 2028; international and bicommunal posts covered UNFICYP patrols, the UN Youth Technical Committee, AHDR Imagine training and award, and a Policypress AHDR/KAYAD workshop. Counts: 27 entries (14 GC incl. 1 own-page and 1 aggregator cluster, 8 TC incl. 3 aggregator clusters, 5 INTL; core 22, aggregator 4, own-page 1), Facebook/Instagram only.",
+      "counts": {
+        "GC": 14,
+        "TC": 8,
+        "INTL": 5,
+        "total": 27
+      },
+      "items": [
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram · @elam.2008cy",
+          "time": "12:05",
+          "title": "ELAM after National Council: against federation, confidence-building measures and crossing openings",
+          "summary": {
+            "en": "reel (transcript/subtitles checked, speaker not named in caption, so not named here): ELAM reiterates disagreement with a bizonal bicommunal federation and with the policy of confidence-building measures and crossing openings (its term \"οδοφράγματα\"), says Türkiye insists on a two-state solution and consolidation of the occupation (its terms) and seeks recognition of what it calls the occupying regime by indirect means, and calls for re-evaluating the data on the basis of a unitary-state solution.",
+            "el": "Το ΕΛΑΜ επανέλαβε τη διαφωνία του με τη διζωνική δικοινοτική ομοσπονδία και με την πολιτική μέτρων οικοδόμησης εμπιστοσύνης και ανοίγματος οδοφραγμάτων, λέγοντας ότι η Τουρκία επιμένει σε λύση δύο κρατών και ζήτησε επανεκτίμηση στη βάση λύσης ενιαίου κράτους.",
+            "tr": "ELAM, iki bölgeli iki toplumlu federasyona ve güven artırıcı önlemler ile geçiş noktalarının açılması politikasına karşı olduğunu yineledi; Türkiye'nin iki devletli çözümde ısrar ettiğini söyleyerek üniter devlet çözümü temelinde yeniden değerlendirme istedi."
+          },
+          "urls": [
+            "https://www.instagram.com/reel/DhFf2jzGVrs/"
+          ],
+          "engagement": "52 likes/1 comment, 2,339 plays",
+          "tags": [
+            "ELAM",
+            "National Council",
+            "federation",
+            "two states",
+            "crossings"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram · @voltcyprus; @politisnews",
+          "time": "12:33 + 17:16",
+          "title": "Volt: President has not answered our letter, excludes us from Cyprus-issue briefing",
+          "summary": {
+            "en": "Volt says it wrote to the President on 17 November requesting a meeting on Cyprus-issue developments, that a month later Christodoulides has not replied and for a second time briefed selected extra-parliamentary parties while demonstratively excluding Volt, and asks by what criteria he chooses interlocutors, calling itself a bicommunal party working for reunification (its account; Politis graphic reports the same claim).",
+            "el": "Το Volt αναφέρει ότι ο Πρόεδρος δεν απάντησε σε επιστολή του της 17ης Νοεμβρίου για συνάντηση για το Κυπριακό και το απέκλεισε για δεύτερη φορά από ενημέρωση εξωκοινοβουλευτικών κομμάτων, ζητώντας να εξηγήσει τα κριτήρια επιλογής συνομιλητών.",
+            "tr": "Volt, 17 Kasım'da Cumhurbaşkanı'na Kıbrıs sorunundaki gelişmeler için görüşme talep eden bir mektup gönderdiğini, bir ay sonra yanıt alamadığını ve ikinci kez parlamento dışı partilere yapılan bilgilendirmenin dışında bırakıldığını söyledi."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhFjD3otIr3/",
+            "https://www.instagram.com/p/DhGDbt0HiCb/"
+          ],
+          "engagement": "Volt 30 likes/1 comment; Politis 38/2",
+          "tags": [
+            "Volt",
+            "Christodoulides",
+            "National Council",
+            "briefing",
+            "parties"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram · @papadopoulosnicholas",
+          "time": "12:51",
+          "title": "Papadopoulos after National Council: quarterly UN reports and two new crossings kept alive, no enlarged conference",
+          "summary": {
+            "en": "DIKO leader Nikolas Papadopoulos calls it particularly important that a process with quarterly progress reports to the next UN Secretary-General stays alive and that opening two new crossing points has been agreed, thanking the President over Athienou; he notes the main goal of an enlarged conference to decide restarting negotiations was not achieved, the Turkish side was particularly negative and did not accept even discussing such a conference or significant confidence-building measures proposed by the Greek Cypriot side, and calls for continuing to demand resumption on the basis of UN resolutions (his account).",
+            "el": "Ο Νικόλας Παπαδόπουλος χαρακτήρισε σημαντικό ότι διατηρείται διαδικασία τριμηνιαίων εκθέσεων προόδου προς τον επόμενο Γ.Γ. του ΟΗΕ και συμφωνήθηκε διάνοιξη δύο νέων σημείων διέλευσης, μεταξύ αυτών στην Αθηένου, σημειώνοντας όμως ότι δεν επιτεύχθηκε διευρυμένη διάσκεψη για επανέναρξη διαπραγματεύσεων.",
+            "tr": "Nikolas Papadopoulos, bir sonraki BM Genel Sekreteri'ne üç aylık ilerleme raporları sürecinin canlı tutulmasını ve Athienou dahil iki yeni geçiş noktasının açılmasının kararlaştırılmasını önemli buldu; ancak müzakerelerin yeniden başlaması için genişletilmiş konferans hedefine ulaşılamadığını belirtti."
+          },
+          "urls": [
+            "https://www.instagram.com/reel/DhFlFqKmWuA/"
+          ],
+          "engagement": "11 likes, 1,360 plays",
+          "tags": [
+            "DIKO",
+            "Papadopoulos",
+            "National Council",
+            "crossings",
+            "Athienou",
+            "UN"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram · @annita.cy",
+          "time": "13:24",
+          "title": "Annita Demetriou after National Council: confidence-building measures no substitute for substantive negotiations",
+          "summary": {
+            "en": "DISY leader says the Council was briefed on the New York trilateral results, DISY asked the President for clarifications on his proposals, further confidence-building measures are positive but do not substitute for resuming substantive negotiations, Türkiye's intransigent stance (her term) does not justify reconciling with stagnation entrenching what she called the faits accomplis of the occupation, and continuity must be safeguarded from where things were left, on the basis of the framework and convergences, after the new UN Secretary-General takes office.",
+            "el": "Η Αννίτα Δημητρίου είπε ότι τα μέτρα οικοδόμησης εμπιστοσύνης είναι θετικά αλλά δεν υποκαθιστούν την επανέναρξη ουσιαστικών διαπραγματεύσεων και ότι πρέπει να διασφαλιστεί συνέχεια από εκεί που μείναμε, στη βάση πλαισίου και συγκλίσεων, μετά την ανάληψη καθηκόντων του νέου Γ.Γ. του ΟΗΕ.",
+            "tr": "Annita Demetriou, güven artırıcı önlemlerin olumlu olduğunu ancak esaslı müzakerelerin yeniden başlamasının yerini tutamayacağını, yeni BM Genel Sekreteri göreve başladıktan sonra çerçeve ve yakınlaşmalar temelinde sürekliliğin korunması gerektiğini söyledi."
+          },
+          "urls": [
+            "https://www.instagram.com/reel/DhFow5-M7Vl/"
+          ],
+          "engagement": "78 likes/6 comments, 3,357 plays",
+          "tags": [
+            "DISY",
+            "Annita Demetriou",
+            "National Council",
+            "negotiations",
+            "UN",
+            "convergences"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Facebook · Άλμα - Πολίτες για την Κύπρο",
+          "time": "14:15",
+          "title": "Michaelides (Alma) on National Council: briefed after the fact, no EU progress for Türkiye without abandoning two states",
+          "summary": {
+            "en": "Odysseas Michaelides says the National Council was convened afterwards, only for briefing, when everything had already been completed, which does not show due respect to the body; on EU–Türkiye, the new conclusions repeat the 2024 call for a constructive Turkish stance while Türkiye insists on two states, and Alma demands a clear EU position: no further progress for Türkiye unless it abandons the two-state solution, so the linkage of EU–Türkiye relations with the Cyprus issue is substantive (FB post spot-checked).",
+            "el": "Ο Οδυσσέας Μιχαηλίδης είπε ότι το Εθνικό Συμβούλιο κλήθηκε εκ των υστέρων μόνο για ενημέρωση και ζήτησε σαφή θέση της ΕΕ: καμία περαιτέρω πρόοδος για την Τουρκία αν δεν εγκαταλείψει τη λύση δύο κρατών.",
+            "tr": "Odysseas Michaelides, Ulusal Konsey'in sonradan yalnızca bilgilendirme için toplandığını söyledi ve AB'den net tutum istedi: Türkiye iki devletli çözümü terk etmedikçe ilerleme olmamalı."
+          },
+          "urls": [
+            "https://www.facebook.com/reel/1178013651761841/"
+          ],
+          "engagement": "72 likes/2 comments (search snapshot)",
+          "tags": [
+            "Alma",
+            "Michaelides",
+            "National Council",
+            "EU-Türkiye",
+            "two states"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook/Instagram",
+          "account": "Facebook + Instagram · Annita Demetriou / @annita.cy",
+          "time": "14:41 + 17:09 IG; 14:45 FB",
+          "title": "DISY 9-point Schengen action plan: technical preparation complete, unanimity needed",
+          "summary": {
+            "en": "Annita Demetriou presents 9 new DISY initiatives for Cyprus joining the Schengen zone: easier travel, economy/tourism opportunities, strengthened security; the European Commission has decided the Republic of Cyprus meets all technical conditions, a unanimous EU Council decision is now required, and DISY will use its political network, coordination with Greece, parliamentary diplomacy and EPP relations (FB post spot-checked, same content).",
+            "el": "Η Αννίτα Δημητρίου παρουσίασε 9 νέες πρωτοβουλίες του ΔΗΣΥ για ένταξη της Κύπρου στη Σένγκεν, λέγοντας ότι η τεχνική προετοιμασία ολοκληρώθηκε και απαιτείται πλέον ομόφωνη απόφαση στο Συμβούλιο της ΕΕ.",
+            "tr": "Annita Demetriou, Kıbrıs'ın Schengen'e katılımı için DİSİ'nin 9 yeni girişimini sundu; teknik hazırlığın tamamlandığını ve artık AB Konseyi'nde oybirliği gerektiğini söyledi."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhFxydgnhMj/",
+            "https://www.instagram.com/reel/DhGCfkth8jW/",
+            "https://www.facebook.com/annita.cy/posts/pfbid07GuSCnKd29kCmYgdpWdYJeDaKB6ca2dhhS2K5omXmf2qqyd2mw66sTCMSwrFvVEEl"
+          ],
+          "engagement": "IG 75 likes/1 comment; reel 128/8, 5,569 plays; FB 20/5 (search snapshot)",
+          "tags": [
+            "DISY",
+            "Annita Demetriou",
+            "Schengen",
+            "EU"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram · @politisnews",
+          "time": "15:01",
+          "title": "Letymbiotis via Politis: Türkiye holds the key to developments and crossing openings",
+          "summary": {
+            "en": "Politis graphic (headline checked via media-understanding): government spokesman Konstantinos Letymbiotis said the President briefed National Council members on contacts since the body's previous session last September, regular meetings with the Turkish Cypriot leader, progress on confidence-building measures and the UN Secretary-General's personal envoy's contacts; graphic headline attributes to Letymbiotis that Türkiye holds the key to developments on how crossings will open.",
+            "el": "Ο κυβερνητικός εκπρόσωπος Κωνσταντίνος Λετυμπιώτης είπε ότι ο Πρόεδρος ενημέρωσε το Εθνικό Συμβούλιο για τις επαφές από τον Σεπτέμβριο, τις τακτικές συναντήσεις με τον Τουρκοκύπριο ηγέτη και την πρόοδο στα μέτρα οικοδόμησης εμπιστοσύνης· ο τίτλος του Πολίτη του αποδίδει ότι η Τουρκία κρατά το κλειδί των εξελίξεων για τα οδοφράγματα.",
+            "tr": "Hükümet sözcüsü Konstantinos Letymbiotis, Cumhurbaşkanı'nın Ulusal Konsey'i Eylül'den bu yana temaslar, Kıbrıslı Türk liderle düzenli görüşmeler ve güven artırıcı önlemlerdeki ilerleme hakkında bilgilendirdiğini söyledi; Politis başlığı, geçişlerin açılmasında anahtarın Türkiye'de olduğunu Letymbiotis'e atfetti."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhFz917lN40/"
+          ],
+          "engagement": "1 like",
+          "tags": [
+            "Letymbiotis",
+            "National Council",
+            "crossings",
+            "confidence-building measures",
+            "UN envoy"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram · @elam.2008cy",
+          "time": "15:29",
+          "title": "Geadi: Europeans backing Türkiye's EU accession ignoring Cyprus should move the occupation troops to their country",
+          "summary": {
+            "en": "ELAM reel quoting Geadis Geadi: \"Those Europeans who support Türkiye's accession to the EU, ignoring Cyprus, should transfer the occupation troops to their country\" (his terms attributed).",
+            "el": "Ο Γεάδης Γεάδη είπε ότι όσοι Ευρωπαίοι υποστηρίζουν την ένταξη της Τουρκίας στην ΕΕ αγνοώντας την Κύπρο ας μεταφέρουν τα στρατεύματα κατοχής στη χώρα τους.",
+            "tr": "Geadis Geadi, Kıbrıs'ı görmezden gelerek Türkiye'nin AB üyeliğini destekleyen Avrupalıların işgal birliklerini kendi ülkelerine taşımaları gerektiğini söyledi."
+          },
+          "urls": [
+            "https://www.instagram.com/reel/DhF3C-giefR/"
+          ],
+          "engagement": "22 likes, 1,710 plays",
+          "tags": [
+            "ELAM",
+            "Geadi",
+            "EU-Türkiye",
+            "troops"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram · @voltcyprus",
+          "time": "15:34",
+          "title": "Volt on Aloda burials and state funding honouring Grivas: historical memory needs honest dialogue",
+          "summary": {
+            "en": "Volt (Greek text, Turkish below in post) says Cyprus's history has tragic pages for both communities and must be faced honestly without silences, idealisations or offsets; on 17 December at Aloda twelve Turkish Cypriot compatriots, five of them children, victims of EOKA B crimes in 1974, were finally laid to rest 52 years after their murder, while a day earlier the House decided through the state budget to continue state funding of events honouring Georgios Grivas, founder/leader of EOKA B; Volt condemns the coup and EOKA B crimes and also the Turkish invasion, continuing occupation and crimes against Greek Cypriots (its terms), says recognising crimes does not mean collective guilt or equalising responsibilities, and expresses solidarity with Aloda families and all families still searching (observatory place form Aloda/Αλόδα; Volt wrote «Αλόα»).",
+            "el": "Το Volt συνέδεσε την ταφή των δώδεκα Τουρκοκυπρίων στην Αλόδα με την απόφαση της Βουλής για συνέχιση κρατικής χρηματοδότησης εκδηλώσεων προς τιμήν του Γρίβα, καταδικάζοντας το πραξικόπημα και τα εγκλήματα της ΕΟΚΑ Β΄ καθώς και την τουρκική εισβολή και κατοχή, και ζήτησε ειλικρινή διάλογο για την ιστορική μνήμη.",
+            "tr": "Volt, Atlılar/Aloda'da on iki Kıbrıslı Türk'ün defnedilmesini, Meclis'in Grivas'ı onurlandıran etkinliklere devlet finansmanını sürdürme kararıyla ilişkilendirdi; darbe ve EOKA B suçlarını da Türk istilası ve işgalini de kınayarak tarihsel bellek üzerine dürüst diyalog istedi."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhF3x9dMwAK/"
+          ],
+          "engagement": "18 likes/3 comments",
+          "tags": [
+            "Volt",
+            "Aloda",
+            "missing persons",
+            "EOKA B",
+            "Grivas",
+            "memory"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook/Instagram",
+          "account": "Facebook + Instagram · Policypress / @policypresscy",
+          "time": "15:40 IG; 15:40 FB",
+          "title": "Policypress Terms of Engagement: Cyprus should not wait for Brussels on lobbying disclosure",
+          "summary": {
+            "en": "Flora Sotiriou examines what Cyprus's lobbying rules reveal about foreign influence: when a foreign government hires a consultancy to influence a policy decision in Cyprus, can the public see who is speaking and on whose behalf; the foreign-policy exemption can limit disclosure, and Cyprus should review its rules while EU negotiations are still under way (author's views; FB post spot-checked, same content).",
+            "el": "Η Flora Sotiriou εξετάζει στο Policypress τι αποκαλύπτουν οι κανόνες της Κύπρου για το lobbying ξένων κυβερνήσεων και γιατί η εξαίρεση εξωτερικής πολιτικής μπορεί να περιορίζει τη διαφάνεια, ζητώντας επανεξέταση όσο συνεχίζονται οι διαπραγματεύσεις στην ΕΕ.",
+            "tr": "Flora Sotiriou, Policypress'te Kıbrıs'ın lobi kurallarının yabancı etki hakkında ne gösterdiğini ve dış politika istisnasının şeffaflığı nasıl sınırlayabileceğini inceleyerek AB müzakereleri sürerken kuralların gözden geçirilmesini istedi."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhF4cbDqNY-/",
+            "https://www.facebook.com/policypresscy/posts/pfbid0dtzHKXwHFomNYPt3pLw5t5uFRMSj7vCru9noC2r7NFyUKT95kZd1QMczj4VP72u5l"
+          ],
+          "engagement": "IG 11 likes; FB 2 likes (search snapshot)",
+          "tags": [
+            "Policypress",
+            "lobbying",
+            "foreign influence",
+            "EU",
+            "transparency"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram · @politisnews",
+          "time": "18:41",
+          "title": "Greens' Tsimillis: EU–Türkiye dialogue cannot proceed independently of the Cyprus issue",
+          "summary": {
+            "en": "Politis graphic (headline checked via media-understanding): Cyprus Greens president Tsimillis stressed the EU–Türkiye dialogue cannot move forward independently of the course of the Cyprus issue, with very restrained optimism for the new year.",
+            "el": "Ο πρόεδρος του Κινήματος Οικολόγων Τσιμίλλης τόνισε ότι ο διάλογος ΕΕ–Τουρκίας δεν μπορεί να προχωρά ανεξάρτητα από την πορεία του Κυπριακού, με πολύ συγκρατημένη αισιοδοξία για τη νέα χρονιά.",
+            "tr": "Yeşiller başkanı Tsimillis, AB–Türkiye diyaloğunun Kıbrıs sorununun gidişatından bağımsız ilerleyemeyeceğini vurguladı ve yeni yıl için çok temkinli iyimserlik dile getirdi."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhGNMO3lN4p/"
+          ],
+          "engagement": "0 likes",
+          "tags": [
+            "Greens",
+            "Tsimillis",
+            "EU-Türkiye",
+            "Cyprus issue"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram · @elam.2008cy",
+          "time": "19:28",
+          "title": "ELAM: cut state funding of bicommunal Imagine programme",
+          "summary": {
+            "en": "ELAM says education must safeguard historical memory and the truth about the Turkish invasion and occupation (its terms) and that it asked for full cutting of state funding of the bicommunal Imagine programme, which it notes is funded by the German Foreign Ministry.",
+            "el": "Το ΕΛΑΜ είπε ότι ζήτησε πλήρη αποκοπή της κρατικής χρηματοδότησης του δικοινοτικού προγράμματος Imagine, το οποίο χρηματοδοτείται από το γερμανικό Υπουργείο Εξωτερικών.",
+            "tr": "ELAM, Alman Dışişleri Bakanlığı tarafından finanse edilen iki toplumlu Imagine programına devlet finansmanının tamamen kesilmesini istediğini söyledi."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhGSmI_s7ex/"
+          ],
+          "engagement": "108 likes",
+          "tags": [
+            "ELAM",
+            "Imagine",
+            "bicommunal",
+            "education",
+            "Germany"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram · @yeniduzen",
+          "time": "07:00",
+          "title": "Yenidüzen front page: Kızılyürek — search for ground for meaningful negotiations postponed until after 2028",
+          "summary": {
+            "en": "front page (empty caption, media-understanding checked): main headline on power cuts (\"Karanlığa boğdular\"); above the masthead, academic Prof. Dr. Niyazi Kızılyürek states in an interview that the search for ground for meaningful negotiations has been postponed until after 2028.",
+            "el": "Στην πρώτη σελίδα της Yenidüzen, ο ακαδημαϊκός Niyazi Kızılyürek δηλώνει σε συνέντευξη ότι η αναζήτηση εδάφους για ουσιαστικές διαπραγματεύσεις αναβλήθηκε για μετά το 2028.",
+            "tr": "Yenidüzen'in manşetinde Prof. Dr. Niyazi Kızılyürek, anlamlı müzakereler için zemin arayışının 2028 sonrasına ertelendiğini söyledi."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhE87zRlTp5/"
+          ],
+          "engagement": "11 likes",
+          "tags": [
+            "Yenidüzen",
+            "Kızılyürek",
+            "negotiations"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram · @brt_haber",
+          "time": "10:22",
+          "title": "Switzerland donates €60,072 to Committee on Missing Persons",
+          "summary": {
+            "en": "BRT reports Switzerland donated €60,072 to the Committee on Missing Persons (KŞK), the fourth and final instalment of its 1 million Swiss franc financial support covering 2023–2026.",
+            "el": "Η Ελβετία δώρισε 60.072 ευρώ στη Διερευνητική Επιτροπή Αγνοουμένων, τέταρτη και τελευταία δόση της οικονομικής στήριξης 1 εκατ. ελβετικών φράγκων για την περίοδο 2023–2026, σύμφωνα με το BRT.",
+            "tr": "İsviçre, Kayıp Şahıslar Komitesi'ne 60 bin 72 euro bağışta bulundu; bu, 2023–2026 dönemini kapsayan 1 milyon İsviçre frangı desteğin dördüncü ve son taksiti."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhFUDjQlzfI/"
+          ],
+          "engagement": "0 likes",
+          "tags": [
+            "missing persons",
+            "CMP",
+            "Switzerland",
+            "donation"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram · @kibrisdetayhaber",
+          "time": "10:49",
+          "title": "Detay: National Council meets today; 10 Turkish companies on sanctions list",
+          "summary": {
+            "en": "Detay reports spokesman Konstantinos Letymbiotis said Christodoulides would brief the National Council on his New York contacts at 09:00, and that in Brussels Christodoulides said 10 Turkish companies were included in the EU's 22nd Russia sanctions package with the Republic of Cyprus contributing evidence they violated restriction decisions, claimed EU enlargement conclusions definitively confirm EU–Türkiye relations and Cyprus-issue developments are linked, and called clear expressions on the form of a Cyprus settlement a strong message to Türkiye (as reported there; its terms \"Rum\" attributed).",
+            "el": "Η Detay ανέφερε ότι ο Χριστοδουλίδης θα ενημέρωνε το Εθνικό Συμβούλιο για τις επαφές στη Νέα Υόρκη και ότι στις Βρυξέλλες είπε πως 10 τουρκικές εταιρείες μπήκαν στο 22ο πακέτο κυρώσεων της ΕΕ κατά της Ρωσίας και οι σχέσεις ΕΕ–Τουρκίας συνδέονται με το Κυπριακό.",
+            "tr": "Detay, Hristodulidis'in Ulusal Konsey'e New York temasları hakkında bilgi vereceğini ve Brüksel'de 10 Türk şirketinin AB'nin 22'nci Rusya yaptırım paketine girdiğini, AB–Türkiye ilişkileri ile Kıbrıs sorununun birbirine bağlı olduğunu söylediğini aktardı."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhFXJcFG5-N/"
+          ],
+          "engagement": "0 likes",
+          "tags": [
+            "Detay",
+            "National Council",
+            "EU sanctions",
+            "EU-Türkiye",
+            "Christodoulides"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram · @kibris.gazetesi",
+          "time": "15:08",
+          "title": "National Struggle and Martyrs' Week programme announced for 21 December",
+          "summary": {
+            "en": "Kıbrıs lists 21 December commemoration programme: ceremonies at Famagusta Walled City Martyrs' Monument†, Lefke, Nicosia Martyrs' Monument, Atatürk Culture Centre, Kyrenia Sea Martyrs' Cemetery†, Morphou and Trikomo, with mevlit in central mosques at 11:49 (organisers' terms; EN/EL Greek approved Famagusta/Αμμόχωστος, Kyrenia/Κερύνεια, Morphou/Μόρφου, Trikomo/Τρίκωμο; TR double Gazimağusa/Famagusta, Girne/Kyrenia, Güzelyurt/Morphou, İskele/Trikomo).",
+            "el": "Ανακοινώθηκε το πρόγραμμα της Εβδομάδας Εθνικού Αγώνα και Μαρτύρων για τις 21 Δεκεμβρίου, με τελετές σε Αμμόχωστο, Λεύκα, Λευκωσία, Κερύνεια, Μόρφου και Τρίκωμο.",
+            "tr": "Milli Mücadele ve Şehitler Haftası'nın 21 Aralık programı açıklandı; Gazimağusa/Famagusta, Lefke, Lefkoşa/Nicosia, Girne/Kyrenia, Güzelyurt/Morphou ve İskele/Trikomo'da törenler yapılacak."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhF0x-3DTBR/"
+          ],
+          "engagement": "89 likes",
+          "tags": [
+            "commemoration",
+            "21 December",
+            "history"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram · @kktccb; @politisnews; @havadiskibris",
+          "time": "15:51 + 18:06 + 20:15",
+          "title": "Erhürman completes party consultations, mandate to İncirli Monday, Political Parties Council on Cyprus issue after government formed",
+          "summary": {
+            "en": "Erhürman met YDP, TDP, UBP and CTP delegations in post-election consultations, said he will give the government-formation mandate on Monday to CTP leader Sıla Usar İncirli (largest party, by democratic custom) after meeting DP leader Fikri Ataoğlu, that if İncirli cannot form a government the mandate to UBP leader Ünal Üstel would come onto the agenda, and announced he will convene the Political Parties Council to assess latest Cyprus-issue developments once the new government is formed (Havadis; Politis GC reporting of the same announcement included; titles/institutions† as attributed there).",
+            "el": "Ο Ερχιουρμάν ολοκλήρωσε τις διαβουλεύσεις με YDP, TDP, UBP και CTP, θα δώσει τη Δευτέρα την εντολή σχηματισμού κυβέρνησης στη Σιλά Ουσάρ Ιντζιρλί του ΡΤΚ μετά τη συνάντηση με το DP, και ανακοίνωσε ότι θα συγκαλέσει Συμβούλιο Πολιτικών Κομμάτων για τις εξελίξεις στο Κυπριακό μετά τον σχηματισμό νέας κυβέρνησης.",
+            "tr": "Erhürman, YDP, TDP, UBP ve CTP heyetleriyle görüşmelerini tamamladı; pazartesi DP ile görüşmesinin ardından hükümeti kurma görevini CTP Genel Başkanı Sıla Usar İncirli'ye vereceğini ve yeni hükümet kurulduktan sonra Kıbrıs sorunundaki son gelişmeleri değerlendirmek üzere Siyasal Partiler Konseyini toplayacağını açıkladı."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhF5s5HiDGm/",
+            "https://www.instagram.com/p/DhGJPcWlNEp/",
+            "https://www.instagram.com/p/DhGX-fOlIFT/"
+          ],
+          "engagement": "@kktccb 97 likes/2 comments; Politis 0; Havadis 2",
+          "tags": [
+            "Erhürman",
+            "CTP",
+            "İncirli",
+            "government formation",
+            "Political Parties Council",
+            "Cyprus issue"
+          ]
+        },
+        {
+          "community": "INTL",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram · @un.cyprus",
+          "time": "08:47",
+          "title": "UNFICYP year-in-review: peacekeepers patrol buffer zone daily",
+          "summary": {
+            "en": "UN Cyprus: every day UNFICYP peacekeepers patrol the UN buffer zone across Cyprus, monitoring, observing and helping maintain stability so communities can live and work with confidence.",
+            "el": "Κάθε μέρα οι ειρηνευτές της UNFICYP περιπολούν στη νεκρή ζώνη του ΟΗΕ σε όλη την Κύπρο, παρακολουθώντας και βοηθώντας στη διατήρηση σταθερότητας ώστε οι κοινότητες να ζουν και να εργάζονται με εμπιστοσύνη.",
+            "tr": "UNFICYP barış güçleri her gün Kıbrıs genelinde BM tampon bölgesinde devriye gezerek toplulukların güvenle yaşayıp çalışabilmesi için istikrarın korunmasına yardımcı oluyor."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhFJPKius4d/"
+          ],
+          "engagement": "168 likes/4 comments",
+          "tags": [
+            "UN",
+            "UNFICYP",
+            "buffer zone",
+            "peacekeeping"
+          ]
+        },
+        {
+          "community": "INTL",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram · @ahdrcy",
+          "time": "11:00",
+          "title": "AHDR Imagine mono-communal teacher training first stage wraps up",
+          "summary": {
+            "en": "AHDR thanks educators in this year's mono-communal teacher training on peace education, with moments from Nicosia, Agia Napa, Famagusta, Limassol, Larnaca, Kyrenia and Paphos; antiracism and civil courage activities; next intercommunal training at Home for Cooperation on 16 January 2027; Imagine Peace Academy funded by Germany's Federal Foreign Office.",
+            "el": "Το AHDR ολοκλήρωσε το πρώτο στάδιο της μονοκοινοτικής επιμόρφωσης εκπαιδευτικών του Imagine για την ειρηνευτική εκπαίδευση, με επόμενη δικοινοτική επιμόρφωση στο Σπίτι της Συνεργασίας στις 16 Ιανουαρίου 2027.",
+            "tr": "AHDR, Imagine barış eğitimi tek toplumlu öğretmen eğitiminin ilk aşamasını tamamladı; bir sonraki iki toplumlu eğitim 16 Ocak 2027'de Dayanışma Evi'nde yapılacak."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhFYafuCX12/"
+          ],
+          "engagement": "42 likes",
+          "tags": [
+            "AHDR",
+            "Imagine",
+            "peace education",
+            "Home for Cooperation"
+          ]
+        },
+        {
+          "community": "INTL",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram · @un.cyprus",
+          "time": "11:52",
+          "title": "UN Technical Committee on Youth 'A Seat at the Table' look-back",
+          "summary": {
+            "en": "on 3 November 2026 the Technical Committee on Youth brought together more than 80 young people and 13 experts for conversations, career insights and mentoring, honoured by the presence of the UN Secretary-General's Personal Envoy; UN Good Offices supports the Secretary-General and Personal Envoy and facilitates the 13 Technical Committees.",
+            "el": "Στις 3 Νοεμβρίου 2026 η Τεχνική Επιτροπή για τη Νεολαία συγκέντρωσε πάνω από 80 νέους και 13 ειδικούς στο A Seat at the Table, παρουσία της προσωπικής απεσταλμένης του Γ.Γ. του ΟΗΕ· τα Καλά Γραφεία διευκολύνουν τις 13 Τεχνικές Επιτροπές.",
+            "tr": "3 Kasım 2026'da Gençlik Teknik Komitesi, BM Genel Sekreteri'nin Kişisel Temsilcisi'nin katılımıyla 80'den fazla genç ve 13 uzmanı A Seat at the Table etkinliğinde bir araya getirdi; İyi Niyet Misyonu 13 Teknik Komite'nin çalışmalarını kolaylaştırıyor."
+          },
+          "urls": [
+            "https://www.instagram.com/reel/DhFeNZjuepP/"
+          ],
+          "engagement": "30 likes, 1,468 plays",
+          "tags": [
+            "UN",
+            "Technical Committees",
+            "youth",
+            "Personal Envoy"
+          ]
+        },
+        {
+          "community": "INTL",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram · @ahdrcy",
+          "time": "14:34",
+          "title": "Imagine receives 2026 Cyprus Peace Award",
+          "summary": {
+            "en": "AHDR announces the Cyprus Peace Council unanimously decided to present the 2026 Cyprus Peace Award to the Imagine educational programme implemented by AHDR, celebrating commitment to fostering a culture of peace, challenging stereotypes and prejudices, and building trust, mutual understanding and cooperation across the divide through education.",
+            "el": "Το πρόγραμμα Imagine του AHDR λαμβάνει το Βραβείο Ειρήνης Κύπρου 2026, με ομόφωνη απόφαση του Κυπριακού Συμβουλίου Ειρήνης, για την προώθηση κουλτούρας ειρήνης και συνεργασίας πέρα από τη διαχωριστική γραμμή μέσω της εκπαίδευσης.",
+            "tr": "AHDR'nin yürüttüğü Imagine eğitim programı, Kıbrıs Barış Konseyi'nin oybirliğiyle aldığı kararla 2026 Kıbrıs Barış Ödülü'nü alıyor; ödül, eğitim yoluyla barış kültürü ve bölünme hattı ötesinde işbirliğini kutluyor."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhFw9HOjGO8/"
+          ],
+          "engagement": "74 likes/4 comments",
+          "tags": [
+            "AHDR",
+            "Imagine",
+            "Cyprus Peace Award",
+            "peace education"
+          ]
+        },
+        {
+          "community": "INTL",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Instagram · @policypresscy",
+          "time": "17:04",
+          "title": "Policypress: AHDR/KAYAD 'Beyond the Visible' bullying-awareness workshop for parents",
+          "summary": {
+            "en": "press release: AHDR in collaboration with KAYAD organises an interactive workshop \"Beyond the Visible: Bullying Awareness\" to equip parents and carers to recognise, prevent and address bullying, 19 December 2026, 10:30–12:30, Home for Cooperation, Nicosia.",
+            "el": "Το AHDR σε συνεργασία με την KAYAD διοργανώνει εργαστήριο ευαισθητοποίησης για τον εκφοβισμό για γονείς και φροντιστές στις 19 Δεκεμβρίου στο Σπίτι της Συνεργασίας στη Λευκωσία, σύμφωνα με το Policypress.",
+            "tr": "AHDR, KAYAD işbirliğiyle 19 Aralık'ta Lefkoşa/Nicosia Dayanışma Evi'nde ebeveynler ve bakıcılar için zorbalık farkındalığı atölyesi düzenliyor."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhGCFemKTuk/"
+          ],
+          "engagement": "2 likes",
+          "tags": [
+            "Policypress",
+            "AHDR",
+            "KAYAD",
+            "Home for Cooperation",
+            "bullying"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "5 aggregator/graphic Pages (Gözcü Gazetesi, Dost Haber, Haberler KKTC, Milliyetçi Medya, Kıbrıs Tarafsız)",
+          "time": "10:35–18:51",
+          "title": "Aggregator wave: 10 Turkish companies on EU sanctions list / Cyprus condition (5 posts)",
+          "summary": {
+            "en": "Turkish aggregator/graphic Facebook pages amplified Christodoulides’ Brussels remarks that 10 Turkish companies were included in the EU’s 22nd Russia sanctions package and that EU–Türkiye relations are linked to the Cyprus issue, the same story as the Detay core item. Company counts and names vary across graphics, so claims are as attributed there and not verified here. Lower-weight tier; sample links in document.",
+            "el": "Τουρκικές σελίδες-συλλέκτες ενίσχυσαν τις δηλώσεις Χριστοδουλίδη στις Βρυξέλλες ότι 10 τουρκικές εταιρείες μπήκαν στο 22ο πακέτο κυρώσεων της ΕΕ κατά της Ρωσίας και οι σχέσεις ΕΕ–Τουρκίας συνδέονται με το Κυπριακό. Χαμηλότερης βαρύτητας επίπεδο· οι ισχυρισμοί όπως αποδίδονται εκεί.",
+            "tr": "Türk toplayıcı/grafik Facebook sayfaları, Hristodulidis’in 10 Türk şirketinin AB’nin 22’nci Rusya yaptırım paketine girdiğine ve AB–Türkiye ilişkilerinin Kıbrıs sorunuyla bağlantılı olduğuna dair Brüksel açıklamalarını yaydı. Düşük ağırlıklı katman; iddialar orada atfedildiği gibi."
+          },
+          "urls": [
+            "https://www.facebook.com/gozcugazetesikibris/posts/pfbid0uYdhouYCw46xtb1hPamkKubwFr8yzQqbCkAn3zNMM1MGa6YuC6VREiGFy5amDFXzl",
+            "https://www.facebook.com/dosthaber/posts/pfbid08MGFnWGw7rJ5gdmFi99rKkSPmLsbqE7PbSRK1rntoPYjX734rj2yss2fZv5Qucbol",
+            "https://www.facebook.com/kibrisaktuelcom/posts/pfbid0xrWqxky8EtzooH7qJjBzDfMt1JoH44i5hGBvfrfscxZEV7uX8p9CPDp9wVj3RjjHl"
+          ],
+          "engagement": "5 posts",
+          "tags": [
+            "EU sanctions",
+            "EU-Türkiye",
+            "Cyprus condition"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "6 aggregator/graphic Pages (Balta Gazetesi, Ulak Kıbrıs, Kıbrıs Haberci, Kıbrıs’ın Nabzı, Cyprus Haber ×2)",
+          "time": "10:55–16:03",
+          "title": "Aggregator wave: Erhürman party consultations, mandate to İncirli Monday (6 posts)",
+          "summary": {
+            "en": "Turkish aggregator/graphic Facebook pages carried the same Erhürman post-election consultation meetings as the core coverage, with no new verified facts beyond it. Lower-weight tier; sample links in document.",
+            "el": "Τουρκικές σελίδες-συλλέκτες μετέφεραν τις ίδιες διαβουλεύσεις του Ερχιουρμάν με τα κόμματα όπως η βασική κάλυψη, χωρίς νέα επαληθευμένα στοιχεία.",
+            "tr": "Türk toplayıcı/grafik Facebook sayfaları, Erhürman’ın partilerle görüşmelerini ana kapsamanın ötesinde yeni doğrulanmış bilgi olmadan aktardı."
+          },
+          "urls": [
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid02rjh3CJaJNpPHwDvjp5zgNX5fh3ehE3vy4C26AFPVmNpWft1Zdcctf2grgVkMoYbZl&id=61594745760862",
+            "https://www.facebook.com/kibrisinnabzi2020/posts/pfbid02ikK4X9bTToE71Ue5mnAFkpGsjXekanvaJNKosdz2yG4A29n3ibkLTKvAnTZpeCXAl",
+            "https://www.facebook.com/cyprushaber1/posts/pfbid036SdadXHoyhZbzfZHVAhvZroXCyNBvW3vf5jMncqzT5df2ewT81eks3X8UzPwwCf3l"
+          ],
+          "engagement": "6 posts",
+          "tags": [
+            "Erhürman",
+            "government formation",
+            "İncirli"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "3 aggregator/graphic Pages (PressHub.cy, Cyprus News Hub, Gatakia.cy)",
+          "time": "07:48–15:40",
+          "title": "Aggregator wave: National Council — convergences, confidence-building measures and next phase (3 posts)",
+          "summary": {
+            "en": "Greek Cypriot graphic Facebook pages trailed and reported the National Council briefing, with no new verified facts beyond the core coverage. Lower-weight tier; sample links in document.",
+            "el": "Ελληνοκυπριακές σελίδες γραφικών προανήγγειλαν και μετέφεραν την ενημέρωση του Εθνικού Συμβουλίου, χωρίς νέα επαληθευμένα στοιχεία πέρα από τη βασική κάλυψη.",
+            "tr": "Rum grafik Facebook sayfaları Ulusal Konsey bilgilendirmesini duyurdu ve aktardı; ana kapsamanın ötesinde yeni doğrulanmış bilgi yok."
+          },
+          "urls": [
+            "https://www.facebook.com/CyprusNewsHub/posts/pfbid03624PVvUX6V5dNrrM2w4DzizHx5bKY8UmsWMGXN7WfA79Bp7QbxnqW8Ph6txcEbtpl",
+            "https://www.facebook.com/gatakia.cy/posts/pfbid0QayvGsiScQQzaQSRcTxVCoAVXRbAHNuhNwMGnQUvDzxGJRpC5HhM9opkfAn2BZGKl"
+          ],
+          "engagement": "3 posts",
+          "tags": [
+            "National Council",
+            "convergences",
+            "confidence-building measures"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Vize Firmaları",
+          "time": "03:30",
+          "title": "Aggregator graphic: “South Cyprus ready for Schengen”",
+          "summary": {
+            "en": "An infographic over a Kyrenia harbour photo states Schengen will go from 29 to 30 countries, the Commission declared Cyprus ready on 1 December, 25 countries decide by unanimity with no official date, and a Schengen visa is currently insufficient for Turks in the south, asking what changes for Turks going to the north — as attributed there, citing the European Commission and gov.cy. Lower-weight tier.",
+            "el": "Γραφικό αναφέρει ότι η Σένγκεν θα πάει από 29 σε 30 χώρες, η Επιτροπή δήλωσε την Κύπρο έτοιμη την 1η Δεκεμβρίου και οι 25 χώρες αποφασίζουν ομόφωνα χωρίς επίσημη ημερομηνία.",
+            "tr": "Girne/Kyrenia limanı fotoğrafı üzerindeki grafik, Schengen’in 29’dan 30 ülkeye çıkacağını, Komisyon’un Kıbrıs’ı 1 Aralık’ta hazır ilan ettiğini ve 25 ülkenin oybirliğiyle karar vereceğini belirtti."
+          },
+          "urls": [
+            "https://www.facebook.com/vizefirmalari/posts/pfbid034du6XAVwfw8Ps1z9mR3CBSR3JdNH9thCsgDyUeVyPJ8cAc9i8CfY2ihcPcqXHQEPl"
+          ],
+          "engagement": "1 post (engagement not captured)",
+          "tags": [
+            "Schengen",
+            "EU"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook/Instagram",
+          "account": "«Έρευνες για Δικοινοτικές Σχέσεις 2007-σήμερα/Bicommunal Research 2007-today» (own Page) + cross-posts + @cpsaltis111",
+          "time": "09:00 EN / 13:00 EL / 18:00 TR",
+          "title": "Own-page output Day 6: History lessons can teach peace, not only the past",
+          "summary": {
+            "en": "Charis’s own research series Day 6, with Mario Carretero and Sabina Čehajić-Clancy: when history teaching borrows from social psychology — prejudice, empathy, reconciliation — students weigh evidence, see continuity and change, take historical perspectives and notice how collective memory works and whose story is told; a classroom cannot sign a peace agreement but can raise citizens, as captioned. Published EN 09:00 (5 views), EL 13:00 (5 views), TR 18:00 (8 views), with four Page cross-posts and Instagram @cpsaltis111 17:00 (1 like). Own output, not external coverage.",
+            "el": "Ημέρα 6 της σειράς ερευνών του Χάρη: «Το μάθημα ιστορίας μπορεί να διδάξει ειρήνη, όχι μόνο το παρελθόν» — μετασχηματιστική διδασκαλία της ιστορίας με δάνεια από την κοινωνική ψυχολογία. EN 09:00, EL 13:00, TR 18:00 — δική του παραγωγή, όχι εξωτερική κάλυψη.",
+            "tr": "Charis’in araştırma serisinin 6. günü: “Tarih dersi barışı da öğretebilir, yalnızca geçmişi değil” — sosyal psikolojiden ödünç alan dönüştürücü tarih öğretimi. EN 09.00, EL 13.00, TR 18.00 — kendi üretimi, dış kapsama değil."
+          },
+          "urls": [
+            "https://facebook.com/100063518044132/posts/pfbid027M45HG6ts8CmWbJbEJHJZLLPxfXXSue3Ffs5hGuNoFCrEU7TRn3joSbr12Jvy1sql/",
+            "https://www.instagram.com/p/Dg4hpTmD63X/"
+          ],
+          "engagement": "EN 5 views; EL 5; TR 8; IG 1 like",
+          "tags": [
+            "own-page",
+            "research series",
+            "history education"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "label": "Thursday 17 December 2026",

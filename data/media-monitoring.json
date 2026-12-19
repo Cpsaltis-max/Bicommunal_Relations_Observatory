@@ -1,6 +1,334 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "days": [
+    {
+      "date": "2026-12-18",
+      "label": "Friday 18 December 2026",
+      "context": "National Council day dominated Greek Cypriot coverage: the government presented the New York trilateral as a positive step — agreed basis and convergences reaffirmed, four crossings in preparation to open in pairs, and the Varosha-for-Customs-Union proposal restated — while party leaders across the spectrum warned that confidence-building measures cannot substitute for resumed substantive negotiations and worried over the UN leadership transition. Dialogos, Haravgi and Philenews carried Christodoulides’s Brussels line that the EU conclusions are a strong message to Turkey, Philenews ran a Famagusta opinion piece, Volt complained of systematic exclusion from Cyprus-issue briefings, AKEL said the government knew of the Aykut arbitration claim before his transfer to Israel, and Fidias Panayiotou called for a rethink of pro-western foreign policy. Turkish Cypriot listed coverage was thin and inward-looking: Erhürman will give the government-formation mandate to CTP leader Sıla Usar İncirli on Monday and reconvene the Political Parties Council on Cyprus-issue developments once a government is formed, and TAK’s press review reported Slovak support for Schengen accession and a UN-resolutions-based settlement; no listed-outlet Turkish Cypriot reaction to the National Council surfaced. Swiss funding for the Committee on Missing Persons, Palmas on monitoring Turkish armament including F-35s, and a €200m EU SAFE allocation completed the day. Counts: press 11 Greek Cypriot + 2 Turkish Cypriot merged entries.",
+      "counts": {
+        "GC": 11,
+        "TC": 2,
+        "total": 13
+      },
+      "items": [
+        {
+          "community": "GC",
+          "title": "National Council: government says political will from Turkey is the key; Varosha proposal and crossing preparations reviewed",
+          "date": "18 Dec 2026 (CNA 16:10, updated 17:16; Politis English version published 2026-12-18T19:51Z)",
+          "source": "Politis, CNA, Cyprus Mail, SigmaLive (merged)",
+          "category": "statement / news (National Council)",
+          "actor": "Government Spokesman Konstantinos Letymbiotis; President Nikos Christodoulides chaired",
+          "headline": "\"Political Will From Turkey Key To Cyprus Progress, Government Says\" (Politis English); \"Letymbiotis: Compliance with international law can unlock EU-Turkey Customs Union talks\" (CNA); \"Letymbiotis says Cyprus talks need a positive response from Turkey\" (Cyprus Mail, via mirror)",
+          "urls": [
+            "https://english-politis-frontend-5ck.pages.dev/news/politics/1086394/political-will-from-turkey-key-to-cyprus-progress-government-says",
+            "https://www.cna.org.cy/article/11376508",
+            "https://kettlenews.com/news/2026/12/18/letymbiotis-says-cyprus-talks-need-a-positive-response-from-turkey"
+          ],
+          "summary": {
+            "en": "Christodoulides briefed the National Council on the New York trilateral, regular contacts with the Turkish Cypriot leader, confidence-building measures and next steps, with a separate briefing for EDEK, DIPA and the Ecologists–Citizens' Cooperation Movement. Letymbiotis assessed New York positively on five grounds — agreed basis reaffirmed via UN Security Council resolutions, recording of convergences completed, a set timeframe, Guterres urging his successor to prioritise Cyprus, and the Guterres Framework approach reaffirmed — and said preparations for four new crossing points have begun, to open in pairs, with the next leaders' meeting date still being coordinated. He restated the two Christodoulides proposals (convergences record handed to all parties now; Turkish compliance with Security Council resolutions on the return of fenced-off Varosha alongside opening EU–Turkey Customs Union discussions, plus Green Line trade expansion and healthcare access measures for Turkish Cypriots) and said serious progress requires a \"positive response\", a demonstration of political will, from Turkey (attributed).",
+            "el": "Ο Χριστοδουλίδης ενημέρωσε το Εθνικό Συμβούλιο για την τριμερή της Νέας Υόρκης, τις τακτικές επαφές με τον Τουρκοκύπριο ηγέτη, τα μέτρα οικοδόμησης εμπιστοσύνης και τα επόμενα βήματα, με χωριστή ενημέρωση ΕΔΕΚ, ΔΗΠΑ και Κινήματος Οικολόγων – Συνεργασία Πολιτών. Ο Λετυμπιώτης αξιολόγησε θετικά τη Νέα Υόρκη για πέντε λόγους — επαναβεβαίωση συμφωνημένης βάσης μέσω ψηφισμάτων του Συμβουλίου Ασφαλείας, ολοκλήρωση καταγραφής συγκλίσεων, συγκεκριμένο χρονοδιάγραμμα, προτροπή Γκουτέρες προς τον διάδοχό του να δώσει προτεραιότητα στο Κυπριακό και επαναβεβαίωση της προσέγγισης του Πλαισίου Γκουτέρες — και είπε ότι άρχισαν οι προετοιμασίες για τέσσερα νέα σημεία διέλευσης, που θα ανοίξουν ανά ζεύγη, ενώ η ημερομηνία της επόμενης συνάντησης των ηγετών ακόμη συντονίζεται. Επανέλαβε τις δύο προτάσεις Χριστοδουλίδη (παράδοση καταγραφής συγκλίσεων σε όλα τα μέρη τώρα· συμμόρφωση της Τουρκίας με τα ψηφίσματα για επιστροφή της περίκλειστης περιοχής Αμμοχώστου με ταυτόχρονη έναρξη συζήτησης Τελωνειακής Ένωσης ΕΕ–Τουρκίας, συν διεύρυνση εμπορίου Πράσινης Γραμμής και πρόσβαση Τουρκοκυπρίων σε υπηρεσίες υγείας) και είπε ότι σοβαρή πρόοδος απαιτεί «θετική ανταπόκριση», επίδειξη πολιτικής βούλησης, από την Τουρκία.",
+            "tr": "Hristodulidis, Ulusal Konseyi New York üçlü toplantısı, Kıbrıs Türk lideriyle düzenli temaslar, güven artırıcı önlemler ve sonraki adımlar hakkında bilgilendirdi; EDEK, DIPA ve Ekologlar–Vatandaş İşbirliği Hareketi ayrıca bilgilendirildi. Letimbiotis, New York'u beş gerekçeyle olumlu değerlendirdi — Güvenlik Konseyi kararlarına atıfla uzlaşılan temelin teyidi, yakınlaşmaların kaydının tamamlanması, belirli bir takvim, Guterres'in halefine Kıbrıs'a öncelik verme çağrısı ve Guterres Çerçevesi yaklaşımının teyidi — ve dört yeni geçiş noktasının çiftler hâlinde açılması için hazırlıkların başladığını, liderlerin sonraki görüşme tarihinin hâlâ koordine edildiğini söyledi. Hristodulidis'in iki önerisini yineledi (yakınlaşmalar kaydının şimdi tüm taraflara verilmesi; Türkiye'nin Maraş/Varosha'nın iadesine ilişkin Güvenlik Konseyi kararlarına uyması karşılığında AB–Türkiye Gümrük Birliği görüşmelerinin başlaması, ayrıca Yeşil Hat ticaretinin genişletilmesi ve Kıbrıslı Türklere sağlık hizmetlerine erişim) ve ciddi ilerlemenin Türkiye'den \"olumlu yanıt\", siyasi irade gösterimi gerektirdiğini söyledi."
+          },
+          "tags": [
+            "National Council",
+            "negotiations",
+            "Varosha",
+            "crossings",
+            "convergences",
+            "EU-Turkey",
+            "UN"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Party leaders after the National Council: CBMs no substitute for talks; concern over UN transition",
+          "date": "18 Dec 2026",
+          "source": "Politis (party-leader reactions; verified against RIK Greek news item opened in full, labelled as verification source, not a listed outlet)",
+          "category": "statements / news",
+          "actor": "Annita Demetriou (DISY), Stefanos Stefanou (AKEL), Nicholas Papadopoulos (DIKO), Sotiris Ioannou (ELAM), Odysseas Michaelides (ALMA), Fidias Panayiotou (Direct Democracy)",
+          "headline": "original Greek headline not retrieved; aggregator English rendering of the Politis item: party leaders expressed concern over deadlock and UN leadership change (18 Dec)",
+          "urls": [
+            "https://news.rik.cy/article/2026/12/18/to-kupriako-sto-epikentro-enemeroses-tou-proedrou-sto-ethniko-sumboulio/"
+          ],
+          "summary": {
+            "en": "Demetriou said confidence-building measures matter but cannot substitute for restarting substantive talks, DISY cannot compromise with stagnation entrenching the fait accompli (attributed terms), and the negotiating acquis must be safeguarded continuing from Crans-Montana. Stefanou voiced concern that the substance was not discussed in the preceding period, called safeguarding convergences since 2008, the Guterres Framework's six points and the agreed bizonal bicommunal federation basis with political equality critical ahead of the UN leadership change, and revived AKEL's roadmap/energy-factor proposals. Papadopoulos welcomed the UN's reaffirmation of Security Council resolutions and new crossings but regretted no enlarged conference was agreed, urging continued demand for talks on the agreed basis; Ioannou reiterated ELAM's opposition to bizonal bicommunal federation and CBM policy, seeking re-examination on a unitary-state basis; Michaelides criticised the Council's after-the-fact convening and noted Guterres leaves without resumed talks or a successor commitment.",
+            "el": "Η Δημητρίου είπε ότι τα μέτρα οικοδόμησης εμπιστοσύνης είναι σημαντικά αλλά δεν υποκαθιστούν την επανεκκίνηση ουσιαστικών συνομιλιών, ο ΔΗΣΥ δεν συμβιβάζεται με στασιμότητα που παγιώνει τα τετελεσμένα και πρέπει να διασφαλιστεί το διαπραγματευτικό κεκτημένο με συνέχεια από το Κραν Μοντανά. Ο Στεφάνου εξέφρασε προβληματισμό ότι δεν συζητήθηκε η ουσία το προηγούμενο διάστημα, χαρακτήρισε κρίσιμη τη διαφύλαξη συγκλίσεων από το 2008, των έξι σημείων του Πλαισίου Γκουτέρες και της συμφωνημένης βάσης διζωνικής δικοινοτικής ομοσπονδίας με πολιτική ισότητα ενόψει αλλαγής ηγεσίας ΟΗΕ, και επανέφερε προτάσεις ΑΚΕΛ για οδικό χάρτη/ενεργειακό παράγοντα. Ο Παπαδόπουλος χαιρέτισε την επαναβεβαίωση των ψηφισμάτων και τα νέα σημεία διέλευσης αλλά εξέφρασε λύπη που δεν συμφωνήθηκε διευρυμένη διάσκεψη, καλώντας σε συνέχιση διεκδίκησης συνομιλιών στη συμφωνημένη βάση· ο Ιωάννου επανέλαβε τη διαφωνία ΕΛΑΜ με διζωνική δικοινοτική ομοσπονδία και πολιτική ΜΟΕ, ζητώντας επανεξέταση στη βάση ενιαίου κράτους· ο Μιχαηλίδης επέκρινε την εκ των υστέρων σύγκληση και σημείωσε ότι ο Γκουτέρες αποχωρεί χωρίς επανέναρξη συνομιλιών ή δέσμευση διαδόχου.",
+            "tr": "Dimitriu, güven artırıcı önlemlerin önemli olduğunu ancak esaslı müzakerelerin yeniden başlamasının yerini tutamayacağını, DİSİ'nin oldubittileri pekiştiren durgunlukla uzlaşamayacağını ve müzakere kazanımlarının Crans-Montana'dan devamla korunması gerektiğini söyledi. Stefanu, önceki dönemde özün görüşülmemesinden kaygı duyduğunu, 2008 sonrası yakınlaşmaların, Guterres Çerçevesinin altı noktasının ve siyasi eşitlikli iki bölgeli iki toplumlu federasyon temelinin BM liderlik değişimi öncesi korunmasının kritik olduğunu belirtti ve AKEL'in yol haritası/enerji faktörü önerilerini yineledi. Papadopulos, BM'nin Güvenlik Konseyi kararlarını teyidini ve yeni geçiş noktalarını memnuniyetle karşıladı ancak genişletilmiş konferans üzerinde uzlaşılamamasından üzüntü duyduğunu, uzlaşılan temelde müzakere talebinin sürmesi gerektiğini söyledi; İoannu, ELAM'ın iki bölgeli iki toplumlu federasyona ve güven artırıcı önlemler politikasına karşıtlığını yineleyerek üniter devlet temelinde yeniden inceleme istedi; Mihailidis, Konseyin sonradan toplanmasını eleştirdi ve Guterres'in müzakereler yeniden başlamadan ve halef taahhüdü olmadan ayrıldığını kaydetti."
+          },
+          "tags": [
+            "National Council",
+            "DISY",
+            "AKEL",
+            "DIKO",
+            "ELAM",
+            "federation",
+            "UN transition"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Christodoulides from Brussels: EU conclusions a \"strong message\" to Turkey, again",
+          "date": "18 Dec 2026 (Dialogos collector candidate, published 2026-12-18T09:16:04Z; remarks made in Brussels on Wednesday evening 16 Dec — carried by these outlets on 18 Dec)",
+          "source": "Dialogos, Haravgi, Philenews/Phileleftheros (merged)",
+          "category": "statement / news (EU–Turkey linkage)",
+          "actor": "President Nikos Christodoulides",
+          "headline": "«Χριστοδουλίδης από Βρυξέλλες: Βλέπει «ισχυρό μήνυμα» προς την Τουρκία για άλλη μια φορά» (Dialogos); Haravgi/Philenews headlines not retrieved",
+          "urls": [],
+          "summary": {
+            "en": "Dialogos, Haravgi and Philenews carried Christodoulides's Brussels statements that the EU enlargement conclusions confirm \"in the most categorical way\" the link between EU–Turkey relations and developments in the Cyprus problem, which he called a strong message to Ankara alongside the explicit reference to the form of a solution. He said Cyprus also wants progress in EU–Turkey relations, but Turkey must take concrete steps on the Cyprus problem, and noted ten Turkish companies were included in the EU's 22nd Russia sanctions package, with Cyprus having provided evidence of violations. The remarks themselves date to 16 December; this item records their 18 December carriage by Dialogos, Haravgi and Philenews.",
+            "el": "Dialogos, Χαραυγή και Φιλελεύθερος μετέδωσαν τις δηλώσεις Χριστοδουλίδη από Βρυξέλλες ότι τα συμπεράσματα διεύρυνσης της ΕΕ επιβεβαιώνουν «με τον πλέον κατηγορηματικό τρόπο» τη διασύνδεση ευρωτουρκικών και εξελίξεων στο Κυπριακό, κάτι που χαρακτήρισε ισχυρό μήνυμα προς την Άγκυρα, μαζί με τη ρητή αναφορά στη μορφή λύσης. Είπε ότι και η Κύπρος επιθυμεί πρόοδο στα ευρωτουρκικά, αλλά η Τουρκία πρέπει να κάνει συγκεκριμένες κινήσεις στο Κυπριακό, και σημείωσε ότι δέκα τουρκικές εταιρείες περιλήφθηκαν στο 22ο πακέτο κυρώσεων της ΕΕ κατά της Ρωσίας, με την Κύπρο να έχει παράσχει στοιχεία παραβιάσεων. Οι δηλώσεις έγιναν στις 16 Δεκεμβρίου· εδώ καταγράφεται η μετάδοσή τους στις 18 Δεκεμβρίου από Dialogos, Χαραυγή και Φιλελεύθερο.",
+            "tr": "Dialogos, Haravgi ve Fileleftheros, Hristodulidis'in Brüksel'deki, AB genişleme sonuçlarının AB–Türkiye ilişkileri ile Kıbrıs sorunundaki gelişmeler arasındaki bağı \"en kesin şekilde\" teyit ettiği ve çözüm biçimine açık atıfla birlikte bunu Ankara'ya güçlü bir mesaj olarak nitelendirdiği açıklamalarını aktardı. Kıbrıs'ın da AB–Türkiye ilişkilerinde ilerleme istediğini ancak Türkiye'nin Kıbrıs sorununda somut adımlar atması gerektiğini söyledi ve on Türk şirketinin AB'nin Rusya'ya yönelik 22. yaptırım paketine dahil edildiğini, Kıbrıs'ın ihlal kanıtları sunduğunu kaydetti. Açıklamalar 16 Aralık'ta yapıldı; bu madde, 18 Aralık'ta Dialogos, Haravgi ve Fileleftheros tarafından aktarılmasını kaydediyor."
+          },
+          "tags": [
+            "EU",
+            "Turkey",
+            "enlargement",
+            "sanctions",
+            "Brussels"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Philenews opinion: Famagusta, 52 years on",
+          "date": "18 Dec 2026 (collector candidate, published 2026-12-18T11:24:31Z)",
+          "source": "Philenews/Phileleftheros",
+          "category": "opinion (headline framing; author not retrieved)",
+          "actor": "author not retrieved; subject Famagusta",
+          "headline": "«Αμμόχωστος: 52 χρόνια κατοχής, 52 χρόνια πολιτικής αποτυχίας»",
+          "urls": [],
+          "summary": {
+            "en": "Philenews publishes an opinion piece framing Famagusta as \"52 years of occupation, 52 years of political failure\" (headline's attributed terms). The piece's author and argument were not retrieved, so no position is attributed to it beyond its headline framing, which appeared the same day the National Council discussed the Varosha/Famagusta proposal.",
+            "el": "Ο Φιλελεύθερος δημοσιεύει άρθρο άποψης που πλαισιώνει την Αμμόχωστο ως «52 χρόνια κατοχής, 52 χρόνια πολιτικής αποτυχίας» (όροι του τίτλου). Συγγραφέας και επιχείρημα δεν ανακτήθηκαν, οπότε δεν του αποδίδεται θέση πέραν του τίτλου, που εμφανίστηκε την ίδια μέρα που το Εθνικό Συμβούλιο συζήτησε την πρόταση για τα Βαρώσια/Αμμόχωστο.",
+            "tr": "Fileleftheros, Gazimağusa/Famagusta'yı \"52 yıl işgal, 52 yıl siyasi başarısızlık\" olarak çerçeveleyen bir görüş yazısı yayımlıyor (başlığın atfedilen terimleri). Yazının yazarı ve argümanı elde edilemediğinden, Ulusal Konseyin Maraş/Varosha önerisini görüştüğü gün çıkan başlığının ötesinde kendisine bir tutum atfedilmiyor."
+          },
+          "tags": [
+            "opinion",
+            "Famagusta",
+            "Varosha"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Fidias Panayiotou calls for Cyprus to \"rethink\" pro-western foreign policy",
+          "date": "18 Dec 2026, 16:44 (Cyprus Mail, via aggregator opened)",
+          "source": "Cyprus Mail",
+          "category": "statement / news (National Council sidelines)",
+          "actor": "Fidias Panayiotou, Direct Democracy leader",
+          "headline": "\"Fidias calls for Cyprus to ‘rethink’ pro-western foreign policy\"",
+          "urls": [
+            "https://hermesnews.app/en/article/cmxt3uiml0l9i211zmjqi9h2g/fidias-calls-for-cyprus-to-rethink-pro-western-foreign-policy"
+          ],
+          "summary": {
+            "en": "Speaking after the National Council, Panayiotou said Cyprus should rethink its pro-western foreign policy and pursue closer relations with China and Russia as the international balance of power changes and Europe's influence weakens, while saying the approach so far has been right. Cyprus Mail notes his long-standing closeness to Russia, including a Moscow visit last year. In the Council context he also criticised a decade in power without substantive Cyprus-problem developments and backed new crossings alongside talks on the substance (per RIK verification item, item 2).",
+            "el": "Μιλώντας μετά το Εθνικό Συμβούλιο, ο Παναγιώτου είπε ότι η Κύπρος πρέπει να επανεξετάσει τη φιλοδυτική εξωτερική πολιτική της και να επιδιώξει στενότερες σχέσεις με Κίνα και Ρωσία καθώς αλλάζουν οι διεθνείς συσχετισμοί και αποδυναμώνεται η επιρροή της Ευρώπης, λέγοντας παράλληλα ότι η μέχρι τώρα προσέγγιση ήταν σωστή. Η Cyprus Mail σημειώνει τη μακροχρόνια εγγύτητά του με τη Ρωσία, περιλαμβανομένης επίσκεψης στη Μόσχα πέρυσι. Στο πλαίσιο του Συμβουλίου επέκρινε επίσης δεκαετία στην εξουσία χωρίς ουσιαστικές εξελίξεις στο Κυπριακό και τάχθηκε υπέρ νέων οδοφραγμάτων μαζί με συνομιλίες επί της ουσίας.",
+            "tr": "Ulusal Konsey sonrası konuşan Panayiotu, uluslararası güç dengesi değişirken ve Avrupa'nın etkisi zayıflarken Kıbrıs'ın Batı yanlısı dış politikasını yeniden düşünmesi ve Çin ile Rusya ile daha yakın ilişkiler kurması gerektiğini, bugüne kadarki yaklaşımın doğru olduğunu da söyleyerek belirtti. Cyprus Mail, geçen yıl Moskova ziyareti dahil Rusya'ya uzun süredir yakınlığını not ediyor. Konsey bağlamında, Kıbrıs sorununda esaslı gelişme olmadan iktidarda geçen on yılı da eleştirdi ve öz üzerine müzakerelerle birlikte yeni geçiş noktalarını destekledi."
+          },
+          "tags": [
+            "foreign policy",
+            "Russia",
+            "China",
+            "National Council",
+            "Direct Democracy"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Volt accuses Christodoulides of systematic exclusion from Cyprus-issue briefings",
+          "date": "18 Dec 2026, 16:30 (aggregator listing)",
+          "source": "Dialogos",
+          "category": "statement / news",
+          "actor": "Volt Cyprus",
+          "headline": "original Greek headline not retrieved; aggregator English rendering: \"Volt accuses President Christodoulides of systematic exclusion\"",
+          "urls": [
+            "https://www.oulla.cy/en/news/2026/12/18/?source=Dialogos"
+          ],
+          "summary": {
+            "en": "Dialogos reports Volt accusing President Christodoulides of systematically excluding it from Cyprus-issue briefings, on the day he briefed the National Council and separately EDEK, DIPA and the Ecologists. Only the headline/listing was retrieved; Volt's detailed claims and any presidency response were not retrieved, so no further position is attributed.",
+            "el": "Ο Dialogos αναφέρει ότι το Βολτ κατηγορεί τον Πρόεδρο Χριστοδουλίδη για συστηματικό αποκλεισμό του από ενημερώσεις για το Κυπριακό, την ημέρα που ενημέρωσε το Εθνικό Συμβούλιο και χωριστά ΕΔΕΚ, ΔΗΠΑ και Οικολόγους. Ανακτήθηκε μόνο ο τίτλος/καταχώριση· οι αναλυτικοί ισχυρισμοί του Βολτ και τυχόν απάντηση της Προεδρίας δεν ανακτήθηκαν.",
+            "tr": "Dialogos, Volt'un Cumhurbaşkanı Hristodulidis'i Kıbrıs sorunu bilgilendirmelerinden sistematik olarak dışlamakla suçladığını bildiriyor; bu, onun Ulusal Konseyi ve ayrıca EDEK, DIPA ve Ekologları bilgilendirdiği gün oldu. Yalnızca başlık/liste elde edildi; Volt'un ayrıntılı iddiaları ve Cumhurbaşkanlığının olası yanıtı elde edilemedi."
+          },
+          "tags": [
+            "Volt",
+            "briefings",
+            "National Council",
+            "exclusion"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "AKEL on Aykut: they knew of the arbitration claim before the transfer to Israel",
+          "date": "18 Dec 2026 (aggregator listing)",
+          "source": "Dialogos",
+          "category": "statement / news (property / arbitration)",
+          "actor": "AKEL",
+          "headline": "«ΑΚΕΛ για Αϊκούτ: Γνώριζαν για την προσφυγή πριν η κυβέρνηση Χριστοδουλίδη τον στείλει Ι[σραήλ]» (truncated in aggregator listing)",
+          "urls": [
+            "https://www.oulla.cy/en/news/2026/12/18/?source=Dialogos"
+          ],
+          "summary": {
+            "en": "Dialogos reports AKEL claiming the government knew of the Aykut family's arbitration recourse before the Christodoulides government sent Simon Aykut to Israel, following the family's almost €400m ICSID claim announced on 16 December and Justice Minister Fitiris's 17 December defence of property-rights protection. Only the headline was retrieved; AKEL's evidence and any government response in this item were not retrieved.",
+            "el": "Ο Dialogos αναφέρει ισχυρισμό ΑΚΕΛ ότι η κυβέρνηση γνώριζε για την προσφυγή διαιτησίας της οικογένειας Αϊκούτ πριν η κυβέρνηση Χριστοδουλίδη στείλει τον Σιμόν Αϊκούτ στο Ισραήλ, μετά τη διεκδίκηση σχεδόν 400 εκατ. ευρώ στο ICSID που ανακοινώθηκε στις 16 Δεκεμβρίου και την υπεράσπιση της προστασίας περιουσιακών δικαιωμάτων από τον Υπουργό Δικαιοσύνης Φυτιρή στις 17 Δεκεμβρίου. Ανακτήθηκε μόνο ο τίτλος· τα στοιχεία του ΑΚΕΛ και τυχόν κυβερνητική απάντηση στο δημοσίευμα δεν ανακτήθηκαν.",
+            "tr": "Dialogos, AKEL'in, Aykut ailesinin 16 Aralık'ta duyurulan yaklaşık 400 milyon avroluk ICSID talebi ve Adalet Bakanı Fitiris'in 17 Aralık'ta mülkiyet haklarının korunmasını savunmasının ardından, hükümetin Simon Aykut'u İsrail'e göndermeden önce tahkim başvurusundan haberdar olduğunu iddia ettiğini bildiriyor. Yalnızca başlık elde edildi; AKEL'in kanıtları ve bu haberdeki olası hükümet yanıtı elde edilemedi."
+          },
+          "tags": [
+            "property",
+            "Aykut",
+            "arbitration",
+            "AKEL"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Erhürman to invite İncirli to form Turkish Cypriot administration on Monday",
+          "date": "18 Dec 2026, 22:41 (Cyprus Mail, via aggregator opened); Politis item same day",
+          "source": "Cyprus Mail, Politis (merged)",
+          "category": "news (Turkish Cypriot politics / Cyprus issue)",
+          "actor": "Turkish Cypriot leader Tufan Erhürman; CTP leader Sıla Usar İncirli",
+          "headline": "\"Erhurman to invite Incirli to form next Turkish Cypriot administration on Monday\" (Cyprus Mail); Politis headline not retrieved (aggregator rendering: after government formation, the Cyprus issue is on the table)",
+          "urls": [
+            "https://hermesnews.app/en/article/cmxtgixse0lsb211zlru5c7ey/erhurman-to-invite-incirli-to-form-next-turkish-cypriot-administration-on-monday"
+          ],
+          "summary": {
+            "en": "Erhürman announced he will invite İncirli, whose CTP won 25 of 50 seats in the 6 December legislative election, to form the next Turkish Cypriot administration on Monday, after meeting the leaders of four of the five parties that won seats (İncirli, Ünal Üstel, Zeki Çeler, Erhan Arıklı), with DP leader Fikri Ataoğlu to be met on Monday. İncirli will then hold coalition talks, one seat short of governing alone. Erhürman also said he will convene the Political Parties Council to discuss Cyprus-issue developments once a government is formed (attributed; reproducing titles of institutions that are not internationally recognised implies no recognition).",
+            "el": "Ο Ερχιουρμάν ανακοίνωσε ότι θα καλέσει τη Σιλά Ουσάρ Ιντζιρλί, της οποίας το CTP κέρδισε 25 από 50 έδρες στις «βουλευτικές» εκλογές 6 Δεκεμβρίου, να σχηματίσει την επόμενη τουρκοκυπριακή διοίκηση τη Δευτέρα, μετά από συναντήσεις με αρχηγούς τεσσάρων από τα πέντε κόμματα που κέρδισαν έδρες (Ιντζιρλί, Ουνάλ Ουστέλ, Ζεκί Τσελέρ, Ερχάν Αρικλί), με τον αρχηγό του DP Φικρί Ατάογλου να συναντάται τη Δευτέρα. Η Ιντζιρλί θα διεξαγάγει στη συνέχεια συνομιλίες συνασπισμού, μία έδρα πριν την αυτοδυναμία. Ο Ερχιουρμάν είπε επίσης ότι θα συγκαλέσει το Συμβούλιο Πολιτικών Κομμάτων για συζήτηση εξελίξεων στο Κυπριακό μόλις σχηματιστεί κυβέρνηση.",
+            "tr": "Erhürman, CTP'si 6 Aralık milletvekilliği seçiminde 50 sandalyenin 25'ini kazanan Sıla Usar İncirli'yi, sandalye kazanan beş partiden dördünün liderleriyle (İncirli, Ünal Üstel, Zeki Çeler, Erhan Arıklı) görüştükten sonra, DP lideri Fikri Ataoğlu ile pazartesi görüşülmek üzere, pazartesi günü bir sonraki Kıbrıs Türk yönetimini kurmaya davet edeceğini duyurdu. İncirli daha sonra tek başına iktidar için bir sandalye eksiğiyle koalisyon görüşmeleri yapacak. Erhürman ayrıca hükümet kurulduktan sonra Kıbrıs sorunundaki gelişmeleri görüşmek üzere Siyasi Partiler Konseyini toplayacağını söyledi."
+          },
+          "tags": [
+            "Turkish Cypriot politics",
+            "CTP",
+            "government formation",
+            "Erhürman",
+            "İncirli"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Palmas: monitor every Turkish armament programme, including F-35; British bases area security emphasised",
+          "date": "18 Dec 2026 (CNA 18:04, updated 18:16; Cyprus Mail same day)",
+          "source": "CNA, Cyprus Mail (merged)",
+          "category": "statement / news (security/defence)",
+          "actor": "Defence Minister Vasilis Palmas",
+          "headline": "\"We must monitor every Turkish armament program, Palmas says about F35 jets\" (CNA); Cyprus Mail headline not retrieved",
+          "urls": [
+            "https://www.cna.org.cy/en/politics/article/11376963/we-must-monitor-every-turkish-armament-program-palmas-says-about-f35-jets"
+          ],
+          "summary": {
+            "en": "Palmas said Cyprus must monitor every arms procurement programme Turkey seeks to acquire, commenting on possible US–Turkey cooperation on F-35 fighter jets, and expressed reservations that acquiring them is as easy as presented, citing procedural and legal hurdles. Speaking on CyBC radio about the Cyprus–UK strategic dialogue, he said particular emphasis was placed on security of areas surrounding the British bases, with the British side committing to necessary safety measures for residents in regional crises, alongside a 2027–2030 defence cooperation roadmap.",
+            "el": "Ο Πάλμας είπε ότι η Κύπρος πρέπει να παρακολουθεί κάθε εξοπλιστικό πρόγραμμα που επιδιώκει να αποκτήσει η Τουρκία, σχολιάζοντας πιθανή συνεργασία ΗΠΑ–Τουρκίας για μαχητικά F-35, και εξέφρασε επιφυλάξεις ότι η απόκτησή τους είναι τόσο εύκολη όσο παρουσιάζεται, επικαλούμενος διαδικαστικά και νομικά εμπόδια. Μιλώντας στο ραδιόφωνο του ΡΙΚ για τον στρατηγικό διάλογο Κύπρου–Ηνωμένου Βασιλείου, είπε ότι δόθηκε ιδιαίτερη έμφαση στην ασφάλεια περιοχών γύρω από τις βρετανικές βάσεις, με τη βρετανική πλευρά να δεσμεύεται για αναγκαία μέτρα ασφάλειας κατοίκων σε περιφερειακές κρίσεις, μαζί με οδικό χάρτη αμυντικής συνεργασίας 2027–2030.",
+            "tr": "Palmas, F-35 savaş uçakları konusunda olası ABD–Türkiye işbirliğini yorumlayarak Kıbrıs'ın Türkiye'nin edinmeye çalıştığı her silah tedarik programını izlemesi gerektiğini söyledi ve bunların edinilmesinin sunulduğu kadar kolay olduğuna dair, usul ve hukuki engelleri göstererek çekincelerini dile getirdi. Kıbrıs–Birleşik Krallık stratejik diyaloğu hakkında CyBC radyosunda konuşarak, İngiliz üslerinin çevresindeki bölgelerin güvenliğine özel vurgu yapıldığını, İngiliz tarafının bölgesel krizlerde sakinler için gerekli güvenlik önlemlerini taahhüt ettiğini ve 2027–2030 savunma işbirliği yol haritasını belirtti."
+          },
+          "tags": [
+            "defence",
+            "Turkey",
+            "F-35",
+            "British bases",
+            "UK",
+            "security"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Switzerland donates over €60,000 to Committee on Missing Persons",
+          "date": "18 Dec 2026 (CNA 09:56, updated 10:10; Cyprus Mail 07:36Z via aggregator/search)",
+          "source": "Cyprus Mail, CNA, SigmaLive (merged)",
+          "category": "news (missing persons)",
+          "actor": "Committee on Missing Persons; Government of Switzerland",
+          "headline": "\"Switzerland donates over €60k to Committee on Missing Persons\" (Cyprus Mail); \"Switzerland donates €60,072 to CMP\" (CNA)",
+          "urls": [],
+          "summary": {
+            "en": "Switzerland contributed CHF55,000 (€60,072), received on 9 December as the fourth and final instalment of a CHF1m contribution covering 2023–2026, bringing total Swiss support to the CMP since 2014 to €1,116,947. The funds support the bicommunal committee's 2026 work to locate, identify and return missing persons' remains to families from both communities.",
+            "el": "Η Ελβετία συνεισέφερε 55.000 ελβετικά φράγκα (60.072 ευρώ), που εισπράχθηκαν στις 9 Δεκεμβρίου ως τέταρτη και τελευταία δόση συνεισφοράς 1 εκατ. φράγκων για 2023–2026, ανεβάζοντας τη συνολική ελβετική στήριξη στη ΔΕΑ από το 2014 σε 1.116.947 ευρώ. Τα κονδύλια στηρίζουν το έργο της δικοινοτικής επιτροπής το 2026 για εντοπισμό, ταυτοποίηση και επιστροφή λειψάνων αγνοουμένων σε οικογένειες και των δύο κοινοτήτων.",
+            "tr": "İsviçre, 2023–2026 dönemini kapsayan 1 milyon İsviçre frangı katkının dördüncü ve son taksiti olarak 9 Aralık'ta alınan 55.000 İsviçre frangı (60.072 avro) katkıda bulundu; 2014'ten bu yana Kayıp Şahıslar Komitesine toplam İsviçre desteği 1.116.947 avroya ulaştı. Fonlar, iki toplumlu komitenin kayıp kişilerin kalıntılarını bulma, kimliklerini belirleme ve her iki topluluktan ailelere iade etme yönündeki 2026 çalışmalarını destekliyor."
+          },
+          "tags": [
+            "missing persons",
+            "CMP",
+            "Switzerland",
+            "bicommunal"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "EU SAFE: €200m tentative defence allocation for Cyprus in second call",
+          "date": "18 Dec 2026 (CNA-sourced item published 2026-12-18T04:23Z via aggregator; Commission decision 17 Dec)",
+          "source": "CNA, Politis (merged)",
+          "category": "news (defence/security)",
+          "actor": "European Commission; Defence Commissioner Andrius Kubilius",
+          "headline": "CNA/Politis headlines not retrieved; aggregator English rendering: \"SAFE: €200 million in Cyprus and €700 million in Greece from the second call\"",
+          "urls": [],
+          "summary": {
+            "en": "The Commission tentatively allocated Cyprus €200m in long-term, low-cost SAFE defence loans in the second call (Greece €700m; €12.7bn across ten member states), on top of Cyprus's first-round allocation, of which €177.2m pre-financing was received in June. Member states must submit national investment plans by 15 February 2027 before Council approval and disbursement; Palmas separately noted Turkey remains legally and politically excluded from SAFE while seeking indirect participation via companies in Europe (attributed, item 9 context).",
+            "el": "Η Επιτροπή κατανέμει προσωρινά στην Κύπρο 200 εκατ. ευρώ σε μακροπρόθεσμα, χαμηλού κόστους αμυντικά δάνεια SAFE στη δεύτερη πρόσκληση (Ελλάδα 700 εκατ.· 12,7 δισ. σε δέκα κράτη μέλη), επιπλέον της κατανομής πρώτου γύρου, από την οποία εισπράχθηκαν 177,2 εκατ. προχρηματοδότηση τον Ιούνιο. Τα κράτη μέλη πρέπει να υποβάλουν εθνικά επενδυτικά σχέδια έως 15 Φεβρουαρίου 2027 πριν από έγκριση Συμβουλίου και εκταμίευση· ο Πάλμας σημείωσε χωριστά ότι η Τουρκία παραμένει νομικά και πολιτικά αποκλεισμένη από το SAFE ενώ επιδιώκει έμμεση συμμετοχή μέσω εταιρειών στην Ευρώπη.",
+            "tr": "Komisyon, ikinci çağrıda Kıbrıs'a 200 milyon avro uzun vadeli, düşük maliyetli SAFE savunma kredisi geçici olarak tahsis etti (Yunanistan 700 milyon; on üye ülke arasında 12,7 milyar), bu, haziranda 177,2 milyon avro ön finansmanı alınan ilk tur tahsisine ek. Üye ülkeler, Konsey onayı ve ödemeden önce 15 Şubat 2027'ye kadar ulusal yatırım planlarını sunmalı; Palmas ayrıca Türkiye'nin Avrupa'daki şirketler aracılığıyla dolaylı katılım ararken SAFE'den hukuken ve siyasi olarak dışlanmış kaldığını kaydetti."
+          },
+          "tags": [
+            "EU",
+            "SAFE",
+            "defence",
+            "security",
+            "Turkey"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Erhürman to give government-formation mandate to CTP leader İncirli on Monday; Political Parties Council to reconvene after government formed to assess Cyprus-issue developments",
+          "date": "18 Dec 2026 (TAK dateline “Lefkoşa, 18 Aralık 26” in republications; Kıbrıs version republished 18.12.2026 12:47; Havadis version of İncirli's remarks republished 18.12.2026 12:44; collector candidates undated, date verified from those republications)",
+          "source": "TAK (wire; collector candidates 1–3 merged — the CTP- and UBP-delegation meetings were part of the same day's consultations) ; Kıbrıs (same report; version verified via Ada Politika republication crediting “Kaynak: Kıbrıs Gazetesi”) ; Havadis (İncirli-remarks version, dateline explicitly “(TAK)”, verified via Ada Politika republication crediting “Kaynak: Havadis Kıbrıs”) ; Halkın Sesi (same report per aggregator listing, not directly retrieved)",
+          "category": "statement / news",
+          "actor": "Tufan Erhürman (Turkish Cypriot leader; title as used by the outlets, “Cumhurbaşkanı”); Sıla Usar İncirli (CTP leader)",
+          "headline": "“Erhürman: “Pazartesi hükümeti kurma görevini CTP Genel Başkanı Sıla Usar İncirli’ye vereceğim”” (TAK, collector headline); also “Cumhurbaşkanı Erhürman, CTP heyetiyle görüşüyor” and “Cumhurbaşkanı Erhürman, UBP heyetiyle görüşüyor” (TAK, collector headlines for the merged consultation items)",
+          "urls": [
+            "https://tak.gov.ct.tr/haber-detay/erhurman-pazartesi-hukumeti-kurma-gorevini-ctp-genel-baskani-sila-usar-incirliye-verecegim-1",
+            "https://tak.gov.ct.tr/haber-detay/cumhurbaskani-erhurman-ctp-heyetiyle-gorusuyor-1",
+            "https://tak.gov.ct.tr/haber-detay/cumhurbaskani-erhurman-ubp-heyetiyle-gorusuyor-2",
+            "https://www.adapolitika.com/kktc/erhurman-hukumeti-kurma-gorevini-pazartesi-gunu-incirliye-verecegim/",
+            "https://www.adapolitika.com/kktc/incirli-pazartesi-gunu-cumhurbaskaninin-takdiriyle-hukumeti-kurma-gorevini-alacagiz/",
+            "https://liderkibris.com/kibris/erhurmanpazartesi-hukumeti-kurma-gorevini-ctp-genel-baskani-sila-usar-incirliye-verecegim/"
+          ],
+          "summary": {
+            "en": "After meeting delegations of the YDP, TDP, UBP and CTP, Turkish Cypriot leader Tufan Erhürman announced he will give the mandate to form a government on Monday 21 December to CTP leader Sıla Usar İncirli, as leader of the party with the most seats, after a rescheduled meeting that day with the DP delegation; if her effort fails, convention would pass the mandate to UBP leader Ünal Üstel. Erhürman said the Political Parties Council, unable to meet for a long time because of the election, will reconvene immediately after the government is formed, and that he wants to assess the latest Cyprus-issue developments with party leaders in the council's previous format — the Cyprus-issue element for which this otherwise domestic government-formation item is included. İncirli said she expects to receive the mandate on Monday and then begin formal coalition talks, aiming to bring a “government of change” into being as quickly as possible; Erhürman also noted power cuts and electricity supplied via the interconnector from the south had come up in his talks with Üstel and İncirli.",
+            "el": "Μετά από συναντήσεις με αντιπροσωπείες των YDP, TDP, UBP και CTP, ο Τουρκοκύπριος ηγέτης Τουφάν Έρχιουρμαν ανακοίνωσε ότι τη Δευτέρα 21 Δεκεμβρίου θα δώσει την εντολή σχηματισμού κυβέρνησης στην ηγέτιδα του CTP Σιλά Ουσαρ Ιντζιρλί, ως ηγέτιδα του κόμματος με τις περισσότερες έδρες, μετά από αναβληθείσα συνάντηση την ίδια μέρα με την αντιπροσωπεία του DP· αν η προσπάθειά της αποτύχει, η εντολή θα περάσει κατά τα ειωθότα στον ηγέτη του UBP Ουνάλ Ουστέλ. Ο Έρχιουρμαν είπε ότι το Συμβούλιο Πολιτικών Κομμάτων, που δεν μπόρεσε να συνεδριάσει για μεγάλο διάστημα λόγω των εκλογών, θα επανασυνεδριάσει αμέσως μετά τον σχηματισμό της κυβέρνησης και ότι θέλει να αξιολογήσει τις τελευταίες εξελίξεις στο Κυπριακό με τους ηγέτες των κομμάτων στην προηγούμενη μορφή του συμβουλίου — το στοιχείο που αφορά το Κυπριακό και για το οποίο περιλαμβάνεται αυτό το κατά τα άλλα εσωτερικό θέμα σχηματισμού κυβέρνησης. Η Ιντζιρλί είπε ότι αναμένει να λάβει την εντολή τη Δευτέρα και στη συνέχεια να αρχίσει επίσημες συνομιλίες για συνασπισμό, με στόχο να υλοποιηθεί το ταχύτερο δυνατό μια «κυβέρνηση αλλαγής»· ο Έρχιουρμαν σημείωσε επίσης ότι οι διακοπές ρεύματος και η ηλεκτρική ενέργεια που παρέχεται μέσω της διασύνδεσης από τον νότο είχαν τεθεί στις συνομιλίες του με τον Ουστέλ και την Ιντζιρλί.",
+            "tr": "YDP, TDP, UBP ve CTP heyetleriyle görüştükten sonra Kıbrıslı Türk lider Tufan Erhürman, hükümeti kurma görevini 21 Aralık Pazartesi günü, en fazla milletvekiline sahip partinin genel başkanı olarak CTP Genel Başkanı Sıla Usar İncirli'ye, o gün DP heyetiyle yapılacak ertelenmiş görüşmenin ardından vereceğini açıkladı; İncirli'nin çabası başarısız olursa görev teamül gereği UBP Genel Başkanı Ünal Üstel'e geçecek. Erhürman, seçim nedeniyle uzun süredir toplanamayan Siyasal Partiler Konseyi'nin hükümet kurulduktan hemen sonra yeniden toplanacağını ve Kıbrıs sorunuyla ilgili son gelişmeleri konseyin önceki formatında siyasi parti genel başkanlarıyla değerlendirmek istediğini söyledi — bu iç siyaset haberinin dahil edilmesinin Kıbrıs sorunuyla ilgili gerekçesi budur. İncirli, görevi pazartesi günü almayı ve ardından resmî koalisyon görüşmelerine başlamayı beklediğini, “değişim hükümetini” en hızlı şekilde hayata geçirmeyi hedeflediklerini belirtti; Erhürman, elektrik kesintileri ile güneyden enterkonnekte sistem üzerinden alınan elektriğin Üstel ve İncirli ile görüşmelerinde gündeme geldiğini de kaydetti."
+          },
+          "tags": [
+            "Erhürman",
+            "İncirli",
+            "CTP",
+            "government-formation",
+            "Political-Parties-Council",
+            "Cyprus-issue",
+            "electricity-interconnector"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "TAK press review: Slovak National Council president backs Cyprus Schengen accession and Cyprus-issue theses",
+          "date": "18 Dec 2026 (collector date-confirmed, published_utc 2026-12-18T09:29Z, i.e. 11:29 Asia/Nicosia; the meeting reported took place on 17 Dec)",
+          "source": "TAK (Rum Basını / Greek Cypriot press review section)",
+          "category": "news (press review)",
+          "actor": "Richard Raši (President of the National Council of Slovakia); Annita Demetriou (President of the House of Representatives)",
+          "headline": "“Rum Basını Slovakya Ulusal Konsey Başkanı’ndan Güney Kıbrıs’ın Schengen katılımı ve Kıbrıs sorunu tezlerine destek” (TAK, collector headline verbatim)",
+          "urls": [
+            "https://tak.gov.ct.tr/haber-detay/slovakya-ulusal-konsey-baskanindan-guney-kibrisin-schengen-katilimi-ve-kibris-sorunu-tezlerine-destek-1",
+            "https://www.cna.org.cy/en/politics/article/11370699/slovakia-s-national-council-speaker-expresses-support-to-cyprus-s-schengen-membership"
+          ],
+          "summary": {
+            "en": "TAK's Greek Cypriot press review reported Slovak National Council President Richard Raši's support, expressed after meeting House President Annita Demetriou, for Cyprus's accession to the Schengen area and for the Greek Cypriot side's Cyprus-issue positions (in TAK's framing, “Güney Kıbrıs” / south Cyprus). Corroborating CNA reporting of the same meeting says Raši reaffirmed Slovakia's support for the sovereignty and territorial integrity of the Republic of Cyprus and for a settlement in line with UN Security Council resolutions, international law and EU law, hoped the Schengen process would be completed next year, and said Slovakia would also support Cyprus's candidacy for a non-permanent UN Security Council seat for 2035–2036. The item is a press-review report of the 17 December meeting rather than a new negotiation development.",
+            "el": "Η επισκόπηση ελληνοκυπριακού Τύπου του TAK μετέδωσε τη στήριξη του Προέδρου του Εθνικού Συμβουλίου της Σλοβακίας Ρίχαρντ Ράσι, που εκφράστηκε μετά τη συνάντησή του με την Πρόεδρο της Βουλής Αννίτα Δημητρίου, στην ένταξη της Κύπρου στον χώρο Σένγκεν και στις θέσεις της ελληνοκυπριακής πλευράς στο Κυπριακό (με τη διατύπωση του TAK, «Güney Kıbrıs» / νότια Κύπρος). Το ρεπορτάζ του ΚΥΠΕ για την ίδια συνάντηση, που επιβεβαιώνει το περιεχόμενο, αναφέρει ότι ο Ράσι επανέλαβε τη στήριξη της Σλοβακίας στην κυριαρχία και την εδαφική ακεραιότητα της Κυπριακής Δημοκρατίας και σε λύση σύμφωνα με τα ψηφίσματα του Συμβουλίου Ασφαλείας του ΟΗΕ, το διεθνές δίκαιο και το δίκαιο της ΕΕ, εξέφρασε την ελπίδα η διαδικασία Σένγκεν να ολοκληρωθεί του χρόνου και είπε ότι η Σλοβακία θα στηρίξει επίσης την υποψηφιότητα της Κύπρου για μη μόνιμη έδρα στο Συμβούλιο Ασφαλείας του ΟΗΕ για το 2035–2036. Το θέμα είναι ρεπορτάζ επισκόπησης Τύπου για τη συνάντηση της 17ης Δεκεμβρίου και όχι νέα εξέλιξη στις διαπραγματεύσεις.",
+            "tr": "TAK'ın Rum Basını bölümünde, Slovakya Ulusal Konseyi Başkanı Richard Raši'nin Meclis Başkanı Annita Demetriou ile görüşmesinin ardından Kıbrıs'ın Schengen Bölgesi'ne katılımına ve Kıbrıs Rum tarafının Kıbrıs sorunundaki tezlerine verdiği destek aktarıldı (TAK'ın ifadesiyle “Güney Kıbrıs”). Aynı toplantıya ilişkin içeriği doğrulayan CNA haberine göre Raši, Slovakya'nın Kıbrıs Cumhuriyeti'nin egemenliğine ve toprak bütünlüğüne, ayrıca Kıbrıs sorununa BM Güvenlik Konseyi kararları ile uluslararası hukuk ve AB hukukuna uygun bir çözüme desteğini yineledi, Schengen sürecinin gelecek yıl tamamlanmasını umduğunu söyledi ve Kıbrıs'ın 2035–2036 dönemi BM Güvenlik Konseyi geçici üyeliği adaylığını da destekleyeceklerini açıkladı. Haber, yeni bir müzakere gelişmesinden çok 17 Aralık'taki toplantıya ilişkin bir basın özeti niteliğindedir."
+          },
+          "tags": [
+            "Slovakia",
+            "Schengen",
+            "EU",
+            "UN-Security-Council",
+            "press-review",
+            "Raši",
+            "Demetriou"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "label": "Thursday 17 December 2026",
