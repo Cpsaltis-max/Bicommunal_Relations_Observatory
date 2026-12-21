@@ -1,6 +1,458 @@
 {
- "generated": "2026-12-20",
+ "generated": "2026-12-21",
  "days": [
+  {
+   "date": "2026-12-20",
+   "label": "Sunday 20 December 2026",
+   "context": "Social mirrored the crossings divide: Erhürman's Facebook pledge (about 1,300 likes) was carried within the hour by Havadis/BRT/Kıbrıs and amplified by a 19-post aggregator wave, while Greek Cypriot core stressed end-2027 difficulty and Mia Milia missing-persons concern, ELAM's English School amendment, EDEK on federation and Antoniou's optimism. Turkish Cypriot core also carried Martyrs' Week two-state/commemoration messages, mandate to İncirli, meat-price gap and TAK anniversary; one international shared-heritage item (Lefkara lace). Policypress and Neophytos Loizides silent/not surfaced; Charis's own Day 8 post included as own output. Counts: 19 entries (7 GC incl. own-page, 11 TC incl. 1 aggregator cluster, 1 INTL; core 18, aggregator 1), Facebook/Instagram only.",
+   "counts": {
+    "GC": 7,
+    "TC": 11,
+    "INTL": 1,
+    "total": 19
+   },
+   "items": [
+    {
+     "community": "GC",
+     "tier": "core",
+     "platform": "Instagram",
+     "account": "Instagram · @en.philenews, @politisnews",
+     "time": "10:30–18:23",
+     "title": "Four crossings by end-2027 “particularly difficult”; possible missing-persons burials near Mia Milia",
+     "summary": {
+      "en": "Philenews English: funding, construction and administration make opening all four by end-2027 particularly difficult, with concern over possible missing Greek Cypriot burials near Mia Milia; Politis: planning under way, initial service meetings completed, Public Works preliminary routing/infrastructure/cost studies.",
+      "el": "Φιλελεύθερος αγγλικά: χρηματοδότηση, κατασκευή, διοίκηση καθιστούν άνοιγμα τεσσάρων έως τέλος 2027 ιδιαίτερα δύσκολο, ανησυχία για πιθανούς τάφους αγνοουμένων κοντά Μιά Μηλιά· Πολίτης: σχεδιασμός σε εξέλιξη, μελέτες όδευσης/υποδομών/κόστους.",
+      "tr": "Fileleftheros İngilizce: finansman, inşaat ve idare dört noktanın 2027 sonuna açılmasını özellikle zor kılıyor, Haspolat/Mia Milia yakınında olası kayıp mezarları kaygısı; Politis: planlama sürüyor, güzergâh/altyapı/maliyet ön çalışmaları."
+     },
+     "urls": [
+      "https://www.instagram.com/p/DhKejQtlNUo/",
+      "https://www.instagram.com/p/DhLUxj4nDyF/"
+     ],
+     "engagement": "47 likes/5 comments; 7/1",
+     "tags": [
+      "crossings",
+      "Mia Milia",
+      "missing persons"
+     ]
+    },
+    {
+     "community": "GC",
+     "tier": "core",
+     "platform": "Instagram",
+     "account": "Instagram · @politistothepoint",
+     "time": "11:12",
+     "title": "Hydrocarbons: new offshore licensing round by end-2027, ExxonMobil Blocks 4 and 10A",
+     "summary": {
+      "en": "Minister Damianos interview promo: new licensing round by end-2027, ExxonMobil licences for Blocks 4 and 10A before March, potential billions in gas revenues by 2037.",
+      "el": "Συνέντευξη υπουργού Δαμιανού: νέος γύρος αδειοδοτήσεων έως τέλος 2027, άδειες ExxonMobil τεμάχια 4 και 10A πριν Μάρτιο, πιθανά δισεκατομμύρια έσοδα έως 2037.",
+      "tr": "Bakan Damianos röportajı: 2027 sonuna yeni lisans turu, Mart öncesi ExxonMobil Blok 4 ve 10A lisansları, 2037'ye milyarlarca gaz geliri olasılığı."
+     },
+     "urls": [
+      "https://www.instagram.com/p/DhKjW72F77N/"
+     ],
+     "engagement": "0 likes/0 comments",
+     "tags": [
+      "hydrocarbons",
+      "EEZ",
+      "ExxonMobil"
+     ]
+    },
+    {
+     "community": "GC",
+     "tier": "core",
+     "platform": "Instagram",
+     "account": "Instagram · @elam.2008cy",
+     "time": "11:29",
+     "title": "ELAM amendment: redirect English School funds for Turkish Cypriot pupils to Tylliria",
+     "summary": {
+      "en": "ELAM says it tabled an amendment so funds for free schooling of Turkish Cypriot pupils at the English School, Nicosia, support pupils in Tylliria (its terms attributed).",
+      "el": "ΕΛΑΜ λέει κατέθεσε τροπολογία ώστε κονδύλια δωρεάν φοίτησης Τουρκοκυπρίων μαθητών Αγγλικής Σχολής Λευκωσίας να στηρίξουν μαθητές Τηλλυρίας.",
+      "tr": "ELAM, Lefkoşa English School'da Kıbrıslı Türk öğrencilerin ücretsiz eğitimi fonlarının Tylliria öğrencilerine aktarılması için değişiklik önergesi verdiğini söylüyor."
+     },
+     "urls": [
+      "https://www.instagram.com/p/DhKlYP-BNfH/"
+     ],
+     "engagement": "165 likes/1 comment",
+     "tags": [
+      "ELAM",
+      "English School",
+      "education"
+     ]
+    },
+    {
+     "community": "GC",
+     "tier": "core",
+     "platform": "Instagram",
+     "account": "Instagram · @politisnews",
+     "time": "13:06",
+     "title": "Christodoulides remains optimistic about restarting dialogue, Antoniou says",
+     "summary": {
+      "en": "Deputy spokesman Yiannis Antoniou conveyed the President's assurance he remains optimistic about resumption of Cyprus-issue dialogue despite difficulties.",
+      "el": "Αναπληρωτής εκπρόσωπος Γιάννης Αντωνίου μετέφερε διαβεβαίωση Προέδρου ότι παραμένει αισιόδοξος επανέναρξης διαλόγου Κυπριακού παρά δυσκολίες.",
+      "tr": "Yardımcı sözcü Yiannis Antoniou, Cumhurbaşkanının zorluklara rağmen Kıbrıs sorununda diyaloğun yeniden başlamasına iyimser baktığı güvencesini aktardı."
+     },
+     "urls": [
+      "https://www.instagram.com/p/DhKwasCD8rD/"
+     ],
+     "engagement": "1 like/0 comments",
+     "tags": [
+      "Christodoulides",
+      "negotiations",
+      "Antoniou"
+     ]
+    },
+    {
+     "community": "GC",
+     "tier": "core",
+     "platform": "Instagram",
+     "account": "Instagram · @edek1969, @politisnews",
+     "time": "14:37–16:39",
+     "title": "EDEK: BBF rejection is congress decision; ELAM-support prospect strains cooperation",
+     "summary": {
+      "en": "EDEK reel: discussing Cyprus issue does not imply re-evaluating positions, rejection of bizonal bicommunal federation is a congress decision respected; Politis: possible ELAM support for Christodoulides complicates EDEK cooperation with President.",
+      "el": "ΕΔΕΚ: συζήτηση Κυπριακού δεν σημαίνει επανεκτίμηση θέσεων, απόρριψη διζωνικής δικοινοτικής ομοσπονδίας απόφαση συνεδρίου· Πολίτης: πιθανή στήριξη ΕΛΑΜ Χριστοδουλίδη δυσκολεύει συνεργασία ΕΔΕΚ–Προέδρου.",
+      "tr": "EDEK: Kıbrıs sorununu konuşmak tutumların yeniden değerlendirilmesi demek değil, iki bölgeli iki toplumlu federasyonun reddi kongre kararı; Politis: ELAM'ın Hristodulidis'e olası desteği EDEK–Cumhurbaşkanı iş birliğini zorlaştırıyor."
+     },
+     "urls": [
+      "https://www.instagram.com/reel/DhK6xEFtD17/",
+      "https://www.instagram.com/p/DhLIzvbG4OE/"
+     ],
+     "engagement": "71 likes/0 comments; 6/0",
+     "tags": [
+      "EDEK",
+      "federation",
+      "ELAM"
+     ]
+    },
+    {
+     "community": "GC",
+     "tier": "core",
+     "platform": "Instagram",
+     "account": "Instagram · @ckombos, @politisnews",
+     "time": "10:54–17:45",
+     "title": "Kombos Israel working visit; support for reactivating “3+1” format",
+     "summary": {
+      "en": "Kombos travelling to Israel for meetings as captioned; Politis reports support for reactivating Greece–Cyprus–Israel–US 3+1 foreign ministers' format.",
+      "el": "Κόμπος ταξιδεύει Ισραήλ για συναντήσεις· Πολίτης αναφέρει στήριξη επανενεργοποίησης σχήματος 3+1 Ελλάδας–Κύπρου–Ισραήλ–ΗΠΑ.",
+      "tr": "Kombos görüşmeler için İsrail'e gidiyor; Politis Yunanistan–Kıbrıs–İsrail–ABD 3+1 dışişleri bakanları formatının yeniden canlandırılmasına desteği aktarıyor."
+     },
+     "urls": [
+      "https://www.instagram.com/p/DhKgUnkgfte/",
+      "https://www.instagram.com/p/DhLQZ_umO5H/"
+     ],
+     "engagement": "74 likes/0 comments; 0/0",
+     "tags": [
+      "Kombos",
+      "Israel",
+      "3+1"
+     ]
+    },
+    {
+     "community": "GC",
+     "tier": "core",
+     "platform": "Facebook",
+     "account": "Facebook · Έρευνες για Δικοινοτικές Σχέσεις 2007-σήμερα/Bicommunal Research 2007-today (own page)",
+     "time": "09:00 EN / 13:00 EL / 18:00 TR",
+     "title": "Own page Day 8: can 10 minutes of contact change minds?",
+     "summary": {
+      "en": "Charis's own research series Week 2 Day 8 (own output): brief intergroup-contact intervention with C. Efthymiou, 96 Greek Cypriot students; attitudes to Turkish Cypriots improved and willingness/lower anxiety/similarity persisted after one month; GC student sample only. No cross-posts.",
+      "el": "Ημέρα 8 δικής του σειράς (δική του παραγωγή): σύντομη παρέμβαση επαφής με C. Efthymiou, 96 Ελληνοκύπριοι φοιτητές· στάσεις προς Τουρκοκύπριους βελτιώθηκαν, προθυμία/χαμηλότερο άγχος/ομοιότητα παρέμειναν μετά μήνα.",
+      "tr": "Kendi araştırma serisi 8. gün (kendi üretimi): C. Efthymiou ile kısa temas müdahalesi, 96 Kıbrıslı Rum öğrenci; Kıbrıslı Türklere tutumlar iyileşti, bir ay sonra isteklilik/düşük kaygı/benzerlik sürdü."
+     },
+     "urls": [
+      "https://facebook.com/100063518044132/posts/pfbid0675yndYt27fStQZnTvpqKkuuDTbVR5miexeyekdWbCMxgLDMWXCn5C5rPQZVKJ4Al/",
+      "https://facebook.com/100063518044132/posts/pfbid0YpEQsUTxweQedohxzuvcLahFCudYBwtCLTv9rokD5c9AKVodoZ57Ugar4TZrZy6ml/",
+      "https://facebook.com/100063518044132/posts/pfbid02yKP7qZw2PLB6tkctuJDwNgzdQVgVh1L6zKmoU6Tj3nAM7xMH9jhYNTBqfy2CHGzBl/"
+     ],
+     "engagement": "EN 12 views/1 reaction, EL 11/1, TR 6/1",
+     "tags": [
+      "own-page",
+      "research series",
+      "contact"
+     ]
+    },
+    {
+     "community": "TC",
+     "tier": "core",
+     "platform": "Instagram",
+     "account": "Instagram · @kibrisdetayhaber (Detay Kıbrıs)",
+     "time": "03:49–07:42",
+     "title": "Detay headline graphics: Palmas on Türkiye/F-35 and “legal obstacles”",
+     "summary": {
+      "en": "Headline-only graphics: “Palmas: Türkiye's acquiring F-35s is not easy” and “There are legal obstacles”, hashtags defence/armament; no body text retrieved.",
+      "el": "Γραφικά μόνο τίτλων: «Palmas: απόκτηση F-35 από Τουρκία όχι εύκολη» και «Υπάρχουν νομικά εμπόδια»· χωρίς κείμενο.",
+      "tr": "Yalnızca başlık grafikleri: \"Palmas: Türkiye'nin F-35 alması kolay değil\" ve \"Yasal engeller var\"; metin elde edilemedi."
+     },
+     "urls": [
+      "https://www.instagram.com/p/DhJwrW9CU1J/",
+      "https://www.instagram.com/p/DhKLVQ4JNv0/"
+     ],
+     "engagement": "0 likes/0 comments each",
+     "tags": [
+      "Palmas",
+      "F-35",
+      "defence"
+     ]
+    },
+    {
+     "community": "TC",
+     "tier": "core",
+     "platform": "Instagram",
+     "account": "Instagram · @kibrisdetayhaber",
+     "time": "06:21",
+     "title": "Detay headline graphic: “support for opening a new gate”",
+     "summary": {
+      "en": "Headline-only graphic with hashtags Christodoulides/Guterres/new-gate support; who supports is not stated in caption, not attributed beyond headline.",
+      "el": "Γραφικό μόνο τίτλου στήριξης νέας διάβασης· ποιος στηρίζει δεν αναφέρεται.",
+      "tr": "Yeni kapı açılmasına destek başlık grafiği; kimin desteklediği belirtilmiyor."
+     },
+     "urls": [
+      "https://www.instagram.com/p/DhKCETzgOQy/"
+     ],
+     "engagement": "0 likes/0 comments",
+     "tags": [
+      "crossings",
+      "Guterres"
+     ]
+    },
+    {
+     "community": "TC",
+     "tier": "core",
+     "platform": "Instagram",
+     "account": "Instagram · @kibrisdetayhaber, @kibris.gazetesi",
+     "time": "10:57–11:14",
+     "title": "Ertuğruloğlu Martyrs' Week message: solution in two separate sovereign states",
+     "summary": {
+      "en": "Message for 21–25 December National Struggle and Martyrs' Week recounts 1963 in his terms and says solution lies in accepting two separate sovereign states (attributed, no recognition implied).",
+      "el": "Μήνυμα Εβδομάδας Εθνικού Αγώνα και Μαρτύρων 21–25 Δεκεμβρίου αφηγείται 1963 με όρους του και λέει λύση σε αποδοχή δύο χωριστών κυρίαρχων κρατών.",
+      "tr": "21–25 Aralık Milli Mücadele ve Şehitler Haftası mesajı 1963'ü terimleriyle anlatıyor, çözümün iki ayrı egemen devletin kabulünde olduğunu söylüyor."
+     },
+     "urls": [
+      "https://www.instagram.com/p/DhKhqtnG-Sj/",
+      "https://www.instagram.com/p/DhKjqcxIagU/"
+     ],
+     "engagement": "0/0; 5 likes/1 comment",
+     "tags": [
+      "Ertuğruloğlu",
+      "two states",
+      "1963"
+     ]
+    },
+    {
+     "community": "TC",
+     "tier": "core",
+     "platform": "Instagram",
+     "account": "Instagram · @kibris.gazetesi, @kibrisdetayhaber",
+     "time": "13:05–19:42",
+     "title": "1963 witnesses and Martyrs' Week messages wave",
+     "summary": {
+      "en": "Anadolu Agency witnesses recalled December 1963 events in their terms; messages from religious affairs head, retired officers and UBP leader followed ahead of Martyrs' Week.",
+      "el": "Μάρτυρες Anadolu Agency θυμήθηκαν γεγονότα Δεκεμβρίου 1963 με όρους τους· ακολούθησαν μηνύματα θρησκευτικών υποθέσεων, αποστράτων και ηγέτη UBP.",
+      "tr": "Anadolu Ajansı tanıkları Aralık 1963 olaylarını terimleriyle anlattı; din işleri, emekli subaylar ve UBP lideri mesajları izledi."
+     },
+     "urls": [
+      "https://www.instagram.com/p/DhKwUXPjmI9/",
+      "https://www.instagram.com/p/DhK_Dy7mzhE/",
+      "https://www.instagram.com/p/DhLFc2KJUdY/",
+      "https://www.instagram.com/p/DhLHLJMCQXO/",
+      "https://www.instagram.com/p/DhLdunFircr/"
+     ],
+     "engagement": "146 likes/10 comments lead post",
+     "tags": [
+      "1963",
+      "commemoration",
+      "Martyrs Week"
+     ]
+    },
+    {
+     "community": "TC",
+     "tier": "core",
+     "platform": "Instagram",
+     "account": "Instagram · @havadiskibris",
+     "time": "14:41",
+     "title": "Havadis relays Mia Milia missing-persons concern and Kasoulidis caution",
+     "summary": {
+      "en": "Citing Phileleftheros: suspected missing buried in planned crossing area, Markou wants CMP to accompany works; Kasoulidis said all four crossings opening in 2027 is difficult.",
+      "el": "Επικαλούμενη Φιλελεύθερο: πιθανοί τάφοι αγνοουμένων σε περιοχή διάβασης Μιάς Μηλιάς, Μάρκου ζητά συνοδεία Επιτροπής· Κασουλίδης δύσκολο άνοιγμα τεσσάρων το 2027.",
+      "tr": "Fileleftheros'a atıfla: Haspolat/Mia Milia alanında olası kayıp mezarları, Marku Komite eşliği istiyor; Kasulidis dördünün 2027'de açılmasını zor buluyor."
+     },
+     "urls": [
+      "https://www.instagram.com/p/DhK7TyDlZt3/"
+     ],
+     "engagement": "1 like/0 comments",
+     "tags": [
+      "crossings",
+      "Mia Milia",
+      "CMP"
+     ]
+    },
+    {
+     "community": "TC",
+     "tier": "core",
+     "platform": "Instagram",
+     "account": "Instagram · @kibris.gazetesi",
+     "time": "14:57",
+     "title": "Hellim PDO status at risk over milk-ratio rule, Kıbrıs reports Haravgi",
+     "summary": {
+      "en": "Small-ruminant milk must be 50%+1; AKEL MP Gavriil warned lowering ratio would lose PDO protection; compliance deadline extended to 2029.",
+      "el": "Γάλα μικρών μηρυκαστικών 50%+1· βουλευτής ΑΚΕΛ Γαβριήλ προειδοποίησε μείωση αναλογίας χάνει προστασία ΠΟΠ· προθεσμία έως 2029.",
+      "tr": "Küçükbaş sütü %50+1 olmalı; AKEL milletvekili Gavriil oranın düşürülmesinin PDO korumasını kaybettireceği uyarısı yaptı; süre 2029'a uzatıldı."
+     },
+     "urls": [
+      "https://www.instagram.com/p/DhK9GUKjcS1/"
+     ],
+     "engagement": "18 likes/0 comments",
+     "tags": [
+      "hellim",
+      "PDO",
+      "agriculture"
+     ]
+    },
+    {
+     "community": "TC",
+     "tier": "core",
+     "platform": "Instagram",
+     "account": "Instagram · @havadiskibris, @kibris.gazetesi, @politisnews",
+     "time": "15:09–17:56",
+     "title": "North–south meat price gap drives consumers south, tradesmen warn",
+     "summary": {
+      "en": "Butchers'/tradesmen's organisations warn lamb prices north far above south (their figures, gap over 250%) drive consumers south, harming northern tradesmen and revenue; Politis relays warning.",
+      "el": "Οργανώσεις κρεοπωλών/εμπόρων προειδοποιούν τιμές αρνιού βορρά πολύ υψηλότερες νότου (στοιχεία τους, χάσμα άνω 250%) οδηγούν καταναλωτές νότο.",
+      "tr": "Kasap/esnaf örgütleri kuzeyde kuzu fiyatlarının güneyden çok yüksek olduğunu (rakamları, fark %250 üzeri) tüketicileri güneye ittiğini uyarıyor."
+     },
+     "urls": [
+      "https://www.instagram.com/p/DhK-hW7F_A0/",
+      "https://www.instagram.com/p/DhLAL-NIWkj/",
+      "https://www.instagram.com/p/DhLRm38DlLE/"
+     ],
+     "engagement": "Kıbrıs 210 likes/13 comments",
+     "tags": [
+      "economy",
+      "cross-community shopping",
+      "prices"
+     ]
+    },
+    {
+     "community": "TC",
+     "tier": "core",
+     "platform": "Instagram",
+     "account": "Instagram · @havadiskibris",
+     "time": "17:11",
+     "title": "Erhürman to hand government-formation mandate to İncirli Monday 21 Dec 14:00",
+     "summary": {
+      "en": "CTP leader Sıla Usar İncirli will have 15 days and is expected to start formal coalition talks; assembly CTP 25, UBP 18, TDP 3, YDP 3, DP 1.",
+      "el": "Ηγέτιδα CTP Σιλά Ουζάρ Ιντζιρλί θα έχει 15 ημέρες, αναμένονται επίσημες διαπραγματεύσεις συνασπισμού· σύνθεση CTP 25, UBP 18, TDP 3, YDP 3, DP 1.",
+      "tr": "CTP lideri Sıla Usar İncirli'nin 15 günü olacak, resmi koalisyon görüşmelerine başlaması bekleniyor; meclis CTP 25, UBP 18, TDP 3, YDP 3, DP 1."
+     },
+     "urls": [
+      "https://www.instagram.com/p/DhLMb9_l4yQ/"
+     ],
+     "engagement": "5 likes/0 comments",
+     "tags": [
+      "government formation",
+      "CTP",
+      "İncirli"
+     ]
+    },
+    {
+     "community": "TC",
+     "tier": "core",
+     "platform": "Facebook",
+     "account": "Facebook · Tufan Erhürman; Instagram · @havadiskibris, @brt_haber, @kibris.gazetesi",
+     "time": "19:32–20:09",
+     "title": "Erhürman: crossing decisions taken before UN, implement as soon as possible once government formed",
+     "summary": {
+      "en": "Own Facebook post: Louroukina and Kampos first, then two more crossings, Greek Cypriot press problem stories after each; decisions before UN and recorded; work starts right after government formation with municipalities. Havadis/BRT/Kıbrıs carried it within the hour.",
+      "el": "Δική του ανάρτηση: Λουρουκίνα και Κάμπος πρώτα, μετά δύο ακόμη, δημοσιεύματα προβλημάτων μετά κάθε απόφαση· αποφάσεις ενώπιον ΟΗΕ καταγεγραμμένες· εργασίες αμέσως μετά σχηματισμό κυβέρνησης με δήμους.",
+      "tr": "Kendi paylaşımı: önce Akıncılar/Louroukina ve Kampos, sonra iki kapı daha, her karardan sonra Rum basınında sorun haberleri; kararlar BM önünde kayda geçti; çalışmalar hükümet kurulur kurulmaz belediyelerle başlayacak."
+     },
+     "urls": [
+      "https://facebook.com/756356136/posts/pfbid0r3qDgVZ8JvNEjkBPHrw3Wh9wGPpt2qSHLuwKYmJRKkH5EMW41kNpfBGc6ukC79Xol/",
+      "https://www.instagram.com/p/DhLfNvDFvG4/",
+      "https://www.instagram.com/p/DhLgTHMqqad/",
+      "https://www.instagram.com/p/DhLg3jUCkMh/"
+     ],
+     "engagement": "FB ~1,300 likes/110 comments (search snapshot); IG 1, 0, 19 likes",
+     "tags": [
+      "Erhürman",
+      "crossings",
+      "UN"
+     ]
+    },
+    {
+     "community": "TC",
+     "tier": "core",
+     "platform": "Instagram",
+     "account": "Instagram · @kibris.gazetesi, @havadiskibris",
+     "time": "10:35–19:02",
+     "title": "TAK 53rd anniversary messages",
+     "summary": {
+      "en": "Messages marking Turkish Cypriot news agency TAK's 53rd anniversary, first bulletin 21 December 1973, in contributors' terms; from Ertuğruloğlu, Tatar and İncirli among others.",
+      "el": "Μηνύματα 53ης επετείου τουρκοκυπριακού πρακτορείου TAK, πρώτο δελτίο 21 Δεκεμβρίου 1973, με όρους συνεισφερόντων.",
+      "tr": "Kıbrıs Türk haber ajansı TAK'ın 53. yıldönümü mesajları, ilk bülten 21 Aralık 1973."
+     },
+     "urls": [
+      "https://www.instagram.com/p/DhKfOZQoe7q/",
+      "https://www.instagram.com/p/DhKhLjSFe13/",
+      "https://www.instagram.com/p/DhKxgk5jkO3/",
+      "https://www.instagram.com/p/DhLPcK1iXFw/",
+      "https://www.instagram.com/p/DhLZItOiuKP/"
+     ],
+     "engagement": "11–41 likes",
+     "tags": [
+      "TAK",
+      "media",
+      "anniversary"
+     ]
+    },
+    {
+     "community": "TC",
+     "tier": "aggregator",
+     "platform": "Facebook",
+     "account": "Facebook · aggregator cluster (19 posts)",
+     "time": "19:43–23:44",
+     "title": "Aggregator wave: Erhürman crossings statement (19 posts)",
+     "summary": {
+      "en": "Lower-weight graphic/text shares of Erhürman's 19:32 crossings statement; amplification only, not independent corroboration. Sample links listed; full list in working notes.",
+      "el": "Χαμηλότερης βαρύτητας κοινοποιήσεις δήλωσης Έρχιουρμαν 19:32 για διαβάσεις· ενίσχυση μόνο.",
+      "tr": "Erhürman'ın 19:32 geçiş açıklamasının düşük ağırlıklı paylaşımları; yalnızca amplifikasyon."
+     },
+     "urls": [
+      "https://www.facebook.com/zirvekibris/posts/pfbid0cFKcHhi1X7vgUZ6cy3zJXuWaVaLLkBAA1cdHgXsWxoyz2gYXdSf7bLRFnQ5vFRu1l",
+      "https://www.facebook.com/gozcugazetesikibris/posts/pfbid0YFuSh1nUU5qdm1enaFPPJk3vuosvyD8y6nuH1zmY1e6pvg3HMqK7B1bvZcMgwFXpl",
+      "https://www.facebook.com/adadahabercom/posts/pfbid0uQ7iFob63J8r63EPAiwwtifp92PSzwMf1rptrK4Cniaoo56GPk2LxfpLED1mP2hdl"
+     ],
+     "engagement": "sample 1–7 likes",
+     "tags": [
+      "Erhürman",
+      "crossings",
+      "aggregator"
+     ]
+    },
+    {
+     "community": "INTL",
+     "tier": "core",
+     "platform": "Instagram",
+     "account": "Instagram · @yeniduzen",
+     "time": "14:06",
+     "title": "Lefkara lace as shared cultural heritage",
+     "summary": {
+      "en": "Interview with Fatma Rezan Baybora, practitioner of Lefkara embroidery described as Cyprus's common cultural heritage since the Middle Ages, and ELKO association vision.",
+      "el": "Συνέντευξη Fatma Rezan Baybora, τεχνίτριας λευκαρίτικου κεντήματος ως κοινής πολιτιστικής κληρονομιάς Κύπρου από Μεσαίωνα.",
+      "tr": "Orta Çağ'dan beri Kıbrıs'ın ortak kültürel mirası Lefkara nakışı ustası Fatma Rezan Baybora ile söyleşi."
+     },
+     "urls": [
+      "https://www.instagram.com/p/DhK3pW4qpD6/"
+     ],
+     "engagement": "43 likes/1 comment",
+     "tags": [
+      "shared heritage",
+      "Lefkara",
+      "culture"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-19",
    "label": "Saturday 19 December 2026",

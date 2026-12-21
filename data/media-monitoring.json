@@ -1,6 +1,297 @@
 {
- "generated": "2026-12-20",
+ "generated": "2026-12-21",
  "days": [
+  {
+   "date": "2026-12-20",
+   "label": "Sunday 20 December 2026",
+   "context": "Sunday was a crossings-implementation day framed against stalled talks: Greek Cypriot outlets reported first departmental meetings completed and Public Works routing/infrastructure/cost studies begun for the four agreed crossings, while Cyprus Mail's editorial and opinion, Philenews's Venizelos analysis, Politis, Alithia, Haravgi and Kathimerini argued over linkage, Ankara's instructions, a possible wait to 2028 and Erdoğan's conditions. Turkish Cypriot listed coverage centred on Erhürman's evening pledge to implement the UN-recorded crossing decisions as soon as possible once a government forms, plus TAK press reviews on Mia Milia missing-persons graves, property intermediaries and Alithia's negotiations charge. Counts: press 8 Greek Cypriot + 4 Turkish Cypriot merged entries.",
+   "counts": {
+    "GC": 8,
+    "TC": 4,
+    "total": 12
+   },
+   "items": [
+    {
+     "community": "GC",
+     "title": "First meetings completed on four new crossing points; routing, infrastructure and cost studies begin",
+     "date": "20 Dec 2026 (Dialogos/Haravgi 16:39, Politis 16:57, Cyprus Mail 17:25)",
+     "source": "CNA, Cyprus Mail, SigmaLive, Dialogos, Haravgi, Simerini, Politis (merged wire)",
+     "category": "news",
+     "actor": "CNA reporting; Public Works Department; Technical Committee on Crossings",
+     "headline": "«Ολοκληρώθηκαν οι πρώτες συσκέψεις για τα 4 νέα οδοφράγματα, πληροφορείται το ΚΥΠΕ» (CNA); “Preliminary work underway on four new crossing points” (Cyprus Mail)",
+     "urls": [],
+     "summary": {
+      "en": "First meetings between government departments on opening the four agreed crossing points have been completed, CNA reported, with Public Works beginning preliminary studies on road routing, infrastructure and cost; buffer-zone works will be handled by the bicommunal Technical Committee. No final budget, route map or opening date was given. The four are Louroukina and Kampos–Karavostasi, plus Mia Milia and Athienou–Pyroi–Aglantzia.",
+      "el": "Ολοκληρώθηκαν οι πρώτες συσκέψεις κυβερνητικών τμημάτων για τα τέσσερα συμφωνηθέντα σημεία διέλευσης, μετέδωσε το ΚΥΠΕ, με τα Δημόσια Έργα να αρχίζουν προκαταρκτικές μελέτες όδευσης, υποδομών και κόστους· έργα στη νεκρή ζώνη θα χειριστεί η δικοινοτική Τεχνική Επιτροπή. Δεν δόθηκαν τελικός προϋπολογισμός, χάρτης όδευσης ή ημερομηνία ανοίγματος. Τα τέσσερα είναι Λουρουκίνα, Κάμπος–Καραβοστάσι, Μιά Μηλιά και Αθηένου–Πυρόι–Αγλαντζιά.",
+      "tr": "Kararlaştırılan dört geçiş noktasının açılmasına ilişkin hükümet birimleri arasındaki ilk toplantılar tamamlandı; Bayındırlık Dairesi yol güzergâhı, altyapı ve maliyet ön çalışmalarına başladı, tampon bölge çalışmaları iki toplumlu Teknik Komitece yürütülecek. Nihai bütçe, güzergâh haritası veya açılış tarihi verilmedi. Dört nokta Akıncılar/Louroukina, Kampos–Gemikonağı/Karavostasi, Haspolat/Mia Milia ve Athienou–Pyroi–Aglantzia'dır."
+     },
+     "tags": [
+      "crossings",
+      "CNA",
+      "Public Works",
+      "Technical Committee",
+      "Mia Milia"
+     ]
+    },
+    {
+     "community": "GC",
+     "title": "Cyprus Mail editorial: no benefit linking Turkey–EU relations to Cyprus problem",
+     "date": "20 Dec 2026, 08:00",
+     "source": "Cyprus Mail",
+     "category": "editorial",
+     "actor": "Cyprus Mail editorial board",
+     "headline": "“Our View: No benefit of linking Turkey-EU relations to Cyprus problem”",
+     "urls": [],
+     "summary": {
+      "en": "The editorial argues that linking Turkey–EU relations to Cyprus progress, in European Council conclusions since April 2024 and repeated 16 December, has brought no benefit despite President Christodoulides presenting it as a powerful message to Ankara. In two and a half years of linkage, it says, the only progress was agreement on four crossing points, while the proposal linking Varosha's return to starting EU–Turkey customs-union talks has not achieved the desired result (editorial judgement attributed).",
+      "el": "Το κύριο άρθρο υποστηρίζει ότι η σύνδεση ευρωτουρκικών σχέσεων με πρόοδο στο Κυπριακό, σε συμπεράσματα Ευρωπαϊκού Συμβουλίου από Απρίλιο 2024 και επανάληψη 16 Δεκεμβρίου, δεν έφερε όφελος παρά την παρουσίασή της από τον Πρόεδρο Χριστοδουλίδη ως ισχυρού μηνύματος στην Άγκυρα. Σε δυόμισι χρόνια σύνδεσης, λέει, μόνη πρόοδος ήταν συμφωνία για τέσσερα σημεία διέλευσης, ενώ πρόταση σύνδεσης επιστροφής Βαρωσίων με έναρξη συνομιλιών Τελωνειακής Ένωσης ΕΕ–Τουρκίας δεν έφερε επιθυμητό αποτέλεσμα.",
+      "tr": "Başyazı, AB–Türkiye ilişkilerinin Kıbrıs'ta ilerlemeye bağlanmasının, Nisan 2024'ten beri Avrupa Konseyi sonuçlarında ve 16 Aralık tekrarında, Cumhurbaşkanı Hristodulidis'in bunu Ankara'ya güçlü mesaj diye sunmasına rağmen fayda getirmediğini savunuyor. İki buçuk yıllık bağlama döneminde tek ilerlemenin dört geçiş noktasında anlaşma olduğunu, Maraş/Varosha'nın iadesini AB–Türkiye Gümrük Birliği görüşmelerinin başlamasına bağlayan önerinin istenen sonucu vermediğini söylüyor (başyazı yargısı atfedilmiştir)."
+     },
+     "tags": [
+      "editorial",
+      "EU-Turkey",
+      "linkage",
+      "customs union",
+      "Varosha"
+     ]
+    },
+    {
+     "community": "GC",
+     "title": "Philenews analysis: Erhürman went to New York with Ankara's instructions — keep mobility low, no green light to talks",
+     "date": "20 Dec 2026",
+     "source": "Philenews/Phileleftheros",
+     "category": "opinion / analysis",
+     "actor": "Kostas Venizelos",
+     "headline": "«Με αυτές τις εντολές πήγε στη Νέα Υόρκη ο Έρχιουρμαν»",
+     "urls": [
+      "https://www.philenews.com/politiki/article/1810528/me-aftes-tis-entoles-pige-sti-n-iorki-o-erchiourman/"
+     ],
+     "summary": {
+      "en": "Venizelos argues Ankara instructed the Turkish Cypriot leadership to keep Cyprus-issue mobility low and not green-light resumption of negotiations unless its preconditions are accepted. He says Erhürman in New York repeated the direct-trade proposal, put Varosha off the table and avoided substantive discussion, reads direct trade as recognition-seeking (his terms attributed), and covers the convergences document, Holguín's future and İncirli's Ankara trip and economic protocols.",
+      "el": "Ο Βενιζέλος υποστηρίζει ότι η Άγκυρα έδωσε εντολή στην τουρκοκυπριακή ηγεσία να κρατήσει χαμηλή κινητικότητα στο Κυπριακό και να μη δώσει πράσινο φως επανέναρξης συνομιλιών αν δεν γίνουν δεκτές προϋποθέσεις της. Λέει ότι ο Έρχιουρμαν στη Νέα Υόρκη επανέλαβε πρόταση απευθείας εμπορίου, έθεσε Βαρώσια εκτός τραπεζιού και απέφυγε ουσιαστική συζήτηση, διαβάζει απευθείας εμπόριο ως αναζήτηση αναγνώρισης (όροι του), και καλύπτει έγγραφο συγκλίσεων, μέλλον Ολγκίν, ταξίδι Ιντζιρλί στην Άγκυρα και οικονομικά πρωτόκολλα.",
+      "tr": "Venizelos, Ankara'nın Kıbrıs Türk liderliğine Kıbrıs sorununda hareketliliği düşük tutma ve ön koşulları kabul edilmedikçe müzakerelerin yeniden başlamasına yeşil ışık yakmama talimatı verdiğini savunuyor. Erhürman'ın New York'ta doğrudan ticaret önerisini yinelediğini, Maraş/Varosha'yı masadan kaldırdığını ve esaslı tartışmadan kaçındığını söylüyor, doğrudan ticareti tanınma arayışı olarak okuyor (terimleri atfedilmiştir), yakınlaşmalar belgesini, Holguín'in geleceğini, İncirli'nin Ankara gezisini ve ekonomik protokolleri ele alıyor."
+     },
+     "tags": [
+      "opinion",
+      "Venizelos",
+      "Erhürman",
+      "Ankara",
+      "direct trade",
+      "Varosha",
+      "convergences"
+     ]
+    },
+    {
+     "community": "GC",
+     "title": "Cyprus Mail opinion: importance of Turkish Cypriot elections — message should awaken Greek Cypriots",
+     "date": "20 Dec 2026, 13:35",
+     "source": "Cyprus Mail",
+     "category": "opinion",
+     "actor": "Author not retrieved",
+     "headline": "“The importance of the Turkish Cypriot elections”",
+     "urls": [],
+     "summary": {
+      "en": "The column argues the status quo is unsustainable and the 6 December Turkish Cypriot election message should awaken Greek Cypriots from “political stupor”. It reads CTP's 25 of 50 seats under Sıla Usar İncirli, possibly with TDP, and local results (CTP 10 of 18 mayoralties) as rejection of the two-state insistence attributed to Ankara and Tatar, with expected governing parties supporting bizonal bicommunal federation; the retrieved text was truncated.",
+      "el": "Η στήλη υποστηρίζει ότι το στάτους κβο είναι μη βιώσιμο και το μήνυμα τουρκοκυπριακών εκλογών 6 Δεκεμβρίου πρέπει να αφυπνίσει Ελληνοκύπριους από «πολιτική νάρκη». Διαβάζει 25 από 50 έδρες CTP υπό Σιλά Ουζάρ Ιντζιρλί, πιθανώς με TDP, και τοπικά αποτελέσματα (CTP 10 από 18 δημαρχίες) ως απόρριψη επιμονής δύο κρατών που αποδίδει σε Άγκυρα και Τατάρ, με αναμενόμενα κυβερνώντα κόμματα υπέρ διζωνικής δικοινοτικής ομοσπονδίας· ανακτημένο κείμενο ήταν κομμένο.",
+      "tr": "Köşe yazısı statükonun sürdürülemez olduğunu ve 6 Aralık Kıbrıs Türk seçimleri mesajının Kıbrıslı Rumları \"siyasi uyuşukluktan\" uyandırması gerektiğini savunuyor. Sıla Usar İncirli liderliğinde CTP'nin 50 sandalyeden 25'ini, muhtemelen TDP ile, ve yerel sonuçları (CTP 18 belediye başkanlığından 10'u) Ankara ve Tatar'a atfettiği iki devlet ısrarının reddi olarak okuyor; beklenen hükümet partileri iki bölgeli iki toplumlu federasyonu destekliyor, elde edilen metin kesikti."
+     },
+     "tags": [
+      "opinion",
+      "Turkish Cypriot elections",
+      "CTP",
+      "İncirli",
+      "federation"
+     ]
+    },
+    {
+     "community": "GC",
+     "title": "Politis: Cyprus problem — a two-year wait until 2028 elections?",
+     "date": "20 Dec 2026, 18:00",
+     "source": "Politis",
+     "category": "opinion / analysis",
+     "actor": "Author not retrieved",
+     "headline": "«Κυπριακό: Μια διετία αναμονής μέχρι τις εκλογές του 2028;»",
+     "urls": [],
+     "summary": {
+      "en": "Politis asks whether the Cyprus problem faces a two-year wait until the 2028 elections, with prospects for substantive movement in 2027 limited by Guterres's departure, inability to convene a five-party conference and Holguín's warnings, as retrieved in aggregator summary. Election planning in Nicosia and Ankara further reduces chances of movement, it argues.",
+      "el": "Ο Πολίτης ρωτά αν το Κυπριακό αντιμετωπίζει διετία αναμονής μέχρι εκλογές 2028, με προοπτικές ουσιαστικής κίνησης το 2027 περιορισμένες από αποχώρηση Γκουτέρες, αδυναμία σύγκλησης πενταμερούς και προειδοποιήσεις Ολγκίν, όπως ανακτήθηκε σε περίληψη συγκεντρωτή. Εκλογικός σχεδιασμός σε Λευκωσία και Άγκυρα μειώνει περαιτέρω πιθανότητες κίνησης, υποστηρίζει.",
+      "tr": "Politis, Kıbrıs sorununun 2028 seçimlerine kadar iki yıllık bekleyişle karşı karşıya olup olmadığını soruyor; 2027'de esaslı hareket olasılığı Guterres'in ayrılışı, beş taraflı konferans toplanamaması ve Holguín uyarılarıyla sınırlı (toplayıcı özetinden). Lefkoşa ve Ankara'daki seçim planlaması hareket şansını daha da azaltıyor."
+     },
+     "tags": [
+      "opinion",
+      "negotiations",
+      "Guterres transition",
+      "five-party conference",
+      "2028 elections"
+     ]
+    },
+    {
+     "community": "GC",
+     "title": "Alithia Sunday lead: “lost Cyprus opportunity” — Christodoulides only president since 1968 not to enter negotiations",
+     "date": "20 Dec 2026 Sunday edition (via same-day press review)",
+     "source": "Alithia",
+     "category": "news / analysis",
+     "actor": "Alithia (author not retrieved)",
+     "headline": "Greek original not retrieved; press-review rendering “Kaybedilen Kıbrıs Fırsatı”",
+     "urls": [
+      "https://haberkibris.com/hristodulidis-muzakerelere-girmeyen-tek-rum-yonetimi-baskani-1259-2026-12-20.html"
+     ],
+     "summary": {
+      "en": "Alithia argued Christodoulides took over the Cyprus problem “one mile from solution” and dragged it to “one mile from partition”, the only Greek Cypriot president since 1968 not to enter negotiations, contrasting predecessors from Makarios 1977 to Christofias–Talat 2010 with the Kampos–Karavostasi crossing (its terms attributed). A second article asked what blocked Guterres's expanded-meeting plan since July, noting the Mia Milia/Pyroi convergences proposal on the table since 29 July and guarantors accepting an expanded meeting without a date.",
+      "el": "Η Αλήθεια υποστήριξε ότι ο Χριστοδουλίδης παρέλαβε Κυπριακό «ένα μίλι από λύση» και το έσυρε «ένα μίλι από διχοτόμηση», μόνος Ελληνοκύπριος πρόεδρος από 1968 που δεν εισήλθε σε συνομιλίες, αντιπαραβάλλοντας προκατόχους από Μακάριο 1977 έως Χριστόφια–Ταλάτ 2010 με διάβαση Κάμπου–Καραβοστασίου (όροι της). Δεύτερο άρθρο ρώτησε τι εμπόδισε σχέδιο Γκουτέρες για διευρυμένη συνάντηση από Ιούλιο, σημειώνοντας πρόταση συγκλίσεων Μιάς Μηλιάς/Πυροΐου στο τραπέζι από 29 Ιουλίου και εγγυήτριες να δέχονται διευρυμένη χωρίς ημερομηνία.",
+      "tr": "Alithia, Hristodulidis'in Kıbrıs sorununu \"çözüme bir mil kala\" devralıp \"bölünmeye bir mil kala\" noktasına sürüklediğini, 1968'den bu yana müzakerelere girmeyen tek Kıbrıslı Rum cumhurbaşkanı olduğunu savundu; Makarios 1977'den Hristofyas–Talat 2010'a seleflerini Kampos–Gemikonağı/Karavostasi geçişiyle karşılaştırdı (terimleri atfedilmiştir). İkinci yazı Temmuzdan beri Guterres'in genişletilmiş toplantı planını neyin engellediğini sordu, Haspolat/Mia Milia–Pyroi yakınlaşma önerisinin 29 Temmuzdan beri masada olduğunu ve garantörlerin tarihsiz genişletilmiş toplantıyı kabul ettiğini belirtti."
+     },
+     "tags": [
+      "Alithia",
+      "Christodoulides",
+      "negotiations",
+      "Guterres Framework",
+      "expanded meeting"
+     ]
+    },
+    {
+     "community": "GC",
+     "title": "Haravgi: AKEL's Stefanou — president wants secrecy on Cyprus issue but deliberately leaks",
+     "date": "20 Dec 2026 edition (via same-day press review)",
+     "source": "Haravgi",
+     "category": "statement / news",
+     "actor": "Stefanos Stefanou, AKEL Secretary-General, to Astra Radio",
+     "headline": "Greek original not retrieved; press-review rendering cited in document",
+     "urls": [
+      "https://haberkibris.com/hristodulidis-muzakerelere-girmeyen-tek-rum-yonetimi-baskani-1259-2026-12-20.html"
+     ],
+     "summary": {
+      "en": "Stefanou confirmed the National Council was told Erdoğan proposed a four-way meeting with Guterres, Erhürman and Christodoulides, backing down when EU participation was raised. He said that despite Christodoulides asking National Council members to stay silent, the president deliberately leaked to the press to create an impression.",
+      "el": "Ο Στεφάνου επιβεβαίωσε ότι στο Εθνικό Συμβούλιο λέχθηκε πως ο Ερντογάν πρότεινε τετραμερή με Γκουτέρες, Έρχιουρμαν και Χριστοδουλίδη, υπαναχωρώντας όταν τέθηκε συμμετοχή ΕΕ. Είπε ότι παρά την έκκληση Χριστοδουλίδη για σιωπή μελών Εθνικού Συμβουλίου, ο πρόεδρος διέρρευσε σκόπιμα στον Τύπο για δημιουργία εντύπωσης.",
+      "tr": "Stefanu, Ulusal Konseye Erdoğan'ın Guterres, Erhürman ve Hristodulidis ile dört taraflı görüşme önerip AB katılımı gündeme gelince geri adım attığının söylendiğini doğruladı. Hristodulidis Ulusal Konsey üyelerinden sessiz kalmalarını istemesine rağmen cumhurbaşkanının izlenim yaratmak için basına kasıtlı sızıntı yaptığını söyledi."
+     },
+     "tags": [
+      "Haravgi",
+      "AKEL",
+      "Stefanou",
+      "National Council",
+      "Erdoğan four-way"
+     ]
+    },
+    {
+     "community": "GC",
+     "title": "Kathimerini Cyprus weekly: Erdoğan told Guterres three months ago ready for expanded meeting on two-state condition",
+     "date": "20 Dec 2026 weekly edition (via same-day press review)",
+     "source": "Kathimerini Cyprus",
+     "category": "news / analysis",
+     "actor": "Kathimerini Cyprus (author not retrieved)",
+     "headline": "Original headline not retrieved",
+     "urls": [
+      "https://haberkibris.com/hristodulidis-muzakerelere-girmeyen-tek-rum-yonetimi-baskani-1259-2026-12-20.html"
+     ],
+     "summary": {
+      "en": "Kathimerini reported Erdoğan clearly conveyed to Guterres three months earlier that he was prepared to attend an expanded meeting on condition of a two-state solution. The paper wrote the Cyprus issue is kept “on life support” with no recovery prospect, the two leaders presenting proposals tried and rejected 20 years earlier (attributed).",
+      "el": "Η Καθημερινή ανέφερε ότι ο Ερντογάν μετέφερε καθαρά στον Γκουτέρες τρεις μήνες νωρίτερα ετοιμότητα συμμετοχής σε διευρυμένη συνάντηση με όρο λύση δύο κρατών. Η εφημερίδα έγραψε ότι Κυπριακό κρατείται «σε μηχανική υποστήριξη» χωρίς προοπτική ανάκαμψης, με δύο ηγέτες να παρουσιάζουν προτάσεις δοκιμασμένες και απορριφθείσες πριν 20 χρόνια.",
+      "tr": "Kathimerini, Erdoğan'ın üç ay önce Guterres'e iki devletli çözüm şartıyla genişletilmiş toplantıya katılmaya hazır olduğunu açıkça ilettiğini aktardı. Gazete Kıbrıs sorununun iyileşme umudu olmadan \"solunum cihazında\" tutulduğunu, iki liderin 20 yıl önce denenip reddedilmiş öneriler sunduğunu yazdı (atfedilmiştir)."
+     },
+     "tags": [
+      "Kathimerini",
+      "Erdoğan",
+      "Guterres",
+      "expanded meeting",
+      "two-state"
+     ]
+    },
+    {
+     "community": "TC",
+     "title": "Erhürman: decisions on crossing points will be implemented as soon as possible",
+     "date": "20 Dec 2026, evening",
+     "source": "TAK, Kıbrıs, Havadis (merged)",
+     "category": "statement",
+     "actor": "Tufan Erhürman, Turkish Cypriot leader",
+     "headline": "«Erhürman: “Kapılarla ilgili kararların gereğini en kısa sürede yerine getireceğiz”» (TAK)",
+     "urls": [
+      "https://tak.gov.ct.tr/haber-detay/erhurman-kapilarla-ilgili-kararlarin-geregini-en-kisa-surede-yerine-getirecegiz-20-12-2026"
+     ],
+     "summary": {
+      "en": "Erhürman said the Turkish Cypriot side will implement as soon as possible the decisions taken before the United Nations on opening new crossing points, with work by his office, the government and municipalities starting immediately after a government is formed. He noted Greek Cypriot press reports of problems followed both the Louroukina and Kampos decision and the later decision on two further crossings, stressing the decisions were taken before the UN and recorded.",
+      "el": "Ο Έρχιουρμαν δήλωσε ότι τουρκοκυπριακή πλευρά θα υλοποιήσει το συντομότερο αποφάσεις ενώπιον Ηνωμένων Εθνών για νέα σημεία διέλευσης, με εργασίες γραφείου του, κυβέρνησης και δήμων αμέσως μετά σχηματισμό κυβέρνησης. Σημείωσε δημοσιεύματα ελληνοκυπριακού Τύπου περί προβλημάτων μετά απόφαση Λουρουκίνας και Κάμπου και μεταγενέστερη για δύο ακόμη σημεία, τονίζοντας αποφάσεις ενώπιον ΟΗΕ και καταγεγραμμένες.",
+      "tr": "Erhürman, Kıbrıs Türk tarafının yeni geçiş noktalarına ilişkin Birleşmiş Milletler önünde alınan kararların gereklerini en kısa sürede yerine getireceğini, çalışmaların hükümet kurulmasının hemen ardından ofisi, hükümet ve belediyelerce başlayacağını söyledi. Akıncılar/Louroukina ve Kampos kararının ve iki kapı daha kararının ardından Kıbrıs Rum basınında sorun haberleri çıktığını, kararların BM önünde alınıp kayda geçtiğini vurguladı."
+     },
+     "tags": [
+      "crossings",
+      "Erhürman",
+      "UN",
+      "confidence-building"
+     ]
+    },
+    {
+     "community": "TC",
+     "title": "TAK press review: possible missing-persons graves at Mia Milia crossing site",
+     "date": "20 Dec 2026",
+     "source": "TAK (reviewing Phileleftheros)",
+     "category": "news (press review)",
+     "actor": "TAK; Andreas Dimosthenous; Paris Markou; Menelaos Menelaou; Georgios Kasoulidis",
+     "headline": "«Rum basını: “Haspolat geçiş noktasında kayıp mezarları olabilir”» (source form attributed)",
+     "urls": [
+      "https://tak.gov.ct.tr/haber-detay/rum-basini-haspolat-gecis-noktasinda-kayip-mezarlari-olabilir"
+     ],
+     "summary": {
+      "en": "TAK reported Phileleftheros that Greek Cypriot missing persons may be buried in the area planned for the Mia Milia crossing. Dimosthenous and Markou fear road works could damage possible graves beyond a previously searched 50-metre area; Markou called for the Committee on Missing Persons to accompany works. Menelaou and Kasoulidis favour simultaneous opening of all four crossings, Kasoulidis saying opening all four within 2027 would be difficult.",
+      "el": "Το TAK μετέδωσε Φιλελεύθερο ότι Ελληνοκύπριοι αγνοούμενοι ενδέχεται να είναι θαμμένοι στην περιοχή σημείου Μιάς Μηλιάς. Δημοσθένους και Μάρκου φοβούνται οδικές εργασίες να βλάψουν πιθανούς τάφους πέραν ερευνημένης περιοχής 50 μέτρων· Μάρκου ζήτησε συνοδεία Διερευνητικής Επιτροπής Αγνοουμένων. Μενελάου και Κασουλίδης υπέρ ταυτόχρονου ανοίγματος τεσσάρων σημείων, Κασουλίδης θεωρεί δύσκολο άνοιγμα εντός 2027.",
+      "tr": "TAK, Fileleftheros'un Haspolat/Mia Milia geçiş alanında Kıbrıslı Rum kayıpların gömülü olabileceği haberini aktardı. Dimosthenus ve Marku, daha önce aranan 50 metrelik alan ötesindeki olası mezarların yol çalışmalarından zarar görebileceğinden endişeli; Marku Kayıp Şahıslar Komitesi'nin çalışmalara eşlik etmesini istedi. Menelau ve Kasulidis dört noktanın eş zamanlı açılmasını doğru buluyor, Kasulidis dördünün 2027 içinde açılmasını zor görüyor."
+     },
+     "tags": [
+      "crossings",
+      "Mia Milia",
+      "missing persons",
+      "CMP"
+     ]
+    },
+    {
+     "community": "TC",
+     "title": "TAK press review: Greek Cypriot intermediaries in sales of former Greek Cypriot property in the north",
+     "date": "20 Dec 2026",
+     "source": "TAK (reviewing Phileleftheros)",
+     "category": "news (press review)",
+     "actor": "TAK; Nikos Kettiros; Marios Hartsiotis",
+     "headline": "Original Turkish headline in document (source terms attributed)",
+     "urls": [
+      "https://tak.gov.ct.tr/haber-detay/bazi-kibrisli-rumlarin-kktcdeki-eski-rum-mallarinin-satisina-aracilik-etmesi-konusu-1"
+     ],
+     "summary": {
+      "en": "TAK reported Phileleftheros that some Greek Cypriot intermediaries approached persons presenting themselves as mayors or community leaders in the north to broker sales of former Greek Cypriot property, and lawyers in the south represent Turkish Cypriot owners claiming property used by displaced Greek Cypriots. Kettiros called the latter a moral as well as legal issue; Hartsiotis said the government follows with concern Karpasia sales to foreigners including from Turkey and Greek Cypriot involvement, and will take all necessary measures.",
+      "el": "Το TAK μετέδωσε Φιλελεύθερο ότι Ελληνοκύπριοι μεσάζοντες προσέγγισαν πρόσωπα παρουσιαζόμενα ως δήμαρχοι/κοινοτάρχες στον βορρά για μεσιτεία πρώην ελληνοκυπριακών περιουσιών, και δικηγόροι στον νότο εκπροσωπούν Τουρκοκύπριους ιδιοκτήτες διεκδικούντες περιουσίες εκτοπισμένων. Κέττηρος χαρακτήρισε δεύτερο ηθικό πέραν νομικού· Χαρτσιώτης είπε κυβέρνηση παρακολουθεί με ανησυχία πωλήσεις Καρπασίας σε ξένους περιλαμβανομένων από Τουρκία και ελληνοκυπριακή εμπλοκή, θα λάβει μέτρα.",
+      "tr": "TAK, Fileleftheros'un bazı Kıbrıslı Rum arabulucuların kuzeyde kendilerini belediye başkanı/muhtar sayan kişilere eski Rum mallarının satışı için yaklaştığı ve güneyde avukatların göçmenlerce kullanılan mülkleri talep eden Kıbrıslı Türk sahipleri temsil ettiği haberini aktardı. Kettiros ikinci durumu ahlaki mesele saydı; Hartsiotis hükümetin Karpaz/Karpasia'da Türkiyeliler dahil yabancılara satışları ve Kıbrıslı Rum aracılığını endişeyle takip edip gerekli tedbirleri alacağını söyledi."
+     },
+     "tags": [
+      "property",
+      "Karpasia",
+      "IPC",
+      "intermediaries"
+     ]
+    },
+    {
+     "community": "TC",
+     "title": "TAK press review: Christodoulides “only Greek Cypriot leader not to enter negotiations”",
+     "date": "20 Dec 2026",
+     "source": "TAK (reviewing Alithia, with Haravgi material)",
+     "category": "news (press review)",
+     "actor": "TAK; Alithia; Stefanos Stefanou",
+     "headline": "«Hristodulidis müzakerelere girmeyen tek Rum yönetimi başkanı» (source terms attributed)",
+     "urls": [
+      "https://tak.gov.ct.tr/haber-detay/hristodulidis-muzakerelere-girmeyen-tek-rum-yonetimi-baskani-1"
+     ],
+     "summary": {
+      "en": "TAK reported Alithia's “lost Cyprus opportunity” argument that Christodoulides is the only Greek Cypriot leader since 1968 not to enter negotiations, contrasting predecessors' legacies with the Kampos–Karavostasi crossing. It also reported unanswered National Council questions, Stefanou's account of Erdoğan's four-way proposal and EU-participation step-back, and Alithia's claim linking Varosha return to the 2028 election (attributed).",
+      "el": "Το TAK μετέδωσε θέση Αλήθειας περί «χαμένης ευκαιρίας» ότι Χριστοδουλίδης μόνος Ελληνοκύπριος ηγέτης από 1968 χωρίς είσοδο σε συνομιλίες, αντιπαραβάλλοντας κληρονομιά προκατόχων με διάβαση Κάμπου–Καραβοστασίου. Ανέφερε επίσης αναπάντητα ερωτήματα Εθνικού Συμβουλίου, αναφορά Στεφάνου για τετραμερή Ερντογάν και υπαναχώρηση λόγω ΕΕ, και ισχυρισμό Αλήθειας σύνδεσης επιστροφής Βαρωσίων με εκλογές 2028.",
+      "tr": "TAK, Alithia'nın \"kaybedilen fırsat\" görüşünü aktardı: Hristodulidis 1968'den bu yana müzakerelere girmeyen tek Kıbrıslı Rum lider, seleflerinin mirası Kampos–Gemikonağı/Karavostasi geçişiyle karşılaştırıldı. Ulusal Konsey sonrası cevapsız sorular, Stefanu'nun Erdoğan dört taraflı önerisi ve AB katılımı geri adımı aktarımı ve Alithia'nın Maraş/Varosha iadesini 2028 seçimine bağlama iddiası da yer aldı."
+     },
+     "tags": [
+      "negotiations",
+      "Christodoulides",
+      "National Council",
+      "Varosha",
+      "EU"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-19",
    "label": "Saturday 19 December 2026",
