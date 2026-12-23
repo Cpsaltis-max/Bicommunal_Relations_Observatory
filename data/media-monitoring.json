@@ -1,6 +1,498 @@
 {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "days": [
+    {
+      "date": "2026-12-22",
+      "label": "Tuesday 22 December 2026",
+      "context": "Tuesday was a preparatory-work day shadowed by the port proposal: negotiators Menelaou and Dana met for the first time since New York to begin the agreed three-month preparatory work, while Holguín's revived Turkish-port-for-direct-trade line led Greek Cypriot print coverage (Politis, Haravgi, Alithia via TAK's press review) and was carried positively by Diyalog. The two sides' opinion pages pulled opposite ways — Philenews on a changed Turkish stance restarting talks and Averof–Volt convergence on federation, against Olgun's sovereign-equality/two-state strategy, Kanlı urging Holguín be kept through the UN transition, and Yaşarata's negotiated two-state option; Mavroyiannis called leaving Crans-Montana a mistake. Government formation moved from mandate to CTP–TDP coalition talks, Üstel made farewell visits in Ankara, and Martyrs' Week day 2 centred on Erhürman's Ayios Vasilios commemoration. A Varosha apart-hotel transfer via the Immovable Property Commission, KTÖS–POED bicommunal teachers' meeting, Archbishop Georgios's 'trap' warning, the GSI €25m follow-up and Schengen-by-2027 lobbying completed the day. Counts: press 7 Greek Cypriot + 13 Turkish Cypriot merged entries (Haber Kıbrıs items labelled supplementary, outside the core list).",
+      "counts": {
+        "GC": 7,
+        "TC": 13,
+        "total": 20
+      },
+      "items": [
+        {
+          "community": "GC",
+          "title": "Negotiators Menelaou and Dana begin three-month preparatory work",
+          "date": "22 Dec 2026 (morning meeting)",
+          "source": "SigmaLive (via aggregation); CNA agency reporting cited by mirrors",
+          "category": "News",
+          "actor": "Menelaos Menelaou; Mehmet Dana",
+          "headline": "«Μενελάου και Ντανά συζήτησαν την προεργασία για το Κυπριακό» (Greek headline as aggregated)",
+          "urls": [
+            "https://www.kiprinform.com/en/news/cyprus-negotiators-menelaou-and-dana-meet-to-begin-preparatory-work-agreed-in-new-york/"
+          ],
+          "summary": {
+            "en": "Greek Cypriot negotiator Menelaos Menelaou and Turkish Cypriot leader's special representative Mehmet Dana met on the morning of 22 December, their first meeting since the 10 December New York trilateral, for a general review of the leaders' decisions now moving into implementation, including confidence-building measures. Menelaou said the aim is to start the three-month preparatory work agreed in New York and create conditions for resuming negotiations, with the Greek Cypriot side stressing the agreed negotiating acquis and past convergences; the negotiators are expected to meet again in the new year.",
+            "el": "Ο Ελληνοκύπριος διαπραγματευτής Μενέλαος Μενελάου και ο ειδικός εκπρόσωπος του Τουρκοκύπριου ηγέτη Μεχμέτ Ντανά συναντήθηκαν το πρωί της 22ας Δεκεμβρίου, για πρώτη φορά μετά την τριμερή της Νέας Υόρκης στις 10 Δεκεμβρίου, για γενική ανασκόπηση των αποφάσεων των ηγετών που περνούν σε υλοποίηση, συμπεριλαμβανομένων μέτρων οικοδόμησης εμπιστοσύνης. Ο Μενελάου δήλωσε ότι στόχος είναι να ξεκινήσει η τρίμηνη προεργασία που συμφωνήθηκε στη Νέα Υόρκη και να δημιουργηθούν συνθήκες επανέναρξης διαπραγματεύσεων, με την ελληνοκυπριακή πλευρά να τονίζει το συμφωνημένο διαπραγματευτικό κεκτημένο και τις συγκλίσεις· οι διαπραγματευτές αναμένεται να ξανασυναντηθούν με τον νέο χρόνο.",
+            "tr": "Kıbrıslı Rum müzakereci Menelaos Menelaou ile Kıbrıslı Türk liderin özel temsilcisi Mehmet Dana, 10 Aralık'taki New York üçlü görüşmesinden bu yana ilk kez 22 Aralık sabahı bir araya gelerek, güven artırıcı önlemler dahil uygulama aşamasına geçen lider kararlarını genel olarak gözden geçirdi. Menelaou, amacın New York'ta kararlaştırılan üç aylık hazırlık çalışmasını başlatmak ve müzakerelerin yeniden başlaması için koşulları oluşturmak olduğunu, Kıbrıslı Rum tarafının mutabık kalınan müzakere müktesebatını ve geçmiş yakınlaşmaları vurguladığını söyledi; müzakerecilerin yeni yılda yeniden buluşması bekleniyor."
+          },
+          "tags": [
+            "negotiations",
+            "negotiators",
+            "confidence-building measures",
+            "UN",
+            "crossings"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Holguín port-for-direct-trade revival leads 22 December print coverage; government discomfort reported",
+          "date": "22 Dec 2026 (print editions; interview 21 Dec)",
+          "source": "Politis; Haravgi; Alithia (via TAK Rum Basını summary)",
+          "category": "News",
+          "actor": "María Ángela Holguín; Tufan Erhürman; Nikos Christodoulides",
+          "headline": "Politis (TAK Turkish rendering): 'Holguin: Ticaretle İlgili Öneriyi «Görüyor»'; Haravgi: 'Kapsamlı Çözüme Ulaşmadan Önce Geri Dönüşü Olmayan Adımlar'; Alithia: 'BM Kıbrıs Sorunundaki Yükümlülüğü Liderlere Geri Yüklüyor'",
+          "urls": [
+            "https://kktc.app/haber/holguinin-roportaji-rum-basininda-yer-aldi-tr-q47433y5"
+          ],
+          "summary": {
+            "en": "The 22 December Greek Cypriot print editions led with UN envoy María Ángela Holguín's ANKA interview: Politis stressed her call to keep examining Erhürman's Turkish-port-for-EU-direct-trade proposal, which she called a positive message from Ankara, Haravgi her irreversible-steps-before-a-settlement line, and Alithia her placing of responsibility back on the leaders. A Turkish Cypriot report the same evening said unnamed Greek Cypriot government sources questioned why a proposal Christodoulides had rejected and considered closed was being revived; no named Greek Cypriot government reaction surfaced in search, so that discomfort claim is reported here as unattributed.",
+            "el": "Οι ελληνοκυπριακές εφημερίδες της 22ας Δεκεμβρίου ανέδειξαν τη συνέντευξη της απεσταλμένης του ΟΗΕ Μαρία Άνχελα Ολγκίν στο ANKA: ο Πολίτης τόνισε την έκκλησή της να συνεχιστεί η εξέταση της πρότασης Έρχιουρμαν για τουρκικό λιμάνι έναντι απευθείας εμπορίου της ΕΕ, την οποία χαρακτήρισε θετικό μήνυμα από την Άγκυρα, η Χαραυγή τη θέση περί μη αναστρέψιμων βημάτων πριν από συνολική λύση και η Αλήθεια την επαναφορά της ευθύνης στους ηγέτες. Τουρκοκυπριακό δημοσίευμα το ίδιο βράδυ ανέφερε ότι ανώνυμες κυβερνητικές πηγές διερωτήθηκαν γιατί επανέρχεται πρόταση που ο Χριστοδουλίδης είχε απορρίψει και θεωρούσε κλειστή· καμία επώνυμη κυβερνητική αντίδραση δεν εντοπίστηκε στην αναζήτηση, οπότε ο ισχυρισμός περί δυσαρέσκειας αναφέρεται ως μη αποδιδόμενος.",
+            "tr": "22 Aralık tarihli Kıbrıslı Rum gazeteleri, BM temsilcisi María Ángela Holguín'in ANKA röportajını öne çıkardı: Politis, Erhürman'ın Türk limanına karşılık AB doğrudan ticareti önerisinin incelenmeye devam etmesi çağrısını — Holguín bunu Ankara'dan olumlu bir mesaj olarak nitelendirdi — Haravgi kapsamlı çözümden önce geri dönüşü olmayan adımlar çizgisini, Alithia ise sorumluluğun liderlere geri yüklenmesini vurguladı. Aynı akşam bir Kıbrıs Türk haberi, ismi açıklanmayan Kıbrıslı Rum hükümet kaynaklarının, Hristodulidis'in reddedip kapalı saydığı bir önerinin neden yeniden gündeme getirildiğini sorguladığını aktardı; aramada isimli bir hükümet tepkisi bulunamadığından bu rahatsızlık iddiası atıfsız olarak aktarılmaktadır."
+          },
+          "tags": [
+            "Holguín",
+            "direct trade",
+            "Turkish ports",
+            "UN",
+            "negotiations"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Philenews opinion: change in Turkish stance could restart negotiations",
+          "date": "22 Dec 2026 11:30",
+          "source": "Philenews/Phileleftheros (opinion)",
+          "category": "Opinion",
+          "actor": "Andreas Iosif (columnist, per article image/metadata)",
+          "headline": "«Αλλαγή της τουρκικής στάσης θα συμβάλει στην επανέναρξη των συνομιλιών»",
+          "urls": [
+            "https://www.oulla.cy/en/news/article/%CE%B1%CE%BB%CE%BB%CE%B1%CE%B3%CE%AE-%CF%84%CE%BF%CF%85%CF%81%CE%BA%CE%B9%CE%BA%CE%AE%CF%82-%CF%83%CF%84%CE%AC%CF%83%CE%B7%CF%82-%CE%B8%CE%B1-%CF%83%CF%85%CE%BC%CE%B2%CE%AC%CE%BB%CE%B5%CE%B9-%CF%83%CF%84%CE%BD-%CE%B5%CF%80%CE%B1%CE%BD%CE%AD%CE%BD%CE%B1%CF%81%CE%BE%CE%B7-%CF%84%CF%89%CE%BD-%CF%83%CF%85%CE%BD%CE%BF%CE%BC%CE%B9%CE%BB%CE%B9%CF%8E%CE%BD/"
+          ],
+          "summary": {
+            "en": "A Philenews opinion column on 22 December argued that Christodoulides' latest effort to restart Cyprus talks joins a long sequence of attempts since 1963, through the 2017 Crans-Montana deadlock, and that only a change in Turkey's stance — away from the two-state position attributed to Ankara and the Turkish Cypriot side — could contribute to resuming negotiations. It restated the UN-supported framework as a bizonal, bicommunal federation with political equality.",
+            "el": "Στήλη γνώμης του Philenews στις 22 Δεκεμβρίου υποστήριξε ότι η τελευταία προσπάθεια του Χριστοδουλίδη για επανέναρξη των συνομιλιών προστίθεται σε μακρά σειρά προσπαθειών από το 1963, μέσω του αδιεξόδου του Κραν Μοντανά το 2017, και ότι μόνο αλλαγή της τουρκικής στάσης — μακριά από τη θέση δύο κρατών που αποδίδεται στην Άγκυρα και την τουρκοκυπριακή πλευρά — θα μπορούσε να συμβάλει στην επανέναρξη των διαπραγματεύσεων. Επανέλαβε το πλαίσιο που στηρίζει ο ΟΗΕ ως διζωνική, δικοινοτική ομοσπονδία με πολιτική ισότητα.",
+            "tr": "Philenews'in 22 Aralık tarihli bir görüş yazısı, Hristodulidis'in Kıbrıs görüşmelerini yeniden başlatma yönündeki son çabasının, 2017 Crans-Montana çıkmazı dahil 1963'ten bu yana süren uzun girişimler dizisine eklendiğini ve müzakerelerin yeniden başlamasına ancak Türkiye'nin tutumundaki bir değişikliğin — Ankara'ya ve Kıbrıs Türk tarafına atfedilen iki devlet pozisyonundan uzaklaşmanın — katkı sağlayabileceğini savundu. Yazı, BM'nin desteklediği çerçeveyi siyasi eşitliğe sahip iki bölgeli, iki toplumlu federasyon olarak yineledi."
+          },
+          "tags": [
+            "opinion",
+            "negotiations",
+            "Turkey",
+            "federation",
+            "Crans-Montana"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Archbishop Georgios warns against 'trap' of talks; Christmas encyclical on churches in the north",
+          "date": "22 Dec 2026",
+          "source": "Cyprus Mail; SigmaLive/Sigma podcast (via mirrors)",
+          "category": "Statement",
+          "actor": "Archbishop Georgios of Cyprus",
+          "headline": "\"Archbishop warns against 'falling into the Turks' trap' in Cyprus talks\" (Cyprus Mail, English)",
+          "urls": [
+            "https://xplore.cy/news/archbishop-warns-against-falling-into-the-turks-trap-in-cyprus-talks-1r5kec",
+            "https://www.ekklisiaonline.gr/nea/archiepiskopos-peftoume-se-pagida-ton-tourkon-na-min-synithisoume-ton-ektopismo/"
+          ],
+          "summary": {
+            "en": "Archbishop Georgios, speaking ahead of Christmas on Sigma's podcast as reported 22 December, said talks no longer serve Turkey, warned Cypriots in his words not to become accustomed to displacement, blamed the Turkish side for the impasse and said the Church supports what he called the struggle for liberation, arguing the problem is invasion and occupation, not intercommunal, and that negotiations have been reduced to opening crossings. His Christmas encyclical published the same day said more than 550 churches in the north would be without Christmas worship for a 53rd Christmas and criticised international bodies over religious freedom.",
+            "el": "Ο Αρχιεπίσκοπος Γεώργιος, μιλώντας ενόψει Χριστουγέννων στο podcast του Sigma όπως μεταδόθηκε στις 22 Δεκεμβρίου, είπε ότι οι συνομιλίες δεν εξυπηρετούν πλέον την Τουρκία, προειδοποίησε με τα λόγια του να μη συνηθίσουμε τον εκτοπισμό, επέρριψε ευθύνες στην τουρκική πλευρά για το αδιέξοδο και δήλωσε ότι η Εκκλησία στηρίζει τον αγώνα για απελευθέρωση, υποστηρίζοντας ότι το πρόβλημα είναι εισβολή και κατοχή, όχι διακοινοτικό, και ότι οι διαπραγματεύσεις εξαντλούνται στη διάνοιξη οδοφραγμάτων. Η χριστουγεννιάτικη εγκύκλιός του που δημοσιεύθηκε την ίδια μέρα ανέφερε ότι περισσότεροι από 550 ναοί στον βορρά θα μείνουν χωρίς χριστουγεννιάτικη λατρεία για 53α Χριστούγεννα και άσκησε κριτική σε διεθνείς οργανισμούς για τη θρησκευτική ελευθερία.",
+            "tr": "Başpiskopos Georgios, 22 Aralık'ta aktarıldığı üzere Noel öncesinde Sigma'nın podcast'inde yaptığı konuşmada görüşmelerin artık Türkiye'ye hizmet etmediğini söyledi, kendi ifadesiyle Kıbrıslıları yerinden edilmeye alışmamaları konusunda uyardı, çıkmazdan Türk tarafını sorumlu tuttu ve Kilise'nin kurtuluş mücadelesi olarak adlandırdığı çabayı desteklediğini, sorunun toplumlararası değil işgal olduğunu ve müzakerelerin geçiş noktaları açmaya indirgendiğini savundu. Aynı gün yayımlanan Noel genelgesinde, kuzeydeki 550'den fazla kilisenin 53. Noel'de de ibadetsiz kalacağını belirtti ve din özgürlüğü konusunda uluslararası kuruluşları eleştirdi."
+          },
+          "tags": [
+            "Church of Cyprus",
+            "negotiations",
+            "crossings",
+            "religious freedom",
+            "Christmas"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "US Gateway Act backs GSI; Cyprus €25m payment still pending, DISY presses government",
+          "date": "22 Dec 2026 09:31 (07:31 UTC)",
+          "source": "Politis; Alithia (DISY statement, via summary)",
+          "category": "News",
+          "actor": "Constantinos Kombos; DISY; competent sources to Politis",
+          "headline": "\"US Backs GSI as Cyprus' €25m Payment Remains Pending\" (Politis English edition)",
+          "urls": [
+            "https://english-politis-frontend-5ck.pages.dev/news/economy/1087680/us-backs-gsi-as-cyprus-eur25m-payment-remains-pending"
+          ],
+          "summary": {
+            "en": "Politis reported on 22 December that US Congress approval of the Eastern Mediterranean Gateway Act, explicitly naming the Greece–Cyprus–Israel Great Sea Interconnector, confirms Washington's strategic interest, with seabed surveys under way since the 6 November NAVTEX and, it said, no obstruction from Turkey; Foreign Minister Kombos welcomed the Act as a milestone in Cyprus–US relations. Cyprus's €25 million annual GSI contribution (2025 tranche of €125 million over five years) remains pending though sources assured Politis it will be paid via a state grant, while DISY asked whether it has been disbursed 45 days after the NAVTEX precondition the President had set.",
+            "el": "Ο Πολίτης ανέφερε στις 22 Δεκεμβρίου ότι η έγκριση από το αμερικανικό Κογκρέσο του Eastern Mediterranean Gateway Act, που ονομάζει ρητά την ηλεκτρική διασύνδεση Ελλάδας–Κύπρου–Ισραήλ (GSI), επιβεβαιώνει το στρατηγικό ενδιαφέρον της Ουάσιγκτον, με έρευνες βυθού σε εξέλιξη από τη NAVTEX της 6ης Νοεμβρίου και, όπως ανέφερε, χωρίς παρεμπόδιση από την Τουρκία· ο υπουργός Εξωτερικών Κόμπος χαιρέτισε τον νόμο ως ορόσημο στις σχέσεις Κύπρου–ΗΠΑ. Η ετήσια συνεισφορά της Κύπρου €25 εκατ. για το GSI (δόση 2025 από σύνολο €125 εκατ. σε πέντε χρόνια) παραμένει εκκρεμής, αν και πηγές διαβεβαίωσαν τον Πολίτη ότι θα καταβληθεί μέσω κρατικής χορηγίας, ενώ ο ΔΗΣΥ ρώτησε αν έχει εκταμιευθεί 45 μέρες μετά την προϋπόθεση της NAVTEX που είχε θέσει ο Πρόεδρος.",
+            "tr": "Politis 22 Aralık'ta, Yunanistan–Kıbrıs–İsrail Büyük Deniz Ara Bağlantısı'nı (GSI) açıkça adlandıran Doğu Akdeniz Geçit Yasası'nın ABD Kongresi'nce onaylanmasının Washington'ın stratejik ilgisini teyit ettiğini, 6 Kasım NAVTEX'inden bu yana deniz tabanı araştırmalarının sürdüğünü ve Türkiye'den bir engelleme olmadığını bildirdi; Dışişleri Bakanı Kombos yasayı Kıbrıs–ABD ilişkilerinde bir dönüm noktası olarak karşıladı. Kıbrıs'ın yıllık 25 milyon avroluk GSI katkısı (beş yılda 125 milyon avronun 2025 dilimi) hâlâ beklemede; kaynaklar Politis'e devlet hibesiyle ödeneceği güvencesini verirken DİSİ, Cumhurbaşkanı'nın şart koştuğu NAVTEX'ten 45 gün sonra ödemenin yapılıp yapılmadığını sordu."
+          },
+          "tags": [
+            "GSI",
+            "energy",
+            "United States",
+            "Turkey",
+            "DISY",
+            "Kombos"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Averof Neofytou and Volt find common ground on federation",
+          "date": "22 Dec 2026 (evening reports)",
+          "source": "Philenews; Politis",
+          "category": "News",
+          "actor": "Averof Neofytou; Volt Cyprus leadership",
+          "headline": "«Ο Αβέρωφ συνάντησε το Βολτ για τις προεδρικές εκλογές: Τα παράπονα για τον ΔΗΣΥ και η κόκκινη γραμμή για το ΕΛΑΜ» (Politis, 22 Dec 19:44)",
+          "urls": [
+            "https://kalypsi.online/en/story/22000"
+          ],
+          "summary": {
+            "en": "Former DISY leader Averof Neofytou met Volt's leadership on 22 December in his round of contacts ahead of the 2028 presidential elections, reported by Philenews and Politis in a good atmosphere with points of convergence and differences. Reports said both sides share reunification through a bizonal, bicommunal federation as common ground on the Cyprus issue, while Neofytou stressed he acts personally/with his team, not for DISY, and Volt maintains a red line against cooperation with ELAM.",
+            "el": "Ο πρώην πρόεδρος του ΔΗΣΥ Αβέρωφ Νεοφύτου συναντήθηκε στις 22 Δεκεμβρίου με την ηγεσία του Volt στον κύκλο επαφών του ενόψει των προεδρικών εκλογών του 2028, όπως ανέφεραν Philenews και Πολίτης, σε καλό κλίμα με σημεία σύγκλισης και διαφορές. Τα δημοσιεύματα ανέφεραν ότι οι δύο πλευρές μοιράζονται την επανένωση μέσω διζωνικής, δικοινοτικής ομοσπονδίας ως κοινό έδαφος στο Κυπριακό, ενώ ο Νεοφύτου τόνισε ότι ενεργεί προσωπικά/με την ομάδα του, όχι για τον ΔΗΣΥ, και το Volt διατηρεί κόκκινη γραμμή κατά συνεργασίας με το ΕΛΑΜ.",
+            "tr": "Eski DİSİ lideri Averof Neofytou, 2028 cumhurbaşkanlığı seçimleri öncesi temasları kapsamında 22 Aralık'ta Volt yönetimiyle görüştü; Philenews ve Politis görüşmenin iyi bir atmosferde, yakınlaşma noktaları ve farklılıklarla geçtiğini bildirdi. Haberlere göre iki taraf Kıbrıs sorununda iki bölgeli, iki toplumlu federasyon yoluyla yeniden birleşmeyi ortak zemin olarak paylaşırken Neofytou DİSİ adına değil kişisel olarak/ekibiyle hareket ettiğini vurguladı ve Volt, ELAM ile işbirliğine karşı kırmızı çizgisini koruyor."
+          },
+          "tags": [
+            "federation",
+            "Volt",
+            "Averof Neofytou",
+            "2028 elections",
+            "parties"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Demetriou seeks EPP backing for Schengen entry by 1 July 2027",
+          "date": "22 Dec 2026",
+          "source": "Cyprus Mail; CNA",
+          "category": "Statement",
+          "actor": "Annita Demetriou (DISY leader, House Speaker)",
+          "headline": "\"Demetriou seeks EPP backing for Schengen entry\" (Cyprus Mail); CNA Turkish service: 'Demetriou’dan EPP’ye Schengen için destek mektubu' 22-12-2026 20:01",
+          "urls": [
+            "https://hermesnews.app/en/article/cmxyt93h8012713y9087fmxlf/demetriou-seeks-epp-backing-for-schengen-entry"
+          ],
+          "summary": {
+            "en": "House Speaker and DISY leader Annita Demetriou wrote on 22 December to EPP president Manfred Weber and member-party leaders seeking active political support, at European and national level, to secure the unanimity needed for the Republic of Cyprus to join Schengen fully by 1 July 2027, after the Commission confirmed technical readiness on 1 December and the General Affairs Council closed the six action plans on 15 December. The letter was the first of nine initiatives she announced on 18 December; Cyprus's case turns on Green Line crossing checks and British Bases arrangements, which officials say will not turn the Green Line into a hard border.",
+            "el": "Η πρόεδρος της Βουλής και του ΔΗΣΥ Αννίτα Δημητρίου απέστειλε στις 22 Δεκεμβρίου επιστολή στον πρόεδρο του ΕΛΚ Μάνφρεντ Βέμπερ και στους ηγέτες των κομμάτων-μελών ζητώντας ενεργό πολιτική στήριξη, σε ευρωπαϊκό και εθνικό επίπεδο, για την ομοφωνία που απαιτείται ώστε η Κυπριακή Δημοκρατία να ενταχθεί πλήρως στη Σένγκεν έως την 1η Ιουλίου 2027, μετά την επιβεβαίωση τεχνικής ετοιμότητας από την Κομισιόν την 1η Δεκεμβρίου και το κλείσιμο των έξι σχεδίων δράσης από το Συμβούλιο Γενικών Υποθέσεων στις 15 Δεκεμβρίου. Η επιστολή ήταν η πρώτη από εννέα πρωτοβουλίες που εξήγγειλε στις 18 Δεκεμβρίου· η κυπριακή περίπτωση αφορά τους ελέγχους διελεύσεων στην Πράσινη Γραμμή και τις ρυθμίσεις για τις Βρετανικές Βάσεις, που αξιωματούχοι λένε ότι δεν θα μετατρέψουν την Πράσινη Γραμμή σε σκληρό σύνορο.",
+            "tr": "Meclis Başkanı ve DİSİ lideri Annita Demetriou, 22 Aralık'ta EPP Başkanı Manfred Weber'e ve üye parti liderlerine mektup göndererek, Komisyon'un 1 Aralık'ta teknik hazırlığı teyit etmesi ve Genel İşler Konseyi'nin 15 Aralık'ta altı eylem planını kapatmasının ardından, Kıbrıs Cumhuriyeti'nin 1 Temmuz 2027'ye kadar Schengen'e tam katılımı için gereken oybirliğinin sağlanmasında Avrupa ve ulusal düzeyde aktif siyasi destek istedi. Mektup, 18 Aralık'ta duyurduğu dokuz girişimin ilkiydi; Kıbrıs'ın dosyası Yeşil Hat geçiş kontrolleri ve İngiliz Üsleri düzenlemelerine dayanıyor ve yetkililer Yeşil Hat'ın sert bir sınıra dönüşmeyeceğini söylüyor."
+          },
+          "tags": [
+            "Schengen",
+            "EU",
+            "Green Line",
+            "British Bases",
+            "DISY",
+            "crossings"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "CTP opens formal coalition talks with TDP; İncirli pledges swift 'government of change'",
+          "date": "22 Dec 2026",
+          "source": "Havadis; Kıbrıs Postası; Diyalog",
+          "category": "News",
+          "actor": "Mehmet Kale Kişi (CTP); Sıla Usar İncirli (CTP)",
+          "headline": "Hükümet kurma görüşmeleri resmen başladı… CTP’nin ilk ziyareti TDP’ye / İncirli: Hükümeti en kısa sürede kuracağız",
+          "urls": [
+            "https://mail.adapolitika.com/kktc/hukumet-kurma-gorusmeleri-resmen-basladi-ctpnin-ilk-ziyareti-tdpye/",
+            "https://www.adapolitika.com/kktc/oncelik-acil-konular/"
+          ],
+          "summary": {
+            "en": "The Republican Turkish Party (CTP), tasked on 21 December by Turkish Cypriot leader Tufan Erhürman with forming a 'government' (their term), opened formal coalition talks on 22 December with the Communal Democracy Party (TDP) in Nicosia, saying its executive had decided to intensify talks with TDP after informal first-round signals; CTP (25 seats) plus TDP (3) would command 28 of 50 seats. CTP leader Sıla Usar İncirli said a 'government of change' would be formed as soon as possible, prioritising energy, traffic and the 2027 budget, transparency and lifting parliamentary immunity in serious cases, and close consultation with Turkey.",
+            "el": "Το Ρεπουμπλικανικό Τουρκικό Κόμμα (CTP), που έλαβε στις 21 Δεκεμβρίου εντολή σχηματισμού «κυβέρνησης» (ο όρος τους), άνοιξε στις 22 Δεκεμβρίου επίσημες συνομιλίες συνασπισμού στη Λευκωσία με το Κόμμα Κοινοτικής Δημοκρατίας (TDP)· CTP (25 έδρες) και TDP (3) θα είχαν 28 από 50 έδρες. Η ηγέτιδα του CTP Sıla Usar İncirli υποσχέθηκε «κυβέρνηση αλλαγής» το συντομότερο, με προτεραιότητες ενέργεια, κυκλοφορία, προϋπολογισμό 2027, διαφάνεια και στενή διαβούλευση με την Τουρκία.",
+            "tr": "21 Aralık'ta Tufan Erhürman'dan hükümeti kurma görevi alan Cumhuriyetçi Türk Partisi (CTP), 22 Aralık'ta Lefkoşa/Nicosia'da Toplumcu Demokrasi Partisi (TDP) ile resmi koalisyon görüşmelerine başladı; CTP (25) ile TDP (3) birlikte 50 sandalyenin 28'ine sahip olacak. CTP Genel Başkanı Sıla Usar İncirli, enerji, trafik ve 2027 bütçesini önceleyen bir 'değişim hükümetinin' en kısa sürede kurulacağını, Türkiye ile yakın istişare yürütüleceğini söyledi."
+          },
+          "tags": [
+            "coalition",
+            "CTP",
+            "TDP",
+            "İncirli",
+            "government formation"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Diyalog carries Holguín backing for Erhürman port-for-direct-trade proposal",
+          "date": "22 Dec 2026",
+          "source": "Diyalog",
+          "category": "News",
+          "actor": "María Ángela Holguín (UN Secretary-General's Personal Envoy)",
+          "headline": "Holguín’den Erhürman’ın liman önerisine destek",
+          "urls": [
+            "https://www.adapolitika.com/kktc/erhurmana-destek-verdi/"
+          ],
+          "summary": {
+            "en": "Diyalog on 22 December carried UN envoy María Ángela Holguín's ANKA remarks backing Tufan Erhürman's proposal, made in consultation with Turkey, to open a Turkish port to Cyprus-flagged ships in exchange for direct trade, calling it a major step forward and a positive message from Turkey that should stay on both leaders' agenda despite President Christodoulides' initial rejection. She said concrete, irreversible steps could precede formal negotiations and that the next three months should encourage, not warn, the leaders, with political equality/power-sharing still unresolved since 1960.",
+            "el": "Η Diyalog μετέφερε στις 22 Δεκεμβρίου δηλώσεις της απεσταλμένης του ΟΗΕ María Ángela Holguín στο ANKA υπέρ της πρότασης Έρχιουρμαν, σε διαβούλευση με την Τουρκία, για άνοιγμα τουρκικού λιμανιού σε πλοία υπό κυπριακή σημαία έναντι απευθείας εμπορίου, χαρακτηρίζοντάς την μεγάλο βήμα που πρέπει να παραμείνει στην ατζέντα των ηγετών. Είπε ότι συγκεκριμένα, μη αναστρέψιμα βήματα μπορούν να προηγηθούν επίσημων διαπραγματεύσεων.",
+            "tr": "Diyalog, 22 Aralık'ta BM temsilcisi María Ángela Holguín'in ANKA'ya açıklamalarını aktardı: Holguín, Erhürman'ın Türkiye ile istişareyle gündeme getirdiği, doğrudan ticaret karşılığında bir Türk limanının Kıbrıs bayraklı gemilere açılması önerisini 'ileri doğru büyük bir adım' saydı ve önerinin iki liderin gündeminde kalmasını istedi. Resmi müzakereler başlamadan da somut, geri dönüşü olmayan adımlar atılabileceğini söyledi."
+          },
+          "tags": [
+            "Holguín",
+            "direct trade",
+            "Turkish port",
+            "UN",
+            "negotiations"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Former negotiator Olgun urges sovereign-equality/two-state strategy and using Turkey's power",
+          "date": "22 Dec 2026 05:30",
+          "source": "Kıbrıs",
+          "category": "Statement",
+          "actor": "Ergün Olgun, former chief negotiator",
+          "headline": "Emekli Başmüzakereci Olgun: Stratejik planlama şart",
+          "urls": [
+            "https://www.adapolitika.com/kktc/emekli-basmuzakereci-olgun-stratejik-planlama-sart/"
+          ],
+          "summary": {
+            "en": "Former chief negotiator Ergün Olgun told Kıbrıs TV that coexistence and cooperation are possible only on a basis of equal status and sovereignty — two states need not mean distance — and urged strategic planning to turn Turkey's growing power, including its military presence, into leverage, arguing its benefits for the US and the case for a separate Turkish Cypriot state should be made internationally. He called the four new crossing points insufficient as confidence-building, said the Green Line Regulation had regressed and direct trade had not advanced, and argued merely recounting past grievances would not change EU policy.",
+            "el": "Ο πρώην επικεφαλής διαπραγματευτής Ergün Olgun δήλωσε στην Kıbrıs TV ότι συνύπαρξη και συνεργασία είναι δυνατές μόνο στη βάση ίσου καθεστώτος και κυριαρχίας — δύο κράτη δεν σημαίνουν απόσταση — και ζήτησε στρατηγικό σχεδιασμό ώστε η αυξανόμενη ισχύς της Τουρκίας να γίνει μοχλός πίεσης. Χαρακτήρισε ανεπαρκή τα τέσσερα νέα σημεία διέλευσης ως μέτρο οικοδόμησης εμπιστοσύνης.",
+            "tr": "Emekli başmüzakereci Ergün Olgun, Kıbrıs TV'de birlikte yaşama ve iş birliğinin ancak eşit statü ve egemenlik temelinde mümkün olduğunu, iki devletin uzak durmak anlamına gelmediğini söyledi; Türkiye'nin artan gücünün stratejik planlamayla Kıbrıs Türk tarafının hedeflerine dönüştürülmesini istedi. Dört yeni geçiş kapısını güven yaratıcı adım olarak yetersiz buldu, Yeşil Hat Tüzüğü'nün gerilediğini ve doğrudan ticarette ilerleme olmadığını kaydetti."
+          },
+          "tags": [
+            "sovereign equality",
+            "two-state",
+            "Olgun",
+            "crossings",
+            "Turkey",
+            "US"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Martyrs' Week day 2: Erhürman at Ayios Vasilios commemoration stresses equal rights, sovereignty, security",
+          "date": "22 Dec 2026",
+          "source": "TAK-wire reports carried in TC press (Radyo Güven; Haber Kıbrıs sidebar)",
+          "category": "Statement",
+          "actor": "Tufan Erhürman; Gürsel Benan (Martyrs' Families and Disabled Veterans Association)",
+          "headline": "63 yıl önce Türkeli’de şehit düşenler anıldı",
+          "urls": [
+            "https://radyoguven.gov.ct.tr/Sayfa/HaberDetay/16303"
+          ],
+          "summary": {
+            "en": "Within 21–25 December National Struggle and Martyrs' Week, a ceremony in Nicosia's Tekke Bahçesi commemorated Turkish Cypriots killed at Ayios Vasilios in December 1963, attended by Tufan Erhürman, former leader Ersin Tatar, CTP leader İncirli, military commanders and relatives. Erhürman said what happened there was, in his words, barbarism and primitivism, that Turkish Cypriots stand for humanity and civilisation, and that as one of the island's two equal founding partners they would never relinquish equal rights, sovereignty and security; association head Gürsel Benan said the pain was inscribed in the whole community's memory.",
+            "el": "Στο πλαίσιο της Εβδομάδας Εθνικού Αγώνα και Μαρτύρων 21–25 Δεκεμβρίου, τελετή στη Λευκωσία τίμησε Τουρκοκύπριους που σκοτώθηκαν στον Άγιο Βασίλειο τον Δεκέμβριο 1963, παρουσία Έρχιουρμαν, Τατάρ και Ιντζιρλί. Ο Έρχιουρμαν είπε ότι οι Τουρκοκύπριοι, ως ένας από τους δύο ίσους ιδρυτικούς εταίρους, δεν θα εγκαταλείψουν ποτέ ίσα δικαιώματα, κυριαρχία και ασφάλεια.",
+            "tr": "21-25 Aralık Milli Mücadele ve Şehitler Haftası kapsamında Lefkoşa/Nicosia Tekke Bahçesi'nde, Aralık 1963'te Ayvasıl/Ayios Vasilios'ta (kaynakta Türkeli) hayatını kaybedenler anıldı; törene Erhürman, Tatar ve İncirli katıldı. Erhürman, Kıbrıs Türk halkının iki eşit kurucu ortaktan biri olarak eşitlik, egemenlik ve güvenlik haklarından asla vazgeçmeyeceğini, barbarlığın değil insanlığın yanında olduğunu söyledi."
+          },
+          "tags": [
+            "Martyrs Week",
+            "1963",
+            "commemoration",
+            "Erhürman",
+            "sovereignty"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Varosha apart-hotel ownership transferred via Immovable Property Commission settlement, lawyer says",
+          "date": "22 Dec 2026 20:34",
+          "source": "Kıbrıs Postası (via Haber Kıbrıs)",
+          "category": "News",
+          "actor": "Murat Metin Hakkı, lawyer for K.V. Mediterranean Tours Ltd",
+          "headline": "Kapalı Maraş'ta bir apart otelin mülkiyeti KKTC’ye devredildi",
+          "urls": [
+            "https://haberkibris.com/kapali-marasta-bir-apart-otelin-mulkiyeti-kktcye-devredildi-2040-2026-12-22.html"
+          ],
+          "summary": {
+            "en": "Kıbrıs Postası reported that ownership of an apart-hotel in the fenced-off area of Varosha was transferred to the Turkish Cypriot authorities under a friendly settlement before the Immovable Property Commission, closing a 16-year legal process by K.V. Mediterranean Tours Ltd following a June 2025 European Court of Human Rights finding that the protracted Commission process violated property rights. Lawyer Murat Metin Hakkı called it the first case ending in transfer plus compensation and said it could open a breach in the status quo around Varosha and create new opportunities for displaced owners — his assessment, attributed.",
+            "el": "Η Kıbrıs Postası ανέφερε ότι η ιδιοκτησία apart-hotel στα Βαρώσια μεταβιβάστηκε στις τουρκοκυπριακές αρχές με φιλικό διακανονισμό ενώπιον της Επιτροπής Ακίνητης Περιουσίας, κλείνοντας 16ετή διαδικασία μετά από απόφαση του ΕΔΑΔ τον Ιούνιο 2025. Ο δικηγόρος Murat Metin Hakkı το χαρακτήρισε πρώτη υπόθεση μεταβίβασης με αποζημίωση.",
+            "tr": "Kıbrıs Postası, Maraş/Varosha'daki bir apart otelin mülkiyetinin Taşınmaz Mal Komisyonu nezdinde dostane çözümle Kıbrıs Türk makamlarına devredildiğini, böylece Haziran 2025 AİHM kararının ardından 16 yıllık sürecin kapandığını aktardı. Avukat Murat Metin Hakkı, devir ve tazminatla sonuçlanan ilk dava olduğunu ve Maraş/Varosha statükosunda gedik açabileceğini söyledi."
+          },
+          "tags": [
+            "Varosha",
+            "property",
+            "Immovable Property Commission",
+            "ECHR"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Mavroyiannis: leaving Crans-Montana was a mistake; Erhürman political-equality approach principled",
+          "date": "22 Dec 2026 21:16",
+          "source": "Haber Kıbrıs (TC outlet outside core list)",
+          "category": "News",
+          "actor": "Andreas Mavroyiannis, former Greek Cypriot chief negotiator",
+          "headline": "Mavroyannis’ten Crans-Montana itirafı: Konferanstan ayrılmamız hataydı",
+          "urls": [
+            "https://haberkibris.com/mavroyannisten-crans-montana-itirafi-konferanstan-ayrilmamiz-hataydi-2119-2026-12-22.html"
+          ],
+          "summary": {
+            "en": "TC coverage highlighted former Greek Cypriot negotiator Andreas Mavroyiannis telling Alpha TV that the sides came very close at Crans-Montana in 2017, that Turkey had not accepted two of the six Guterres Framework headings (his claim), but that the Greek Cypriot side also bore responsibility and leaving the conference was a mistake since talks could have resumed after the Secretary-General's Germany programme. He reportedly called Erhürman's political-equality approach principled in principle while arguing the Guterres Framework must be taken as a whole.",
+            "el": "Τουρκοκυπριακή κάλυψη ανέδειξε δηλώσεις του πρώην διαπραγματευτή Ανδρέα Μαυρογιάννη ότι οι πλευρές έφτασαν πολύ κοντά στο Crans-Montana το 2017, ότι και η ελληνοκυπριακή πλευρά είχε ευθύνη και ότι η αποχώρηση από τη διάσκεψη ήταν λάθος. Χαρακτήρισε κατ' αρχήν ορθή την προσέγγιση Έρχιουρμαν για πολιτική ισότητα, με το Πλαίσιο Γκουτέρες να λαμβάνεται ως σύνολο.",
+            "tr": "Eski Rum başmüzakereci Andreas Mavroyannis'in Alpha TV açıklamaları aktarıldı: 2017 Crans-Montana'da anlaşmaya çok yaklaşıldığını, Rum tarafının da sorumluluğu bulunduğunu ve konferanstan ayrılmanın hata olduğunu söyledi. Erhürman'ın siyasi eşitlik yaklaşımını ilkesel olarak doğru bulurken Guterres Çerçevesi'nin bütünüyle ele alınması gerektiğini savundu."
+          },
+          "tags": [
+            "Crans-Montana",
+            "Mavroyiannis",
+            "Guterres Framework",
+            "political equality"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Opinion: Cyprus cannot wait until 2028 — keep Holguín through UN transition",
+          "date": "22 Dec 2026",
+          "source": "Haber Kıbrıs (Yusuf Kanlı column; also writes for Star Kıbrıs)",
+          "category": "Opinion",
+          "actor": "Yusuf Kanlı",
+          "headline": "Kıbrıs’ın 2028’i Beklemeye Tahammülü Yok",
+          "urls": [
+            "https://haberkibris.com/kibrisin-2028i-beklemeye-tahammulu-yok-1237-2026-12-22.html"
+          ],
+          "summary": {
+            "en": "Columnist Yusuf Kanlı argued the UN leadership interregnum after António Guterres risks slowing Cyprus diplomacy just as the four-crossings agreement and the Turkish-port-for-direct-trade proposal offer momentum, and that Holguín should stay through the transition to protect gains. Waiting for 2028 elections in Cyprus and Turkey is dangerous, he wrote, since there is no guarantee more conciliatory leaders will emerge, while political equality including rotating presidency will be hard for President Christodoulides to defend pre-election.",
+            "el": "Ο αρθρογράφος Yusuf Kanlı υποστήριξε ότι η μεταβατική περίοδος στον ΟΗΕ μετά τον Γκουτέρες απειλεί να επιβραδύνει τη διπλωματία για το Κυπριακό, ενώ η συμφωνία τεσσάρων σημείων διέλευσης και η πρόταση λιμανιού έναντι απευθείας εμπορίου δίνουν ώθηση, και ότι η Holguín πρέπει να παραμείνει. Η αναμονή έως τις εκλογές του 2028 είναι επικίνδυνη, έγραψε.",
+            "tr": "Yusuf Kanlı, Guterres sonrası BM'deki liderlik belirsizliğinin Kıbrıs diplomasisini yavaşlatabileceğini, dört geçiş noktası uzlaşısı ve liman-doğrudan ticaret önerisinin ivme sunduğunu, Holguín'in geçiş döneminde görevde kalması gerektiğini yazdı. 2028 seçimlerini beklemenin tehlikeli olduğunu, daha uzlaşmacı liderlerin çıkacağının garantisi olmadığını savundu."
+          },
+          "tags": [
+            "opinion",
+            "Holguín",
+            "UN transition",
+            "2028 elections",
+            "crossings"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Opinion: no settlement without Turkish Cypriots; negotiated two-state option should be assessed",
+          "date": "22 Dec 2026",
+          "source": "Haber Kıbrıs (TC outlet outside core list)",
+          "category": "Opinion",
+          "actor": "Dr Muhammet Yaşarata",
+          "headline": "Kıbrıs Türkleri Olmadan Kıbrıs’ta Çözüm Olmaz",
+          "urls": [
+            "https://haberkibris.com/kibris-turkleri-olmadan-kibrista-cozum-olmaz-1146-2026-12-22.html"
+          ],
+          "summary": {
+            "en": "In an opinion piece, Dr Muhammet Yaşarata argued Turkey–EU rapprochement cannot substitute for a Cyprus settlement unless Turkish Cypriots have an equal say, recalling the 1960 partnership republic and the 10 December New York agreement on two new crossings. Questioning whether the bizonal, bicommunal federation model remains viable after the 2004 Annan Plan rejection and 2017 Crans-Montana collapse, he urged that a negotiated two-state solution be seriously assessed rather than rejected in advance.",
+            "el": "Σε άρθρο γνώμης, ο Dr Muhammet Yaşarata υποστήριξε ότι προσέγγιση Τουρκίας–ΕΕ δεν υποκαθιστά λύση χωρίς ίσο λόγο των Τουρκοκυπρίων και αμφισβήτησε τη βιωσιμότητα της διζωνικής δικοινοτικής ομοσπονδίας μετά το 2004 και το 2017, ζητώντας σοβαρή αξιολόγηση διαπραγματευμένης λύσης δύο κρατών.",
+            "tr": "Dr Muhammet Yaşarata köşe yazısında, Kıbrıs Türkleri eşit söz sahibi olmadıkça Türkiye-AB yakınlaşmasının kalıcı çözümün yerini tutamayacağını savundu; 2004 Annan Planı ve 2017 Crans-Montana sonrası federasyon modelinin uygulanabilirliğini sorgulayarak müzakere yoluyla iki devletli çözümün peşinen reddedilmeden değerlendirilmesini istedi."
+          },
+          "tags": [
+            "opinion",
+            "two-state",
+            "federation",
+            "Turkey-EU"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Bicommunal teachers' unions KTÖS and POED meet on joint work and 2027 projects",
+          "date": "22 Dec 2026",
+          "source": "Haber Kıbrıs (TC outlet outside core list)",
+          "category": "News",
+          "actor": "KTÖS and POED executive representatives",
+          "headline": "KTÖS ile POED temsilcileri bir araya geldi",
+          "urls": [
+            "https://haberkibris.com/ktos-ile-poed-temsilcileri-bir-araya-geldi-1550-2026-12-22.html"
+          ],
+          "summary": {
+            "en": "The Turkish Cypriot Teachers' Union (KTÖS) and the Greek Cypriot Primary School Teachers' Union (POED) met at the KTÖS building to review joint work in 2026 and projects for 2027. KTÖS said the unions have long cooperated to bring the two communities' teachers and students closer and strengthen peaceful education on the island.",
+            "el": "Η Τουρκοκυπριακή Συντεχνία Δασκάλων (KTÖS) και η ΠΟΕΔ συναντήθηκαν για να αξιολογήσουν κοινές δράσεις του 2026 και έργα για το 2027, στο πλαίσιο μακρόχρονης συνεργασίας για προσέγγιση εκπαιδευτικών και μαθητών και ενίσχυση ειρηνικής παιδείας.",
+            "tr": "Kıbrıs Türk Öğretmenler Sendikası (KTÖS) ile Kıbrıs Rum İlkokul Öğretmenleri Sendikası (POED) temsilcileri, 2026 ortak çalışmalarını ve 2027 projelerini değerlendirmek üzere bir araya geldi; sendikaların iki toplumun öğretmen ve öğrencilerini yakınlaştırmak için uzun yıllardır iş birliği yaptığı belirtildi."
+          },
+          "tags": [
+            "bicommunal",
+            "education",
+            "KTÖS",
+            "POED",
+            "peace education"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Outgoing Üstel pays farewell visits in Ankara to Erdoğan, Yılmaz and Güler",
+          "date": "22 Dec 2026",
+          "source": "Haber Kıbrıs; TAK-wire reports",
+          "category": "News",
+          "actor": "Ünal Üstel (UBP); Recep Tayyip Erdoğan; Cevdet Yılmaz; Yaşar Güler",
+          "headline": "Üstel'den Erdoğan'a veda ziyareti",
+          "urls": [
+            "https://haberkibris.com/cevdet-yilmazdan-unal-ustele-veda-mesaji-1212-2026-12-22.html"
+          ],
+          "summary": {
+            "en": "A day after submitting his coalition 'government's' resignation (their term), UBP leader Ünal Üstel was received behind closed doors in Ankara by Turkish President Recep Tayyip Erdoğan and paid farewell visits to Vice President Cevdet Yılmaz and Defence Minister Yaşar Güler, with no details of the talks released. Yılmaz thanked Üstel for cooperation and said Turkey would keep standing by Turkish Cypriots in what he called their just cause.",
+            "el": "Μία ημέρα μετά την παραίτηση της κυβέρνησης συνασπισμού (ο όρος τους), ο ηγέτης του UBP Ünal Üstel έγινε δεκτός κεκλεισμένων των θυρών στην Άγκυρα από τον πρόεδρο Ερντογάν και πραγματοποίησε αποχαιρετιστήριες επισκέψεις στον αντιπρόεδρο Yılmaz και τον υπουργό Άμυνας Güler, χωρίς λεπτομέρειες.",
+            "tr": "Koalisyon hükümetinin istifasını sunmasının ertesi günü UBP Genel Başkanı Ünal Üstel, Ankara'da Cumhurbaşkanı Erdoğan tarafından basına kapalı kabul edildi; Cumhurbaşkanı Yardımcısı Cevdet Yılmaz ve Milli Savunma Bakanı Yaşar Güler'e veda ziyaretlerinde bulundu, görüşme içerikleri paylaşılmadı. Yılmaz, Türkiye'nin Kıbrıs Türklerinin yanında olmaya devam edeceğini söyledi."
+          },
+          "tags": [
+            "Üstel",
+            "Ankara",
+            "Erdoğan",
+            "Turkey",
+            "defence"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Yenidüzen: Republic of Cyprus to export gas from 2028 before domestic power use in 2030",
+          "date": "22 Dec 2026 15:34",
+          "source": "Yenidüzen",
+          "category": "News",
+          "actor": "—",
+          "headline": "Kıbrıs Cumhuriyeti doğalgazı kullanmaya başlamadan ihraç edecek",
+          "urls": [
+            "https://mail.adapolitika.com/kktc/kibris-cumhuriyeti-dogalgazi-kullanmaya-baslamadan-ihrac-edecek/"
+          ],
+          "summary": {
+            "en": "Yenidüzen reported the Republic of Cyprus is expected to begin natural-gas production and exports in 2028, while use of the gas for electricity generation is not expected until 2030 — i.e. exports before domestic power use. The surfaced item carried no Turkish Cypriot official reaction; it sits alongside the 21 December start of Pegasus-2 appraisal drilling in Block 10 reported elsewhere.",
+            "el": "Η Yenidüzen ανέφερε ότι η Κυπριακή Δημοκρατία αναμένεται να αρχίσει παραγωγή και εξαγωγές φυσικού αερίου το 2028, ενώ χρήση για ηλεκτροπαραγωγή δεν αναμένεται πριν το 2030. Το δημοσιευμένο κείμενο δεν περιείχε τουρκοκυπριακή επίσημη αντίδραση.",
+            "tr": "Yenidüzen, Kıbrıs Cumhuriyeti'nin 2028'de doğalgaz üretimi ve ihracatına başlamasının, gazın elektrik üretiminde kullanılmasının ise 2030'u bulmasının beklendiğini aktardı. Yayımlanan haberde Kıbrıs Türk tarafından resmi tepki yer almadı."
+          },
+          "tags": [
+            "hydrocarbons",
+            "natural gas",
+            "exports",
+            "energy"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Israel–Cyprus–Greece cooperation message from Lapid–Kombos Jerusalem meeting",
+          "date": "22 Dec 2026",
+          "source": "Haber Kıbrıs (TC outlet outside core list)",
+          "category": "News",
+          "actor": "Yair Lapid; Constantinos Kombos",
+          "headline": "İsrail Dışişleri Bakanı Rum mevkidaşını ağırladı",
+          "urls": [
+            "https://haberkibris.com/israil-disisleri-bakani-rum-mevkidasini-agirladi-1013-2026-12-22.html"
+          ],
+          "summary": {
+            "en": "TC coverage on 22 December reported Israeli Foreign Minister Yair Lapid hosting Cypriot Foreign Minister Constantinos Kombos in Jerusalem, with messages to strengthen Eastern Mediterranean cooperation among Israel, Greece and Cyprus in security and economic fields. Kombos drew attention to the India–Middle East–Europe Economic Corridor (IMEC) and the role of the three countries in it; the report framed policy continuity despite Israel's change of government.",
+            "el": "Τουρκοκυπριακή κάλυψη στις 22 Δεκεμβρίου ανέφερε συνάντηση του Ισραηλινού ΥΠΕΞ Yair Lapid με τον Κωνσταντίνο Κόμπο στην Ιερουσαλήμ, με μηνύματα ενίσχυσης συνεργασίας Ισραήλ–Ελλάδας–Κύπρου στην Ανατολική Μεσόγειο και αναφορά στον διάδρομο IMEC.",
+            "tr": "22 Aralık tarihli haberde İsrail Dışişleri Bakanı Yair Lapid'in Kudüs'te Kıbrıs Rum Dışişleri Bakanı Konstantinos Kombos'u ağırladığı, İsrail-Yunanistan-Kıbrıs arasında Doğu Akdeniz'de güvenlik ve ekonomik iş birliğini güçlendirme mesajları verildiği aktarıldı. Kombos, Hindistan-Orta Doğu-Avrupa Ekonomik Koridoru'na (IMEC) dikkat çekti."
+          },
+          "tags": [
+            "Israel",
+            "Greece",
+            "IMEC",
+            "Eastern Mediterranean",
+            "security"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Erhürman receives TAK management on agency's 53rd anniversary, stresses need for institutional media",
+          "date": "22 Dec 2026 20:50",
+          "source": "Kıbrıs; TAK",
+          "category": "News",
+          "actor": "Tufan Erhürman; Özgül Gürkut Mutluyakalı; Fehmi Gürdallı (TAK)",
+          "headline": "Cumhurbaşkanı Erhürman: TAK gibi kurumsal yapılara olan ihtiyaç daha da artıyor",
+          "urls": [
+            "https://www.kktcmedya.com/cumhurbaskani-erhurman-tak-gibi-kurumsal-yapilara-olan-ihtiyac-daha-da-artiyor-h53937.html"
+          ],
+          "summary": {
+            "en": "Tufan Erhürman received the Turkish Agency Cyprus (TAK) board and director Fehmi Gürdallı on the agency's 53rd anniversary, saying that as information sources multiply, access to accurate, objective information gets harder, increasing the need for institutional structures like TAK, whose expanding services he welcomed. TAK chair Özgül Gürkut Mutluyakalı described the agency as a safety valve against disinformation for Turkish Cypriot media; Gürdallı pledged accurate, impartial reporting.",
+            "el": "Ο Έρχιουρμαν δέχθηκε τη διοίκηση του πρακτορείου TAK για την 53η επέτειό του, λέγοντας ότι καθώς πολλαπλασιάζονται οι πηγές πληροφόρησης αυξάνεται η ανάγκη για θεσμικές δομές όπως το TAK. Η πρόεδρος του TAK το περιέγραψε ως δικλείδα ασφαλείας κατά της παραπληροφόρησης.",
+            "tr": "Erhürman, 53'üncü kuruluş yıl dönümünde TAK yönetimini kabul ederek bilgi kaynakları çoğalırken doğru ve objektif bilgiye ulaşmanın zorlaştığını, TAK gibi kurumsal yapılara ihtiyacın arttığını söyledi. TAK Yönetim Kurulu Başkanı Mutluyakalı, ajansın dezenformasyona karşı 'emniyet supabı' işlevi gördüğünü belirtti."
+          },
+          "tags": [
+            "TAK",
+            "media",
+            "disinformation",
+            "Erhürman"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "label": "Monday 21 December 2026",

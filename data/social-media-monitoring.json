@@ -1,6 +1,369 @@
 {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "days": [
+    {
+      "date": "2026-12-22",
+      "label": "Tuesday 22 December 2026",
+      "context": "Social was quieter and more commemorative: Turkish Cypriot core was led by CTP's first coalition visit to TDP (338 likes) and the Ayios Vasilios Martyrs' Week commemoration, amplified by a Facebook aggregator wave of at least 16 graphic posts, while the Holguín port/direct-trade debate surfaced only in the aggregator tier with attributed, uncorroborated claims. Üstel's Ankara farewell visits and the Varosha apart-hotel transfer travelled in core; Greek Cypriot core was ELAM/DIPA on crossings, buffer-zone denunciation and property/refugees, Annita Demetriou's National Guard camp visits (868/722 likes) and Charis's own Day 10 post (own output). UNFICYP's Pyla children's festival, AHDR teacher training and Home for Cooperation/Volt bicommunal openness were the international items. Policypress silent on Instagram and not surfaced on Facebook; Neophytos Loizides silent/not surfaced. Counts: 14 entries (4 GC incl. 1 own-page, 7 TC incl. 2 aggregator clusters, 3 INTL; core 12 incl. own-page, aggregator 2), Facebook/Instagram only.",
+      "counts": {
+        "GC": 4,
+        "TC": 7,
+        "INTL": 3,
+        "total": 14
+      },
+      "items": [
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@elam.2008cy",
+          "time": "2026-12-22 09:00",
+          "title": "ELAM: CBMs/new crossings no progress while Turkey provokes; buffer-zone incident must be denounced at UN, strategy must change",
+          "summary": {
+            "en": "ELAM statement (its terms attributed): while some see confidence-building measures such as opening new crossings as steps on the Cyprus issue, Turkey continues provocations unhindered; what Turkish soldiers did opposite a National Guard post (Sunday incident reported 21 Dec) must be denounced at the UN; demands Republic of Cyprus take necessary measures and reiterates need to change strategy on Cyprus issue.",
+            "el": "ΕΛΑΜ: ΜΟΕ/νέα σημεία διέλευσης χωρίς πρόοδο ενώ Τουρκία προκαλεί· καταγγελία ΟΗΕ για περιστατικό νεκρής ζώνης, αλλαγή στρατηγικής.",
+            "tr": "ELAM: Türkiye kışkırtırken güven artırıcı önlemler/yeni geçişler ilerlemiyor; tampon bölge olayı BM'ye şikâyet edilmeli, strateji değişmeli."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhPd6SiBIMY/"
+          ],
+          "engagement": "101 likes/2 comments",
+          "tags": [
+            "ELAM",
+            "crossings",
+            "CBMs",
+            "buffer zone",
+            "UN"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@depacyprus + @elam.2008cy",
+          "time": "2026-12-22 10:55; 20:59",
+          "title": "DIPA and ELAM on property/refugees: state strategy against usurpation of properties in the north (their terms); ELAM refugee housing memoranda",
+          "summary": {
+            "en": "DIPA 10:55: calls for comprehensive state strategy to protect properties it calls occupied, tackle usurpation and support refugees (Antigoni Papadopoulou article). ELAM 20:59: its representatives in Pancyprian Union of Refugees submitted memoranda; other parties accepted housing-schemes memorandum almost in full, awaits minister's positive response.",
+            "el": "ΔΗΠΑ και ΕΛΑΜ για περιουσίες/πρόσφυγες: κρατική στρατηγική κατά σφετερισμού περιουσιών βορρά (όροι τους).",
+            "tr": "DIPA ve ELAM mülk/mülteciler: kuzeyde mülk gaspına karşı devlet stratejisi (kendi terimleri)."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhPrCyvhV-0/",
+            "https://www.instagram.com/p/DhQwMYIBcO3/"
+          ],
+          "engagement": "12/0; 37/0",
+          "tags": [
+            "DIPA",
+            "ELAM",
+            "property",
+            "refugees"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@annita.cy",
+          "time": "2026-12-22 14:50; 16:30",
+          "title": "DISY leader Annita Demetriou visits National Guard camps, wishes new year finds homeland reunified and free (her terms)",
+          "summary": {
+            "en": "Carousel 14:50: visited LOK camp at Stavrovouni and Stavros Stylianidis camp at Kornos with Parliamentary Defence Committee members, supports National Guard mission. Reel 16:30: proud of soldiers, wish new year finds homeland reunified and free.",
+            "el": "Αννίτα Δημητρίου επισκέπτεται στρατόπεδα Εθνικής Φρουράς, εύχεται νέα χρονιά πατρίδα επανενωμένη και ελεύθερη (όροι της).",
+            "tr": "Annita Dimitriu Milli Muhafız kamplarını ziyaret etti, yeni yılın vatanı yeniden birleşmiş ve özgür bulmasını diledi (kendi terimleri)."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhQF6-TnkZW/",
+            "https://www.instagram.com/reel/DhQRS8ptg-w/"
+          ],
+          "engagement": "868/9; 722/9",
+          "tags": [
+            "DISY",
+            "National Guard",
+            "defence",
+            "reunification"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Έρευνες για Δικοινοτικές Σχέσεις 2007-σήμερα/Bicommunal Research 2007-today (own Page)",
+          "time": "2026-12-22 09:00 EN; 13:00 EL; 18:00 TR",
+          "title": "OWN-PAGE Day 10: Prejudice softens as children grow (with Constantinos Efthymiou)",
+          "summary": {
+            "en": "Research series Week 2 Day 10 as scheduled, main Page only, no cross-posts (other 4 managed Pages latest 19 Dec). Compared 4th/6th grade Greek Cypriot pupils, 70 children aged 9-12: 6th graders less in-group favouritism, more positive attitudes/behavioural intentions towards Turkish Cypriots, more trust, less intergroup anxiety. Cross-sectional, Greek Cypriot children only (caption excerpt truncated). Own output, not external coverage.",
+            "el": "Δική μας σελίδα Ημέρα 10: Η προκατάληψη μαλακώνει καθώς παιδιά μεγαλώνουν (με Κωνσταντίνο Ευθυμίου) — δικό μας προϊόν.",
+            "tr": "Kendi sayfamız Gün 10: Çocuklar büyüdükçe önyargı yumuşuyor (Konstantinos Efthymiu ile) — kendi ürünümüz."
+          },
+          "urls": [
+            "https://facebook.com/100063518044132/posts/pfbid0HxnQBJPueCoTW6iXL1kDzcD8opnb2dxFhSNdd1zhoVfvyaKgEVUADZFpbLJNZGVzl/",
+            "https://facebook.com/100063518044132/posts/pfbid0ACjF5Lmmfv8RikBzJSovZgXzgsdhz2HtRmioTCFbECLrj24mk3oAAUqYACo8oq7El/",
+            "https://facebook.com/100063518044132/posts/pfbid0as45fgY4XWWiGgcMN3LV4Z1G2S99qLuBmxD8H3S9T9N6Q7Ahw76LCjoYuLzu9ZMil/"
+          ],
+          "engagement": "EN 6 views/1 engagement/1 reaction; EL 5/1/1; TR 3/1/1; 0 shares/comments",
+          "tags": [
+            "own-page",
+            "research series",
+            "children",
+            "prejudice"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@yeniduzen + @diyalog_gazetesi + @cumhuriyetciturkpartisi + @brt_haber + @havadiskibris",
+          "time": "2026-12-22 07:00-18:58",
+          "title": "Government formation: CTP first official coalition visit to TDP, talks to intensify; front pages lead on mandate",
+          "summary": {
+            "en": "Yenidüzen 07:00 empty-caption front page (media-understanding): 'Eyes on the government', Üstel government ended amid corruption allegations (its framing), CTP leader Sıla Usar İncirli tasked by Erhürman, immunity-lifting quote, Holguin item in left column. Diyalog 10:13 front page (media-understanding): 'Priority urgent issues', mandate/immunity, Erdoğan/Yılmaz quotes. CTP 14:11: first official coalition visit to TDP, delegations led by general secretaries Mehmet Kale Kişi/Redif Ekinci, decision to intensify talks. BRT 14:25 same. Havadis 18:58: harmonise programmes, form government programme. Context wave: Yenidüzen Ongan court posts 09:47/09:58/10:22/10:29 (6 more days detention; allegations) and Havadis 18:22 Ermicik payment allegation citing Yenidüzen - unconfirmed allegations, court process ongoing.",
+            "el": "Σχηματισμός κυβέρνησης: πρώτη επίσημη επίσκεψη συνασπισμού ΡΤΚ στο TDP, εντατικοποίηση συνομιλιών· πρωτοσέλιδα για εντολή.",
+            "tr": "Hükümet kuruluşu: CTP'nin TDP'ye ilk resmî koalisyon ziyareti, görüşmeler yoğunlaşacak; manşetlerde görevlendirme."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhPQHTWh53v/",
+            "https://www.instagram.com/p/DhPmRyASkL-/",
+            "https://www.instagram.com/p/DhQBgGcirln/",
+            "https://www.instagram.com/p/DhQDIhMqA5X/",
+            "https://www.instagram.com/p/DhQiR6MqAMp/"
+          ],
+          "engagement": "15/0; 6/0; 338/2; 1/0; 2/0",
+          "tags": [
+            "government formation",
+            "CTP",
+            "TDP",
+            "coalition",
+            "corruption allegations"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram+Facebook",
+          "account": "@brt_haber + @kktccb + Facebook KKTC Cumhurbaşkanlığı (kktccb)",
+          "time": "2026-12-22 11:19-12:03",
+          "title": "Martyrs' Week: Ayios Vasilios commemoration; Erhürman: Turkish Cypriot people stand with humanity, not barbarism (his terms)",
+          "summary": {
+            "en": "BRT 11:19: 21 Turkish Cypriots killed in Ayios Vasilios (source form Ayvasıl, attributed) commemorated. @kktccb 12:02 carousel: Erhürman attended ceremony. BRT 12:03: Erhürman at Tekke Bahçesi, Nicosia ceremony for Türkeli/Ayios Vasilios dead (source forms attributed): Turkish Cypriots' suffering cannot be ignored/erased, people stand with humanity/civilisation not barbarism/primitiveness. FB kktccb 11:54 spot-checked: courage/sacrifice/resistance as symbol of existence struggle (his terms), 35 likes/1 comment. Also @kktccb 11:31: Erhürman Ada TV guest Wed 23 Dec 09:00 announced.",
+            "el": "Εβδομάδα Μαρτύρων: μνημόσυνο Αγίου Βασιλείου· Έρχιουρμαν: τουρκοκυπριακός λαός με ανθρωπιά, όχι βαρβαρότητα (όροι του).",
+            "tr": "Şehitler Haftası: Ayvasıl/Ayios Vasilios anması; Erhürman: Kıbrıs Türk halkı barbarlıkla değil insanlıkla (kendi terimleri)."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhPtvfyqNh-/",
+            "https://www.instagram.com/p/DhPyr2OiC1C/",
+            "https://www.instagram.com/p/DhPyzb_KpUh/",
+            "https://www.facebook.com/kktccb/posts/pfbid02Estwg7EuYLRqKa2CRoGzYSvgd5jiwZqjvLChgciKMR8Bc8sSyJqLRkZ49gm47NY5l",
+            "https://www.instagram.com/p/DhPvDZvIbz5/"
+          ],
+          "engagement": "0/0; 82/0; 0/0; FB 35/1; 26/0",
+          "tags": [
+            "Martyrs Week",
+            "1963",
+            "commemoration",
+            "Erhurman",
+            "Ayios Vasilios"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@brt_haber + @ubpkktc + @kibrisdetayhaber",
+          "time": "2026-12-22 14:29-19:03",
+          "title": "Üstel in Ankara after resignation: received by Erdoğan, farewell with Yılmaz, met Defence Minister Güler (titles as in sources, no recognition implied)",
+          "summary": {
+            "en": "BRT 14:29: Turkish VP Cevdet Yılmaz met Üstel in Turkey for farewell visit after government resignation submitted yesterday. UBP 18:47: Üstel received by President Erdoğan at Presidential Complex. BRT 19:03 same. Detay 19:00 headline: Turkish Defence Minister Güler met Üstel.",
+            "el": "Ουστέλ Άγκυρα μετά παραίτηση: υποδοχή Ερντογάν, αποχαιρετισμός Γιλμάζ, συνάντηση υπουργού Άμυνας Γκιουλέρ.",
+            "tr": "Üstel istifa sonrası Ankara'da: Erdoğan kabulü, Yılmaz veda, Savunma Bakanı Güler görüşmesi."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhQDhO6Kq9E/",
+            "https://www.instagram.com/p/DhQg6cRtWLc/",
+            "https://www.instagram.com/p/DhQi1qEKliN/",
+            "https://www.instagram.com/p/DhQijVjG0CD/"
+          ],
+          "engagement": "1/0; 31/0; 0/0; 0/0",
+          "tags": [
+            "Ustel",
+            "Turkey",
+            "Erdogan",
+            "government transition",
+            "defence"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@havadiskibris",
+          "time": "2026-12-22 20:29",
+          "title": "Varosha property: apart-hotel ownership transferred via Immovable Property Commission friendly settlement, lawyer says new legal/political opportunities (attributed)",
+          "summary": {
+            "en": "Havadis: ownership of an apart-hotel in fenced Varosha (source form Kapalı Maraş attributed) transferred to the administration it names in its terms after friendly settlement before Immovable Property Commission (TMK); K.V. Mediterranean Tours Ltd lawyer Murat Metin Hakkı says 16-year process ending in transfer+compensation could create new legal/political opportunities for Varosha and Cyprus issue and precedent for similar files (his claim).",
+            "el": "Περιουσία Βαρωσίων: μεταβίβαση ιδιοκτησίας apart-hotel μέσω φιλικού διακανονισμού Επιτροπής Ακίνητης Περιουσίας, λέει δικηγόρος.",
+            "tr": "Maraş/Varosha mülkü: apart otel mülkiyeti Taşınmaz Mal Komisyonu dostane uzlaşmasıyla devredildi, avukat söylüyor."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhQswW5Kx-u/"
+          ],
+          "engagement": "3 likes/1 comment",
+          "tags": [
+            "Varosha",
+            "property",
+            "IPC",
+            "TMK"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@yeniduzen",
+          "time": "2026-12-22 17:11",
+          "title": "Yenidüzen opinion headline: 'Hamaset' combing hair for 52 years (headline-level)",
+          "summary": {
+            "en": "Opinion post headline only in caption: 52 seneden beri saç tarayan 'Hamaset'!!! - rhetorical nationalism critique, headline-level, full text at yeniduzen.com link in caption.",
+            "el": "Τίτλος γνώμης Yenidüzen: «Hamaset» χτενίζει μαλλιά 52 χρόνια (επίπεδο τίτλου).",
+            "tr": "Yenidüzen görüş başlığı: 52 seneden beri saç tarayan 'Hamaset' (başlık düzeyinde)."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhQWDBYlv8B/"
+          ],
+          "engagement": "10 likes/0 comments",
+          "tags": [
+            "opinion",
+            "nationalism rhetoric"
+          ]
+        },
+        {
+          "community": "INTL",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@un.cyprus",
+          "time": "2026-12-22 09:14",
+          "title": "UNFICYP Year in Review: May children's festival in Pyla bringing both communities together",
+          "summary": {
+            "en": "UN Cyprus: in May UNFICYP facilitated children's festival in Pyla/Pile (UN double form), young people from both communities through play, creativity, friendship. #YearInReview. Plus 3 stories (content not retrieved).",
+            "el": "UNFICYP Ανασκόπηση Χρονιάς: παιδικό φεστιβάλ Μαΐου Πύλα φέρνοντας δύο κοινότητες μαζί.",
+            "tr": "UNFICYP Yıl Değerlendirmesi: Pile/Pyla'da iki toplumu bir araya getiren Mayıs çocuk festivali."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhPfdnhO8K-/"
+          ],
+          "engagement": "22 likes/0 comments",
+          "tags": [
+            "UNFICYP",
+            "Pyla",
+            "bicommunal",
+            "children"
+          ]
+        },
+        {
+          "community": "INTL",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@ahdrcy",
+          "time": "2026-12-22 10:09-16:00",
+          "title": "AHDR: intercommunal teacher training in buffer zone announced (EN/TR/EL); Famagusta outdoor history walk report",
+          "summary": {
+            "en": "Educator's Academy for Peace Stage 2: after monocommunal Civil Courage trainings, intercommunal training in Buffer Zone, antiracism/civil courage theme, case studies with colleagues from other communities - posted EN 10:09, TR 11:52, EL 13:10. 16:00: 5 Dec walled Famagusta visit, urban landscape for history/geography teaching, Venetian fortress to commercial port transformation.",
+            "el": "AHDR: διακοινοτική εκπαίδευση εκπαιδευτικών νεκρή ζώνη (EN/TR/EL)· περίπατος ιστορίας Αμμοχώστου.",
+            "tr": "AHDR: tampon bölgede toplumlararası öğretmen eğitimi (EN/TR/EL); Mağusa/Famagusta tarih yürüyüşü."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhPlw9ziebj/",
+            "https://www.instagram.com/p/DhPxhd8DuHW/",
+            "https://www.instagram.com/p/DhP6hgypIm9/",
+            "https://www.instagram.com/p/DhQN6-THzwn/"
+          ],
+          "engagement": "15/0; 8/0; 1/0; 41/0",
+          "tags": [
+            "AHDR",
+            "peace education",
+            "buffer zone",
+            "Famagusta",
+            "history education"
+          ]
+        },
+        {
+          "community": "INTL",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@euacrosscy_h4c (Home for Cooperation project) + @voltcyprus",
+          "time": "2026-12-22 12:59; 14:36",
+          "title": "Bicommunal openness: Language as a Bridge event report; Volt welcomes UCY rector vision open to all Cyprus communities",
+          "summary": {
+            "en": "@euacrosscy_h4c 14:36 reel: Language as a Bridge - Everyday Bilingualism, 10 Dec 2026, Home for Cooperation + Association for Bilingualism, EUAcrossCY, EU support (non-registry project account surfaced as collab; flagged). Volt 12:59: congratulates Prof Marina Neophytou first woman UCY rector, vision university open to all communities of Cyprus, equality/academic freedom/coexistence.",
+            "el": "Δικοινοτικό άνοιγμα: εκδήλωση Language as a Bridge· Volt χαιρετίζει όραμα ΠΚ ανοικτό όλες κοινότητες.",
+            "tr": "İki toplumlu açıklık: Language as a Bridge etkinliği; Volt üniversitenin tüm toplumlara açık vizyonunu karşılıyor."
+          },
+          "urls": [
+            "https://www.instagram.com/reel/DhQEE1wh744/",
+            "https://www.instagram.com/p/DhP5MgjDYp5/"
+          ],
+          "engagement": "40/0; 73/1",
+          "tags": [
+            "Home for Cooperation",
+            "bilingualism",
+            "Volt",
+            "University of Cyprus",
+            "coexistence"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Dış Gündem + Eksen Kıbrıs Haber (aggregator/graphic tier)",
+          "time": "2026-12-22 17:25; 23:30",
+          "title": "AGGREGATOR: Holguin ports/direct-trade proposal debate - Erhürman proposal, Christodoulides reported rejection/Varosha counter-demand (attributed, spot-checked)",
+          "summary": {
+            "en": "Dış Gündem reel 17:25 spot-checked via post read: Holguin called opening a Turkish port to Cyprus-flagged ships 'positive message/starting point'; Erhürman tabled 10 Dec New York trilateral, in exchange veto lifted/EU direct trade (2004 regulation never implemented, its account); GC press reports Christodoulides rejected, wants fenced Varosha under UN administration; Erhürman says Turkey approval obtained, no direct Ankara statement found, port unspecified. Eksen Kıbrıs Haber 23:30 spot-checked, citing Yenidüzen: Holguin ANKA interview, support for Erhürman economic-opening proposals caused discomfort in Presidential Palace per GC press. Aggregator tier, claims attributed not corroborated here.",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ: συζήτηση πρότασης Ολγκίν λιμάνια/απευθείας εμπόριο — πρόταση Έρχιουρμαν, αναφερόμενη απόρριψη Χριστοδουλίδη (αποδίδεται).",
+            "tr": "DERLEYİCİ: Holguín limanlar/doğrudan ticaret önerisi tartışması — Erhürman önerisi, Hristodulidis'in bildirilen reddi (atfedilmiştir)."
+          },
+          "urls": [
+            "https://www.facebook.com/reel/2202886783597625/",
+            "https://www.facebook.com/eksenkibrishaber/posts/pfbid02LWYUD41iTUHdp3syvtAqeipUnaiBZrLnHmtkqk56AbDEAVSMm3JY646qfM3jGikfl"
+          ],
+          "engagement": "reel 1 comment; graphic 0/0",
+          "tags": [
+            "Holguin",
+            "Turkish ports",
+            "direct trade",
+            "Varosha",
+            "aggregator"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Kayıt Kıbrıs, Kıbrıs Press, Kanal T Kıbrıs, Ada Raporu + ~15 other graphic outlets",
+          "time": "2026-12-22 07:53-20:35",
+          "title": "AGGREGATOR CLUSTER: Martyrs' Week / Erhürman Ayios Vasilios speech wave on Turkish Facebook (floor count)",
+          "summary": {
+            "en": "Turkish FB topic search returned 39, top 25 inspected: at least 16 aggregator/graphic posts relaying Erhürman commemoration speech/front pages (HaberXR, Eksen Gazetesi, Kıbrıs Haberci, Kayıt Kıbrıs 12:03, Yorum Kıbrıs quote graphic, Haber Kuzey front page, Kıbrıs Press 11:46, Kanal T reel 12:44, Ahbap, KKTC Manşet, Haberler KKTC, Kıbrıs Cep Haber, CyHaber, Ajans Cyprus, Ne Oluyor Kıbrıs, Kuzeyin Sesi, Ada Raporu 20:35) plus Vatan Gazetesi/Adada Haber. Registry aggregators Kayıt Kıbrıs/Kıbrıs Press/Kanal T/Ada Raporu among them. Sample URLs only; count is floor, not census. Private individuals excluded.",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ: κύμα Εβδομάδας Μαρτύρων / ομιλίας Έρχιουρμαν Αγίου Βασιλείου τουρκικό Facebook (κατώτατο όριο).",
+            "tr": "DERLEYİCİ KÜMESİ: Şehitler Haftası / Erhürman Ayvasıl/Ayios Vasilios konuşması dalgası Türkçe Facebook'ta (alt sınır)."
+          },
+          "urls": [
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid0336tt9QEE5xkX6x7H7kx8ZuMNWMXW2tudhMqAptyrzzGHFQSSaGBSFJzDVXLwi2del&id=100054539855703",
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid02BTa4W4eBd2rW9rvGmHBRMJWnjKhmdb7bNcsczrQE4oeT6wAYywTcHkKTDGThywuGl&id=61584870323829",
+            "https://www.facebook.com/reel/1578811724118424/",
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid0c1ZaMsXi4iozP3XaAjWUA98zMeNr1JPDRRAzMPZdJht4qYfGmgc3f6CKWdmjsF31l&id=61572359821641"
+          ],
+          "engagement": "mostly 0-3 likes",
+          "tags": [
+            "Martyrs Week",
+            "aggregator",
+            "Erhurman",
+            "commemoration"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "label": "Monday 21 December 2026",
