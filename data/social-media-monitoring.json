@@ -1,6 +1,331 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "days": [
+    {
+      "date": "2026-12-23",
+      "label": "Wednesday 23 December 2026",
+      "context": "Social mirrored the press day: CTP–TDP coalition agreement dominated Turkish Cypriot core (İncirli's Facebook post 2,700 likes/630 comments) and a 23-post aggregator graphic wave, while the Varosha Immovable Property Commission settlement travelled in core (Erhürman/Veçhi effectiveness claims, their terms) and a ≥5-post aggregator cluster. Greek Cypriot core was EDEK demanding Holguín be denounced to the UN Secretariat over the direct-trade-for-Turkish-port line, DISY's Schengen-by-July-2027 letter with DIKO on gas without a settlement, Politis to the point on equal belonging versus Grivas commemoration funding, and Charis's own Day 11 post (own output). Martyrs' Week at Trikomo, the Ali Kişmir press-freedom trial and UNFICYP's Technical Committees year-in-review completed the core; a Holguín-reaction aggregator cluster relayed Greek Cypriot press criticism. Policypress posted on Instagram but with no Cyprus-issue item and did not surface on Facebook; Neophytos Loizides silent/not surfaced. Counts: 12 entries (4 GC incl. 1 own-page, 7 TC incl. 3 aggregator clusters, 1 INTL; core 9 incl. own-page, aggregator 3), Facebook/Instagram only.",
+      "counts": {
+        "GC": 4,
+        "TC": 7,
+        "INTL": 1,
+        "total": 12
+      },
+      "items": [
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram+Facebook",
+          "account": "@edek1969 + EDEK Facebook Page",
+          "time": "2026-12-23 15:36 FB; 15:40 IG",
+          "title": "EDEK: Holguín has deviated from her mission over direct-trade-for-Turkish-port line; government should denounce her to UN Secretariat (its terms)",
+          "summary": {
+            "en": "EDEK first vice-president Nikos Solomou statement (terms attributed): María Ángela Holguín's support for direct trade with the north in exchange for opening a Turkish port to Cyprus-flagged ships causes painful surprise; Turkey has been obliged since 2005/EU counter-declaration 21 Sep 2005 to open all ports/airports, so one port cannot be an exchange and direct trade would in effect be a form of recognition (its claim); she has lost credibility/objectivity and Cyprus government should denounce her conduct to UN Secretariat. Same statement IG reel and FB reel deduped.",
+            "el": "ΕΔΕΚ: Ολγκίν παρεξέκκλινε αποστολής για απευθείας εμπόριο έναντι τουρκικού λιμανιού· καταγγελία στη Γραμματεία ΟΗΕ (όροι της).",
+            "tr": "EDEK: Holguín, Türk limanı karşılığı doğrudan ticaret hattıyla görevinden saptı; BM Sekretaryası'na şikâyet edilmeli (kendi terimleri)."
+          },
+          "urls": [
+            "https://www.instagram.com/reel/DhSwbRMxBwS/",
+            "https://www.facebook.com/reel/1533024195365375/"
+          ],
+          "engagement": "IG 19 likes/0 comments; FB 170 likes/11 comments (search result)",
+          "tags": [
+            "EDEK",
+            "Holguin",
+            "direct trade",
+            "Turkish ports",
+            "UN",
+            "EU"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@disy1976 + @papadopoulosnicholas",
+          "time": "2026-12-23 09:13; 10:37",
+          "title": "Schengen by 1 July 2027: DISY leader writes to EPP leaders for unanimity; DIKO leader says gas can be used without Cyprus settlement (their terms)",
+          "summary": {
+            "en": "DISY 09:13: Annita Demetriou letter to EPP president Manfred Weber and EPP leaders seeking political support for unanimity for full Schengen accession by 1 July 2027, first of nine initiatives announced 18 Dec, after Commission confirmed technical readiness 1 Dec. DIKO leader Nikolas Papadopoulos 10:37 youth dance reel: told Cyprus would not join EU/eurozone or exit memorandum quickly and now told it will not enter Schengen or use its natural gas without a Cyprus-issue solution; '2027 we enter, 2028 we start' (his claim).",
+            "el": "Σένγκεν έως 1 Ιουλίου 2027: επιστολή ΔΗΣΥ σε ηγέτες ΕΛΚ· ΔΗΚΟ: αέριο μπορεί αξιοποιηθεί χωρίς λύση Κυπριακού (όροι τους).",
+            "tr": "1 Temmuz 2027'ye kadar Schengen: DISY lideri EPP liderlerine yazdı; DIKO lideri gazın Kıbrıs çözümü olmadan kullanılabileceğini söyledi (kendi terimleri)."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhSEGbthSfU/",
+            "https://www.instagram.com/reel/DhSNtAmgdAJ/"
+          ],
+          "engagement": "46/1; 18/0",
+          "tags": [
+            "DISY",
+            "DIKO",
+            "Schengen",
+            "EU",
+            "hydrocarbons",
+            "natural gas"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@politistothepoint",
+          "time": "2026-12-23 18:19",
+          "title": "Politis to the point: Sofroniou message that Greek and Turkish Cypriots belong equally to Cyprus vs Grivas commemoration funding debate",
+          "summary": {
+            "en": "Caption-level: Chris Sofroniou's social-media message affirms Greek and Turkish Cypriots belong equally to Cyprus; debate over public funding for commemorations of Georgios Grivas shows how difficult putting that principle into practice remains. Article link in bio, full text not in caption.",
+            "el": "Politis to the point: μήνυμα Σοφρωνίου ότι Ελληνοκύπριοι και Τουρκοκύπριοι ανήκουν ισότιμα Κύπρο έναντι χρηματοδότησης μνημόσυνου Γρίβα.",
+            "tr": "Politis to the point: Sofroniu'nun Kıbrıslı Rum ve Türklerin Kıbrıs'a eşit ait olduğu mesajı, Grivas anması finansmanı tartışmasına karşı."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhTCmieFPEo/"
+          ],
+          "engagement": "16 likes/0 comments",
+          "tags": [
+            "Grivas",
+            "commemoration",
+            "belonging",
+            "bicommunal",
+            "opinion"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Έρευνες για Δικοινοτικές Σχέσεις 2007-σήμερα/Bicommunal Research 2007-today (own Page)",
+          "time": "2026-12-23 09:00 EN; 13:00 EL; 18:00 TR",
+          "title": "OWN-PAGE Day 11: What 'people like us' think matters (with Marios Kyriakides)",
+          "summary": {
+            "en": "Research series Week 2 Day 11 as scheduled, main Page only, no cross-posts (other 4 managed Pages latest 19 Dec). With Marios Kyriakides: 303 children aged 7-12 and 387 adolescents 12-17 from 39 Greek Cypriot schools; positive in-group norms (own group values fairness to other side) could outweigh realistic/symbolic threats in older children; identification cuts both ways, deepening norm effects in childhood and possibly fuelling ideological resistance in adolescence. Greek Cypriot sample only (caption excerpt truncated). Own output, not external coverage.",
+            "el": "Δική μας σελίδα Ημέρα 11: Τι πιστεύουν «άνθρωποι σαν εμάς» μετρά (με Μάριο Κυριακίδη) — δικό μας προϊόν.",
+            "tr": "Kendi sayfamız Gün 11: 'Bizim gibi insanlar'ın ne düşündüğü önemli (Marios Kiriakidis ile) — kendi ürünümüz."
+          },
+          "urls": [
+            "https://facebook.com/100063518044132/posts/pfbid0HJzoAQtzGQFrbgGg6RRYsGw6SGQMkQbkJAM8ofPeNsL8sPNvvZaX8Uo4Womncvmil/",
+            "https://facebook.com/100063518044132/posts/pfbid02qmZSUn7r575AZTnZ4VjU6s11oemNgaojr2vduQsy5MhgqirSoqoWp18Zrv2fxgPGl/",
+            "https://facebook.com/100063518044132/posts/pfbid0ocxCAksAER27bPcu13xmX1oMnWidEszdatX81R57tp4K47Mdy5bzhadJxP5zNdVWl/"
+          ],
+          "engagement": "EN 3 views/1 engagement/1 reaction; EL 9/1/1; TR 3/1/1; 0 shares/comments",
+          "tags": [
+            "own-page",
+            "research series",
+            "children",
+            "norms",
+            "threat"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram+Facebook",
+          "account": "@yeniduzen + Sıla Usar İncirli Facebook + @havadiskibris + @brt_haber + @kibris.gazetesi",
+          "time": "2026-12-23 07:00-22:01",
+          "title": "Government formation: CTP-TDP agree basic principles/programme outline and much of portfolio distribution; party councils both meet 25 Dec 19:00",
+          "summary": {
+            "en": "Yenidüzen 07:00 empty-caption front page (media-understanding): top headline 'Faces are smiling - CTP and TDP at table for coalition'; main story bribery allegation against Berhan Ongan (see gaps, allegations). CTP leader Sıla Usar İncirli FB 21:20 own post: mandate 21 Dec, official TDP talks began 22 Dec, agreement on basic principles/programme outline, significant progress on portfolio distribution, both party councils meet simultaneously Fri 25 Dec 19:00, decisions then shared; aim strong/harmonious/stable/long-lived government. Havadis 21:36, BRT 21:38, Kıbrıs 22:01 same announcement.",
+            "el": "Σχηματισμός κυβέρνησης: CTP–TDP συμφώνησαν αρχές/περίγραμμα προγράμματος· κομματικά συμβούλια 25 Δεκεμβρίου 19:00.",
+            "tr": "Hükümet kuruluşu: CTP–TDP temel ilkeler/program taslağında anlaştı; parti meclisleri 25 Aralık 19:00'da toplanacak."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhR05uTobgX/",
+            "https://www.facebook.com/sila.incirli/posts/pfbid02rS7PB5uBwgtWZ2fKHzJQEXsQLpNrxpXaS8eyaBGXqEs3kHRauUsoyi5P9RE4upUml",
+            "https://www.instagram.com/p/DhTZLX6KVX3/",
+            "https://www.instagram.com/p/DhTZX8-qj9j/",
+            "https://www.instagram.com/p/DhTcFClFDlF/"
+          ],
+          "engagement": "Yenidüzen 41/4; İncirli FB 2700 likes/630 comments (search; post read 627 comments); Havadis 4/0; BRT 0/0; Kıbrıs 88/0",
+          "tags": [
+            "government formation",
+            "CTP",
+            "TDP",
+            "coalition",
+            "Incirli"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@brt_haber + @havadiskibris",
+          "time": "2026-12-23 16:53-19:54",
+          "title": "Varosha property: Erhürman and IPC chair Veçhi say friendly settlement shows Immovable Property Commission effectiveness (their terms, no recognition implied)",
+          "summary": {
+            "en": "BRT 16:53: Immovable Property Commission (TMK) chair Növber Ferit Veçhi says K.V. Mediterranean Tours Ltd application over its Varosha property (source form Kapalı Maraş attributed) ended in settlement before commission; after compensation applicant will not pursue ECHR pecuniary claim; TMK remains effective domestic remedy for Greek Cypriot property claims (her claim). BRT 19:51/Havadis 19:54: Erhürman says settlement shows TMK effectiveness, work/legislative changes to speed applications continue, comprehensive property solution only with comprehensive Cyprus settlement, TMK work shows Turkish Cypriot side's pre-settlement compliance effort with international law (his terms).",
+            "el": "Περιουσία Βαρωσίων: Έρχιουρμαν και πρόεδρος Επιτροπής Ακίνητης Περιουσίας Βετσί: φιλικός διακανονισμός δείχνει αποτελεσματικότητα (όροι τους).",
+            "tr": "Maraş/Varosha mülkü: Erhürman ve Taşınmaz Mal Komisyonu başkanı Veçhi, dostane uzlaşmanın komisyonun etkinliğini gösterdiğini söyledi (kendi terimleri)."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhS41dPK4iP/",
+            "https://www.instagram.com/p/DhTNLLvK0YM/",
+            "https://www.instagram.com/p/DhTNhFpKloC/"
+          ],
+          "engagement": "0/0; 0/0; 1/0",
+          "tags": [
+            "Varosha",
+            "property",
+            "IPC",
+            "TMK",
+            "ECHR",
+            "Erhurman"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@brt_haber + @kibrisdetayhaber",
+          "time": "2026-12-23 10:58; 15:24",
+          "title": "Martyrs' Week: Larnaca dead/missing commemorated at Trikomo monument; Nereli/Benan speeches on existence will and 1963 (their terms)",
+          "summary": {
+            "en": "BRT 10:58 reel and Detay 15:24: those killed/missing from Larnaca district settlements in National Struggle years and 1974 operation (source terms attributed) commemorated at Larnaca Martyrs Monument in Trikomo (source form İskele attributed). Detay: mayor Sermet Nereli said martyrs symbolise Turkish Cypriot people's will to exist, solidarity and resistance, past pain must not be fate of any community/family/child and peace must be defended without forgetting; Martyrs' Families association chair Gürsel Benan said attacks beginning 21 Dec 1963 spread island-wide under Akritas plan (his claim), Turkish Cypriots in 43 Larnaca villages resisted and many elderly/women/children forced to migrate.",
+            "el": "Εβδομάδα Μαρτύρων: νεκροί/αγνοούμενοι Λάρνακας τιμήθηκαν Τρίκωμο· ομιλίες για βούληση ύπαρξης και 1963 (όροι τους).",
+            "tr": "Şehitler Haftası: Larnaka şehit/kayıpları İskele/Trikomo'da anıldı; varoluş iradesi ve 1963 konuşmaları (kendi terimleri)."
+          },
+          "urls": [
+            "https://www.instagram.com/reel/DhSQH2XJPJi/",
+            "https://www.instagram.com/p/DhSupdDG2Dt/"
+          ],
+          "engagement": "2/0; 0/0",
+          "tags": [
+            "Martyrs Week",
+            "1963",
+            "1974",
+            "commemoration",
+            "Larnaca",
+            "Trikomo"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@havadiskibris",
+          "time": "2026-12-23 18:59",
+          "title": "Journalist Ali Kişmir trial: Constitutional Court decision due 24 Dec 10:00 in Security Forces Command insult case; Basın-Sen calls support for press freedom",
+          "summary": {
+            "en": "Havadis: Basın-Sen president/journalist Ali Kişmir tried on charge of insulting/degrading moral personality of Security Forces Command, facing up to 10 years (source terms attributed); Constitutional Court to announce decision tomorrow 10:00; Basın-Sen called colleagues/press-freedom supporters to attend, decision important for press/expression freedom.",
+            "el": "Δίκη δημοσιογράφου Ali Kişmir: απόφαση Συνταγματικού Δικαστηρίου 24 Δεκεμβρίου· Basın-Sen καλεί στήριξη ελευθερίας Τύπου.",
+            "tr": "Gazeteci Ali Kişmir davası: Anayasa Mahkemesi kararı 24 Aralık'ta; Basın-Sen basın özgürlüğüne destek çağrısı yaptı."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhTHN0CKakK/"
+          ],
+          "engagement": "1 like/0 comments",
+          "tags": [
+            "press freedom",
+            "Ali Kismir",
+            "security",
+            "court"
+          ]
+        },
+        {
+          "community": "INTL",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@un.cyprus",
+          "time": "2026-12-23 07:47",
+          "title": "UN Year in Review: 13 Technical Committees bring Greek and Turkish Cypriots together; leaders met members in October",
+          "summary": {
+            "en": "UN Cyprus: Good Offices Mission facilitates 13 Technical Committees bringing Greek Cypriots and Turkish Cypriots together on everyday issues from cultural heritage/environment to crime and women/youth engagement; in October Christodoulides and Erhürman met committee members at Good Offices Mission; work bridges political track and daily lives. Plus 1 story (content not retrieved).",
+            "el": "UNFICYP Ανασκόπηση Χρονιάς: 13 Τεχνικές Επιτροπές φέρνουν Ελληνοκύπριους και Τουρκοκύπριους μαζί· ηγέτες συναντήθηκαν μέλη Οκτώβριο.",
+            "tr": "UNFICYP Yıl Değerlendirmesi: 13 Teknik Komite Kıbrıslı Rum ve Türkleri bir araya getiriyor; liderler ekimde üyelerle buluştu."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhR6UU-u2eD/"
+          ],
+          "engagement": "26 likes/2 comments",
+          "tags": [
+            "UN",
+            "Technical Committees",
+            "bicommunal",
+            "Good Offices"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Enhaberkibris, Kıbrıs Press, CyHaber, Kıbrıs Haberci, Yorum Kıbrıs (aggregator/graphic tier)",
+          "time": "2026-12-23 04:09-12:33",
+          "title": "AGGREGATOR CLUSTER: Greek Cypriot press reaction to Holguín relayed - Venizelos 'currying favour with Turkey' accusation (attributed, spot-checked)",
+          "summary": {
+            "en": "At least 5 aggregator/graphic posts relaying Phileleftheros columnist Kostas Venizelos criticism: Enhaberkibris 04:09 Holguín support for Erhürman port/direct-trade proposal disturbed Greek Cypriot government sources; Kıbrıs Press 11:18, CyHaber 11:57, Kıbrıs Haberci 12:28, Yorum Kıbrıs 12:33 (all spot-checked via post read) report Venizelos questioning Holguín neutrality for foregrounding Erhürman proposal and not mentioning Christodoulides fenced-Varosha proposal, arguing direct trade could mean recognition/reduce negotiation motivation and Greek Cypriot side should not approve extending her term under new UN Secretary-General (claims attributed to column/aggregators, not corroborated here). Registry aggregator Kıbrıs Press among them.",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ: αντίδραση ελληνοκυπριακού Τύπου Ολγκίν — Βενιζέλος κατηγορία «κολακείας Τουρκίας» (αποδίδεται).",
+            "tr": "DERLEYİCİ: Holguín'e Kıbrıs Rum basını tepkisi — Venizelos 'Türkiye'ye yaranma' suçlaması (atfedilmiştir)."
+          },
+          "urls": [
+            "https://www.facebook.com/enhaberkibris/posts/pfbid0AEhFxzMiP8re3nJtTNGAvAVJnJpuYqKp7UuPGSLXWEbkeMsVt2oeR6SUhPdTz2UBl",
+            "https://facebook.com/61584870323829/posts/pfbid02p5ZZsSMpcB9jxs7pRRkSC1pTEYuafBc4GSZoKeqKgKNEP7YiWomPhck3La1XWxfl/",
+            "https://facebook.com/61590586626714/posts/pfbid0hh3s9nqxdoJEEuCzbEUshVntjqcTvNPUQeiATm8dRpP9ADwqHiiB3JnJheVUzT3ol/",
+            "https://facebook.com/61580067691417/posts/pfbid0zkAZn7qf3CRKSe7r1pNuio9ZJbHP4JZu5DkRLJfGhTesjZmATx21N3a9U732aNhcl/",
+            "https://facebook.com/61576457664715/posts/pfbid0nRPLktjphhJ2aLoyoH4QNjiqEHa3CQ9SfqAJiyZzijCQDtM6MArtowuaLPL4zMqFl/"
+          ],
+          "engagement": "mostly 0-1 likes/0 comments",
+          "tags": [
+            "Holguin",
+            "direct trade",
+            "Varosha",
+            "aggregator",
+            "Venizelos"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Kanal T Kıbrıs, Balta Gazetesi, Ajans Ada, KKTC Manşet x2 (aggregator/graphic tier)",
+          "time": "2026-12-23 15:18-19:45",
+          "title": "AGGREGATOR CLUSTER: Varosha IPC settlement / Erhürman effectiveness message amplified on Turkish Facebook (spot-checked)",
+          "summary": {
+            "en": "At least 5 aggregator/graphic posts (all spot-checked): Kanal T 15:18 (adds Erhürman claim no similar mechanism in south for Turkish Cypriot property rights), Balta 19:15, KKTC Manşet 19:25 citing Havadis, Ajans Ada 19:36, KKTC Manşet 19:45 citing Özgür Gazete (adds property bought from Greek Cypriot company owner for €14m sale price, its claim). Registry aggregator Kanal T among them. Core version in TC Varosha item above; claims attributed.",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ: διακανονισμός Επιτροπής Ακίνητης Περιουσίας Βαρωσίων / μήνυμα αποτελεσματικότητας Έρχιουρμαν ενισχύεται τουρκικό Facebook.",
+            "tr": "DERLEYİCİ: Maraş/Varosha Taşınmaz Mal Komisyonu uzlaşması / Erhürman etkinlik mesajı Türkçe Facebook'ta yayıldı."
+          },
+          "urls": [
+            "https://facebook.com/61594182230466/posts/pfbid0XDBm2WMHVTMJHXvBatxcxxe4YaYheXSxPGXcuCk9Kr7BRBC3BAbJduHnxJ6y3nM6l/",
+            "https://facebook.com/61594745760862/posts/pfbid0Pm3QhnWBmmjXCAsYbMAvzbr1PUQSxs2cqsWc8DebXR8jU1Fe7GGwWDRfMgkG4Vxbl/",
+            "https://facebook.com/61586809400300/posts/pfbid0AHKJb67QW43gafVoVYZeUiZKSUKe13g2FansgqkrUXrdW1zcGz7jB4Bpj8LowDc4l/",
+            "https://facebook.com/61597515536935/posts/pfbid02PRpWRf8b7B67d2tsSJN5yXdsaBfQSPaCi6xonoG31qbSgv7HwyYFdNHuVoVKgVPCl/",
+            "https://facebook.com/61597515536935/posts/pfbid035JfuTkue7v6AcZyeSwuMNRVd5JkdTm7b6dHkjFYCiBACsxYJ1L6S6Zaa6K492dNPl/"
+          ],
+          "engagement": "0-1 likes/0 comments",
+          "tags": [
+            "Varosha",
+            "property",
+            "IPC",
+            "aggregator",
+            "Erhurman"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Ada Raporu, Kayıt Kıbrıs, Eksen Kıbrıs Haber + ~20 other graphic outlets",
+          "time": "2026-12-23 21:29-23:05",
+          "title": "AGGREGATOR CLUSTER: CTP-TDP coalition agreement wave on Turkish Facebook (floor count, top-25 search)",
+          "summary": {
+            "en": "Turkish FB coalition search returned 38, top 25 inspected: 23 aggregator/graphic posts 21:29-23:05 relaying İncirli coalition announcement (Ahbap x2, Zirve Kıbrıs 140 likes, Ada Raporu, Haberler KKTC, Mehmetçik Postası, Gözcü, Poyraz, Gündemin Sesi, Meydan, Ulak, Patronlar Dünyası, Kıbrıs Haber, Eksen reel, Rasif Reşat programme page, Kıbrıs Haberci, Kıbrısın Sesi, Kanal Sim, Mesarya, KKTC Manşet, Mavi Yüzyıl, Balta, Kayıt Kıbrıs), plus İncirli own core post and one 24 Dec item excluded. Registry aggregators Ada Raporu/Kayıt Kıbrıs among them. Sample URLs only; count is floor, not census.",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ: κύμα συμφωνίας συνασπισμού CTP–TDP τουρκικό Facebook (κατώτατο όριο).",
+            "tr": "DERLEYİCİ KÜMESİ: CTP–TDP koalisyon anlaşması dalgası Türkçe Facebook'ta (alt sınır)."
+          },
+          "urls": [
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid02eZDMstfwdSvew4cGyouhSiNtdikKJynxSN8JfWMokFiyneJhoyqF7SYq7FqdeYLcl&id=61572359821641",
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid02Dt8Bc8dEGt7k41328SLVcbwRVsRwU5pU4RCSd6oaYTWeDib4cNhgbPPVCQK5HRXBl&id=100054539855703",
+            "https://www.facebook.com/reel/1198869412544231/",
+            "https://www.facebook.com/zirvekibris/posts/pfbid02TGwE4UR3vko9ftx3Bjf2KPPd5sjXS7W7q7E7mzBmj36qQuKdUJS8dc43YoryLdCWl"
+          ],
+          "engagement": "mostly 1-16 likes; Zirve 140/16, Ahbap second post 320/60",
+          "tags": [
+            "coalition",
+            "CTP",
+            "TDP",
+            "aggregator",
+            "government formation"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "label": "Tuesday 22 December 2026",
