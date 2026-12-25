@@ -1,6 +1,291 @@
 {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "days": [
+    {
+      "date": "2026-12-24",
+      "label": "Thursday 24 December 2026",
+      "context": "Christmas Eve was a quieter, Varosha-centred day: the €14m friendly settlement kept generating opposed readings — Greek Cypriot press reported a Hakki proposal to use it as bargaining leverage towards long-term 'Turkification' (his term) and argued Evkaf's claim was undermined by Turkey paying directly, while Evkaf insisted the settlement does not extinguish vakıf rights and that 99.97% of fenced-off Varosha has left vakıf records (its figures). Archbishop Georgios used his Christmas message to criticise successive concessions and property sales in the north (his terms); official reactions followed the alleged Avlona buffer-zone harassment. On the Turkish Cypriot side Tatar in Hatay called Turkey's recognition worth that of 100 countries, the Constitutional Court struck down the provision in journalist Ali Kişmir's case, Martyrs' Week reached day 4, and an Akrotiri air-raid warning over an unidentified object was lifted with no threat reported. Counts: press 3 Greek Cypriot + 8 Turkish Cypriot merged entries (supplementary TC outlets labelled, outside the core list).",
+      "counts": {
+        "GC": 3,
+        "TC": 8,
+        "total": 11
+      },
+      "items": [
+        {
+          "community": "GC",
+          "title": "Philenews: Varosha €14m settlement and Hakki 'Turkification' proposal; Greek Cypriot press says Evkaf claim undermined",
+          "date": "24 Dec 2026",
+          "source": "Philenews/Phileleftheros; Politis, Haravgi and Alithia headlines (via Turkish Cypriot press review); Cyprus Mail quotes as aggregated",
+          "category": "News",
+          "actor": "Murat Metin Hakki; Achilleas Demetriades; Tufan Erhürman",
+          "headline": "«Βαρώσια: Τα €14 εκατ. και η εισήγηση για «εκτουρκισμό»»",
+          "urls": [
+            "https://guneyde.com/haber/avukat-varosha-daki-14-milyon-euroluk-uzlasmayi-rum-tarafina-karsi-pazarlik-kozu-olarak-onerdi",
+            "https://www.newstrnc.com/2026/12/24/maras-closure-decision-draws-attention-in-greek-press/",
+            "https://datelineglobal.org/country/cyprus/2026-12-24/0492c63495-turkey-to-pay-14-million-over-varosha-building-in-settlement-with-greek-cypriot"
+          ],
+          "summary": {
+            "en": "Philenews on 24 December foregrounded a new proposal by Murat Metin Hakki, the company's lawyer before the Immovable Property Commission, who told Kıbrıs Postası that the €14 million Varosha settlement could be used as bargaining leverage: regulations allowing property sales and returns in fenced-off Varosha, Famagusta, suspended for 12–24 months to pressure the Greek Cypriot side, failing which, he said, the area could in the long term be 'Turkified' with owners' or heirs' consent, with Evkaf recovering compensation through fees and exchanges. Hakki argued the 2025 European Court of Human Rights judgment could shield such steps from UN Security Council resolutions, while Achilleas Demetriades maintained Turkey paid directly without Evkaf, undermining its ownership claim. A press review of the same day's Greek Cypriot papers recorded Politis, Haravgi and Alithia headlines presenting the outcome as a blow to Evkaf's Varosha position; the settlement itself was filed on 23 December, Hakki's proposal and these reactions are the 24 December development.",
+            "el": "Ο «Φιλελεύθερος» στις 24 Δεκεμβρίου ανέδειξε νέα εισήγηση του Μουράτ Μετίν Χακί, δικηγόρου της εταιρείας ενώπιον της Επιτροπής Ακίνητης Περιουσίας, ο οποίος δήλωσε στην Kıbrıs Postası ότι ο διακανονισμός των €14 εκατ. για τα Βαρώσια θα μπορούσε να χρησιμοποιηθεί ως διαπραγματευτικό χαρτί: ρυθμίσεις για πωλήσεις περιουσιών και επιστροφές στο περίκλειστο Βαρώσι, Αμμόχωστος, με αναστολή εφαρμογής 12–24 μηνών για πίεση στην ελληνοκυπριακή πλευρά, αλλιώς, όπως είπε, η περιοχή θα μπορούσε μακροπρόθεσμα να «εκτουρκιστεί» με συναίνεση ιδιοκτητών ή κληρονόμων, με το Evkaf να εισπράττει αποζημίωση μέσω τελών και ανταλλαγών. Ο Χακί υποστήριξε ότι η απόφαση του ΕΔΑΔ του 2025 θα μπορούσε να θωρακίσει τέτοια βήματα έναντι των ψηφισμάτων του Συμβουλίου Ασφαλείας, ενώ ο Αχιλλέας Δημητριάδης επέμεινε ότι η Τουρκία πλήρωσε απευθείας χωρίς το Evkaf, υπονομεύοντας την αξίωσή του. Ανασκόπηση Τύπου της ίδιας ημέρας κατέγραψε τίτλους «Πολίτη», «Χαραυγής» και «Αλήθειας» που παρουσίαζαν την έκβαση ως πλήγμα στη θέση του Evkaf· ο διακανονισμός καταχωρίστηκε στις 23 Δεκεμβρίου, η εισήγηση Χακί και οι αντιδράσεις είναι η εξέλιξη της 24ης.",
+            "tr": "Philenews 24 Aralık'ta, şirketin Taşınmaz Mal Komisyonu önündeki avukatı Murat Metin Hakki'nin Kıbrıs Postası'na yaptığı yeni öneriyi öne çıkardı: 14 milyon avroluk Maraş/Varosha uzlaşması pazarlık kozu olarak kullanılabilir; kapalı Maraş/Varosha, Mağusa/Famagusta'da mülk satışlarına ve geri dönüşlere izin veren düzenlemeler Kıbrıs Rum tarafına baskı için 12–24 ay askıya alınır, olmazsa Hakki'ye göre bölge uzun vadede sahiplerin veya mirasçıların rızasıyla 'Türkleştirilebilir', Evkaf da harç ve takaslarla tazminatını tahsil eder. Hakki, AİHM'nin 2025 kararının bu adımları BM Güvenlik Konseyi kararlarına karşı koruyabileceğini savundu; Achilleas Demetriades ise Türkiye'nin Evkaf olmadan doğrudan ödediğini ve bunun Evkaf'ın mülkiyet iddiasını zayıflattığını belirtti. Aynı günkü Kıbrıs Rum gazetelerine ilişkin basın özeti, Politis, Haravgi ve Alithia başlıklarının sonucu Evkaf'ın Maraş/Varosha konumuna darbe olarak sunduğunu kaydetti; uzlaşmanın kendisi 23 Aralık'ta yer aldı, Hakki'nin önerisi ve bu tepkiler 24 Aralık gelişmesidir."
+          },
+          "tags": [
+            "Varosha",
+            "Famagusta",
+            "property",
+            "Immovable Property Commission",
+            "Evkaf",
+            "Hakki proposal"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Archbishop Georgios Christmas message criticises talks framework and property sales in the north",
+          "date": "24 Dec 2026",
+          "source": "Greek Cypriot press reporting Christmas message (Typos full text; as aggregated)",
+          "category": "Statement",
+          "actor": "Archbishop Georgios of Cyprus",
+          "headline": "Μήνυμα Αρχιεπισκόπου για τα Χριστούγεννα: Παρά τους πολέμους ο Χριστός είναι «ἡ εἰρήνη ἡμῶν»",
+          "urls": [
+            "https://typos.com.cy/politiki/minyma-archiepiskopou-gia-ta-christougenna-para-tous-polemous-o-christos-einai-i-eirini-imon/",
+            "https://oloi.cy/cyprus-archbishop-criticises-property-sales-in-the-occupied-north-en-55051/"
+          ],
+          "summary": {
+            "en": "In his Christmas message released on 24 December, Archbishop Georgios of Cyprus criticised what he called a policy of successive concessions and said talks had narrowed, in his assessment, to opening crossing points, calling instead for the Cyprus issue to be reframed, in his terms, as invasion and occupation and for Cyprus's EU membership to be used to demand freedom of movement, residence and property rights. He noted more than 550 churches in the north remain without services for a 53rd Christmas, urged Greek Cypriots to stop visits and purchases in the north, and described selling Greek Cypriot property there, in his words, as bordering on high treason. He wished 2027 would be a year of vindication and liberation, in his framing; the full message was to be broadcast by CyBC on Christmas Eve.",
+            "el": "Στο χριστουγεννιάτικο μήνυμά του που δημοσιοποιήθηκε στις 24 Δεκεμβρίου, ο Αρχιεπίσκοπος Κύπρου Γεώργιος επέκρινε αυτό που χαρακτήρισε πολιτική διαχρονικών υποχωρήσεων και είπε ότι οι συνομιλίες, κατά την εκτίμησή του, εξαντλούνται πλέον στη διάνοιξη οδοφραγμάτων, ζητώντας επανατοποθέτηση του Κυπριακού, με τους δικούς του όρους, ως προβλήματος εισβολής και κατοχής και αξιοποίηση της ιδιότητας της Κύπρου ως κράτους μέλους της ΕΕ για ελεύθερη διακίνηση, εγκατάσταση και περιουσία. Σημείωσε ότι περισσότερες από 550 εκκλησίες στον βορρά παραμένουν χωρίς λειτουργία για 53α Χριστούγεννα, κάλεσε τους Ελληνοκυπρίους να τερματίσουν επισκέψεις και αγορές στον βορρά και χαρακτήρισε την πώληση ελληνοκυπριακών περιουσιών εκεί, κατά τα λεγόμενά του, πράξη που αγγίζει τα όρια της εσχάτης προδοσίας. Ευχήθηκε το 2027 να είναι έτος δικαίωσης και απελευθέρωσης, στη δική του πλαισίωση· το πλήρες μήνυμα θα μεταδιδόταν από το ΡΙΚ την παραμονή των Χριστουγέννων.",
+            "tr": "Kıbrıs Başpiskoposu Georgios, 24 Aralık'ta yayımlanan Noel mesajında ardışık tavizler politikası olarak nitelediği yaklaşımı eleştirdi ve görüşmelerin, kendi değerlendirmesine göre, geçiş noktalarının açılmasına daraldığını söyledi; Kıbrıs sorununun kendi ifadeleriyle işgal sorunu olarak yeniden çerçevelenmesini ve Kıbrıs'ın AB üyeliğinin serbest dolaşım, yerleşme ve mülkiyet haklarını talep etmek için kullanılmasını istedi. Kuzeyde 550'den fazla kilisenin 53. Noel'de de ayinsiz kaldığını belirten Georgios, Kıbrıs Rumları kuzeyde ziyaret ve alışverişi bırakmaya çağırdı ve oradaki Kıbrıs Rum mülklerinin satışını, kendi sözleriyle, vatana ihanet sınırında olarak nitelendirdi. Kendi çerçevesiyle 2027'nin haklı çıkma ve kurtuluş yılı olmasını diledi; mesajın tamamının Noel arifesinde CyBC'den yayımlanacağı bildirildi."
+          },
+          "tags": [
+            "Archbishop Georgios",
+            "Christmas message",
+            "negotiations",
+            "property sales",
+            "crossings",
+            "churches"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Avlona buffer zone: CNA follow-up with government and UNFICYP reactions",
+          "date": "24 Dec 2026",
+          "source": "CNA via Politis, Philenews/Phileleftheros, SigmaLive and Haravgi/Dialogos (as aggregated)",
+          "category": "News",
+          "actor": "Konstantinos Letymbiotis; Aleem Siddique (UNFICYP); Menelaos Savva",
+          "headline": "Καταγγελία για παρενόχληση Ελληνοκυπρίου γεωργού στη νεκρή ζώνη στην Αυλώνα",
+          "urls": [
+            "https://hellasjournal.com/2026/12/katangelia-gia-parenochlisi-ellinokypriou-georgou-apo-tourkous-sti-nekri-zoni-stin-avlona-paremvasi-tis-ounfikyp/",
+            "https://english-politis-frontend-5ck.pages.dev/news/politics/1089076/un-patrol-sent-to-avlona-after-greek-cypriot-farmer-harassed-in-buffer-zone",
+            "https://kalypsi.online/en/story/23311"
+          ],
+          "summary": {
+            "en": "Greek Cypriot outlets on 24 December carried a CNA follow-up on the 23 December Avlona buffer-zone incident, in which community leader Menelaos Savva said four men from the north tried to drive a Greek Cypriot farmer from his field west of Avlona, claiming the land was theirs, and withdrew when an UNFICYP patrol arrived. UNFICYP spokesperson Aleem Siddique told CNA the patrol was dispatched to verify a possible violation, that unauthorised activities in the buffer zone remain a concern, and that preventing tension and preserving calm and the status quo are the priority. Government spokesperson Konstantinos Letymbiotis told CNA every buffer-zone incident is examined with due seriousness in coordination with UNFICYP under its mandate; the incident itself was filed on 23 December, these official reactions are the new element.",
+            "el": "Ελληνοκυπριακά μέσα στις 24 Δεκεμβρίου μετέδωσαν συνέχεια του ΚΥΠΕ για το επεισόδιο της 23ης Δεκεμβρίου στη νεκρή ζώνη Αυλώνας, όπου ο κοινοτάρχης Μενέλαος Σάββα είπε ότι τέσσερις άνδρες από τον βορρά προσπάθησαν να διώξουν Ελληνοκύπριο γεωργό από το χωράφι του δυτικά της Αυλώνας, ισχυριζόμενοι ότι η γη ήταν δική τους, και αποχώρησαν όταν έφτασε περίπολος της ΟΥΝΦΙΚΥΠ. Ο εκπρόσωπος της ΟΥΝΦΙΚΥΠ Aleem Siddique δήλωσε στο ΚΥΠΕ ότι η περίπολος στάλθηκε για επαλήθευση πιθανής παραβίασης, ότι οι μη εξουσιοδοτημένες δραστηριότητες στη νεκρή ζώνη παραμένουν ανησυχητικές και ότι προτεραιότητα είναι η αποτροπή έντασης και η διατήρηση ηρεμίας και status quo. Ο κυβερνητικός εκπρόσωπος Κωνσταντίνος Λετυμπιώτης δήλωσε στο ΚΥΠΕ ότι κάθε επεισόδιο στη νεκρή ζώνη εξετάζεται με τη δέουσα σοβαρότητα σε συντονισμό με την ΟΥΝΦΙΚΥΠ· το επεισόδιο καταχωρίστηκε στις 23 Δεκεμβρίου, οι επίσημες αντιδράσεις είναι το νέο στοιχείο.",
+            "tr": "Kıbrıs Rum medyası 24 Aralık'ta, muhtar Menelaos Savva'nın kuzeyden gelen dört erkeğin Avlona'nın batısındaki tarlasında çalışan Kıbrıs Rum çiftçiyi, arazinin kendilerine ait olduğunu iddia ederek uzaklaştırmaya çalıştığını ve UNFICYP devriyesi gelince çekildiğini söylediği 23 Aralık tampon bölge olayına ilişkin CNA devam haberini yayımladı. UNFICYP sözcüsü Aleem Siddique CNA'ya devriyenin olası ihlali doğrulamak için gönderildiğini, tampon bölgedeki yetkisiz faaliyetlerin endişe kaynağı olmaya devam ettiğini ve önceliğin gerilimi önlemek, sakinliği ve statükoyu korumak olduğunu söyledi. Hükümet sözcüsü Konstantinos Letymbiotis CNA'ya tampon bölgedeki her olayın UNFICYP ile koordinasyon içinde ciddiyetle incelendiğini belirtti; olayın kendisi 23 Aralık'ta yer aldı, resmi tepkiler yeni unsurdur."
+          },
+          "tags": [
+            "Avlona",
+            "buffer zone",
+            "UNFICYP",
+            "CNA",
+            "Letymbiotis"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Evkaf: Varosha settlement does not extinguish vakıf rights; 99.97% of area left vakıf records",
+          "date": "24 Dec 2026 17:48",
+          "source": "TAK (via Ada Politika mirror attributing TAK)",
+          "category": "Statement",
+          "actor": "Evkaf (Cyprus Foundations Administration) directorate-general",
+          "headline": "EVKAF: “Kapalı Maraş’taki vakıf mülkiyeti meselesi münferit bir taşınmaz uyuşmazlığından ibaret değildir”",
+          "urls": [
+            "https://tak.gov.ct.tr/haber-detay/evkaf-kapali-marastaki-vakif-mulkiyeti-meselesi-munferit-bir-tasinmaz-uyusmazligindan-ibaret-degildir-1",
+            "https://www.adapolitika.com/kktc/evkaf-kapali-marastaki-vakif-mulkiyeti-meselesi-munferit-bir-tasinmaz-uyusmazligindan-ibaret-degildir/"
+          ],
+          "summary": {
+            "en": "The Evkaf administration said on 24 December that vakıf ownership in fenced-off Varosha is not a one-off property dispute and that a settlement to which it was not party — press reports of €14 million compensation and transfer of title to the Turkish Cypriot authorities (their term) — cannot be read as waiving or invalidating its rights, which it said remain reserved. It cited records showing of Varosha's 4,638 dönüm, about 99.97% had passed out of vakıf registration to individuals, companies, public bodies or roads/common areas, leaving only about 0.03% registered to vakıfs, across 6,224 parcels, and said the legal basis of those transfers must be examined against vakıf law and the vakfiyes. It said vakıf property should not be a subject of political or economic bargaining and that it would keep working with the relevant authorities in Turkey and the north (its terms) to protect vakıf rights.",
+            "el": "Η διοίκηση του Εβκάφ δήλωσε στις 24 Δεκεμβρίου ότι η βακουφική ιδιοκτησία στα περίκλειστα Βαρώσια δεν είναι μεμονωμένη διαφορά και ότι διακανονισμός στον οποίο δεν ήταν μέρος — δημοσιεύματα για €14 εκατ. αποζημίωση και μεταβίβαση τίτλου στις τουρκοκυπριακές αρχές (ο όρος τους) — δεν σημαίνει παραίτηση ή ακύρωση των δικαιωμάτων της, τα οποία παραμένουν επιφυλασσόμενα. Επικαλέστηκε στοιχεία ότι από τα 4.638 dönüm των Βαρωσίων περίπου 99,97% βγήκε από τα βακουφικά μητρώα, αφήνοντας μόνο 0,03% εγγεγραμμένο σε βακούφια, σε 6.224 τεμάχια, και ζήτησε εξέταση της νομικής βάσης των μεταβιβάσεων. Είπε ότι η βακουφική περιουσία δεν πρέπει να γίνεται αντικείμενο πολιτικής ή οικονομικής διαπραγμάτευσης.",
+            "tr": "EVKAF Genel Müdürlüğü, 24 Aralık'ta Maraş/Varosha'daki vakıf mülkiyetinin münferit bir taşınmaz uyuşmazlığından ibaret olmadığını, tarafı olmadığı uzlaşmanın — basında yer alan 14 milyon euro tazminat ve mülkiyetin KKTC'ye (kendi terimi) devri — vakıf haklarından feragat veya hakların geçerliliğini yitirdiği şeklinde yorumlanamayacağını, haklarının saklı olduğunu açıkladı. Maraş/Varosha'nın 4.638 dönümlük alanının yaklaşık yüzde 99,97'sinin vakıf kayıtlarından çıktığını, yalnızca yüzde 0,03'ünün vakıf adına kayıtlı kaldığını, 6.224 parseldeki intikallerin hukuki dayanağının vakıf hukuku ve vakfiyelerle birlikte incelenmesi gerektiğini belirtti. Vakıf mallarının siyasi ve ekonomik pazarlık konusu yapılmaması gerektiğini söyledi."
+          },
+          "tags": [
+            "Varosha",
+            "Evkaf",
+            "property",
+            "Immovable Property Commission"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Tatar in Hatay: Turkey's recognition worth recognition by 100 countries",
+          "date": "24 Dec 2026 17:11",
+          "source": "TAK; Anadolu Agency report carried in Turkish press",
+          "category": "Statement",
+          "actor": "Ersin Tatar, former Turkish Cypriot leader",
+          "headline": "Tatar, Hatay'da konuştu: \"Türkiye'nin bizi tanıması 100 ülkenin tanımasına bedeldir\"",
+          "urls": [
+            "https://tak.gov.ct.tr/haber-detay/tatar-hatayda-konustu-turkiyenin-bizi-tanimasi-100-ulkenin-tanimasina-bedeldir",
+            "https://www.ensondakika.com.tr/tatar-hatay-daki-konferansta-kibris-i-degerlendirdi/769382/"
+          ],
+          "summary": {
+            "en": "Former Turkish Cypriot leader Ersin Tatar told a conference at İskenderun Technical University in Hatay on 24 December, titled in source terms on the strategic importance of the Turkish Cypriot entity in the Eastern Mediterranean, that Cyprus is spirituality, history, an ancestral legacy, honour, homeland and a national cause, recalling the Ottoman conquest of 1571. He said Turkey's recognition of the entity (his term, no recognition implied by the observatory) is worth recognition by 100 countries, and wished for a 100-ship transit ceremony on the 100th anniversary in 2074, in the reported remarks.",
+            "el": "Ο πρώην Τουρκοκύπριος ηγέτης Ερσίν Τατάρ είπε στις 24 Δεκεμβρίου σε συνέδριο στο Τεχνικό Πανεπιστήμιο Ισκεντερούν στο Χατάι, με τίτλο κατά τους όρους της πηγής για τη στρατηγική σημασία της τουρκοκυπριακής οντότητας στην Ανατολική Μεσόγειο, ότι η Κύπρος είναι πνευματικότητα, ιστορία, κληρονομιά προγόνων, τιμή, πατρίδα και εθνική υπόθεση, υπενθυμίζοντας την οθωμανική κατάκτηση του 1571. Είπε ότι η αναγνώριση της οντότητας από την Τουρκία (ο όρος του, χωρίς αναγνώριση από το παρατηρητήριο) αξίζει όσο η αναγνώριση από 100 χώρες.",
+            "tr": "Eski Kıbrıs Türk lideri Ersin Tatar, 24 Aralık'ta Hatay İskenderun Teknik Üniversitesi'ndeki, kaynak terimiyle KKTC'nin Doğu Akdeniz'deki stratejik önemine ilişkin konferansta Kıbrıs'ın maneviyat, tarih, atalardan kalan miras, namus, onur, vatan ve millet meselesi olduğunu, 1571 Osmanlı fethini hatırlatarak söyledi. Türkiye'nin KKTC'yi tanımasının (kendi terimi, gözlemevi açısından tanıma anlamına gelmez) 100 ülkenin tanımasına bedel olduğunu belirtti."
+          },
+          "tags": [
+            "Tatar",
+            "Turkey",
+            "recognition",
+            "Eastern Mediterranean",
+            "Hatay"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Constitutional Court strikes down law in Ali Kişmir case; Basın-Sen calls for freedom-of-expression reforms",
+          "date": "24 Dec 2026 10:34",
+          "source": "Haber Kıbrıs (supplementary TC outlet outside core list); Havadis (Basın-Sen reaction, via Ada Politika mirror)",
+          "category": "News",
+          "actor": "Bertan Özerdağ (Constitutional/Supreme Court president, their titles); Ali Kişmir (Basın-Sen); Basın-Sen",
+          "headline": "Ali Kişmir davasında Anayasa’ya aykırılık kararı",
+          "urls": [
+            "https://haberkibris.com/ali-kismir-davasinda-karar-aciklandi-10-yila-kadar-hapis-ongoren-maddeler-anayasaya-aykiri-bulundu-1035-2026-12-24.html",
+            "https://mail.adapolitika.com/kktc/basin-sen-anayasa-mahkemesinin-karari-onemli-bir-kazanim/"
+          ],
+          "summary": {
+            "en": "The Constitutional Court (their title) ruled on 24 December that Article 26 of the Military Offences and Penalties Law, on insulting the moral personality of the Security Forces Command, under which journalist and Basın-Sen head Ali Kişmir faced up to 10 years in prison over a 2020 election-period article, is unconstitutional: vague and ambiguous contrary to Article 18, and not a military offence under Article 156(2), citing European Court of Human Rights case law. His lawyers said the criminal case is expected to fall. Basın-Sen called the ruling an important gain for press and freedom of expression and urged the incoming administration to remove criminal defamation ('zem ve kadih') from the Penal Code, repeal Article 23B of the Criminal Procedure Law, amend the privacy law and redraft the military law in line with the judgment.",
+            "el": "Το Συνταγματικό Δικαστήριο (ο τίτλος τους) έκρινε στις 24 Δεκεμβρίου αντισυνταγματικό το άρθρο 26 του νόμου περί στρατιωτικών αδικημάτων, για προσβολή της ηθικής προσωπικότητας της Διοίκησης Δυνάμεων Ασφαλείας, βάσει του οποίου ο δημοσιογράφος και επικεφαλής της Basın-Sen Ali Kişmir αντιμετώπιζε έως 10 χρόνια φυλάκιση για άρθρο του 2020: ασαφές κατά το άρθρο 18 και μη στρατιωτικό αδίκημα κατά το 156(2), με αναφορά σε νομολογία του ΕΔΑΔ. Οι δικηγόροι του αναμένουν κατάρρευση της ποινικής υπόθεσης. Η Basın-Sen χαρακτήρισε την απόφαση σημαντικό κέρδος για την ελευθερία Τύπου και έκφρασης και ζήτησε από τη νέα διοίκηση μεταρρυθμίσεις, μεταξύ άλλων κατάργηση της ποινικής δυσφήμησης.",
+            "tr": "Anayasa Mahkemesi (kendi unvanları), 24 Aralık'ta gazeteci ve Basın-Sen Başkanı Ali Kişmir'in 2020 seçim dönemi yazısı nedeniyle 10 yıla kadar hapisle yargılandığı, Güvenlik Kuvvetleri Komutanlığı'nın manevi şahsiyetini tahkir ve tezyifi düzenleyen Askeri Suç ve Cezalar Yasası'nın 26'ncı maddesini Anayasa'ya aykırı buldu: belirsiz ve muğlak olması nedeniyle 18'inci maddeye, askeri suç sayılamaması nedeniyle 156'ncı maddenin ikinci fıkrasına aykırı, AİHM içtihadına atıfla. Avukatları ceza davasının düşmesini beklediklerini söyledi. Basın-Sen kararı basın ve ifade özgürlüğü açısından önemli kazanım saydı; yeni iktidardan zem ve kadih suçlarının Ceza Yasası'ndan çıkarılmasını, Ceza Muhakemeleri Usulü Yasası 23B maddesinin kaldırılmasını ve ilgili yasaların karara uygun düzenlenmesini istedi."
+          },
+          "tags": [
+            "Ali Kişmir",
+            "freedom of expression",
+            "press freedom",
+            "Security Forces Command",
+            "court"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "TAK press review: Greek Cypriot press on Varosha settlement — Dimitriadis says Evkaf thesis collapsed",
+          "date": "24 Dec 2026 09:20",
+          "source": "TAK (press review)",
+          "category": "News",
+          "actor": "Ahilleas Dimitriadis (company lawyer, via Phileleftheros); Phileleftheros, Politis, Haravgi, Alithia headlines",
+          "headline": "Rum Basını Kapalı Maraş kararı Rum basınında",
+          "urls": [
+            "https://tak.gov.ct.tr/haber-detay/kapali-maras-karari-rum-basininda-1"
+          ],
+          "summary": {
+            "en": "TAK's 24 December Greek Cypriot press review reported wide coverage of the Immovable Property Commission settlement transferring a Varosha building complex owned by a Greek Cypriot company to the Turkish Cypriot authorities (their term), with Phileleftheros headlining 'Scenarios for the Turkification of Varosha' and carrying Erhürman's and lawyer Murat Metin Hakkı's remarks. Company lawyer Ahilleas Dimitriadis was quoted saying the settlement meant owners settled directly with Turkey and that Evkaf, which claimed Varosha property, staying outside the process mattered: had Evkaf been involved Turkey would not have paid, and after 22 years they had secured not only their own but everyone's rights against Evkaf — his claims, attributed. TAK noted Politis ('ECHR slap to Evkaf over Varosha'), Haravgi ('Evkaf's Varosha theses are shattering') and Alithia ('Evkaf's Varosha thesis no longer valid') headlines.",
+            "el": "Η επισκόπηση ελληνοκυπριακού Τύπου του TAK στις 24 Δεκεμβρίου μετέφερε ευρεία κάλυψη του διακανονισμού στην Επιτροπή Ακίνητης Περιουσίας για συγκρότημα στα Βαρώσια ελληνοκυπριακής εταιρείας, με τον Φιλελεύθερο να τιτλοφορεί «Σενάρια εκτουρκισμού των Βαρωσίων». Ο δικηγόρος της εταιρείας Αχιλλέας Δημητριάδης φέρεται να είπε ότι οι ιδιοκτήτες διακανονίστηκαν απευθείας με την Τουρκία και ότι η παραμονή του Εβκάφ εκτός διαδικασίας είχε σημασία: αν εμπλεκόταν το Εβκάφ η Τουρκία δεν θα πλήρωνε, και μετά από 22 χρόνια διασφάλισαν τα δικαιώματα όλων έναντι του Εβκάφ — ισχυρισμοί του, αποδιδόμενοι. Σημειώθηκαν τίτλοι Πολίτη, Χαραυγής και Αλήθειας κατά της θέσης του Εβκάφ.",
+            "tr": "TAK'ın 24 Aralık Rum basını özeti, Kıbrıslı Rum şirkete ait Maraş/Varosha'daki bina kompleksinin Taşınmaz Mal Komisyonu uzlaşmasıyla KKTC makamlarına (kendi terimi) devrinin geniş yer bulduğunu, Fileleftheros'un 'Maraş/Varosha'nın Türkleştirilmesi Senaryoları' başlığını attığını aktardı. Şirket avukatı Ahilleas Dimitriadis'in, uzlaşmanın mal sahiplerinin Türkiye ile doğrudan uzlaşması anlamına geldiğini, Maraş/Varosha'da hak iddia eden EVKAF'ın süreç dışında kalmasının önemli olduğunu, EVKAF olsaydı Türkiye'nin ödeme yapmayacağını ve 22 yılda herkesin EVKAF'a karşı haklarını güvenceye aldıklarını söylediği aktarıldı — iddiaları, atıflı. Politis, Haravgi ve Alithia'nın EVKAF tezine karşı başlıkları da not edildi."
+          },
+          "tags": [
+            "Varosha",
+            "Evkaf",
+            "property",
+            "press review",
+            "Dimitriadis"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "TAK press review: Ellinas warns Vasiliko gas terminal may not meet needs when completed",
+          "date": "24 Dec 2026",
+          "source": "TAK (press review, via Alithia)",
+          "category": "News",
+          "actor": "Charles (Haralambos) Ellinas, energy expert",
+          "headline": "Rum Basını Ellinas: “Vasiliko Doğal Gaz Terminali tamamlandığında ihtiyaçlara cevap veremeyebilir”",
+          "urls": [
+            "https://tak.gov.ct.tr/haber-detay/ellinas-vasiliko-dogal-gaz-terminali-tamamlandiginda-ihtiyaclara-cevap-veremeyebilir-1"
+          ],
+          "summary": {
+            "en": "TAK's 24 December press review carried energy expert Charles Ellinas, via Alithia, warning the Vasiliko natural-gas terminal is based on 2017 plans and may be outdated for 2030 needs, with total cost possibly exceeding €1 billion once spending to completion is counted, and the Electricity Authority's switch to gas unlikely before 2031 despite the energy minister's end-2029 completion claim, which Ellinas called wishful thinking. He said renewables could reach 35–40% of generation by 2030 with batteries and the Great Sea Interconnector changing the market, gas need could fall to 50% by 2035 and 20% by 2040, and without gas by end-2029, 750 MW of units face decommissioning in 2030. Follow-up to the Auditor-General report carried 23 December; no Turkish Cypriot official reaction in the surfaced text.",
+            "el": "Η επισκόπηση του TAK στις 24 Δεκεμβρίου μετέφερε τον ενεργειακό εμπειρογνώμονα Charles Ellinas, μέσω Αλήθειας, να προειδοποιεί ότι ο τερματικός σταθμός φυσικού αερίου στο Βασιλικό βασίζεται σε σχέδια του 2017 και μπορεί να μην καλύπτει τις ανάγκες του 2030, με συνολικό κόστος πιθανώς άνω €1 δισ. και μετάβαση της ΑΗΚ στο αέριο όχι πριν το 2031, παρά τον ισχυρισμό ολοκλήρωσης έως τέλη 2029. Οι ΑΠΕ μπορεί να φτάσουν 35–40% έως 2030, η ανάγκη αερίου να πέσει στο 50% έως 2035 και 20% έως 2040, και χωρίς αέριο έως τέλη 2029, 750 MW μονάδων αντιμετωπίζουν απόσυρση το 2030. Συνέχεια της έκθεσης Γενικού Ελεγκτή της 23ης Δεκεμβρίου.",
+            "tr": "TAK'ın 24 Aralık Rum basını özeti, enerji uzmanı Charles Ellinas'ın Alithia üzerinden Vasiliko doğal gaz terminalinin 2017 planlarına dayandığını ve 2030 ihtiyaçlarına cevap veremeyebileceğini, toplam maliyetin 1 milyar euroyu aşabileceğini, Elektrik İdaresi'nin doğal gaza geçişinin 2031'den önce beklenmediğini söylediğini aktardı. Yenilenebilirlerin 2030'a kadar üretimin yüzde 35-40'ına ulaşabileceği, gaz ihtiyacının 2035'te yüzde 50'ye, 2040'ta yüzde 20'ye gerileyebileceği, gaz 2029 sonuna kadar gelmezse 2030'da 750 megavatlık ünitelerin devreden çıkarılacağı uyarısı da aktarıldı. 23 Aralık Sayıştay raporunun devamı; aktarılan metinde Kıbrıs Türk resmi tepkisi yoktu."
+          },
+          "tags": [
+            "hydrocarbons",
+            "natural gas",
+            "Vasiliko",
+            "energy",
+            "press review"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "TAK/Haber Kıbrıs: Court of Appeal rejects fourth CJEU-referral bid in deceased Turkish Cypriot's property case",
+          "date": "24 Dec 2026 10:29",
+          "source": "TAK (press review); Haber Kıbrıs (supplementary TC outlet outside core list)",
+          "category": "News",
+          "actor": "Republic of Cyprus Court of Appeal (via Alithia)",
+          "headline": "Rum Basını Kıbrıslı Türk ile ilgili başvuru Temyiz Mahkemesi tarafından reddedildi",
+          "urls": [
+            "https://tak.gov.ct.tr/haber-detay/kibrisli-turk-ile-ilgili-basvuru-temyiz-mahkemesi-tarafindan-reddedildi",
+            "https://haberkibris.com/kibrisli-turk-ile-ilgili-basvuru-temyiz-mahkemesi-tarafindan-reddedildi-1029-2026-12-24.html"
+          ],
+          "summary": {
+            "en": "TAK's press review and Haber Kıbrıs reported on 24 December, via Alithia, that the Republic of Cyprus Court of Appeal in its 17 December decision rejected as an abuse of process a fourth consecutive application to refer legal questions to the Court of Justice of the EU, under Article 267 TFEU, concerning use/administration of a deceased Turkish Cypriot's immovable property, and issued a restraining order barring further same-content applications without the court's prior permission. The underlying decision was 17 December and Greek Cypriot coverage ran 23 December; the Turkish Cypriot press-review carriage is 24 December.",
+            "el": "Το TAK και η Haber Kıbrıs μετέφεραν στις 24 Δεκεμβρίου, μέσω Αλήθειας, ότι το Εφετείο της Κυπριακής Δημοκρατίας με απόφαση 17ης Δεκεμβρίου απέρριψε ως καταχρηστική τέταρτη διαδοχική αίτηση παραπομπής νομικών ερωτημάτων στο Δικαστήριο της ΕΕ, βάσει άρθρου 267 ΣΛΕΕ, για χρήση/διαχείριση ακίνητης περιουσίας αποβιώσαντος Τουρκοκυπρίου, εκδίδοντας περιοριστικό διάταγμα για νέες αιτήσεις ίδιου περιεχομένου χωρίς προηγούμενη άδεια. Η απόφαση ήταν 17ης Δεκεμβρίου και η ελληνοκυπριακή κάλυψη 23ης· η τουρκοκυπριακή μεταφορά 24ης.",
+            "tr": "TAK'ın Rum basını özeti ve Haber Kıbrıs, 24 Aralık'ta Alithia'ya dayanarak Kıbrıs Cumhuriyeti Temyiz Mahkemesi'nin 17 Aralık kararında, hayatta olmayan bir Kıbrıslı Türk'ün taşınmazının kullanılması/yönetimine ilişkin hukuki soruların AB Adalet Divanı'na, ABİHA 267'nci madde kapsamında yöneltilmesi için art arda yapılan dördüncü başvuruyu suistimal olarak reddettiğini ve önceden izin almaksızın aynı içerikte yeni başvuruları sınırlayan emir yayımladığını aktardı. Karar 17 Aralık, Rum basını kapsaması 23 Aralık, Kıbrıs Türk basınında aktarımı 24 Aralık'tır."
+          },
+          "tags": [
+            "property",
+            "Court of Appeal",
+            "CJEU",
+            "Turkish Cypriot property",
+            "press review"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Martyrs' Week day 4: Kumsal raid dead commemorated at Barbarity Museum",
+          "date": "24 Dec 2026 11:24",
+          "source": "Haber Kıbrıs (supplementary TC outlet outside core list)",
+          "category": "News",
+          "actor": "Abdullah Ahmet Erkekli; Salih Asşehitoğlu",
+          "headline": "Kumsal Baskını şehitleri anıldı",
+          "urls": [
+            "https://haberkibris.com/kumsal-baskini-sehitleri-anildi-1126-2026-12-24.html"
+          ],
+          "summary": {
+            "en": "Within 21–25 December National Struggle and Martyrs' Week, the 24 December Kumsal raid dead were commemorated on 24 December at the Barbarity Museum monument in Nicosia, with district, military, municipal, party and martyrs'-families representatives attending. Infantry Lieutenant Abdullah Ahmet Erkekli said the week marked the 63rd anniversary of what Turkish Cypriots call Bloody Christmas, leaving unforgettable pain, and that the 11-year struggle was crowned with statehood — his framing, attributed; martyrs'-families board member Salih Asşehitoğlu called the raid one of history's most brutal massacres, in his words.",
+            "el": "Στο πλαίσιο Εβδομάδας Εθνικού Αγώνα και Μαρτύρων 21–25 Δεκεμβρίου, οι νεκροί της επιδρομής Kumsal της 24ης Δεκεμβρίου τιμήθηκαν στις 24 Δεκεμβρίου στο μνημείο του Μουσείου Βαρβαρότητας στη Λευκωσία. Ο υπολοχαγός Abdullah Ahmet Erkekli είπε ότι η εβδομάδα σηματοδοτεί την 63η επέτειο αυτού που οι Τουρκοκύπριοι αποκαλούν Ματωμένα Χριστούγεννα και ότι ο 11ετής αγώνας στέφθηκε με κρατική υπόσταση — δική του πλαισίωση· ο Salih Asşehitoğlu χαρακτήρισε την επιδρομή μία από τις πιο βάναυσες σφαγές της ιστορίας, κατά τα λόγια του.",
+            "tr": "21-25 Aralık Milli Mücadele ve Şehitler Haftası kapsamında 24 Aralık Kumsal Baskını şehitleri, 24 Aralık'ta Lefkoşa Barbarlık Müzesi'ndeki anıt önünde anıldı. Piyade Teğmen Abdullah Ahmet Erkekli, Kanlı Noel haftasının 63'üncü yıldönümü olduğunu, unutulmaz acı bıraktığını ve 11 yıllık mücadelenin devletle taçlandığını söyledi — kendi çerçevesi, atıflı; Şehit Aileleri Derneği yönetim kurulu üyesi Salih Asşehitoğlu baskını insanlık tarihinin en acımasız katliamlarından biri saydı."
+          },
+          "tags": [
+            "Martyrs Week",
+            "1963",
+            "commemoration",
+            "Kumsal",
+            "Nicosia"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Akrotiri air-raid warning over unidentified object; British Forces say no longer a threat",
+          "date": "24 Dec 2026 16:50",
+          "source": "Haber Kıbrıs (supplementary TC outlet outside core list)",
+          "category": "News",
+          "actor": "British Forces Cyprus; Konstantinos Letymbiotis (Republic of Cyprus government spokesperson)",
+          "headline": "Ağrotur Üssü'nde hava saldırısı uyarısı!",
+          "urls": [
+            "https://haberkibris.com/agrotur-ussunde-hava-saldirisi-uyarisi-1650-2026-12-24.html"
+          ],
+          "summary": {
+            "en": "Turkish Cypriot reporting on 24 December carried the air-raid warning at the British Sovereign Base Area of Akrotiri after defence systems detected an unidentified object reported in Greek Cypriot press as coming from the direction of Lebanon towards Cyprus; residents were told to go to the nearest shelter and stay away from windows, sirens sounded for a few minutes and stopped around 16:30. British Forces Cyprus later said the object had moved away and was no longer considered a threat to the base, and Republic of Cyprus government spokesperson Konstantinos Letymbiotis said there was no threat to the Republic of Cyprus. Reports recalled the March 2026 drone strike on Akrotiri.",
+            "el": "Τουρκοκυπριακή κάλυψη στις 24 Δεκεμβρίου μετέφερε την προειδοποίηση αεροπορικής επιδρομής στη βρετανική Κυρίαρχη Περιοχή Βάσεων Ακρωτηρίου, αφού αμυντικά συστήματα εντόπισαν άγνωστο αντικείμενο που κατά τον ελληνοκυπριακό Τύπο ερχόταν από κατεύθυνση Λιβάνου προς Κύπρο· κάτοικοι κλήθηκαν σε καταφύγια, σειρήνες ήχησαν λίγα λεπτά και σταμάτησαν γύρω στις 16:30. Οι Βρετανικές Δυνάμεις Κύπρου είπαν ότι το αντικείμενο απομακρύνθηκε και δεν θεωρείται πλέον απειλή, και ο κυβερνητικός εκπρόσωπος Κωνσταντίνος Λετυμπιώτης ότι δεν υπήρχε απειλή για την Κυπριακή Δημοκρατία. Υπενθυμίστηκε το πλήγμα drone του Μαρτίου 2026 στο Ακρωτήρι.",
+            "tr": "Kıbrıs Türk basını 24 Aralık'ta, İngiliz Egemen Üs Bölgesi Ağrotur/Akrotiri'de savunma sistemlerinin, Rum basınında Lübnan yönünden Kıbrıs'a ilerlediği belirtilen tanımlanamayan bir cisim tespit etmesi üzerine hava saldırısı uyarısı verildiğini, bölge sakinlerinin en yakın sığınağa gitmesinin istendiğini, sirenlerin birkaç dakika çalıp 16.30 sıralarında sustuğunu aktardı. İngiliz Kuvvetleri Kıbrıs, cismin bölgeden uzaklaştığını ve üs için tehdit sayılmadığını; Kıbrıs Cumhuriyeti Hükümet Sözcüsü Konstantinos Letymbiotis adaya yönelik tehdit bulunmadığını söyledi. Mart 2026'daki Ağrotur/Akrotiri İHA saldırısı hatırlatıldı."
+          },
+          "tags": [
+            "Akrotiri",
+            "British bases",
+            "security",
+            "UK"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "label": "Wednesday 23 December 2026",

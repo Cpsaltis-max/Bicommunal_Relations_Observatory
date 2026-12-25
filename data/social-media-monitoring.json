@@ -1,6 +1,420 @@
 {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "days": [
+    {
+      "date": "2026-12-24",
+      "label": "Thursday 24 December 2026",
+      "context": "Social mirrored the press day at lower volume: Evkaf's Varosha statement travelled in Turkish Cypriot core and a ~17-post aggregator cluster, the Kişmir court decision drew core posts and an 'acquitted' aggregator wave, and the CTP–TDP coalition wave continued (~21 aggregator posts) ahead of the 25 December party councils. The Akrotiri alert dominated Greek Cypriot core and an aggregator cluster whose 'air attack' framing exceeded official statements. Christmas messages split by party — ELAM's liberation line versus Volt/AKEL reunification wishes (their terms) — alongside Martyrs' Week commemorations, AHDR peace-education reels, a headline-level UNFICYP patrol note and Charis's own Day 12 post (own output). Policypress and Neophytos Loizides silent/not surfaced. Counts: 16 entries (5 GC incl. 1 own-page, 9 TC incl. 4 aggregator clusters, 2 INTL; core 12 incl. own-page, aggregator 4), Facebook/Instagram only.",
+      "counts": {
+        "GC": 5,
+        "TC": 9,
+        "INTL": 2,
+        "total": 16
+      },
+      "items": [
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@elam.2008cy",
+          "time": "2026-12-24 20:03",
+          "title": "ELAM Christmas message: 37% of territory under 'Attila's boot', liberation and vindication of Cyprus (its terms)",
+          "summary": {
+            "en": "ELAM president Christos Christou Christmas message (terms attributed): festive days find homeland wounded with 37% of its territory remaining under Attila's boot amid uncertainty; party remains committed to strengthening defensive shielding, security and citizens' rights, hopes for longed-for liberation and vindication of Cyprus, will continue struggle for Greeks of Cyprus and economic progress; wishes 'Kali Lefteria' to homeland.",
+            "el": "Χριστουγεννιάτικο μήνυμα ΕΛΑΜ: 37% εδάφους υπό «μπότα Αττίλα», απελευθέρωση και δικαίωση (όροι του).",
+            "tr": "ELAM Noel mesajı: toprakların %37'si 'Attila'nın çizmesi' altında, kurtuluş ve vindikasyon (kendi terimleri)."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhVzUo5lpOX/"
+          ],
+          "engagement": "114 likes/1 comment",
+          "tags": [
+            "ELAM",
+            "Christmas message",
+            "1974",
+            "defence",
+            "liberation"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@voltcyprus + @akel1926",
+          "time": "2026-12-24 11:30; 18:00",
+          "title": "Volt and AKEL Christmas messages: peaceful reunited Cyprus; Cyprus awaits vindication and peace (their terms)",
+          "summary": {
+            "en": "Volt 11:30 reel: Christmas values of love, solidarity and coexistence should define society; wish for a peaceful, reunited and just Cyprus for all its people. AKEL 18:00: Christmas message of love/solidarity, welfare state; 'peace on earth' gains deeper meaning from Cyprus awaiting vindication and peace and war-torn places; wishes all Cypriot people Merry Christmas.",
+            "el": "Χριστουγεννιάτικα μηνύματα Volt και ΑΚΕΛ: ειρηνική επανενωμένη Κύπρος· δικαίωση και ειρήνη (όροι τους).",
+            "tr": "Volt ve AKEL Noel mesajları: barışçıl yeniden birleşmiş Kıbrıs; haklılık ve barış (kendi terimleri)."
+          },
+          "urls": [
+            "https://www.instagram.com/reel/DhU4crZMcxS/",
+            "https://www.instagram.com/p/DhVlPqIk4sB/"
+          ],
+          "engagement": "Volt 28/1; AKEL 110/0",
+          "tags": [
+            "Volt",
+            "AKEL",
+            "Christmas message",
+            "reunification",
+            "peace"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@en.philenews x3 + @kathimerini_cy + @politistothepoint",
+          "time": "2026-12-24 16:32-17:22",
+          "title": "Akrotiri air-raid alert: British Forces Cyprus detected unidentified object, residents told to shelter, alert lifted, no threat to Republic (official terms attributed)",
+          "summary": {
+            "en": "En.philenews 16:32 Kourion municipality warning to Akrotiri residents to seek hard cover; 16:52 alert ended, restrictions lifted, suspicious object reportedly detected on British Bases radar moving low/slow toward Cyprus, airports unaffected, some flights rerouted (Hermes); 17:22 sirens stopped ~16:30, government says no threat to Republic of Cyprus. Kathimerini 16:45 quotes British Forces Cyprus: multi-layered defence systems detected unidentified object, since moved away, not considered threat to base, cooperating with Cyprus National Guard. Politis to the point 16:49 headline-level public urged to wait instructions.",
+            "el": "Συναγερμός Ακρωτηρίου: Βρετανικές Δυνάμεις εντόπισαν άγνωστο αντικείμενο, συναγερμός ήρθη, καμία απειλή (επίσημοι όροι).",
+            "tr": "Ağrotur/Akrotiri alarmı: İngiliz Kuvvetleri tanımlanamayan cisim tespit etti, alarm kaldırıldı, tehdit yok (resmî terimler)."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhVbLhIjCHo/",
+            "https://www.instagram.com/p/DhVcq5ZNhPf/",
+            "https://www.instagram.com/p/DhVdGYoHtOs/",
+            "https://www.instagram.com/p/DhVdjPODPvq/",
+            "https://www.instagram.com/reel/DhVg5sriIz8/"
+          ],
+          "engagement": "180/5; 90/1; 35/7; 331/18; 162/3",
+          "tags": [
+            "Akrotiri",
+            "British Bases",
+            "security",
+            "air raid alert",
+            "National Guard"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@politistothepoint",
+          "time": "2026-12-24 17:43",
+          "title": "Auditor General blames poor state planning/management for natural-gas development delays (headline-level)",
+          "summary": {
+            "en": "Caption-level only: Auditor General Andreas Papaconstantinou blames poor state planning and management for delays in natural gas development. Article link in bio, full text not in caption.",
+            "el": "Γενικός Ελεγκτής: κακός κρατικός σχεδιασμός/διαχείριση για καθυστερήσεις φυσικού αερίου (επίπεδο τίτλου).",
+            "tr": "Sayıştay Başkanı: doğal gaz gecikmelerinde kötü devlet planlaması/yönetimi (başlık düzeyinde)."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhVjXtcj01q/"
+          ],
+          "engagement": "0 likes/0 comments",
+          "tags": [
+            "hydrocarbons",
+            "natural gas",
+            "Auditor General"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Έρευνες για Δικοινοτικές Σχέσεις 2007-σήμερα/Bicommunal Research 2007-today (own Page)",
+          "time": "2026-12-24 09:00 EN; 13:00 EL; 18:00 TR",
+          "title": "OWN-PAGE Day 12: Contact spills over to other groups (with Nicole Tausch, Miles Hewstone and colleagues)",
+          "summary": {
+            "en": "Research series Week 2 Day 12 as scheduled, main Page only, no cross-posts (other 4 managed Pages latest 19 Dec). Secondary transfer effect: contact with one outgroup improves attitudes to uninvolved groups; Cyprus N=1,653, Northern Ireland N=1,973 plus longitudinal 411, Texas N=275; strongest pathway attitude generalisation (caption excerpt truncated). Own output, not external coverage.",
+            "el": "Δική μας σελίδα Ημέρα 12: Η επαφή διαχέεται σε άλλες ομάδες (με Nicole Tausch, Miles Hewstone) — δικό μας προϊόν.",
+            "tr": "Kendi sayfamız Gün 12: Temas diğer gruplara yayılıyor (Nicole Tausch, Miles Hewstone ile) — kendi ürünümüz."
+          },
+          "urls": [
+            "https://facebook.com/100063518044132/posts/pfbid02ueKFALeELDb2RixSwefeNhHacmaiRZE9jQDw9NGDKuRxa3td6LbzHRnYxrqtgc7Dl/",
+            "https://facebook.com/100063518044132/posts/pfbid0CUYezS1wtmrggJN7R5khzMA3B99yH3kqRo9L8VhYsTK6HyVcN75HvGVyqBFJNWqYl/",
+            "https://facebook.com/100063518044132/posts/pfbid02Sz7qQy74Ufe1oqirCfkhy9nWTNC3twDzAx3fTNL7VrEsxjQKYkaiMstXw29shqcMl/"
+          ],
+          "engagement": "EN 4 views/1 engagement/1 reaction; EL 5/1/1; TR 5/1/1; 0 shares/comments",
+          "tags": [
+            "own-page",
+            "research series",
+            "contact",
+            "secondary transfer"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@havadiskibris",
+          "time": "2026-12-24 20:06",
+          "title": "EVKAF on Varosha: €14m compensation/transfer does not extinguish foundation rights; 99.97% of fenced Varosha no longer registered as foundation property (its claims, no recognition implied)",
+          "summary": {
+            "en": "Havadis reports Cyprus Foundations Administration EVKAF comprehensive statement after reports €14m compensation paid for a Varosha property (source form Kapalı Maraş attributed), ownership transferred to entity it calls KKTC (attributed, no recognition implied) and EVKAF left outside agreement: interpreting an agreement it was not party to as waiving foundation rights unacceptable, compensation does not mean foundation ownership rejected; ~99.97% of fenced Varosha area has left foundation ownership records, only 0.03% remains registered to foundation (its figures); thousands of parcels cannot be settled via single property; foundation property must not be political/economic bargaining subject, compensation mechanisms cannot replace duty to protect it; will work with authorities of Turkey and entity it calls KKTC (attributed).",
+            "el": "EVKAF για Βαρώσια: αποζημίωση €14 εκατ. δεν σβήνει δικαιώματα ιδρύματος· 99,97% εκτός μητρώων (ισχυρισμοί του).",
+            "tr": "EVKAF Maraş/Varosha: 14 milyon avro tazminat vakıf haklarını söndürmez; %99,97 kayıt dışı (kendi iddiaları)."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhVzp6KFQid/"
+          ],
+          "engagement": "0 likes/0 comments",
+          "tags": [
+            "Varosha",
+            "EVKAF",
+            "property",
+            "foundation",
+            "compensation"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@yeniduzen x2 + @brt_haber",
+          "time": "2026-12-24 10:40; 10:48; 13:03",
+          "title": "Ali Kişmir case: Constitutional Court rejects case, provisions carrying up to 10 years found unconstitutional (source terms attributed)",
+          "summary": {
+            "en": "Yenidüzen reel/post: case against journalist/Basın-Sen president Ali Kişmir opened at request of Security Forces Command (GKK, source term attributed) rejected by Constitutional Court; headline 'insult/degradation is not a military offence'. BRT: court announced decision, articles providing up to 10 years imprisonment found contrary to constitution. Aggregator wave framed as acquittal (see cluster).",
+            "el": "Υπόθεση Ali Kişmir: Συνταγματικό Δικαστήριο απέρριψε, διατάξεις έως 10 έτη αντισυνταγματικές (όροι πηγών).",
+            "tr": "Ali Kişmir davası: Anayasa Mahkemesi reddetti, 10 yıla kadar hükümler anayasaya aykırı (kaynak terimleri)."
+          },
+          "urls": [
+            "https://www.instagram.com/reel/DhUy58cDKJY/",
+            "https://www.instagram.com/p/DhUz4hEqe3i/",
+            "https://www.instagram.com/p/DhVDSz9qbRe/"
+          ],
+          "engagement": "96/6; 26/0; 0/0",
+          "tags": [
+            "press freedom",
+            "Ali Kismir",
+            "Constitutional Court",
+            "security"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@brt_haber + @kibrisdetayhaber",
+          "time": "2026-12-24 11:19; 12:37; BRT anniversary 12:11-23:59",
+          "title": "Martyrs' Week: Kumsal raid dead commemorated at Museum of Barbarism monument, Nicosia; Trikomo martyrs' night with peace message; BRT marks 63 years since 25 Dec 1963 (their terms)",
+          "summary": {
+            "en": "BRT 11:19: 24 December Kumsal Raid martyrs commemorated within 21-25 Dec National Struggle and Martyrs' Week at Barbarism Museum Kumsal Raid Martyrs Monument, Nicosia (source Lefkoşa attributed), with district officer, Turkish Cypriot Peace Forces and Security Forces representatives (source terms attributed), municipality, parties, martyrs' families association, pupils; wreaths, silence, salute, anthem, poems/speeches. Detay 12:37: Trikomo (source İskele attributed) Martyrs' Commemoration Night, mayor Sermet Nereli said lessons from past pain, greatest wish peace/tranquillity/mutual understanding/brotherhood, no mother should lose child, legacy peace and culture of living together. BRT 63rd anniversary posts: Bayrak Radio began 25 Dec 1963 to make Turkish Cypriot people's voice heard, chair Özdemir Tokel called it voice/word/essence/memory and historical role in existence struggle/national memory (their terms).",
+            "el": "Εβδομάδα Μαρτύρων: νεκροί επιδρομής Κουμσάλ τιμήθηκαν· Τρίκωμο· BRT 63 χρόνια από 25 Δεκεμβρίου 1963 (όροι τους).",
+            "tr": "Şehitler Haftası: Kumsal baskını şehitleri anıldı; İskele/Trikomo; BRT 25 Aralık 1963'ten 63 yıl (kendi terimleri)."
+          },
+          "urls": [
+            "https://www.instagram.com/reel/DhU3WwDGfxZ/",
+            "https://www.instagram.com/p/DhVARF-jHWm/",
+            "https://www.instagram.com/p/DhU9YbwqBl4/",
+            "https://www.instagram.com/reel/DhWOWMMIBEM/"
+          ],
+          "engagement": "4/0; 0/0; 0/0; 1/0",
+          "tags": [
+            "Martyrs Week",
+            "1963",
+            "Kumsal",
+            "Nicosia",
+            "Trikomo",
+            "BRT",
+            "commemoration"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@havadiskibris",
+          "time": "2026-12-24 20:42",
+          "title": "Havadis relays Palmas: Paphos Andreas Papandreou air base and Mari Evangelos Florakis naval base modernisation studies to finish mid-2027, EU funding sought",
+          "summary": {
+            "en": "Havadis citing Phileleftheros: Defence Minister Vasilis Palmas (source calls him Greek Cypriot defence minister, attributed) said studies for modernising Andreas Papandreou Air Base in Paphos (source Baf attributed) and Evangelos Florakis Naval Base at Mari (source adds Tatlısu attributed) expected complete mid-2027, phased works without interrupting operations; aim respond to changing regional geopolitics and strengthen EU member state's Eastern Mediterranean role; EU funds sought first, state budget alternative if not approved.",
+            "el": "Havadis μεταδίδει Palmas: εκσυγχρονισμός βάσεων Πάφου και Μαρί έως μέσα 2027, αναζήτηση χρηματοδότησης ΕΕ.",
+            "tr": "Havadis Palmas'ı aktarıyor: Baf/Paphos ve Mari üs modernizasyonu 2027 ortasına kadar, AB finansmanı aranıyor."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhV31hzFAcq/"
+          ],
+          "engagement": "0 likes/0 comments",
+          "tags": [
+            "defence",
+            "Palmas",
+            "Paphos",
+            "Mari",
+            "EU",
+            "security"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@diyalog_gazetesi",
+          "time": "2026-12-24 11:04",
+          "title": "Diyalog front page: Turkish Cypriots crossing south after 13th salaries, queues at Ayios Dometios crossing, lamb sold out at Greek Cypriot butchers; party councils meet tomorrow (headline-level)",
+          "summary": {
+            "en": "Empty-caption front page checked via media-understanding: lead 'Lambs sold out at Greek butchers' (source terms attributed), after 13th-salary payments many Turkish Cypriots crossed south, traffic jams at crossing source calls Metehan (Ayios Dometios), demand overwhelming, lamb price cut to €7; smaller headline party councils meet tomorrow (CTP/TDP, see aggregator cluster). Everyday crossing/economic interdependence framing, tabloid tone.",
+            "el": "Πρωτοσέλιδο Diyalog: διελεύσεις προς νότο μετά 13ους μισθούς, ουρές Άγιο Δομέτιο· κομματικά συμβούλια αύριο.",
+            "tr": "Diyalog manşeti: 13. maaşlar sonrası güneye geçişler, Metehan/Ayios Dometios'ta kuyruklar; parti meclisleri yarın."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhU1ob1Sp-n/"
+          ],
+          "engagement": "9 likes/1 comment",
+          "tags": [
+            "crossings",
+            "Ayios Dometios",
+            "shopping",
+            "coalition"
+          ]
+        },
+        {
+          "community": "INTL",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@politistothepoint",
+          "time": "2026-12-24 19:40",
+          "title": "UNFICYP dispatched patrol to verify reports of alleged violation, called on all parties to avoid raising tensions (headline-level)",
+          "summary": {
+            "en": "Caption-level only: UNFICYP dispatched a patrol to verify reports of an alleged violation and called on all parties to avoid actions that could raise tensions. Location/parties not in caption; article link in bio. Allegation unverified here.",
+            "el": "UNFICYP έστειλε περίπολο για επαλήθευση αναφορών παραβίασης, κάλεσε αποφυγή έντασης (επίπεδο τίτλου).",
+            "tr": "UNFICYP ihlal raporlarını doğrulamak için devriye gönderdi, gerilimden kaçınma çağrısı yaptı (başlık düzeyinde)."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhVwrYkDNGk/"
+          ],
+          "engagement": "4 likes/0 comments",
+          "tags": [
+            "UNFICYP",
+            "buffer zone",
+            "alleged violation"
+          ]
+        },
+        {
+          "community": "INTL",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@ahdrcy",
+          "time": "2026-12-24 13:15; 19:00",
+          "title": "AHDR peace-education reels: Gülşen Erçin and Chryso Pallari Kyriakou on importance of peace education / Imagine programme in Cyprus",
+          "summary": {
+            "en": "Association for Historical Dialogue and Research (bicommunal NGO, shared registry) two reels asking importance of peace education in Cyprus: Gülşen Erçin shares experience (13:15, high engagement), Chryso Pallari Kyriakou reflects on significance and how Imagine programme contributes (19:00). Caption-level; spoken content not transcribed here.",
+            "el": "AHDR: βίντεο εκπαίδευσης ειρήνης, Gülşen Erçin και Chryso Pallari Kyriakou, πρόγραμμα Imagine.",
+            "tr": "AHDR barış eğitimi videoları: Gülşen Erçin ve Chryso Pallari Kyriakou, Imagine programı."
+          },
+          "urls": [
+            "https://www.instagram.com/reel/DhVB-xYPeTD/",
+            "https://www.instagram.com/reel/DhVsGD0BxbG/"
+          ],
+          "engagement": "581/16; 40/1",
+          "tags": [
+            "AHDR",
+            "peace education",
+            "Imagine",
+            "bicommunal"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Ada Telgraf, Patronlar Dünyası, Kıbrıs Mercek, Ahbap, Kuzey Kıbrıs TV + ~16 other graphic outlets",
+          "time": "2026-12-24 04:39-22:02",
+          "title": "AGGREGATOR CLUSTER: CTP-TDP coalition agreement wave continues, eyes on 25 Dec 19:00 party councils (spot-checked Ada Telgraf)",
+          "summary": {
+            "en": "Coalition search top-25: ~21 posts dated 24 Dec relaying İncirli announcement (agreement basic principles/programme outline, progress portfolio distribution, councils Fri 25 Dec 19:00), incl. registry aggregator Ada Telgraf 09:02 (spot-checked via post read, 430 likes/62-67 comments), Patronlar 11:19, Kıbrıs Mercek 10:27, Enhaberkibris 04:39, Yorum Kıbrıs 09:42, Kuzey Kıbrıs TV analysis reel 20:00 (94/2), Ahbap political-gossip graphic 15:26 (820/120, claims unconfirmed). No direct CTP/TDP/İncirli core post surfaced 24 Dec; count is floor, sample URLs only.",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ: κύμα συμφωνίας συνασπισμού CTP–TDP συνεχίζεται, βλέμματα στα συμβούλια 25 Δεκεμβρίου.",
+            "tr": "DERLEYİCİ: CTP–TDP koalisyon anlaşması dalgası sürüyor, gözler 25 Aralık meclislerinde."
+          },
+          "urls": [
+            "https://facebook.com/61595963624402/posts/pfbid023B3h2o62UVtbivKtpUdj3qCeMJN2GnK59TdPC7wYaFdJCz9MHNpKgYjqTrf9aZLdl/",
+            "https://www.facebook.com/patronlardunyasikibris/posts/pfbid0tpUuXZL1JPP63ZHzfJUpm9HMMmr53PwWKpvCKEFrBAzarfXaqeQ83kg3GauWvUfEl",
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid02y7NS2yq7nNhUk4df5A12GsKsh5bimkJRVmPqNV8SMdQxRwjwYnfJVDSKUYV6HNSDl&id=61595052752235",
+            "https://www.facebook.com/reel/935822106224470/"
+          ],
+          "engagement": "Ada Telgraf 430/62; Ahbap 820/120; most others 0-96 likes",
+          "tags": [
+            "coalition",
+            "CTP",
+            "TDP",
+            "aggregator",
+            "government formation"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Kıbrıs Press, Ada Raporu, Kayıt Kıbrıs, Ahbap, Gözcü, Olay Kıbrıs, Ajans Cyprus + others",
+          "time": "2026-12-24 09:55-22:42",
+          "title": "AGGREGATOR CLUSTER: EVKAF Varosha statement amplified across Turkish Facebook; vakıf-rights infographics (spot-checked Kıbrıs Press)",
+          "summary": {
+            "en": "EVKAF search 22 returned, ~17 dated 24 Dec: registry aggregators Kıbrıs Press 18:37 (spot-checked, headline settlement does not remove rights over foundation properties), Ada Raporu 20:10/20:30, Kayıt Kıbrıs 19:51, plus Ahbap 20:01/20:30, Gözcü 21:26, Olay 21:26 map of Abdullah Paşa/Lala Mustafa Paşa foundation lands, Ajans Cyprus 19:54, Türk Ajansı 22:40/22:42, Dış Gündem reel citing lawyer Ahilleas Dimitriadis €14m claim (attributed). Private-individual infographics excluded from URLs. Core version Havadis IG above; claims attributed, floor count.",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ: δήλωση EVKAF Βαρωσίων ενισχύεται τουρκικό Facebook, γραφικά δικαιωμάτων βακούφ.",
+            "tr": "DERLEYİCİ: EVKAF Maraş/Varosha açıklaması Türkçe Facebook'ta yayıldı, vakıf hakları grafikleri."
+          },
+          "urls": [
+            "https://facebook.com/61584870323829/posts/pfbid02jPZGQcMcRyUDDwDbHYoroT62gqZo1AQJXBEugEi35JEtbsqm8YfJbQrWcpBgPpD9l/",
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid0LqDkSdteAAmmD9miDv4Ds8UFcnrhKeXKMGAa7eJ6dAXFPYPwqizpTpL1ff257pDKl&id=61572359821641",
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid0F9jWXBrbGUophAS3QMfqSQdgsxehDW4DHnj5xqdutqn2s5x5S5JhDNZut61jzGU7l&id=100054539855703",
+            "https://www.facebook.com/gozcugazetesikibris/posts/pfbid0DkUsiQLGZPNVtgx1wqof2bpf7zdkvkzjqsmKFeKjieBjJjjTB3Gf9xiJDU3QEQV8l"
+          ],
+          "engagement": "mostly 0-2 likes/0-1 comments in search results",
+          "tags": [
+            "Varosha",
+            "EVKAF",
+            "property",
+            "aggregator"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Ahbap, Ada Raporu, Kanal T, Yorum Kıbrıs, Ajans Ada, Kıbrısın Sesi + ~19 others",
+          "time": "2026-12-24 10:45-17:09",
+          "title": "AGGREGATOR CLUSTER: Kişmir 'acquitted' wave on Turkish Facebook, press-freedom framing (spot-checked Ahbap)",
+          "summary": {
+            "en": "Kişmir search 50 returned, top-25 inspected all 24 Dec: Ahbap 10:52 (spot-checked, 360/44, vague insult/degradation concepts, not military offence, acquittal reported), Kalem Kıbrıs, Kıbrısın Sesi, Poyraz 'acquitted', registry aggregators Ada Raporu 10:59 and Kanal T 10:50, Yorum Kıbrıs, Ajans Ada, Bağımsızlık Yolu courthouse press event, Kanal Sim briefing reel. Private-individual reactions excluded. Core version Yenidüzen/BRT IG above; floor count.",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ: κύμα «αθώωσης» Kişmir τουρκικό Facebook, πλαίσιο ελευθερίας Τύπου.",
+            "tr": "DERLEYİCİ: Kişmir 'beraat' dalgası Türkçe Facebook'ta, basın özgürlüğü çerçevesi."
+          },
+          "urls": [
+            "https://facebook.com/61572216063742/posts/pfbid02QA5tSZVa4ozUwRMGnPJJrPLG8cJb2FPx1kaw2zwzs5zKkkrdhstAYzxye9UwESmPl/",
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid02otTcVYn6UDEfyV5ocWth7doz7L8yTbhVUQkrSfW31P2fV8tkLd9txEECtSEjRzpdl&id=61572359821641",
+            "https://www.facebook.com/kanalttelevizyonu/posts/pfbid0xmiN2xWwx25WRyVG6JXmE2Eit1vHu1jc11YKHi1MNVYmCbPeG4sejRQrhr42DTmFl",
+            "https://www.facebook.com/kibrisinsesicom/posts/pfbid02bsUqS84RcaWvEbYCvECg13ZwoXjqFMwBudmJBigDQFiAysdmMJrGmXc7NnKQEnh3l"
+          ],
+          "engagement": "Ahbap 360/44; others mostly 0-55 likes",
+          "tags": [
+            "Ali Kismir",
+            "press freedom",
+            "aggregator",
+            "court"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Kıbrıs Haber Merkezi, Zirve Kıbrıs, Patronlar Dünyası, Hup Media + Greek graphic/fan pages",
+          "time": "2026-12-24 16:44-22:37",
+          "title": "AGGREGATOR CLUSTER: Akrotiri alert amplified in Turkish and Greek graphic pages, 'air attack on south Cyprus' framing in some (spot-checked, framing attributed)",
+          "summary": {
+            "en": "Akrotiri search 38 returned, top-25 inspected: Kıbrıs Haber Merkezi 17:08 (spot-checked, 21/8, caption warning at British base source calls Ağrotur, suspicious object, shelter call; graphic adds 'air attack on south Cyprus' claim not supported by official captions), Zirve Kıbrıs 17:22, Patronlar reel 17:20, Hup Media 17:23, CyprusFlash reel 17:00 (130/2), plus ~12 Greek fan/graphic pages 18:02-18:58 relaying alert and German news reel 22:37. Private individuals excluded. Core version GC media IG above; floor count.",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ: συναγερμός Ακρωτηρίου ενισχύεται, πλαίσιο «αεροπορικής επίθεσης» σε ορισμένα (αποδίδεται).",
+            "tr": "DERLEYİCİ: Ağrotur/Akrotiri alarmı yayıldı, bazılarında 'hava saldırısı' çerçevesi (atfedilmiştir)."
+          },
+          "urls": [
+            "https://facebook.com/61553656058258/posts/pfbid034TREgpoV6yUKiY15qt9gxt5tzuJQjJvGSeKT4GxgiRcPj3acru3dakDRAtGMSBfYl/",
+            "https://www.facebook.com/zirvekibris/posts/pfbid02asbiYi3saQi6QXjKRj1RTH64fE2mhBiMCzXEqZwLd9cfZEc8Kvo9ZQtxTHUXkBosl",
+            "https://www.facebook.com/reel/1688889146299355/",
+            "https://www.facebook.com/reel/1534744071874090/"
+          ],
+          "engagement": "21/8; 5/0; 2/0; 130/2",
+          "tags": [
+            "Akrotiri",
+            "British Bases",
+            "security",
+            "aggregator"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "label": "Wednesday 23 December 2026",
