@@ -1,6 +1,370 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "days": [
+    {
+      "date": "2026-12-25",
+      "label": "Friday 25 December 2026",
+      "context": "Social volume fell on Christmas Day and tracked the press: Christodoulides', EDEK and Cyprus Greens Christmas messages and a Politis note questioning continued UN engagement on the Greek Cypriot side, the Büyük Han pre-1974 memories feature, and Charis's own Day 13 post (own output). Turkish Cypriot core was led by the CTP–TDP coalition approval, Müftüzade on missing persons, Yenidüzen's 'Journalism won!' Kişmir front page, Diyalog's Akrotiri-alarm front page and BRT's 63rd anniversary; aggregator waves carried the coalition (~25 posts) and Evkaf/Varosha, with a ΔΡΑΣΙΣ-ΚΕΣ carousel amplifying Archbishop Georgios against dialogue (his terms). Policypress and Neophytos Loizides silent/not surfaced. Counts: 14 entries (6 GC incl. 1 own-page and 1 aggregator, 7 TC incl. 2 aggregator clusters, 1 INTL; core 11 incl. own-page, aggregator 3), Facebook/Instagram only.",
+      "counts": {
+        "GC": 6,
+        "TC": 7,
+        "INTL": 1,
+        "total": 14
+      },
+      "items": [
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook+Instagram",
+          "account": "Κυπριακή Κυβέρνηση - Cyprus Government (FB) + @politistothepoint",
+          "time": "2026-12-25 09:48; 17:32",
+          "title": "President Christodoulides Christmas message: great effort for liberation and reunification of homeland continues (its terms)",
+          "summary": {
+            "en": "Cyprus Government FB reel (spot-checked caption): Christmas to bring love, solidarity and hope, health and peace to every family; President and government working responsibly so progress benefits citizens/households and new generation; 'with same faith continues the great effort for the liberation and reunification of our homeland' (terms attributed). Politis to the point IG relays same message (love, solidarity, hope, health, peace). No @nikoschristodoulides IG post 25 Dec; non-registry @phkarsera family greeting excluded as personal.",
+            "el": "Χριστουγεννιάτικο μήνυμα Χριστοδουλίδη: συνεχίζεται η μεγάλη προσπάθεια για απελευθέρωση και επανένωση (όροι του).",
+            "tr": "Hristodulidis Noel mesajı: kurtuluş ve yeniden birleşme için büyük çaba sürüyor (kendi terimleri)."
+          },
+          "urls": [
+            "https://www.facebook.com/reel/5043117925915292/",
+            "https://www.instagram.com/p/DhYG06yng5k/"
+          ],
+          "engagement": "FB 250 likes/27-29 comments (search/post-read); Politis IG 11/0",
+          "tags": [
+            "Christodoulides",
+            "Christmas message",
+            "liberation",
+            "reunification"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@edek1969 + @cyprusgreens",
+          "time": "2026-12-25 00:01; 06:00; 10:30",
+          "title": "EDEK and Cyprus Greens Christmas messages: free homeland rid of occupation; free united peaceful Cyprus without discrimination (their terms)",
+          "summary": {
+            "en": "EDEK reel (full caption): hope for fairer society/Europe and Cyprus using EU-family position for all citizens; new efforts to solve Cyprus problem keep alive expectation of free homeland rid of occupation (terms attributed); new page in party history. Greens president reel 00:01 (transcript checked): peace for children of war in Gaza/Ukraine/Yemen/Sudan, 'years many and free'; Greens statement 06:00 wishes whole Cypriot people Christmas, thoughts with refugees/war victims, homeland freed from Turkish occupation and division, all residents in free, united, peaceful Cyprus without racial/national/religious discrimination (terms attributed).",
+            "el": "Χριστουγεννιάτικα μηνύματα ΕΔΕΚ και Πρασίνων: ελεύθερη πατρίδα· ελεύθερη ενωμένη ειρηνική Κύπρος (όροι τους).",
+            "tr": "EDEK ve Yeşiller Noel mesajları: özgür vatan; özgür birleşik barışçıl Kıbrıs (kendi terimleri)."
+          },
+          "urls": [
+            "https://www.instagram.com/reel/DhXWiHatAWi/",
+            "https://www.instagram.com/reel/DhWOlPAhTre/",
+            "https://www.instagram.com/p/DhW3ofZiE4B/"
+          ],
+          "engagement": "EDEK 128/0; Greens reel 20/2, post 11/0",
+          "tags": [
+            "EDEK",
+            "Cyprus Greens",
+            "Christmas message",
+            "occupation",
+            "reunification"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@politistothepoint",
+          "time": "2026-12-25 20:14",
+          "title": "Politis to the point: future of Cyprus problem increasingly uncertain, serious questions whether UN will remain actively engaged (headline-level)",
+          "summary": {
+            "en": "Headline-level IG promo only: future of Cyprus problem increasingly uncertain, serious questions over whether UN will remain actively engaged; full article via link in bio, not retrieved here. No UNFICYP/@un.cyprus post surfaced 25 Dec.",
+            "el": "Politis to the point: μέλλον Κυπριακού αβέβαιο, ερωτήματα για ενεργή εμπλοκή ΟΗΕ (επίπεδο τίτλου).",
+            "tr": "Politis to the point: Kıbrıs sorununun geleceği belirsiz, BM'nin aktif katılımı sorgulanıyor (başlık düzeyinde)."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhYZaNqGto1/"
+          ],
+          "engagement": "1 like/0 comments",
+          "tags": [
+            "Cyprus problem",
+            "UN",
+            "UNFICYP",
+            "negotiations"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram+Facebook",
+          "account": "@politistothepoint / Politis to the point (FB)",
+          "time": "2026-12-25 12:46; 18:58",
+          "title": "Bicommunal group at Büyük Han recalls Christmas traditions and everyday life in two communities before 1974",
+          "summary": {
+            "en": "Politis to the point FB (spot-checked, OCR headline 'Greek Cypriots and Turkish Cypriots Recall Christmas Traditions Before 1974') and IG same caption: at Büyük Han, members of a bicommunal group share memories of festive meals, customs and everyday life in the two communities before 1974.",
+            "el": "Δικοινοτική ομάδα στο Büyük Han θυμάται χριστουγεννιάτικες παραδόσεις πριν το 1974.",
+            "tr": "Büyük Han'da iki toplumlu grup 1974 öncesi Noel geleneklerini hatırlıyor."
+          },
+          "urls": [
+            "https://www.facebook.com/politistothepoint/posts/pfbid033M6QDTGEJ3BhEqrSim6xnihHCJ2yKjKvbAYuM7cF5rEDsrxmUHSyUr9wnYEEKVRyl",
+            "https://www.instagram.com/p/DhYQsm-DIsv/"
+          ],
+          "engagement": "FB 29 likes/13 comments (search); IG 203/1",
+          "tags": [
+            "bicommunal",
+            "Büyük Han",
+            "Christmas",
+            "memory",
+            "pre-1974"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Έρευνες για Δικοινοτικές Σχέσεις 2007-σήμερα/Bicommunal Research 2007-today (own Page)",
+          "time": "2026-12-25 09:00; 13:00; 18:00",
+          "title": "OWN-PAGE Day 13: Leaders can tweet a bridge (with Christiana Karayianni)",
+          "summary": {
+            "en": "Day 13 of research series published main Page only, no cross-posts surfaced on other managed Pages: EN 09:00, EL 13:00, TR 18:00 Nicosia. Anastasiades and Akıncı Twitter use 30 Apr 2015-31 Oct 2016 as peace process intensified; both developed pro-peace discourses; posts created parasocial/vicarious contact, 'bridging' leadership. Own output, not external coverage. Day 14 EN (26 Dec) not in covered day.",
+            "el": "Δική μας σελίδα Ημέρα 13: Οι ηγέτες μπορούν να χτίσουν γέφυρα με tweet (με Christiana Karayianni) — δικό μας προϊόν.",
+            "tr": "Kendi sayfamız Gün 13: Liderler tweet ile köprü kurabilir (Christiana Karayianni ile) — kendi ürünümüz."
+          },
+          "urls": [
+            "https://facebook.com/100063518044132/posts/pfbid0G7YMSTSjBbDpun6bk8Q27aL75HDnpWcwBtPfagwkfoUnxW9XKLEtQLE3EMQUTSb4l/",
+            "https://facebook.com/100063518044132/posts/pfbid0yngscsMSwqTxZiGF2Fm8jvj1ZQ2v5txAt94FHezpC9CPMStVjvAPv3NWUCx1nKRXl/",
+            "https://facebook.com/100063518044132/posts/pfbid02rwP3WLjC7EA2WkoCQRu5PGe9w8fTv2vvMR4nKZ59eWVCX8R9ejjVqLanZvVjZpsFl/"
+          ],
+          "engagement": "views EN17 EL20 TR5; engagements 1/3/1",
+          "tags": [
+            "own-page",
+            "research series",
+            "Day 13",
+            "leaders",
+            "social media",
+            "contact"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@cumhuriyetciturkpartisi + @toplumcudemokrasipartisi + @kibris.gazetesi + @havadiskibris + @brt_haber",
+          "time": "2026-12-25 19:36-21:55",
+          "title": "CTP-TDP coalition approved by both party councils: cabinet to Erhürman 29 Dec, programme 4 Jan, confidence vote 9 Jan; TDP deputy premiership + 2 ministries",
+          "summary": {
+            "en": "Evening cluster (~15 IG posts): CTP and TDP party councils met ~19:15-19:20, approved coalition protocol/task distribution. İncirli: party council approved CTP-TDP coalition government, 'government of all our people', close cooperation/solidarity/mutual respect; premiership + 8 ministries CTP, 2 TDP; cabinet presented to President Erhürman 29 Dec, ministers start same day, programme read 4 Jan, debated 7 Jan, confidence vote 9 Jan. Çeler/TDP: deputy premiership, Labour/Social Security, Culture/Environment/Climate; responsibility under 2030 vision. Havadis: agreement in 32 hours, CTP ministers all MPs. Institution titles attributed, no recognition implied.",
+            "el": "Συνασπισμός CTP–TDP εγκρίθηκε από τα συμβούλια: υπουργικό στον Ερχιουρμάν 29 Δεκεμβρίου, ψήφος εμπιστοσύνης 9 Ιανουαρίου.",
+            "tr": "CTP–TDP koalisyonu meclislerce onaylandı: kabine 29 Aralık'ta Erhürman'a, güvenoyu 9 Ocak'ta."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhYgMjXireB/",
+            "https://www.instagram.com/p/DhYk9RZl2Wz/",
+            "https://www.instagram.com/p/DhYdphRDd2c/",
+            "https://www.instagram.com/p/DhYeKUWKdvj/",
+            "https://www.instagram.com/p/DhYifjCKYGV/",
+            "https://www.instagram.com/p/DhYjqliKBb5/"
+          ],
+          "engagement": "CTP 121/1; TDP 75/0; Kıbrıs 53-114; Havadis 1-17; BRT 0",
+          "tags": [
+            "CTP",
+            "TDP",
+            "coalition",
+            "İncirli",
+            "Çeler",
+            "government formation"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@kibrisdetayhaber + @brt_haber",
+          "time": "2026-12-25 15:57; 16:36",
+          "title": "Müftüzade: missing-persons issue must not be politicised; official list 1,510 GC and 492 TC, 912 still missing; Lapta/Lapithos remains not to be identified before analyses",
+          "summary": {
+            "en": "CMP Turkish Cypriot member Hakkı Müftüzade to TAK (via Detay/BRT, full Detay caption): some Greek Cypriot politicians announce higher GC missing figures to press, using issue as political material, creating distrust between two peoples; issue wholly humanitarian, above politics. Official list agreed after long talks: 1,510 GC, 492 TC; excavations found 1,727, 1,090 identified/returned, 912 still missing (167 TC, 745 GC). On Lapta (Lapithos) remains reported in GC press as GC soldiers: sent to buffer-zone Anthropology Laboratory, sharing identities before anthropological/genetic analyses complete is wrong; CMP protects personal data. Place name EN Greek approved Lapithos; source form Lapta in caption.",
+            "el": "Müftüzade: αγνοούμενοι να μην πολιτικοποιούνται· 1.510 Ε/Κ και 492 Τ/Κ, 912 ακόμη αγνοούνται.",
+            "tr": "Müftüzade: kayıplar siyasete alet edilmemeli; 1.510 Rum ve 492 Türk, 912 hâlâ kayıp."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhX8Ayvm4cy/",
+            "https://www.instagram.com/p/DhYAeWmle9v/"
+          ],
+          "engagement": "0/0 both",
+          "tags": [
+            "missing persons",
+            "CMP",
+            "Müftüzade",
+            "Lapithos",
+            "TAK"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@yeniduzen",
+          "time": "2026-12-25 07:00",
+          "title": "Yenidüzen front page: 'Journalism won!' — Kişmir Constitutional Court ruling celebrated (front-page image, media-understanding)",
+          "summary": {
+            "en": "Empty-caption front page checked via media-understanding: main headline 'Gazetecilik kazandı!' (Journalism won!), Constitutional Court decision favouring journalist Ali Kişmir, who faced 10-year prison demand over 2020 column, legal figures/union leaders celebrating as press-freedom victory, group photo of journalists/supporters. Top banner cost-of-living/credit-card debt excluded.",
+            "el": "Πρωτοσέλιδο Yenidüzen: «Η δημοσιογραφία νίκησε!» για απόφαση Kişmir.",
+            "tr": "Yenidüzen manşeti: Kişmir kararı için 'Gazetecilik kazandı!'"
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhW-f1TMDtR/"
+          ],
+          "engagement": "9 likes/0 comments",
+          "tags": [
+            "Kişmir",
+            "press freedom",
+            "Yenidüzen",
+            "front page"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@diyalog_gazetesi",
+          "time": "2026-12-25 10:21",
+          "title": "Diyalog front page: 'Attack alarm' at Akrotiri; also Varosha property-sales lawyer comments and Evkaf statement (front-page image, media-understanding)",
+          "summary": {
+            "en": "Empty-caption front page checked via media-understanding: dominant 'Saldırı alarmı' — unidentified object over Akrotiri (source Ağrotur) triggered British base defence systems, residents told to shelters, object left, alarm lifted. Other front-page items: 24 Dec Kumsal commemoration, Turkey S-400/F-35 item, lawyer comments on property sales in Varosha (source Maraş) and Evkaf administration statement. Detail beyond front page not retrieved.",
+            "el": "Πρωτοσέλιδο Diyalog: συναγερμός Ακρωτηρίου· Βαρώσια/Evkaf.",
+            "tr": "Diyalog manşeti: Ağrotur/Akrotiri alarmı; Maraş/Varosha/Evkaf."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhXVjYDS4s0/"
+          ],
+          "engagement": "4 likes/0 comments",
+          "tags": [
+            "Akrotiri",
+            "Diyalog",
+            "front page",
+            "Varosha",
+            "Evkaf"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@brt_haber + @kktccb",
+          "time": "2026-12-25 11:16-17:47",
+          "title": "BRT 63rd anniversary: Erhürman calls BRTK voice/memory/common value of Turkish Cypriot people; Küçük Kaymaklı/Hüseyin Ruso and martyrs commemorations (their terms)",
+          "summary": {
+            "en": "BRT founded 25 Dec 1963 to make Turkish Cypriot people's voice heard (its terms), special broadcast/reception. Erhürman message: BRTK is voice, memory and common value of Turkish Cypriot people. BRT reel: Küçük Kaymaklı fallen and Hüseyin Ruso commemorated in two ceremonies. @kktccb carousel: Erhürman attended Martyrs Commemoration Special Programme. Titles/terms attributed, no recognition implied. Erhürman Kyrenia (source Girne) market post 10:18 excluded as routine.",
+            "el": "63 χρόνια BRT: Ερχιουρμάν για φωνή/μνήμη Τ/Κ λαού· μνημόσυνα.",
+            "tr": "BRT 63. yıl: Erhürman BRTK'yi Kıbrıs Türk halkının sesi/hafızası saydı; anmalar."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhXbyOvl9D-/",
+            "https://www.instagram.com/p/DhXcYwElx-_",
+            "https://www.instagram.com/reel/DhX1PwFI3pt/",
+            "https://www.instagram.com/reel/DhXoFT5k7-o/",
+            "https://www.instagram.com/p/DhYInTQiFqC/"
+          ],
+          "engagement": "BRT 0-1; kktccb 69/0",
+          "tags": [
+            "BRT",
+            "Erhürman",
+            "commemoration",
+            "1963"
+          ]
+        },
+        {
+          "community": "INTL",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@ahdrcy",
+          "time": "2026-12-25 12:00; 19:00",
+          "title": "AHDR peace-education reels: Zühal Mustafaoğulları on Imagine programme; Marios Antoniou on harmony and future generations",
+          "summary": {
+            "en": "AHDR: teacher Zühal Mustafaoğulları shares Imagine programme experience, peace education challenging prejudices/critical thinking; Marios Antoniou on peace education, living in harmony with others/nature, well-being of future generations.",
+            "el": "AHDR: βίντεο εκπαίδευσης ειρήνης, Mustafaoğulları και Antoniou.",
+            "tr": "AHDR barış eğitimi videoları: Mustafaoğulları ve Antoniou."
+          },
+          "urls": [
+            "https://www.instagram.com/reel/DhXg2wch0Xv/",
+            "https://www.instagram.com/reel/DhYQ-yEhuKO/"
+          ],
+          "engagement": "38/3; 41/1",
+          "tags": [
+            "AHDR",
+            "peace education",
+            "Imagine"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Ada Telgraf, Ahbap, Gözcü, Dost Haber, Kıbrıs Ne Haber + ~20 other graphic outlets",
+          "time": "2026-12-25 09:33-22:22",
+          "title": "AGGREGATOR CLUSTER: CTP-TDP coalition agreement/approval wave across Turkish Facebook (search sample 32, ~25 dated 25 Dec)",
+          "summary": {
+            "en": "FB Turkish targeted search returned 32 (mixed 25-26 Dec), ~25 dated 25 Dec local, all coalition graphics/videos: morning agreement, evening party-council approval, 8+2 ministries, İncirli/Çeler press conferences. Lower-weight tier; core IG item above is primary. Group posts excluded from urls.",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ: κύμα έγκρισης συνασπισμού CTP–TDP στο τουρκικό Facebook (~25 αναρτήσεις).",
+            "tr": "DERLEYİCİ: CTP–TDP koalisyon onayı dalgası Türkçe Facebook'ta (~25 paylaşım)."
+          },
+          "urls": [
+            "https://www.facebook.com/AdaTelgraf/posts/pfbid027h3TFTyZKGkuKvEGfWbpHhjn1ASV9LPfWYHy5zfCPdAzZ4fp28KSY6CutqAi4fVql",
+            "https://www.facebook.com/gozcugazetesikibris/posts/pfbid0KyCjzHW4eFGfPVHnZaGcgF5LY7Nus1HGdKYRwonFxj9dVMJhRbesrfQZDXxMUHfbl",
+            "https://www.facebook.com/dosthaber/posts/pfbid0tNP5ubE56ekn1huDaS9MUCX4FHo4DeQ5br86vWR6JPLdkVZ8rRQvZ5mcFhhLoX96l"
+          ],
+          "engagement": "Ada Telgraf 32/3; Gözcü 1; Dost 2",
+          "tags": [
+            "aggregator",
+            "CTP",
+            "TDP",
+            "coalition"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Vakit Kıbrıs, Npnhaber, Türk Ajansı + others",
+          "time": "2026-12-25 08:35-11:05",
+          "title": "AGGREGATOR CLUSTER: Evkaf Varosha statement continues on Turkish Facebook 25 Dec (Vakit Kıbrıs reel spot-checked)",
+          "summary": {
+            "en": "Vakit Kıbrıs reel spot-checked (caption+transcript): Evkaf joined debate on foundation properties in fenced Varosha; €14m settlement/transfer of apart-hotel does not extinguish foundations' historical/legal rights, Evkaf not party to agreement, rejects waiver interpretations, foundation law cannot be ignored in Varosha's future, all legal rights reserved island-wide (attributed). Npnhaber/Türk Ajansı Varosha graphics same morning. Most Evkaf wave was 24 Dec; 25 Dec is continuation, floor not census.",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ: δήλωση Evkaf για Βαρώσια συνεχίζεται στο τουρκικό Facebook.",
+            "tr": "DERLEYİCİ: EVKAF Maraş/Varosha açıklaması Türkçe Facebook'ta sürüyor."
+          },
+          "urls": [
+            "https://www.facebook.com/reel/2302350656980099/",
+            "https://www.facebook.com/npnhaber/posts/pfbid0KtQ39NHynzpMG8GUY7zQnohianTnixQXEYkGZFvuGvmfkFxR9Tim986c9SynMseYl",
+            "https://www.facebook.com/turkajansiresmi/posts/pfbid02eaY8i4AjNet4UqXzYgYvU3fwseDKuBtu2yrtU6FnrhMEzVSkUfHzXPkHrqbUHRzl"
+          ],
+          "engagement": "Vakit 13 likes/3 comments",
+          "tags": [
+            "aggregator",
+            "Varosha",
+            "Evkaf",
+            "property"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "ΔΡΑΣΙΣ - ΚΕΣ",
+          "time": "2026-12-25 17:25",
+          "title": "ΔΡΑΣΙΣ-ΚΕΣ carousel quotes Archbishop Georgios: dialogue useless, exhausted in crossings discussion, frame as invasion/occupation (its terms, OCR spot-check)",
+          "summary": {
+            "en": "Greek search surfaced carousel over Kyrenia range flags; post-read OCR quotes Archbishop Georgios: Turkey sets policy by long-term plans not concessions, history teaches continuous concessions never paid; dialogue now useless to Turks who got what they wanted in talks, exhausting GC side in crossings-opening discussion; 'only option dialogue' makes GC hostages; programme struggle soberly, frame issue as invasion and occupation (terms attributed). Graphic/quote page, lower weight; date of quoted statements not shown.",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ ΔΡΑΣΙΣ-ΚΕΣ: Αρχιεπίσκοπος Γεώργιος κατά διαλόγου/οδοφραγμάτων (όροι του).",
+            "tr": "DERLEYİCİ ΔΡΑΣΙΣ-ΚΕΣ: Başpiskopos Georgios diyalog/geçişlere karşı (kendi terimleri)."
+          },
+          "urls": [
+            "https://www.facebook.com/drasiskes68/posts/pfbid0UwNSrMfWdVfWigfqEVeP7uDKqnWYmszLDckCvsSnPnCte2FmL1mdBARR1wXAni2Zl"
+          ],
+          "engagement": "10 likes",
+          "tags": [
+            "aggregator",
+            "Archbishop Georgios",
+            "dialogue",
+            "crossings",
+            "occupation"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "label": "Thursday 24 December 2026",
