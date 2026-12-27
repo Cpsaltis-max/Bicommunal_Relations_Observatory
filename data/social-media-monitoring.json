@@ -1,6 +1,213 @@
 {
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "days": [
+    {
+      "date": "2026-12-26",
+      "label": "Saturday 26 December 2026",
+      "context": "Social volume stayed low and tracked the coalition story: ink.com framed the CTP–TDP deal as the first time since 2019 that the Turkish Cypriot leader and administration head both back federation (its framing), Yenidüzen's front page declared 'the new era begins', CTP marked its 56th anniversary, and a Turkish Facebook aggregator wave (~15 posts) carried the coalition timetable. Havadis relayed the Akrotiri all-clear, AHDR posted peace-education student reels, a Yeniçağ aggregator clip put a rough €117bn cost on 'buying Varosha' (unconfirmed), and Charis's own Day 14 post closed the research series (own output). Policypress and Neophytos Loizides silent/not surfaced as posters. Counts: 8 entries (2 GC incl. 1 own-page, 5 TC incl. 2 aggregator clusters, 1 INTL; core 6 incl. own-page, aggregator 2), Facebook/Instagram only.",
+      "counts": {
+        "GC": 2,
+        "TC": 5,
+        "INTL": 1,
+        "total": 8
+      },
+      "items": [
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "ink.com",
+          "time": "2026-12-26 15:26",
+          "title": "ink.com: CTP-TDP seal coalition deal under İncirli backing federal Cyprus solution; first time since 2019 TC leader and administration head both back federation (its framing)",
+          "summary": {
+            "en": "Spot-checked caption: coalition gives Sıla Usar İncirli incoming administration 28 of 50 seats in 'occupied areas' (its term); if she takes office as expected, first time since 2019 Turkish Cypriot leader and head of administration both back federation; Tufan Erhürman remains responsible for Cyprus negotiations. Link in first comment not retrieved.",
+            "el": "ink.com: συνασπισμός CTP–TDP υπό την İncirli υπέρ ομοσπονδιακής λύσης· πρώτη φορά από το 2019 ηγέτης και επικεφαλής διοίκησης υπέρ ομοσπονδίας (πλαίσιό του).",
+            "tr": "ink.com: İncirli liderliğinde CTP–TDP koalisyonu federal çözümü destekliyor; 2019'dan beri ilk kez lider ve yönetim başkanı federasyondan yana (kendi çerçevesi)."
+          },
+          "urls": [
+            "https://www.facebook.com/ink.com.english/posts/pfbid0CvDEpXfBjtHsJ8zAnYJT89LEixsyEQm9hKBmPzX5UJHPBGX7bZn2VAEK2j33Bq11l"
+          ],
+          "engagement": "63 likes/77 comments (search); 14 comments post-read",
+          "tags": [
+            "CTP",
+            "TDP",
+            "coalition",
+            "federation",
+            "İncirli",
+            "Erhürman"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Έρευνες για Δικοινοτικές Σχέσεις 2007-σήμερα/Bicommunal Research 2007-today (own Page)",
+          "time": "2026-12-26 09:00; 13:00; 18:00",
+          "title": "OWN-PAGE Day 14: A zone of agreement exists (with Neophytos Loizides and colleagues)",
+          "summary": {
+            "en": "Day 14 research series main Page only, no cross-posts on other managed Pages: EN 09:00, EL 13:00, TR 18:00 Nicosia. Conjoint survey experiment across both communities: citizens judged whole settlement packages varying security, power-sharing, internally displaced provisions, federal courts, territorial readjustments; contrary to conventional wisdom a zone of possible agreement exists in public opinion, overlap in what both sides can accept, not agreement on ready plan. Own output, not external coverage.",
+            "el": "Δική μας σελίδα Ημέρα 14: Υπάρχει ζώνη συμφωνίας (με Neophytos Loizides και συνεργάτες) — δικό μας προϊόν.",
+            "tr": "Kendi sayfamız Gün 14: Bir anlaşma alanı var (Neophytos Loizides ve meslektaşlarıyla) — kendi ürünümüz."
+          },
+          "urls": [
+            "https://facebook.com/100063518044132/posts/pfbid02EQhsy49dR4uj6JwzcxxPRPHt7yoCJHPHLVFgAaWxmL4NCiienBrdTgpR6eBMqFjol/",
+            "https://facebook.com/100063518044132/posts/pfbid0EcW2nAZT7W3wHJg4gSRcbRzPzqWBivLBhnvHqyHskaw61Q56FvvJg9ob5oYrsJyCl/",
+            "https://facebook.com/100063518044132/posts/pfbid02QEzzyPNjMxdueC3X7zYm9CaK3emEvXfYHf2XH4i6cAHBhyK2hjEvSWhqLTXJPf7il/"
+          ],
+          "engagement": "views EN8 EL9 TR4; engagements 1/1/1",
+          "tags": [
+            "own-page",
+            "research series",
+            "Day 14",
+            "zone of agreement",
+            "conjoint",
+            "Loizides"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@yeniduzen + @diyalog_gazetesi",
+          "time": "2026-12-26 07:00; 11:17",
+          "title": "Yenidüzen front page: 'And the new era begins' — CTP-TDP assemblies approved coalition, confidence vote 9 Jan; Diyalog front page notes CTP 8 / TDP 2 ministries",
+          "summary": {
+            "en": "Empty-caption front pages checked via media-understanding. Yenidüzen 26 Dec lead: CTP and TDP party assemblies approved coalition government, ministerial allocations, confidence vote 9 Jan. Diyalog 26 Dec lead was Republic of Cyprus ID/citizenship fraud investigation (211 victims, crime, excluded as lead); smaller front-page item: CTP 8 ministries, TDP 2 after coalition talks. Institution titles attributed, no recognition implied.",
+            "el": "Πρωτοσέλιδο Yenidüzen: «Και η νέα εποχή αρχίζει»· συνασπισμός CTP–TDP, ψήφος εμπιστοσύνης 9 Ιανουαρίου· Diyalog: CTP 8 / TDP 2 υπουργεία.",
+            "tr": "Yenidüzen manşeti: 'Ve yeni dönem başlıyor'; CTP–TDP koalisyonu, güvenoyu 9 Ocak; Diyalog: CTP 8 / TDP 2 bakanlık."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhZjTZqilv5/",
+            "https://www.instagram.com/p/DhaAuvAykSN/"
+          ],
+          "engagement": "Yenidüzen 21/0; Diyalog 5/0",
+          "tags": [
+            "CTP",
+            "TDP",
+            "coalition",
+            "front page",
+            "government formation"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@cumhuriyetciturkpartisi",
+          "time": "2026-12-26 10:42",
+          "title": "CTP 56th anniversary: 56 years standing for labour, equality, peace and democracy in these lands (its terms)",
+          "summary": {
+            "en": "CTP founding anniversary reception invitation: for 56 years beside labour, equality, peace and democracy; multiplying struggle, solidarity and hope beyond half century; honour to stand side by side for bright tomorrows of homeland (terms attributed).",
+            "el": "56 χρόνια CTP: εργασία, ισότητα, ειρήνη, δημοκρατία (όροι του).",
+            "tr": "CTP 56. yıl: emek, eşitlik, barış, demokrasi (kendi terimleri)."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhZ8wAFgLxC/"
+          ],
+          "engagement": "53 likes/0 comments",
+          "tags": [
+            "CTP",
+            "anniversary",
+            "peace",
+            "democracy"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@havadiskibris",
+          "time": "2026-12-26 16:58",
+          "title": "Havadis: Akrotiri alarm calmed after British Bases and Greek Cypriot administration 'no need to worry' confirmation; object likely weather balloon",
+          "summary": {
+            "en": "Full caption citing SigmaLive/RİK via GC press: after alarm over suspicious object in Akrotiri British Bases area (source Ağrotur), both British Bases and 'Rum Yönetimi' (its term) confirmed no need to worry, residents spent Christmas calmly; object not attack vehicle/drone, likely meteorological balloon; RİK radar: 100km from Cyprus, 10,000m, low speed toward Lebanon.",
+            "el": "Havadis: συναγερμός Ακρωτηρίου έληξε· αντικείμενο πιθανώς μετεωρολογικό μπαλόνι.",
+            "tr": "Havadis: Akrotiri alarmı sona erdi; nesne muhtemelen meteoroloji balonu."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dhan0lKlaJ_/"
+          ],
+          "engagement": "2 likes/0 comments",
+          "tags": [
+            "Akrotiri",
+            "British Bases",
+            "alarm",
+            "security"
+          ]
+        },
+        {
+          "community": "INTL",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@ahdrcy",
+          "time": "2026-12-26 13:00; 17:00",
+          "title": "AHDR peace-education reels: students Tuğra Vurana and Nikolas Beys on what peace education means",
+          "summary": {
+            "en": "AHDR: Tuğra Vurana and Nikolas Beys share perspectives on what peace education means to students.",
+            "el": "AHDR: βίντεο εκπαίδευσης ειρήνης, Tuğra Vurana και Nikolas Beys.",
+            "tr": "AHDR barış eğitimi videoları: Tuğra Vurana ve Nikolas Beys."
+          },
+          "urls": [
+            "https://www.instagram.com/reel/DhaMhtdhvdc/",
+            "https://www.instagram.com/reel/DhaoBQgBCnE/"
+          ],
+          "engagement": "291/12; 25/0",
+          "tags": [
+            "AHDR",
+            "peace education",
+            "students"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Dost Haber, Kıbrıs Milletvekilleri, Zirve Kıbrıs, Numedya24, Npnhaber + ~15 other graphic outlets",
+          "time": "2026-12-26 01:45-20:54",
+          "title": "AGGREGATOR CLUSTER: CTP-TDP coalition deal wave continues across Turkish Facebook 26 Dec (search sample, Dost Haber spot-checked)",
+          "summary": {
+            "en": "FB Turkish search 50 mixed 25-27 Dec, ~15 dated 26 Dec local coalition graphics/videos (group/private excluded from urls). Dost Haber spot-checked: after 6 Dec early election (its dating) CTP-TDP agreed coalition, authorised bodies approved protocol/task distribution 25 Dec, İncirli to present cabinet to Erhürman 29 Dec, CTP 25 + TDP 3 = 28/50 seats, programme 4 Jan, confidence vote 9 Jan. Lower-weight tier; core items above primary. Titles attributed, no recognition implied.",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ: κύμα συνασπισμού CTP–TDP στο τουρκικό Facebook συνεχίζεται (~15 αναρτήσεις).",
+            "tr": "DERLEYİCİ: CTP–TDP koalisyon dalgası Türkçe Facebook'ta sürüyor (~15 paylaşım)."
+          },
+          "urls": [
+            "https://www.facebook.com/dosthaber/posts/pfbid035tdwFjBxCb3VfCLy29YFv3wuf1ZLztVsXLYg9XQph58yXbZD53p2BECVrk5cTZSQl",
+            "https://www.facebook.com/reel/1037294948875457/",
+            "https://www.facebook.com/zirvekibris/posts/pfbid03xbBSEdWZJWUmWHvzsByFtkwLDm13RLZcyFSTb7K5c8V4huoJAKgNREbwBQCLBMTl"
+          ],
+          "engagement": "Dost Haber search no likes shown; Kıbrıs Milletvekilleri 270/50; Zirve 5/2",
+          "tags": [
+            "aggregator",
+            "CTP",
+            "TDP",
+            "coalition"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Yeniçağ Gazetesi (Yeniçağ Kıbrıs)",
+          "time": "2026-12-26 08:54",
+          "title": "AGGREGATOR: Yeniçağ clip puts rough cost of 'buying Varosha' at €117 billion (clip from 24 Dec programme, posted 26 Dec)",
+          "summary": {
+            "en": "Spot-checked reel caption/transcript: 'Maraş'ı satın almanın kaba hesabı: 117 milyar euro', clip from 24 Dec '15+ Dakikada Gündem', full on YouTube; transcript discusses €14m figure scaling to €117-117.5bn for everything in Varosha (source Maraş) assuming quick agreement, 'our budget can handle it'. Unconfirmed calculation, lower-weight tier, attributed.",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ Yeniçağ: πρόχειρο κόστος «αγοράς Βαρωσίων» €117 δισ. (απόσπασμα 24 Δεκ., ανεπιβεβαίωτο).",
+            "tr": "DERLEYİCİ Yeniçağ: 'Maraş/Varosha'yı satın alma' kaba hesabı 117 milyar euro (24 Aralık klibi, doğrulanmamış)."
+          },
+          "urls": [
+            "https://www.facebook.com/reel/2266693230859517/"
+          ],
+          "engagement": "3 likes/0 comments",
+          "tags": [
+            "aggregator",
+            "Varosha",
+            "property",
+            "Yeniçağ"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "label": "Friday 25 December 2026",

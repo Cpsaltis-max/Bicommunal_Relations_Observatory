@@ -1,6 +1,171 @@
 {
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "days": [
+    {
+      "date": "2026-12-26",
+      "label": "Saturday 26 December 2026",
+      "context": "Boxing Day turned on what the new Turkish Cypriot coalition means and on two Akrotiri stories. Greek Cypriot papers reported the CTP–TDP coalition agreement (28 of 50 seats, cabinet list to Erhürman on Monday), noting that the Turkish Cypriot leader and the incoming head of administration both favour a federal settlement for the first time since 2019 (their reporting); two Politis columns were sceptical about movement — Theodotou arguing crossings give an impression of process without negotiations, Pieridis that the EU card is being wasted as summit conclusions stay silent on the Cyprus issue (their views). Defence Minister Palmas told CNA the Akrotiri Christmas Eve alert was probably a weather balloon and the picture on Turkey's S-400 sale remains unclear. On the Turkish Cypriot side Erhürman inspected the agreed Ampelikou–Kampos crossing site during a Lefka visit, with no opening date announced, while Evkaf said it has mapped over 3,300 dönüms of foundation land inside the Akrotiri base area and will pursue its administration legally (its claims, no British or Republic of Cyprus response in the items surfaced). Counts: press 4 Greek Cypriot + 2 Turkish Cypriot merged entries.",
+      "counts": {
+        "GC": 4,
+        "TC": 2,
+        "total": 6
+      },
+      "items": [
+        {
+          "community": "GC",
+          "title": "GC press reports CTP–TDP coalition agreement in the north; Incirli to present cabinet list to Erhürman",
+          "date": "26 Dec 2026",
+          "source": "Politis, Philenews/Phileleftheros and SigmaLive, based on CNA (via press review and supplementary summary)",
+          "category": "News",
+          "actor": "Sıla Usar İncirli (CTP); Zeki Çeler (TDP); Tufan Erhürman",
+          "headline": "«CTP and TDP agree to form new 'government' in north» (supplementary English headline; original GC headlines not surfaced)",
+          "urls": [
+            "https://letsgo.cy/en/news/ctp-and-tdp-agree-to-form-new-government-in-north-6297",
+            "https://neziregurkan.com/2026/12/26/guney-kibrista-gundem-26-aralik-2026/"
+          ],
+          "summary": {
+            "en": "Greek Cypriot papers reported on 26 December, based on CNA, that the Republican Turkish Party (CTP) and the Communal Democracy Party (TDP) had agreed on Friday 25 December to form an administration in the north, after the 6 December elections in which CTP won 25 of 50 seats and TDP three. CTP leader Sıla Usar İncirli, expected to take the premiership in the Turkish Cypriot administration (titles as used by the sides, implying no recognition), said the aim was a long-lasting administration based on consensus rather than conflict and brotherhood rather than hostility, and was due to submit the cabinet composition to Turkish Cypriot leader Tufan Erhürman on Monday. The agreement aligns the incoming administration with Erhürman, both favouring a federal settlement, for the first time since 2019 according to wider reporting of the same announcement.",
+            "el": "Οι ελληνοκυπριακές εφημερίδες μετέδωσαν στις 26 Δεκεμβρίου, βάσει του ΚΥΠΕ, ότι το Ρεπουμπλικανικό Τουρκικό Κόμμα (CTP) και το Κόμμα Κοινοτικής Δημοκρατίας (TDP) συμφώνησαν την Παρασκευή 25 Δεκεμβρίου να σχηματίσουν διοίκηση στα κατεχόμενα, μετά τις εκλογές της 6ης Δεκεμβρίου στις οποίες το CTP κέρδισε 25 από τις 50 έδρες και το TDP τρεις. Η ηγέτιδα του CTP Σιλά Ουσάρ Ιντζιρλί, που αναμένεται να αναλάβει την «πρωθυπουργία» στην τουρκοκυπριακή διοίκηση (τίτλοι όπως χρησιμοποιούνται από τις πλευρές, χωρίς αναγνώριση), είπε ότι στόχος είναι μακροχρόνια διοίκηση βασισμένη στη συναίνεση και όχι στη σύγκρουση και στην αδελφοσύνη και όχι στην εχθρότητα, και επρόκειτο να υποβάλει τη σύνθεση του «υπουργικού συμβουλίου» στον Τουρκοκύπριο ηγέτη Τουφάν Ερχιουρμάν τη Δευτέρα. Η συμφωνία ευθυγραμμίζει την εισερχόμενη διοίκηση με τον Ερχιουρμάν, αμφότεροι υπέρ ομοσπονδιακής λύσης, για πρώτη φορά από το 2019 σύμφωνα με ευρύτερη κάλυψη της ίδιας ανακοίνωσης.",
+            "tr": "Kıbrıs Rum gazeteleri 26 Aralık'ta, Kıbrıs Haber Ajansı'na dayanarak, Cumhuriyetçi Türk Partisi (CTP) ile Toplumcu Demokrasi Partisi'nin (TDP), CTP'nin 25, TDP'nin üç sandalye kazandığı 6 Aralık seçimlerinin ardından 25 Aralık Cuma günü kuzeyde bir yönetim kurmak üzere anlaştığını aktardı. Kıbrıs Türk yönetiminde başbakanlığı üstlenmesi beklenen CTP lideri Sıla Usar İncirli (unvanlar tarafların kullandığı şekliyle, tanıma anlamına gelmez), hedefin çatışma yerine uzlaşmaya, düşmanlık yerine kardeşliğe dayanan uzun soluklu bir yönetim olduğunu söyledi ve kabine listesini pazartesi günü Kıbrıs Türk lideri Tufan Erhürman'a sunacaktı. Anlaşma, her ikisi de federal çözümü destekleyen yeni yönetimi Erhürman ile aynı çizgiye getiriyor; aynı duyuruya ilişkin geniş haberlere göre bu, 2019'dan bu yana ilk kez oluyor."
+          },
+          "tags": [
+            "CTP",
+            "TDP",
+            "Incirli",
+            "Erhurman",
+            "coalition",
+            "federal settlement"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Theodotou in Politis: process kept alive, substance at zero; crossings give impression of movement",
+          "date": "26 Dec 2026",
+          "source": "Politis (opinion column, via 26 Dec press review)",
+          "category": "Opinion",
+          "actor": "Dinos Theodotou",
+          "headline": "Original Politis headline not surfaced; press-review paraphrase: process alive, substance at zero",
+          "urls": [
+            "https://neziregurkan.com/2026/12/26/guney-kibrista-gundem-26-aralik-2026/"
+          ],
+          "summary": {
+            "en": "Politis columnist Dinos Theodotou argued, in a column carried in the 26 December press review, that President Nikos Christodoulides is keeping the Cyprus issue on life support by creating an artificial impression of movement. In his view the opening of four crossing points gives a feeling that the process continues while in substance there are no negotiations, and Christodoulides is gaining time until the 2028 elections while avoiding positions on hard issues such as rotating presidency and a positive Turkish Cypriot vote. For the Turkish Cypriot side, he wrote, the method is Erhürman's four points: direct trade, flights, international relations and an end to isolation, in the terms used by that side.",
+            "el": "Ο αρθρογράφος του «Πολίτη» Ντίνος Θεοδότου υποστήριξε, σε άρθρο που περιλαμβάνεται στην ανασκόπηση Τύπου της 26ης Δεκεμβρίου, ότι ο Πρόεδρος Νίκος Χριστοδουλίδης κρατά το Κυπριακό σε «αναπνευστήρα» δημιουργώντας τεχνητή εντύπωση κινητικότητας. Κατά την άποψή του, η διάνοιξη τεσσάρων οδοφραγμάτων δίνει αίσθηση ότι η διαδικασία συνεχίζεται ενώ στην ουσία δεν υπάρχουν διαπραγματεύσεις, και ο Χριστοδουλίδης κερδίζει χρόνο έως τις εκλογές του 2028 αποφεύγοντας θέσεις σε δύσκολα θέματα όπως η εκ περιτροπής προεδρία και η θετική τουρκοκυπριακή ψήφος. Για την τουρκοκυπριακή πλευρά, έγραψε, η μέθοδος είναι τα τέσσερα σημεία του Ερχιουρμάν: απευθείας εμπόριο, πτήσεις, διεθνείς σχέσεις και τέλος της απομόνωσης, με τους όρους που χρησιμοποιεί εκείνη η πλευρά.",
+            "tr": "Politis köşe yazarı Dinos Theodotou, 26 Aralık basın özetinde yer alan yazısında, Cumhurbaşkanı Nikos Christodoulides'in yapay bir hareketlilik izlenimi yaratarak Kıbrıs sorununu solunum cihazında tuttuğunu savundu. Ona göre dört geçiş noktasının açılması sürecin sürdüğü duygusunu verirken özde görüşme yok ve Christodoulides, dönüşümlü başkanlık ve Kıbrıs Türklerin olumlu oyu gibi zor konularda tavır almaktan kaçınarak 2028 seçimlerine kadar zaman kazanıyor. Kıbrıs Türk tarafı için yöntemin, o tarafın ifadeleriyle, Erhürman'ın dört maddesi olduğunu yazdı: doğrudan ticaret, uçuşlar, uluslararası ilişkiler ve izolasyonun sona ermesi."
+          },
+          "tags": [
+            "opinion",
+            "Theodotou",
+            "Christodoulides",
+            "crossings",
+            "negotiations",
+            "2028 elections"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Pieridis in Politis: EU card being wasted; summit conclusions silent on Cyprus issue",
+          "date": "26 Dec 2026",
+          "source": "Politis (opinion column, via 26 Dec press review)",
+          "category": "Opinion",
+          "actor": "Kyriakos Pieridis",
+          "headline": "Original Politis headline not surfaced; press-review paraphrase: the European card is being wasted",
+          "urls": [
+            "https://neziregurkan.com/2026/12/26/guney-kibrista-gundem-26-aralik-2026/"
+          ],
+          "summary": {
+            "en": "Politis columnist Kyriakos Pieridis wrote, in a column carried in the 26 December press review, that the EU summit conclusions made no explicit reference to the Cyprus issue and set no new condition. In his view, presenting the EU as a pressure tool, as he attributes to President Christodoulides, is not supported by the facts, and the European Commission special representative's mandate has also produced no result. He argued that Greek Cypriot leadership inaction is rendering the link between the Cyprus issue and EU–Turkey relations useless, while time works in Turkey's favour.",
+            "el": "Ο αρθρογράφος του «Πολίτη» Κυριάκος Πιερίδης έγραψε, σε άρθρο που περιλαμβάνεται στην ανασκόπηση Τύπου της 26ης Δεκεμβρίου, ότι στα συμπεράσματα της συνόδου της ΕΕ δεν έγινε ρητή αναφορά στο Κυπριακό ούτε τέθηκε νέος όρος. Κατά την άποψή του, η παρουσίαση της ΕΕ ως εργαλείου πίεσης, όπως την αποδίδει στον Πρόεδρο Χριστοδουλίδη, δεν στηρίζεται στα γεγονότα, και η εντολή του ειδικού εκπροσώπου της Ευρωπαϊκής Επιτροπής επίσης δεν απέδωσε αποτέλεσμα. Υποστήριξε ότι η αδράνεια της ελληνοκυπριακής ηγεσίας καθιστά άχρηστη τη σύνδεση του Κυπριακού με τις σχέσεις ΕΕ–Τουρκίας, ενώ ο χρόνος λειτουργεί υπέρ της Τουρκίας.",
+            "tr": "Politis köşe yazarı Kyriakos Pieridis, 26 Aralık basın özetinde yer alan yazısında, AB zirvesi sonuçlarında Kıbrıs sorununa açıkça değinilmediğini ve yeni bir koşul da konmadığını yazdı. Ona göre, Cumhurbaşkanı Christodoulides'e atfettiği AB'yi baskı aracı gibi gösterme tutumu gerçeklerle desteklenmiyor ve Avrupa Komisyonu özel temsilcisinin görevi de sonuç vermedi. Kıbrıs Rum liderliğinin hareketsizliğinin Kıbrıs sorunu ile AB–Türkiye ilişkileri arasındaki bağı işe yaramaz hâle getirdiğini, zamanın ise Türkiye'nin işine yaradığını savundu."
+          },
+          "tags": [
+            "opinion",
+            "Pieridis",
+            "EU",
+            "EU-Turkey relations",
+            "Christodoulides"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Palmas to CNA: Akrotiri Christmas Eve alert probably weather balloon; picture on Turkey's S-400 sale still unclear",
+          "date": "26 Dec 2026",
+          "source": "CNA interview reported by Philenews/Phileleftheros, Politis, SigmaLive and Cyprus Mail (via press review and supplementary summaries)",
+          "category": "Statement",
+          "actor": "Vasilis Palmas, Defence Minister",
+          "headline": "«Weather balloon likely behind Christmas Eve alert at Akrotiri» (supplementary English headline; original GC headlines not surfaced)",
+          "urls": [
+            "https://letsgo.cy/en/news/weather-balloon-likely-behind-christmas-eve-alert-at-akrotiri-6292",
+            "https://cynews.cc/cyprus-defence-minister-vasilis-palmas-turkey-s-400-sale-unclear/",
+            "https://neziregurkan.com/2026/12/26/guney-kibrista-gundem-26-aralik-2026/"
+          ],
+          "summary": {
+            "en": "Defence Minister Vasilis Palmas told CNA on 26 December that the Christmas Eve alert at the British bases in Akrotiri was most likely triggered by a meteorological balloon about 100 kilometres from Cyprus moving towards Lebanon, that British and Cypriot authorities had both mobilised, and that the incident had ended with no danger to Cyprus, whose readiness he described as high. In the same interview he said the picture on Turkey's Russian-made S-400 systems remained unclear: Ankara says a deal to relinquish them has been concluded while Indonesia, named in reports as buyer, denies any agreement or transfer, so waiting was more prudent given legal and political complexity. GC reporting noted removal of the systems could open the way to Turkey acquiring at least 40 US F-35s, a link presented in press reporting rather than as a Palmas claim.",
+            "el": "Ο υπουργός Άμυνας Βασίλης Πάλμας δήλωσε στο ΚΥΠΕ στις 26 Δεκεμβρίου ότι ο συναγερμός της παραμονής των Χριστουγέννων στις Βρετανικές Βάσεις στο Ακρωτήρι προκλήθηκε κατά πάσα πιθανότητα από μετεωρολογικό μπαλόνι περίπου 100 χιλιόμετρα από την Κύπρο που κινούνταν προς τον Λίβανο, ότι κινητοποιήθηκαν βρετανικές και κυπριακές αρχές και ότι το περιστατικό έληξε χωρίς κίνδυνο για την Κύπρο, της οποίας την ετοιμότητα περιέγραψε ως υψηλή. Στην ίδια συνέντευξη είπε ότι η εικόνα για τα ρωσικής κατασκευής συστήματα S-400 της Τουρκίας παραμένει ασαφής: η Άγκυρα λέει ότι έκλεισε συμφωνία παραχώρησής τους ενώ η Ινδονησία, που αναφέρεται σε δημοσιεύματα ως αγοραστής, διαψεύδει συμφωνία ή μεταφορά, οπότε η αναμονή είναι συνετότερη λόγω νομικής και πολιτικής πολυπλοκότητας. Η ελληνοκυπριακή κάλυψη σημείωσε ότι η απομάκρυνση των συστημάτων θα μπορούσε να ανοίξει τον δρόμο για απόκτηση από την Τουρκία τουλάχιστον 40 αμερικανικών F-35, σύνδεση που παρουσιάζεται στα δημοσιεύματα και όχι ως ισχυρισμός του Πάλμα.",
+            "tr": "Savunma Bakanı Vasilis Palmas 26 Aralık'ta Kıbrıs Haber Ajansı'na, Akrotiri'deki İngiliz üslerinde Noel arifesinde çalan alarmın büyük olasılıkla Kıbrıs'tan yaklaşık 100 kilometre uzakta Lübnan yönünde ilerleyen bir meteoroloji balonundan kaynaklandığını, İngiliz ve Kıbrıs makamlarının seferber olduğunu ve olayın Kıbrıs için tehlike olmadan kapandığını, hazırlık düzeyinin yüksek olduğunu söyledi. Aynı röportajda Türkiye'nin Rus yapımı S-400 sistemlerine ilişkin tablonun hâlâ bulanık olduğunu belirtti: Ankara sistemlerden vazgeçme anlaşmasının yapıldığını söylerken, haberlerde alıcı olarak anılan Endonezya anlaşmayı ya da transferi yalanlıyor; hukuki ve siyasi karmaşıklık nedeniyle beklemek daha akıllıca. Kıbrıs Rum haberlerinde sistemlerin kaldırılmasının Türkiye'nin en az 40 ABD F-35'i almasının yolunu açabileceği belirtildi; bu bağlantı Palmas'ın iddiası olarak değil, basın haberlerinde sunuluyor."
+          },
+          "tags": [
+            "Palmas",
+            "Akrotiri",
+            "British bases",
+            "S-400",
+            "Turkey",
+            "security"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Erhürman inspects agreed Ampelikou–Kampos crossing site during Lefka visit",
+          "date": "26 Dec 2026",
+          "source": "TAK; Kıbrıs reporting via Kıbrıs Ayna mirror (supplementary mirror as cited)",
+          "category": "News",
+          "actor": "Tufan Erhürman",
+          "headline": "«Cumhurbaşkanı Erhürman, Lefke Bölgesi’ni ziyaret etti»",
+          "urls": [
+            "https://tak.gov.ct.tr/haber-detay/cumhurbaskani-erhurman-lefke-bolgesini-ziyaret-etti-26-12-2026",
+            "https://kibrisayna.com/gundem/cumhurbaskani-erhurman-lefke-bolgesini-ziyaret-etti/"
+          ],
+          "summary": {
+            "en": "Turkish Cypriot leader Tufan Erhürman visited the Lefka region on 26 December, meeting village headmen and Lefka mayor Aziz Kaya, the presidency said. He also inspected the site of the agreed Ampelikou–Kampos crossing point, whose opening the two sides have agreed in principle as part of the new-crossings package. No opening date or operating arrangements were announced in the reports.",
+            "el": "Ο Τουρκοκύπριος ηγέτης Τουφάν Έρχιουρμαν επισκέφθηκε στις 26 Δεκεμβρίου την περιοχή της Λεύκας και συναντήθηκε με κοινοτάρχες και τον δήμαρχο Λεύκας Αζίζ Καγιά, ανακοίνωσε η προεδρία. Επιθεώρησε επίσης τον χώρο του συμφωνημένου σημείου διέλευσης Αμπελικού–Κάμπος, του οποίου το άνοιγμα έχουν συμφωνήσει κατ' αρχήν οι δύο πλευρές στο πλαίσιο του πακέτου νέων οδοφραγμάτων. Στις αναφορές δεν ανακοινώθηκε ημερομηνία ανοίγματος ή ρυθμίσεις λειτουργίας.",
+            "tr": "Kıbrıs Türk lideri Tufan Erhürman, 26 Aralık'ta Lefke/Lefka bölgesini ziyaret ederek köy muhtarları ve Lefke/Lefka Belediye Başkanı Aziz Kaya ile görüştü. Erhürman, iki tarafın yeni geçiş noktaları paketi kapsamında açılması konusunda mutabakata vardığı Bağlıköy/Ampelikou–Kampos geçiş noktasının yerinde incelemelerde bulundu. Haberlerde açılış tarihi ya da işletme düzenlemelerine ilişkin bir duyuru yer almadı."
+          },
+          "tags": [
+            "Erhürman",
+            "crossings",
+            "Lefka",
+            "Ampelikou",
+            "Kampos",
+            "confidence-building"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Evkaf says it has mapped over 3,300 dönüms of foundation land in Akrotiri base area and will pursue administration legally",
+          "date": "26 Dec 2026",
+          "source": "Gündem Kıbrıs via summary mirror; Anadolu Agency reporting via supplementary mirrors as cited",
+          "category": "Statement",
+          "actor": "Mustafa Tümer (Evkaf)",
+          "headline": "«Ağrotur Üssü bölgesinde 3 bin dönümü aşkın vakıf arazisi tespit edildi»",
+          "urls": [
+            "https://weareturks.com/en/news/362546-trnc-authorities-identify-turkish-foundation-lands-inside-akrotiri-base"
+          ],
+          "summary": {
+            "en": "Evkaf director Mustafa Tümer said on 26 December that, from title-deed and foundation (vakfiye) records, Evkaf has identified and mapped more than 3,300 dönüms of Ottoman-era Turkish foundation land — farms, plots, gardens and parkland attributed to named foundations — inside the British sovereign base area at Akrotiri, put at over four million square metres in a separate Evkaf statement. He said the British authorities accept the land is foundation property but have left its administration to the Republic of Cyprus Interior Ministry unit dealing with Turkish Cypriot properties, that no rent has been paid to Evkaf, and that a legal process under international law has been / will be launched to take over administration, invoking the Ahkam-ı Evkaf provisions accepted in 1878. These are Evkaf's attributed claims; no British or Republic of Cyprus response was reported in the items surfaced.",
+            "el": "Ο διευθυντής του Εβκάφ Μουσταφά Τουμέρ δήλωσε στις 26 Δεκεμβρίου ότι, βάσει τίτλων ιδιοκτησίας και βακουφικών εγγράφων, το Εβκάφ εντόπισε και χαρτογράφησε περισσότερα από 3.300 ντονούμια γης τουρκικών βακουφιών της οθωμανικής περιόδου — αγροκτήματα, οικόπεδα, κήπους και χώρους πρασίνου αποδιδόμενα σε κατονομαζόμενα βακούφια — εντός της βρετανικής κυρίαρχης βάσης Ακρωτηρίου, έκταση άνω των τεσσάρων εκατομμυρίων τετραγωνικών μέτρων σύμφωνα με ξεχωριστή ανακοίνωση του Εβκάφ. Είπε ότι οι βρετανικές αρχές αποδέχονται πως η γη είναι βακουφική αλλά έχουν αφήσει τη διαχείρισή της στη μονάδα του υπουργείου Εσωτερικών της Κυπριακής Δημοκρατίας για τις τουρκοκυπριακές περιουσίες, ότι δεν έχει καταβληθεί ενοίκιο στο Εβκάφ και ότι ξεκίνησε/θα ξεκινήσει νομική διαδικασία βάσει του διεθνούς δικαίου για την ανάληψη της διαχείρισης, επικαλούμενος τις διατάξεις Αχκάμ-ι Εβκάφ που έγιναν δεκτές το 1878. Πρόκειται για αποδιδόμενους ισχυρισμούς του Εβκάφ· στα δημοσιεύματα που εντοπίστηκαν δεν αναφέρθηκε βρετανική ή κυπριακή απάντηση.",
+            "tr": "Evkaf Müdürü Mustafa Tümer, 26 Aralık'ta tapu ve vakfiye kayıtlarına dayanarak, İngiltere'nin egemen üs bölgesi Ağrotur/Akrotiri içinde, adı geçen vakıflara ait olduğu belirtilen çiftlik, arsa, bahçe ve park alanlarından oluşan 3 bin 300 dönümden fazla Osmanlı dönemi Türk vakıf arazisini tespit edip haritalandırdıklarını söyledi; Evkaf'ın ayrı açıklamasında alan 4 milyon metrekareyi aşkın olarak verildi. Tümer, İngiliz makamlarının arazilerin vakıf malı olduğunu kabul ettiğini ancak idareyi Kıbrıs Cumhuriyeti İçişleri Bakanlığının Kıbrıs Türk mallarıyla ilgilenen birimine bıraktığını, Evkaf'a kira ödenmediğini ve 1878'de kabul edilen Ahkam-ı Evkaf'a dayanarak idarenin alınması için uluslararası hukuk kapsamında hukuki sürecin başlatıldığını/başlatılacağını belirtti. Bunlar Evkaf'a atfedilen iddialardır; ulaşılan haberlerde İngiliz ya da Kıbrıs Cumhuriyeti tarafının yanıtına yer verilmedi."
+          },
+          "tags": [
+            "Evkaf",
+            "property",
+            "Akrotiri",
+            "British bases",
+            "foundation land",
+            "Tümer"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "label": "Friday 25 December 2026",
