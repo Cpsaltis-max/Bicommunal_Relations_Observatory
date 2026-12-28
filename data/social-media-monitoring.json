@@ -1,6 +1,380 @@
 {
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "days": [
+    {
+      "date": "2026-12-27",
+      "label": "Sunday 27 December 2026",
+      "context": "Social media tracked the same Sunday stories, led by the Christodoulides–Guterres letter on both sides (ink.com and CyHaber core, a Turkish Cypriot aggregator graphics cluster framing single sovereignty/single citizenship, a Stavrodromi video), Archbishop Georgios against the four crossings via Havadis and aggregators, and the CTP–TDP sequence (PressHub.cy and Volt welcoming pro-federation alignment, Havadis on İncirli's cabinet-within-days remarks, aggregator cabinet-list graphics with unconfirmed names). Diyalog's front page led on the incoming administration and Erhürman's Ampelikoú–Kampos crossing visit, Holguín's irreversible-measures line surfaced via Politis and an aggregator, AHDR posted Imagine peace-education reels, and an aggregator relayed the Taiwan-model claim as an unconfirmed allegation. Policypress and Neophytos Loizides silent/not surfaced; Charis's own Page posted nothing on 27 December (paused, bridge post unpublished). Counts: 15 entries (5 GC, 9 TC, 1 INTL; core 9, aggregator 6), Facebook/Instagram only.",
+      "counts": {
+        "GC": 5,
+        "TC": 9,
+        "INTL": 1,
+        "total": 15
+      },
+      "items": [
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "ink.com",
+          "time": "2026-12-27 13:21",
+          "title": "ink.com: Christodoulides urges Guterres to resume Cyprus talks where they left off at Crans-Montana",
+          "summary": {
+            "en": "Spot-checked caption: in a 23 November letter reported by Phileleftheros, President Nikos Christodoulides argues agreements/common ground reached by 2017 should remain basis for negotiations, calls for broader meeting to pave way for substantive talks, asks outgoing UN SG António Guterres to pass Greek Cypriot side's positions to successor. Link in first comment not retrieved. Graphic photo shows Christodoulides/Guterres with a Turkish Cypriot leader (machine summary misidentified him; do not name from photo).",
+            "el": "ink.com: ο Χριστοδουλίδης καλεί τον Γκουτέρες να επανεκκινήσουν οι συνομιλίες από τις συγκλίσεις του Κραν Μοντανά.",
+            "tr": "ink.com: Christodoulides, Guterres'e görüşmelerin Crans-Montana yakınlaşmalarından yeniden başlaması çağrısı yaptı."
+          },
+          "urls": [
+            "https://www.facebook.com/ink.com.english/posts/pfbid02VSrh3ZToNjaA148MSUoit8hyG9bLGhqpmURBRWBaHLG3vHSL8RtwPusYEAvSCg9Ql"
+          ],
+          "engagement": "13 likes/13 comments (search); 7 comments post-read",
+          "tags": [
+            "Christodoulides",
+            "Guterres",
+            "letter",
+            "Crans-Montana",
+            "convergences",
+            "UN"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Σταυροδρόμι (Stavrodromi)",
+          "time": "2026-12-27 15:15",
+          "title": "Stavrodromi video: Christodoulides letter and disagreement over starting point of talks",
+          "summary": {
+            "en": "Spot-checked caption (Greek): 'Cyprus issue: Christodoulides' letter and disagreement over talks' starting point'. Machine video summary: letter asks convergences to 2017 Crans-Montana remain sole basis; contrasts Turkish two-state position (Erdoğan footage) and Guterres reply that convergences pass to successor but are not starting point — treat narration detail as machine-summary, caption verified.",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ Σταυροδρόμι: βίντεο για επιστολή Χριστοδουλίδη και διαφωνία για αφετηρία συνομιλιών.",
+            "tr": "DERLEYİCİ Stavrodromi: Christodoulides mektubu ve görüşmelerin başlangıç noktasına ilişkin anlaşmazlık videosu."
+          },
+          "urls": [
+            "https://www.facebook.com/reel/2974399802929606/"
+          ],
+          "engagement": "16 likes/2 comments",
+          "tags": [
+            "Christodoulides",
+            "Guterres",
+            "Crans-Montana",
+            "two-state"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "PressHub.cy",
+          "time": "2026-12-27 13:48; 14:15",
+          "title": "PressHub.cy: CTP-TDP coalition sealed, 28 seats; first time since 2019 TC leadership and administration aligned for federal solution (its analysis)",
+          "summary": {
+            "en": "Spot-checked caption: final agreement after 32h negotiations, party bodies approved protocol, Sıla Usar İncirli to head administration (its terms 'so-called coalition government in the occupied areas'), CTP 8 portfolios/TDP 2, UBP opposition 18 seats, line-up to Tufan Erhürman 29 Dec, confidence vote 9 Jan 2027; analysis: first time since 2019 leadership+administration aligned for federal solution, abandoning two-state stance ahead of UN initiatives. Two near-identical reels same day.",
+            "el": "PressHub.cy: συνασπισμός CTP–TDP με 28 έδρες· πρώτη φορά από το 2019 ηγεσία και διοίκηση υπέρ ομοσπονδίας (ανάλυσή του).",
+            "tr": "PressHub.cy: CTP–TDP koalisyonu 28 sandalye; 2019'dan beri ilk kez liderlik ve yönetim federasyondan yana (kendi analizi)."
+          },
+          "urls": [
+            "https://www.facebook.com/reel/3299944890197578/",
+            "https://www.facebook.com/reel/1902034414131249/"
+          ],
+          "engagement": "not shown in search",
+          "tags": [
+            "CTP",
+            "TDP",
+            "coalition",
+            "İncirli",
+            "federation",
+            "confidence vote"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@voltcyprus",
+          "time": "2026-12-27 18:39",
+          "title": "Volt welcomes CTP-TDP cooperation of pro-reunification progressive forces",
+          "summary": {
+            "en": "Bilingual TR/EL statement: Volt welcomes CTP-TDP cooperation agreement as positive/hopeful for Turkish Cypriot community and whole Cyprus; unity of progressive forces supporting federal solution creates prospects for rapprochement, peace, reunification; as bicommunal party looks forward to meetings/substantive cooperation, shared goal reunited democratic European Cyprus.",
+            "el": "Volt: καλωσορίζει συνεργασία CTP–TDP προοδευτικών δυνάμεων υπέρ επανένωσης.",
+            "tr": "Volt: CTP–TDP'nin yeniden birleşme yanlısı ilerici güçler işbirliğini selamlıyor."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhdYIpYt3tm/"
+          ],
+          "engagement": "61 likes/4 comments",
+          "tags": [
+            "Volt",
+            "CTP",
+            "TDP",
+            "federal solution",
+            "reunification",
+            "bicommunal party"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@politistothepoint",
+          "time": "2026-12-27 20:12",
+          "title": "Politis to the point: Holguín call for irreversible measures before talks conclude could break stalemate",
+          "summary": {
+            "en": "Caption only (link-in-bio article not retrieved): María Ángela Holguín's call for irreversible measures before talks conclude could offer way out of stalemate.",
+            "el": "Politis to the point: κάλεσμα Ολγκίν για μη αναστρέψιμα μέτρα πριν ολοκληρωθούν συνομιλίες.",
+            "tr": "Politis to the point: Holguín'in görüşmeler tamamlanmadan geri döndürülemez önlemler çağrısı."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dhdiw6iH7vn/"
+          ],
+          "engagement": "6 likes/0 comments",
+          "tags": [
+            "Holguín",
+            "UN",
+            "irreversible measures",
+            "stalemate"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "CyHaber",
+          "time": "2026-12-27 11:29",
+          "title": "CyHaber: Christodoulides' demand letter to Guterres",
+          "summary": {
+            "en": "Spot-checked caption (Turkish): 'Demand letter from Christodoulides to Guterres…' linking cyhaber.com 27 Dec article (article not retrieved). TC-side pickup of same letter story.",
+            "el": "CyHaber: επιστολή απαίτησης Χριστοδουλίδη προς Γκουτέρες.",
+            "tr": "CyHaber: Christodoulides'in Guterres'e talep mektubu."
+          },
+          "urls": [
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid07RKSTyUNjn9s639LosgbBMarMB3Y9nFEbKNcite9KYeqFFFCnRfVWJkD3Lt7RTSRl&id=61590586626714"
+          ],
+          "engagement": "0 comments post-read",
+          "tags": [
+            "Christodoulides",
+            "Guterres",
+            "letter"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Facebook+Instagram",
+          "account": "Diyalog Gazetesi / @diyalog_gazetesi",
+          "time": "2026-12-27 08:21 IG; 08:22 FB",
+          "title": "Diyalog front page 27 Dec: 'New government must work very hard'; Erhürman visits planned Ampelikoú–Kampos crossing ('Turkish side determined'); Vakıflar land maps at Akrotiri base",
+          "summary": {
+            "en": "Empty-caption front page checked via media-understanding: lead citizens judged 2026 bad (ship disaster, accidents, prices, bribery/corruption), want effective measures 2027; Erdoğan in Izmir '2027 will be much better'; sidebar maps for Vakıflar Administration land at Akrotiri base; Erhürman visiting planned crossing point (source form Bağlıköy-Kampos; EN approved Ampelikoú–Kampos) 'Turkish side is determined'; CTP-TDP coalition cartoon. Same front page FB+IG deduped.",
+            "el": "Πρωτοσέλιδο Diyalog: «Η νέα κυβέρνηση πρέπει να δουλέψει πολύ σκληρά»· Ερχιουρμάν σε Αμπελικού–Κάμπος· χάρτες βακουφίων Ακρωτηρίου.",
+            "tr": "Diyalog manşeti: 'Yeni hükümet çok çalışmalı'; Erhürman Bağlıköy/Ampelikoú–Kampos'ta; Ağrotur/Akrotiri vakıf haritaları."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhcRWwMgBWW/",
+            "https://www.facebook.com/diyaloggazetesi/posts/pfbid0gzXxSJksjHnPArfwAQDVwS2WSJnrtyUTfVuV7QBMXoKToMhVMfMhqc3QdyJjR2ugl"
+          ],
+          "engagement": "IG 5 likes/0 comments; FB 12 likes",
+          "tags": [
+            "Diyalog front page",
+            "crossing",
+            "Ampelikoú",
+            "Kampos",
+            "Akrotiri",
+            "Vakıflar",
+            "coalition"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@havadiskibris",
+          "time": "2026-12-27 15:20",
+          "title": "Havadis: Archbishop Georgios opposes four new crossings, especially Athienou — 'I will never use this barricade'",
+          "summary": {
+            "en": "Reporting Phileleftheros interview: Archbishop Georgios opposes Christodoulides-Erhurman decision on 4 new crossing points, sharply criticises Athienou (source form Kiracıköy) crossing; argues ever more crossings habituate public to status quo as final solution and play Turkey's game (his claim); calls Athienou a concession serving Turks in Mia Milia (source Haspolat); criticises non-protest at Turkey-origin voters in TC elections, no contact with TC religious affairs head (title attributed, no recognition); New Year message frames issue as 'invasion and occupation' (his terms), calls for raising children with desire for liberation.",
+            "el": "Havadis: Αρχιεπίσκοπος Γεώργιος κατά τεσσάρων νέων οδοφραγμάτων, ιδίως Αθηένου — «ουδέποτε θα χρησιμοποιήσω αυτό το οδόφραγμα».",
+            "tr": "Havadis: Başpiskopos Georgios dört yeni geçişe, özellikle Kiracıköy–Gaziler–Eğlence/Athienou–Pyroi–Aglantzia'ya karşı — 'bu barikatı asla kullanmayacağım'."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhdBUVlFTYK/"
+          ],
+          "engagement": "4 likes/1 comment",
+          "tags": [
+            "Archbishop Georgios",
+            "crossings",
+            "Athienou",
+            "status quo"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@havadiskibris",
+          "time": "2026-12-27 20:36",
+          "title": "Havadis: İncirli at CTP 56th anniversary — coalition work near end, cabinet within days",
+          "summary": {
+            "en": "CTP leader Sıla Usar İncirli: CTP-TDP coalition formation nearing completion, Council of Ministers within days; 25 seats 6 Dec historic success; will revive damaged institutions, no political discrimination, equal service, rule of law/equality/merit principles. No Cyprus-issue line in caption; included as incoming pro-federation administration formation (cf. Volt/PressHub).",
+            "el": "Havadis: Ιντζιρλί στα 56 χρόνια CTP — συνασπισμός κοντά στο τέλος, υπουργικό συμβούλιο σε λίγες ημέρες.",
+            "tr": "Havadis: İncirli CTP 56. yılda — koalisyon çalışması sona yakın, kabine birkaç gün içinde."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dhdli-nF4F1/"
+          ],
+          "engagement": "0 likes/0 comments",
+          "tags": [
+            "CTP",
+            "İncirli",
+            "coalition",
+            "cabinet"
+          ]
+        },
+        {
+          "community": "INTL",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@ahdrcy",
+          "time": "2026-12-27 12:00; 18:00",
+          "title": "AHDR 'Imagine' peace-education reels: Alexandros Koudounas and Zehra Tözün",
+          "summary": {
+            "en": "Two reels: students share perspectives on peace education and AHDR 'Imagine' programme; Tözün highlights human connection/meaningful interactions. Bicommunal NGO output.",
+            "el": "AHDR Imagine: βίντεο εκπαίδευσης ειρήνης, Alexandros Koudounas και Zehra Tözün.",
+            "tr": "AHDR Imagine barış eğitimi videoları: Alexandros Koudounas ve Zehra Tözün."
+          },
+          "urls": [
+            "https://www.instagram.com/reel/DhcqccHB22q/",
+            "https://www.instagram.com/reel/DhdTsqGBsLr/"
+          ],
+          "engagement": "78 likes/2 comments/11,909 views; 126 likes/5 comments/20,145 views",
+          "tags": [
+            "AHDR",
+            "Imagine",
+            "peace education",
+            "bicommunal"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Ahbap Gazetesi, Ada Raporu, Kıbrıs Press, Ajans Ada, Kayıt Kıbrıs, Ne Haber Kıbrıs, Olay Kıbrıs (cluster)",
+          "time": "2026-12-27 09:55-13:43",
+          "title": "TC aggregator cluster: Christodoulides-Guterres letter graphics — Kayıt Kıbrıs frames 'single sovereignty, single citizenship' demand",
+          "summary": {
+            "en": "Same UN-backdrop photo graphic recycled by Ahbap (x2), Ada Raporu (x2), Kıbrıs Press, Ajans Ada; handshake graphics Ne Haber Kıbrıs/Olay Kıbrıs. Spot-checked Kayıt Kıbrıs 13:43: 23 Nov letter sought federation with single sovereignty, single citizenship, single international representation; asks readers' view. Aggregator framing, core fact corroborated by ink.com/CyHaber.",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ: γραφικά επιστολής Χριστοδουλίδη–Γκουτέρες· Kayıt Kıbrıs πλαισιώνει «μία κυριαρχία, μία ιθαγένεια».",
+            "tr": "DERLEYİCİ: Christodoulides–Guterres mektubu grafikleri; Kayıt Kıbrıs 'tek egemenlik, tek vatandaşlık' çerçevesi."
+          },
+          "urls": [
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid0dXhQtqSSJKpbSpL3HeTAb6z9LpSiFcMKwCkBfVGjxdMTH5wp2rM56BK51YxRf88cl&id=100054539855703",
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid033SmpzTniFSsYn6TPvjAMxgmCE9C9AL4eeA7eMNehhoj9yp4s9nVW2FFzWRA8g2xUl&id=61572216063742",
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid037XYNM5hCntLLaeNEFjQtkye1vTiXtc5Kv8vE9HZThyzFEtHYGVH4rUo18dSBkhCQl&id=61584870323829",
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid0HBFAixsPiBUj1sdn483aqW2LHn3cEpycbvVUf9dmg25RsGYJVsTjqk4Udr3x3DdSl&id=61586809400300"
+          ],
+          "engagement": "Ahbap 7 likes/8 comments; Kayıt Kıbrıs 16 likes/29 comments; others not shown",
+          "tags": [
+            "aggregator",
+            "Christodoulides",
+            "Guterres",
+            "single sovereignty"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Kıbrıs Press (+ Tala Community Newsletter GC diaspora pickup)",
+          "time": "2026-12-27 15:10",
+          "title": "Kıbrıs Press aggregator: Georgios on crossings — 'serves making public believe this is final solution'",
+          "summary": {
+            "en": "Spot-checked caption mirrors Havadis IG item: opposes 4 crossings, Athienou (Kiracıköy) concession serving Mia Milia (Haspolat), 'never use this barricade', 'invasion and occupation' framing (his terms). Tala Community Newsletter 10:30 posted Archbishop photo item same story.",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ Kıbrıs Press: Γεώργιος για οδοφράγματα — «εξυπηρετεί να πιστέψει ο κόσμος ότι αυτή είναι η τελική λύση».",
+            "tr": "DERLEYİCİ Kıbrıs Press: Georgios geçişler üzerine — 'halkın bunun nihai çözüm olduğuna inanmasına hizmet ediyor'."
+          },
+          "urls": [
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid0TBoj9agQmLdJsWNpVdhmhtR6Vw7JYKbxFSor1kd2hgR2hrAR8yAYhkWv2NSE7pysl&id=61584870323829",
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid02rqA282M92dC2493AxPsXLeoyZE3q7bG8ngkZRJX7YBf6unCk3qF7BujzHets93idl&id=61587069071159"
+          ],
+          "engagement": "0 comments post-read; Tala 5 likes/2 comments",
+          "tags": [
+            "aggregator",
+            "Archbishop Georgios",
+            "crossings",
+            "Athienou"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Ada Telgraf Haber",
+          "time": "2026-12-27 21:38",
+          "title": "Ada Telgraf: Holguín — biggest obstacle to Cyprus solution is lack of political will",
+          "summary": {
+            "en": "Spot-checked caption/OCR: UN SG Personal Representative María Ángela Holguín said biggest obstacle is leaders' lack of political will; page assessment adds solution models, security, guarantees, sovereignty, political equality differences matter. No date/source for Holguín remark in caption — unconfirmed timing.",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ Ada Telgraf: Ολγκίν — μεγαλύτερο εμπόδιο η έλλειψη πολιτικής βούλησης (χρονισμός ανεπιβεβαίωτος).",
+            "tr": "DERLEYİCİ Ada Telgraf: Holguín — en büyük engel siyasi irade eksikliği (zamanlama doğrulanmamış)."
+          },
+          "urls": [
+            "https://www.facebook.com/ada.telgraf.haber/posts/pfbid0kT9t5qqxz8XS8BUW3ZpPk6Bmyh9TJL7Z4MQoNrMNZ9CXpsn5NbLZDEoo4z3rUFWHl"
+          ],
+          "engagement": "2 likes/1 comment",
+          "tags": [
+            "aggregator",
+            "Holguín",
+            "political will"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Kıbrıs Sosyal, Ada Pusula, Haberler KKTC, Ada Telgraf (cluster)",
+          "time": "2026-12-27 09:16-18:46",
+          "title": "TC aggregator cluster: CTP-TDP cabinet formation — İncirli second woman head, leaked/possible cabinet lists (unconfirmed)",
+          "summary": {
+            "en": "Spot-checked Kıbrıs Sosyal 09:16 (430 likes/68 comments): coalition formed, İncirli to be second woman head after Sibel Siber (2013), 10-member cabinet, TDP deputy + 2 ministries, cabinet to Erhürman 29 Dec, programme 4 Jan, confidence 9 Jan. Ada Pusula/Haberler KKTC graphics show 11-portrait/'new cabinet list reflected in press' — names unconfirmed speculation. Ada Telgraf government-change infographic.",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ: σχηματισμός υπουργικού συμβουλίου CTP–TDP· διαρρεύσασες/πιθανές λίστες ανεπιβεβαίωτες.",
+            "tr": "DERLEYİCİ: CTP–TDP kabine oluşumu; sızan/olası listeler doğrulanmamış."
+          },
+          "urls": [
+            "https://www.facebook.com/KibrisKokulum/posts/pfbid0cGkCcgv5zDpnVvPDftVYdj2vPg5aeu2LpE1i5jxU614jJA6S3Fy4CupYRN6rR2PYl",
+            "https://www.facebook.com/kibrisaktuelcom/posts/pfbid0ZHeTzzP6qmKxiHJf9tiZqyJGjhssD3dcaB5rsYrqjsJ1ftwqVCueZNGw93ocw4yAl",
+            "https://www.facebook.com/AdaTelgraf/posts/pfbid0qLZ7u12DwiQzHrFLB1St8jbpvQ3tUvoYfu6oTtfX34oid8vVBhqYUAF2pHGgKCuZl"
+          ],
+          "engagement": "Kıbrıs Sosyal 430/68; Haberler 120/48; Ada Telgraf 10/2",
+          "tags": [
+            "aggregator",
+            "CTP-TDP",
+            "cabinet list unconfirmed",
+            "İncirli"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "World New Turkiye, Mehmetçik Postası (cluster)",
+          "time": "2026-12-27 13:32; 2026-12-28 01:10 local (23:10 UTC 27th — outside covered day, noted only)",
+          "title": "Aggregator allegation: GC press claim Turkey weighing 'Taiwan model' if no comprehensive solution",
+          "summary": {
+            "en": "Spot-checked World New Turkiye reel caption: claim attributed to Greek Cypriot press that Turkey, absent comprehensive solution, is considering 'Taiwan model' to strengthen TC administration's international position (its terms), protecting two red lines; energy/trade/diplomacy implications. No official confirmation in caption; disclaimer says based on open sources. Mehmetçik Postası front-page graphic same claim dated 27 Dec but posted after midnight local — excluded from count, noted.",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ: ισχυρισμός ε/κ Τύπου ότι Τουρκία ζυγίζει «μοντέλο Ταϊβάν» χωρίς συνολική λύση (ανεπιβεβαίωτος).",
+            "tr": "DERLEYİCİ: Kıbrıs Rum basınında Türkiye'nin kapsamlı çözüm olmazsa 'Tayvan modeli' düşündüğü iddiası (doğrulanmamış)."
+          },
+          "urls": [
+            "https://www.facebook.com/reel/1715026693358307/"
+          ],
+          "engagement": "not shown",
+          "tags": [
+            "aggregator",
+            "Taiwan model",
+            "allegation unconfirmed",
+            "Turkey"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "label": "Saturday 26 December 2026",
