@@ -1,6 +1,359 @@
 {
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "days": [
+    {
+      "date": "2026-12-28",
+      "label": "Monday 28 December 2026",
+      "context": "Social media tracked the helicopter dispute first: UNFICYP's own denial (Facebook+Instagram), Yenidüzen reporting the denial, BRT carrying the Turkish Cypriot foreign ministry's (title attributed) coordinates rebuttal, OMEGAlive's F-16 graphic (its claim, unconfirmed) and aggregator clusters on both sides. Policypress was active with a Poliscope on whether Lympia–Louroujina should open before Kampos–Karavostasi is ready and a Perspectives piece on early-Republic constitutional-court disputes and a future federation; Politis to the point saw little appetite for renewed talks under a new UN chief. Turkish Cypriot core posts covered the CTP–TDP cabinet timetable, CTP's 56th anniversary ('governing mindset is changing') and the 29 December handovers Üstel will reportedly miss; AHDR posted Imagine peace-education reels. Neophytos Loizides did not surface as a poster; Charis's own Page posted nothing on 28 December (paused). Counts: 14 entries (5 GC, 7 TC, 2 INTL; core 11, aggregator 3), Facebook/Instagram only.",
+      "counts": {
+        "GC": 5,
+        "TC": 7,
+        "INTL": 2,
+        "total": 14
+      },
+      "items": [
+        {
+          "community": "INTL",
+          "tier": "core",
+          "platform": "Facebook+Instagram",
+          "account": "UNFICYP / @un.cyprus",
+          "time": "2026-12-28 12:04 IG; 12:05 FB",
+          "title": "UNFICYP denies UN helicopter left buffer zone, calls contrary reports inaccurate",
+          "summary": {
+            "en": "Spot-checked both captions (identical): contrary to media reports, UNFICYP confirms the United Nations helicopter remained within the UN buffer zone throughout its flight and reports suggesting otherwise are inaccurate. Cross-post deduped into one entry.",
+            "el": "ΟΥΝΦΙΚΥΠ: το ελικόπτερο των ΗΕ παρέμεινε εντός νεκρής ζώνης· ανακριβείς οι αντίθετες αναφορές.",
+            "tr": "UNFICYP: BM helikopteri tampon bölge içinde kaldı; aksi haberler yanlış."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhfPrhcO8s0/",
+            "https://www.facebook.com/UNFICYP/posts/pfbid096Wtbaptq4SBU8h8cgy6ZwQuutkT6oxK6gxMHPnyPbzyqLZ4nvgyWbPX9Wbk6cNrl"
+          ],
+          "engagement": "IG 163 likes/4 comments; FB 76 likes/10 comments (search), 3 comments post-read",
+          "tags": [
+            "UNFICYP",
+            "UN helicopter",
+            "buffer zone",
+            "airspace dispute"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@yeniduzen",
+          "time": "2026-12-28 12:48",
+          "title": "Yenidüzen reports UNFICYP denial: helicopter did not enter northern airspace",
+          "summary": {
+            "en": "Caption: UNFICYP said the UN helicopter reported to have passed near Tymbou airport (source form: Ercan Havalimanı) stayed inside the UN buffer zone throughout and did not enter the airspace it terms 'Kuzey Kıbrıs hava sahası', calling contrary reports untrue. Link to yeniduzen.com article in caption.",
+            "el": "Yenidüzen: η ΟΥΝΦΙΚΥΠ διαψεύδει είσοδο σε εναέριο χώρο στον βορρά.",
+            "tr": "Yenidüzen: UNFICYP, kuzey hava sahasına girişi reddetti."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhfUsvRqutx/"
+          ],
+          "engagement": "11 likes/1 comment",
+          "tags": [
+            "UNFICYP",
+            "UN helicopter",
+            "Tymbou",
+            "buffer zone"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@brt_haber",
+          "time": "2026-12-28 17:51",
+          "title": "BRT: TC foreign ministry publishes flight coordinates/visual data rebutting UNFICYP denial",
+          "summary": {
+            "en": "Caption: the ministry (its title 'Dışişleri Bakanlığı', attributed; no recognition implied) said UNFICYP's statement that the helicopter did not enter the airspace it terms 'KKTC hava sahası' does not reflect the truth, and released flight coordinates and visual data to the public. Link to brtk.net in caption.",
+            "el": "BRT: το τ/κ «υπουργείο εξωτερικών» (τίτλος αποδιδόμενος) δημοσιεύει συντεταγμένες πτήσης.",
+            "tr": "BRT: Kıbrıs Türk 'dışişleri bakanlığı' (unvan atfedilmiştir) uçuş koordinatlarını yayımladı."
+          },
+          "urls": [
+            "https://www.instagram.com/reel/Dhf3Vd9Cb1y/"
+          ],
+          "engagement": "0 likes/0 comments, 202 views (play_count)",
+          "tags": [
+            "UN helicopter",
+            "airspace dispute",
+            "flight coordinates",
+            "BRT"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "OMEGAlive",
+          "time": "2026-12-28 12:11",
+          "title": "OMEGAlive graphic: UN helicopter incident in the north, Turkish F-16s took off (its claim)",
+          "summary": {
+            "en": "Spot-checked: caption only 'link in first comment' (not retrieved); graphic OCR (Greek): 'Incident with UN helicopter in the occupied areas — Turkish F-16s took off (video)'. F-16 scramble is OMEGA's attributed claim, not independently verified in this scan.",
+            "el": "OMEGAlive: γραφικό για επεισόδιο ελικοπτέρου ΗΕ και απογείωση F-16 (ισχυρισμός του, ανεπιβεβαίωτος).",
+            "tr": "OMEGAlive: BM helikopteri olayı ve F-16 kalkışı grafiği (kendi iddiası, doğrulanmamış)."
+          },
+          "urls": [
+            "https://www.facebook.com/omegalivecy/posts/pfbid02Mc7Bv82TKiXEek29vtja8uzDDMPk7f8Jxodc7RZ4gMgb7fj1N9jx9NhDmfnSd25zl"
+          ],
+          "engagement": "76 likes/15 comments (search); 12 comments post-read",
+          "tags": [
+            "UN helicopter",
+            "F-16 claim",
+            "airspace dispute"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook+Instagram",
+          "account": "Policypress / @policypresscy",
+          "time": "2026-12-28 13:01 FB; 13:05 IG",
+          "title": "Policypress Poliscope: should Lympia–Louroujina crossing open before Kampos–Karavostasi is ready?",
+          "summary": {
+            "en": "Spot-checked identical captions: November agreement ties opening of Lympia–Louroujina crossing to Kampos–Karavostasi; Lympia wants a bypass to keep through traffic off village streets, part of Kampos approach road is 3.5m wide and needs widening. Poliscope asks whether one crossing should open as soon as ready if funding secure and work begun on other. Also electricity supply and Larnaca rent items (not Cyprus-issue). Cross-post deduped.",
+            "el": "Policypress: να ανοίξει Λύμπια–Λουρουτζίνα πριν ετοιμαστεί Κάμπος–Καραβοστάσι;",
+            "tr": "Policypress: Kampos–Gemikonağı/Karavostasi hazır olmadan Lympia–Louroujina açılmalı mı?"
+          },
+          "urls": [
+            "https://www.facebook.com/policypresscy/posts/pfbid023j3jNMRVgryJAV5Wc9BHAyxxneoN9kPEctqYZNKtUFieB12thW4UqEm1Dv4McLJ3l",
+            "https://www.instagram.com/p/DhfWpgeCGbE/"
+          ],
+          "engagement": "FB 1 like/1 comment; IG 9 likes/0 comments",
+          "tags": [
+            "crossings",
+            "Lympia",
+            "Louroujina",
+            "Kampos",
+            "Karavostasi",
+            "Policypress",
+            "must-include"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@policypresscy",
+          "time": "2026-12-28 17:37",
+          "title": "Policypress Perspectives: Supreme Constitutional Court disputes of early Republic and lessons for a future federation",
+          "summary": {
+            "en": "Caption: Charitomeni Vonta examines, drawing on Achilles C. Emilianides' book on the court and first president Ernst Forsthoff, how judges were asked to settle tax/public-jobs disputes dividing Greek Cypriot and Turkish Cypriot leaders, and how a future federation could keep government working when sides disagree. Opinion section; author's views.",
+            "el": "Policypress: διαμάχες Ανωτάτου Συνταγματικού Δικαστηρίου και μαθήματα για μελλοντική ομοσπονδία.",
+            "tr": "Policypress: Yüksek Anayasa Mahkemesi anlaşmazlıkları ve gelecek federasyon için dersler."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dhf1zp9BqHk/"
+          ],
+          "engagement": "18 likes/0 comments",
+          "tags": [
+            "Policypress",
+            "must-include",
+            "constitutional court",
+            "federation",
+            "history",
+            "opinion"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@politistothepoint",
+          "time": "2026-12-28 20:35",
+          "title": "Politis to the point: little appetite for renewed talks under new UN chief, hopes rest on island's leaders",
+          "summary": {
+            "en": "Caption: with a new UN chief on horizon, diplomats/analysts see little appetite for renewed negotiations on an island overshadowed by global crises; any breakthrough hopes rest more on island's leaders than next Secretary-General. Article via link in bio, not retrieved.",
+            "el": "Politis to the point: μικρή διάθεση για νέες συνομιλίες υπό νέο ΓΓ ΟΗΕ.",
+            "tr": "Politis to the point: yeni BM Genel Sekreteri altında görüşmelere iştah az."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhgKOgeFUF-/"
+          ],
+          "engagement": "0 likes/0 comments",
+          "tags": [
+            "UN Secretary-General",
+            "negotiations",
+            "Guterres succession"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@kibrisdetayhaber",
+          "time": "2026-12-28 13:37",
+          "title": "Detay Kıbrıs: CTP–TDP cabinet to be presented to Erhürman tomorrow, programme 4 Jan, confidence vote 9 Jan",
+          "summary": {
+            "en": "Caption: cabinet list presented 29 Dec to Tufan Erhürman (title attributed), same day to assembly, ministers start; government programme read 4 Jan, debated 7 Jan, confidence vote 9 Jan. Recaps: Erhürman gave formation task to CTP leader Sıla Usar İncirli, CTP–TDP party councils approved coalition previous Friday.",
+            "el": "Detay Kıbrıs: υπουργικό συμβούλιο CTP–TDP στον Ερχιουρμάν αύριο· ψήφος εμπιστοσύνης 9 Ιαν.",
+            "tr": "Detay Kıbrıs: CTP–TDP kabinesi yarın Erhürman'a; güvenoyu 9 Ocak."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhfaTRtFG9V/"
+          ],
+          "engagement": "0 likes/0 comments",
+          "tags": [
+            "CTP",
+            "TDP",
+            "cabinet",
+            "Erhürman",
+            "İncirli",
+            "confidence vote"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@yeniduzen front page; @cumhuriyetciturkpartisi",
+          "time": "2026-12-28 07:00; 17:10",
+          "title": "CTP 56th anniversary: İncirli — 'not just government, governing mindset is changing'; 'we will build this country's common future together'",
+          "summary": {
+            "en": "Yenidüzen front page (empty caption, media-understanding checked): headline 'Hükümet değil, yönetim anlayışı değişiyor', subhead merit-based period beginning, İncirli speech on rule of law/meritocracy. CTP post: anniversary reception, İncirli promised honest/merit-based/transparent administration and building common future embracing all people. Same event deduped.",
+            "el": "56 χρόνια CTP: Ιντζιρλί — «αλλάζει η νοοτροπία διακυβέρνησης», «κοινό μέλλον».",
+            "tr": "CTP 56. yıl: İncirli — 'yönetim anlayışı değişiyor', 'ortak gelecek'."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dhes4e8N8k0/",
+            "https://www.instagram.com/p/DhfytbFigaq/"
+          ],
+          "engagement": "Yenidüzen 22 likes/0 comments; CTP 168 likes/1 comment",
+          "tags": [
+            "CTP",
+            "İncirli",
+            "anniversary",
+            "common future",
+            "front page"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@kibrisdetayhaber; @yeniduzen; @havadiskibris",
+          "time": "2026-12-28 17:14; 18:10; 18:34",
+          "title": "Handover ceremonies 29 Dec: Üstel will not attend, Hasipoğlu to hand over to İncirli (reported)",
+          "summary": {
+            "en": "Detay: interior-ministry handover tomorrow. Yenidüzen: Ünal Üstel decided not to attend prime-ministerial handover, Oğuzhan Hasipoğlu to act in his place. Havadis: programme 29 Dec — premiership 11:00 (Hasipoğlu to İncirli, Üstel abroad per Havadis), health/interior 13:00, public works/transport 13:15. Titles attributed.",
+            "el": "Παραδόσεις 29 Δεκ.: ο Ουστέλ δεν θα παραστεί· Χαζίπογλου προς Ιντζιρλί (αναφορές).",
+            "tr": "29 Aralık devir teslimleri: Üstel katılmayacak; Hasipoğlu'ndan İncirli'ye (haberlere göre)."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhfzJ5slDi4/",
+            "https://www.instagram.com/p/Dhf5lhwKtOF/",
+            "https://www.instagram.com/p/Dhf8UgVFkXy/"
+          ],
+          "engagement": "Detay 0/0; Yenidüzen 124 likes/44 comments; Havadis 1 like/0 comments",
+          "tags": [
+            "handover",
+            "Üstel",
+            "İncirli",
+            "Hasipoğlu",
+            "CTP-TDP transition"
+          ]
+        },
+        {
+          "community": "INTL",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@ahdrcy",
+          "time": "2026-12-28 12:00; 16:00",
+          "title": "AHDR 'Imagine' peace-education reels: Elena Hadjiyerou and Mete Hatay",
+          "summary": {
+            "en": "Two reels: headteacher Elena Hadjiyerou reflections on Imagine programme; researcher/writer Mete Hatay on importance of Imagine and multiperspectivity in peace education.",
+            "el": "AHDR Imagine: βίντεο εκπαίδευσης ειρήνης, Elena Hadjiyerou και Mete Hatay.",
+            "tr": "AHDR Imagine barış eğitimi videoları: Elena Hadjiyerou ve Mete Hatay."
+          },
+          "urls": [
+            "https://www.instagram.com/reel/DhfPTCHh1im/",
+            "https://www.instagram.com/reel/DhfxoIGBKxd/"
+          ],
+          "engagement": "11 likes/0 comments/915 views; 34 likes/1 comment/1,073 views",
+          "tags": [
+            "AHDR",
+            "Imagine",
+            "peace education",
+            "bicommunal"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Kıbrıs Cep Haber, Ada Raporu, Ne Oluyor Kıbrıs, Kıbrıs Haberci, Eksen Gazetesi, Balta Gazetesi, Taşköprü Gazetesi, Yorum Kıbrıs (cluster)",
+          "time": "2026-12-28 15:20-19:29",
+          "title": "TC aggregator cluster: ministry protest/data on UN helicopter — flight-safety and F-16 claims flagged unconfirmed",
+          "summary": {
+            "en": "Spot-checked Kıbrıs Cep Haber (ministry shared coordinates/visual data, rebutting UNFICYP) and Ada Raporu (ministry protested to UNFICYP; alleges 09:00 incident near Tymbou airport, source form Ercan, helicopter west of runway endangering flight safety, no reply to emergency radio calls). Wider cluster graphics repeat airspace-violation framing; some reels/private posts claim Turkish F-16 scramble and held passenger flights — unconfirmed allegations, private individuals excluded. Titles/terms attributed, no recognition implied.",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ τ/κ: διαμαρτυρία/δεδομένα για ελικόπτερο ΗΕ· ισχυρισμοί F-16 ανεπιβεβαίωτοι.",
+            "tr": "DERLEYİCİ Kıbrıs Türk: BM helikopteri protesto/verileri; F-16 iddiaları doğrulanmamış."
+          },
+          "urls": [
+            "https://www.facebook.com/kibriscephaber/posts/pfbid02yuZy1MZVMrXZShMfBUsVvVE3wwgFwuvnyiJUsziaeW7n4UnBeEWjTdmev6FWErT9l",
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid0387j22zCs3yucqrw3UkCAhJCQTzfy8hNyY4iRnFsLQw7DQyvma9Cpn4vv2ZyoXbAal&id=61572359821641",
+            "https://www.facebook.com/neoluyorkibris/posts/pfbid023PAw8hhcZfjipLwnP27odx1yAKsjx5HLr1K8RXKL4CPxa1WLZ65YcMwvWEFTYyiFl",
+            "https://www.facebook.com/eksengazetesi/posts/pfbid0r4vnRdrn9mcxViGxe9myt85oVb9gFse3QmFaJmB1qjoDTKsagLMhTrHvj1wQFLhgl"
+          ],
+          "engagement": "Mostly 0-2 likes; Kıbrıs Cep Haber 0 comments post-read, Ada Raporu 0 comments post-read",
+          "tags": [
+            "UN helicopter",
+            "aggregator",
+            "airspace dispute",
+            "unconfirmed claims"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Ahbap Gazetesi, Radar Kıbrıs Haber (cluster)",
+          "time": "2026-12-28 13:44; 15:31",
+          "title": "TC aggregator echo: CTP–TDP cabinet list to Erhürman tomorrow, countdown/possible names teased",
+          "summary": {
+            "en": "Spot-checked Ahbap caption: cabinet list to Erhürman 29 Dec, same day to assembly, programme 4 Jan/debate 7 Jan/confidence 9 Jan. Radar reel teases which names will be in cabinet / political-corridor names — possible-names content unconfirmed, not listed here.",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ: υπουργικό συμβούλιο CTP–TDP στον Ερχιουρμάν· πιθανά ονόματα ανεπιβεβαίωτα.",
+            "tr": "DERLEYİCİ: CTP–TDP kabinesi Erhürman'a; olası isimler doğrulanmamış."
+          },
+          "urls": [
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid0xN1y99wMgyPFBJGGXZmnM8EGJenor3ZGsiLxpmA8gxUf6L6DAb4KWASWiYnrCVQMl&id=61572216063742",
+            "https://www.facebook.com/reel/1212796471254824/"
+          ],
+          "engagement": "Ahbap 16 likes/3 comments; Radar 11 likes/1 comment",
+          "tags": [
+            "CTP",
+            "TDP",
+            "cabinet",
+            "aggregator"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Cyprus News Hub, Cyprus Freedom (cluster)",
+          "time": "2026-12-28 17:00; 19:40",
+          "title": "GC aggregator/advocacy echo: 'UN helicopter violated borders, claim occupying authorities'; Cyprus Freedom taunts Guterres over UN denial",
+          "summary": {
+            "en": "Spot-checked Cyprus News Hub caption (Greek/English as in title, its terms attributed) linking its article. Cyprus Freedom reposts screenshot of X commentary account addressing António Guterres, alongside Cyprus Mail headline 'UN denies helicopter entered airspace in north' — advocacy framing, not primary source. No new Christodoulides–Guterres letter material surfaced 28 Dec.",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ ε/κ: ηχώ επεισοδίου ελικοπτέρου· ειρωνεία για Γκουτέρες.",
+            "tr": "DERLEYİCİ Kıbrıs Rum: helikopter olayı yankısı; Guterres'e alay."
+          },
+          "urls": [
+            "https://www.facebook.com/CyprusNewsHub/posts/pfbid0s5gaNfuXcTxJTob8sTA9F2Fg31dYzSezW6oYUCop9Vag7Uxb2Q7LArbk22FFQUGnl",
+            "https://www.facebook.com/cyprusfreedom.cy/posts/pfbid037KkJSRpeNJ3TSQ9QgiAHYvFD3BRhU4RbuqbsjMnziD5CLRvJa6t6j7gEqDnpReKal"
+          ],
+          "engagement": "Cyprus News Hub 0 comments post-read; Cyprus Freedom 5 likes/1 comment (search)",
+          "tags": [
+            "UN helicopter",
+            "aggregator",
+            "Guterres",
+            "advocacy"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "label": "Sunday 27 December 2026",

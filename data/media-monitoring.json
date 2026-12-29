@@ -1,6 +1,299 @@
 {
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "days": [
+    {
+      "date": "2026-12-28",
+      "label": "Monday 28 December 2026",
+      "context": "Monday was dominated on both sides by a buffer-zone incident: UNFICYP said its helicopter remained inside the UN buffer zone near Tymbou throughout its flight and called contrary reports inaccurate, while the outgoing Turkish Cypriot administration insisted it had entered claimed airspace west of the runway, delayed flight TKJ870 from 08:10 to 10:20, protested to UNFICYP and later published alleged radar coordinates and video; whether Turkish F-16 take-offs were a scramble or routine training was disputed, with Yenidüzen and Kıbrıs Postası reporting military/air-traffic sources calling them routine. The second shared story was the CTP–TDP transition: İncirli presents the cabinet to Erhürman on 29 December at 10:00, programme 4 January, debate 7 January, confidence vote 9 January, with Üstel reported to miss the handover. Greek Cypriot press also looked ahead to Guterres's two final Cyprus reports (good offices and UNFICYP, expected around mid-January) and crossings planning with no opening date (Menelaou), Politis reported local-community conditions for the four new crossings, and lawyer Achilleas Demetriades challenged Archbishop Georgios on property sales, calling for a state compensation/exchange scheme and Church land for refugees. Turkish Cypriot press, through TAK's Greek Cypriot press review, relayed the UN-reports next step, a Politis step-by-step-solution opinion (Holguín irreversible steps; direct trade/port plus Varosha), Christodoulides's 23 November letter to Guterres, and framed Georgios's crossings opposition as an 'attack' message. Counts: press 5 Greek Cypriot + 6 Turkish Cypriot merged entries.",
+      "counts": {
+        "GC": 5,
+        "TC": 6,
+        "total": 11
+      },
+      "items": [
+        {
+          "community": "GC",
+          "title": "UNFICYP denies helicopter left buffer zone near Tymbou; Turkish Cypriot side insists it entered claimed airspace and delayed flight",
+          "date": "2026-12-28",
+          "source": "CNA, Cyprus Mail, Philenews/Phileleftheros, SigmaLive and Kathimerini Cyprus (Knews) — merged wire/press reports; original article URLs not retrievable in this run (see coverage_notes), aggregator/summary URLs listed",
+          "category": "News",
+          "actor": "UNFICYP spokesperson Aleem Siddique; Turkish Cypriot 'ministries' of transport and foreign affairs (titles as used by that side, no recognition implied); Tahsin Ertuğruloğlu; air traffic controllers' union head Kürşad Hüdaverdioğlu",
+          "headline": "Εντός νεκρής ζώνης παρέμεινε το ελικόπτερο ΗΕ, λέει ο Εκπρόσωπος ΟΥΝΦΙΚΥΠ (CNA) / Κατεχόμενα: Επεισόδιο με ελικόπτερο της ΟΥΝΦΙΚΥΠ και F-16 (Philenews) / UN denies helicopter entered airspace in north; Outgoing Turkish Cypriot administration insists UN helicopter flew through north (Cyprus Mail)",
+          "urls": [
+            "https://cuebes.eu/news/2733846",
+            "https://www.crawlynews.com/article/outgoing-turkish-cypriot-administration-insists-un-helicopter-flew-through-north",
+            "https://cyprusnewsdigest.com/cluster/43584/unficyp-helicopter-patrol-sparks-dispute-over-airspace-at-tymbou-airport",
+            "https://levant.today/cyprus/un-peacekeepers-say-helicopter-near-ercan-never-left-the-buffer-zone"
+          ],
+          "summary": {
+            "en": "UNFICYP said its helicopter remained inside the UN buffer zone throughout a morning patrol on 28 December and did not enter northern Cyprus, calling contrary reports inaccurate, a denial carried by CNA, Cyprus Mail (11:34), Philenews, SigmaLive and Kathimerini Cyprus. The Turkish Cypriot side claimed the helicopter crossed west of the Tymbou runway at about 08:00 (its 'foreign ministry' later said about 09:00), endangered flight safety, did not answer radio calls and delayed flight TKJ870 to Antalya from 08:10 to 10:20, and it later published what it called radar records and protested to UNFICYP. Reports differed on two Turkish F-16s that took off at Tymbou the same morning: Turkish media citing security sources linked them to the helicopter, while the controllers' union head and military sources quoted in Turkish Cypriot press called the flights routine training.",
+            "el": "Η ΟΥΝΦΙΚΥΠ δήλωσε ότι το ελικόπτερό της παρέμεινε εντός της νεκρής ζώνης του ΟΗΕ καθ' όλη την πρωινή περιπολία της 28ης Δεκεμβρίου και δεν εισήλθε στο βόρειο τμήμα της Κύπρου, χαρακτηρίζοντας ανακριβείς τις αντίθετες αναφορές, διάψευση που μετέδωσαν ΚΥΠΕ, Cyprus Mail (11:34), Φιλελεύθερος, SigmaLive και Καθημερινή Κύπρου. Η τουρκοκυπριακή πλευρά υποστήριξε ότι το ελικόπτερο διέσχισε την περιοχή δυτικά του διαδρόμου της Τύμπου γύρω στις 08:00 (το λεγόμενο «υπουργείο Εξωτερικών» της είπε αργότερα γύρω στις 09:00), έθεσε σε κίνδυνο την ασφάλεια πτήσεων, δεν απάντησε σε κλήσεις ασυρμάτου και καθυστέρησε την πτήση TKJ870 προς Αττάλεια από τις 08:10 στις 10:20, ενώ αργότερα δημοσίευσε ό,τι αποκάλεσε στοιχεία ραντάρ και διαμαρτυρήθηκε στην ΟΥΝΦΙΚΥΠ. Οι αναφορές διέφεραν για δύο τουρκικά F-16 που απογειώθηκαν από την Τύμπου το ίδιο πρωί: τουρκικά μέσα επικαλούμενα πηγές ασφαλείας τα συνέδεσαν με το ελικόπτερο, ενώ ο επικεφαλής του σωματείου ελεγκτών και στρατιωτικές πηγές στον τουρκοκυπριακό Τύπο χαρακτήρισαν τις πτήσεις εκπαιδευτικές ρουτίνας.",
+            "tr": "UNFICYP, helikopterinin 28 Aralık sabahı devriyesi boyunca BM ara bölgesi içinde kaldığını ve Kıbrıs'ın kuzeyine girmediğini, aksi yöndeki haberlerin doğru olmadığını açıkladı; bu yalanlama CNA, Cyprus Mail (11.34), Philenews, SigmaLive ve Kathimerini Cyprus tarafından aktarıldı. Kıbrıs Türk tarafı, helikopterin saat 08.00 civarında Ercan/Tymbou pistinin batısından geçtiğini ('dışişleri bakanlığı' daha sonra yaklaşık 09.00 dedi), uçuş güvenliğini tehlikeye attığını, telsiz çağrılarına yanıt vermediğini ve TKJ870 Antalya seferini 08.10'dan 10.20'ye geciktirdiğini iddia etti; daha sonra radar kayıtları dediği verileri yayımlayarak UNFICYP'ye protesto iletti. Aynı sabah Ercan/Tymbou'dan kalkan iki Türk F-16'sı konusunda haberler ayrıştı: güvenlik kaynaklarına dayanan Türk medyası kalkışları helikopterle ilişkilendirirken, kontrolörler sendikası başkanı ve Kıbrıs Türk basınında aktarılan askeri kaynaklar uçuşları rutin eğitim olarak niteledi."
+          },
+          "tags": [
+            "UNFICYP",
+            "buffer zone",
+            "Tymbou",
+            "security",
+            "F-16"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Guterres's final Cyprus reports awaited as term ends; plans under way for four crossings, no opening date; excavations for fallen a 2027 priority",
+          "date": "2026-12-28",
+          "source": "Philenews/Phileleftheros, with CNA material on missing persons (Hartsiotis/Pantelides, CNA item updated 28-12-2026 08:05) — original article URLs not retrievable in this run (see coverage_notes), summary URLs listed",
+          "category": "News",
+          "actor": "UN Secretary-General António Guterres; Greek Cypriot negotiator Menelaos Menelaou; Presidential Commissioner Marios Hartsiotis; Leonidas Pantelides (Greek Cypriot member, Committee on Missing Persons)",
+          "headline": "Κυπριακό: Τα μηνύματα Γκουτέρες προς τον διάδοχό του (Philenews)",
+          "urls": [
+            "https://vpress.news/2026/12/28/dyo-ektheseis-tou-gkouteres-tha-einai-o-epilogos-tou-sto-kypriako-se-stadio-schedion-ta-tessera-odofragmata/",
+            "https://vpress.news/2026/12/28/katartizontai-schedia-gia-tessera-simeia-dielefsis-leei-o-menelaou/",
+            "https://kktam.org/?s=/haber/15934/&gorunum=ozgun"
+          ],
+          "summary": {
+            "en": "Philenews reported that two final reports by outgoing UN Secretary-General António Guterres — on his good offices and on UNFICYP — are the next step on the Cyprus issue after the 10 December New York trilateral, with the good-offices report expected to carry messages to his successor and to be published around mid-January, ahead of Security Council discussion of UNFICYP's renewal. Negotiator Menelaos Menelaou said plans for the four agreed crossing points are being prepared with the competent services and local authorities and coordination with the Turkish Cypriot side has begun in the technical committee, but no safe estimate of an opening date can yet be given and two crossings may open first. CNA material carried the same day said Presidential Commissioner Marios Hartsiotis made continued excavations for the remains of fallen soldiers a 2027 priority — the Turkish side currently does not allow them, citing the CMP protocol, and a new protocol is being sought — with remains of 13 missing persons found and 25 identifications made in 2026 to mid-December, while Leonidas Pantelides said road works at the Mia Milia crossing do not directly affect current CMP efforts there.",
+            "el": "Ο Φιλελεύθερος ανέφερε ότι δύο τελευταίες εκθέσεις του απερχόμενου Γενικού Γραμματέα του ΟΗΕ Αντόνιο Γκουτέρες — για τις Καλές Υπηρεσίες και για την ΟΥΝΦΙΚΥΠ — είναι το επόμενο βήμα στο Κυπριακό μετά την τριμερή της 10ης Δεκεμβρίου στη Νέα Υόρκη, με την έκθεση Καλών Υπηρεσιών να αναμένεται να περιλαμβάνει μηνύματα προς τον διάδοχό του και να δημοσιευθεί περί τα μέσα Ιανουαρίου, πριν από τη συζήτηση στο Συμβούλιο Ασφαλείας για την ανανέωση της ΟΥΝΦΙΚΥΠ. Ο διαπραγματευτής Μενέλαος Μενελάου είπε ότι καταρτίζονται σχέδια για τα τέσσερα συμφωνημένα σημεία διέλευσης με τις αρμόδιες υπηρεσίες και τις τοπικές Αρχές και ότι άρχισε συντονισμός με την τουρκοκυπριακή πλευρά στην τεχνική επιτροπή, χωρίς όμως να μπορεί ακόμη να δοθεί ασφαλής εκτίμηση για ημερομηνία ανοίγματος, ενώ δύο οδοφράγματα ενδέχεται να ανοίξουν πρώτα. Υλικό του ΚΥΠΕ την ίδια μέρα ανέφερε ότι ο Επίτροπος Προεδρίας Μάριος Χαρτσιώτης έθεσε ως προτεραιότητα του 2027 τη συνέχιση των εκσκαφών για οστά πεσόντων — η τουρκική πλευρά δεν τις επιτρέπει επί του παρόντος επικαλούμενη το πρωτόκολλο της ΔΕΑ και ζητείται νέο πρωτόκολλο — με οστά 13 αγνοουμένων να έχουν βρεθεί και 25 ταυτοποιήσεις να έχουν γίνει το 2026 έως τα μέσα Δεκεμβρίου, ενώ ο Λεωνίδας Παντελίδης είπε ότι οι εργασίες οδοποιίας στο οδόφραγμα της Μιας Μηλιάς δεν επηρεάζουν άμεσα τις τρέχουσες προσπάθειες της ΔΕΑ εκεί.",
+            "tr": "Philenews, görev süresi dolan BM Genel Sekreteri António Guterres'in iyi niyet misyonu ve UNFICYP hakkındaki iki son raporunun, 10 Aralık'taki New York üçlü görüşmesinin ardından Kıbrıs sorununda bir sonraki adım olduğunu, halefine mesajlar içermesi beklenen iyi niyet raporunun ocak ortasında yayımlanmasının ve ardından UNFICYP'nin görev yenilemesinin Güvenlik Konseyi'nde görüşülmesinin beklendiğini yazdı. Müzakereci Menelaos Menelaou, üzerinde anlaşılan dört geçiş noktası için planların ilgili daireler ve yerel yönetimlerle hazırlandığını ve Kıbrıs Türk tarafıyla teknik komitede eşgüdümün başladığını, ancak açılış tarihi için henüz güvenli bir tahmin verilemeyeceğini ve iki kapının önce açılabileceğini söyledi. Aynı gün aktarılan CNA malzemesine göre Cumhurbaşkanlığı Komiseri Marios Hartsiotis, şehit kalıntıları için kazıların sürdürülmesini 2027 önceliği yaptı — Türk tarafı şu anda Kayıp Şahıslar Komitesi protokolünü gerekçe göstererek kazılara izin vermiyor ve yeni bir protokol isteniyor — 2026'da aralık ortasına kadar 13 kayıp kişinin kalıntısı bulundu ve 25 kimlik tespiti yapıldı; Leonidas Pantelides ise Haspolat/Mia Milia geçişindeki yol çalışmalarının Komite'nin oradaki mevcut çalışmalarını doğrudan etkilemediğini söyledi."
+          },
+          "tags": [
+            "UN",
+            "Guterres",
+            "negotiations",
+            "crossings",
+            "missing persons",
+            "CMP",
+            "Mia Milia"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Politis: local communities set conditions for four new crossings — Lympia bypass, Mia Milia church/cemetery and possible burial site, Kampos survival, Athienou fast lane",
+          "date": "2026-12-28",
+          "source": "Politis — original article URL not retrievable in this run (see coverage_notes), full-text republication/translation URLs listed",
+          "category": "News",
+          "actor": "Local authority heads of Lympia, Mia Milia, Kampos and Athienou; Giorgos Kasoulides, Greek Cypriot co-chair of the bicommunal Technical Committee on Crossings",
+          "headline": "Νέα οδοφράγματα: Πώς βλέπουν οι τοπικές κοινωνίες το άνοιγμα τους – Τι ζητούν οι δημοτικές αρχές, ποια τα προβλήματα των σημείων διέλευσης",
+          "urls": [
+            "https://kktam.org/?s=/haber/15913/&gorunum=ozgun",
+            "https://cyprus-digest.com/new-roadblocks-how-local-communities-see-their-opening-what-are-the-municipal-authorities-asking-for-what-are-the-problems-of-the-crossing-points/"
+          ],
+          "summary": {
+            "en": "Politis reported the demands, concerns and expectations of the local authority heads of Lympia, Mia Milia, Kampos and Athienou as the four agreed crossings move from political agreement to implementation, with infrastructure, financing and timetables still open. Lympia makes a bypass road a non-negotiable condition for the Louroujina crossing; the Mia Milia community leader asks for investigation of information on a possible burial site of missing officer Tasos Markou near the crossing, reopening of the church and access to the village cemetery; Kampos, with only about 160 residents, treats opening as a matter of community survival; and Athienou expects a special fast-transit lane restoring its road link with Nicosia after 52 years. Technical Committee co-chair Giorgos Kasoulides said detailed planning, property questions and costing are under way and a search for funders — starting with the EU — has begun for works inside the buffer zone, but it is premature to set an opening timetable.",
+            "el": "Ο Πολίτης κατέγραψε τις απαιτήσεις, ανησυχίες και προσδοκίες των επικεφαλής των τοπικών Αρχών Λυμπιών, Μιας Μηλιάς, Κάμπου και Αθηένου, καθώς τα τέσσερα συμφωνημένα οδοφράγματα περνούν από την πολιτική συμφωνία στην υλοποίηση, με ανοικτά ακόμη ζητήματα υποδομών, χρηματοδότησης και χρονοδιαγραμμάτων. Τα Λύμπια θέτουν ως αδιαπραγμάτευτη προϋπόθεση για το οδόφραγμα προς τη Λουρουτζίνα την κατασκευή περιφερειακού δρόμου· ο κοινοτάρχης της Μιας Μηλιάς ζητά διερεύνηση πληροφοριών για πιθανό χώρο ταφής του αγνοούμενου αξιωματικού Τάσου Μάρκου κοντά στο οδόφραγμα, επαναλειτουργία της εκκλησίας και πρόσβαση στο κοιμητήριο· ο Κάμπος, με μόλις περίπου 160 κατοίκους, αντιμετωπίζει το άνοιγμα ως ζήτημα επιβίωσης· και η Αθηένου αναμένει ειδική λωρίδα ταχείας διέλευσης που θα αποκαταστήσει την οδική της σύνδεση με τη Λευκωσία έπειτα από 52 χρόνια. Ο συμπρόεδρος της Τεχνικής Επιτροπής Γιώργος Κασουλίδης είπε ότι προχωρούν ο λεπτομερής σχεδιασμός, τα περιουσιακά ζητήματα και η κοστολόγηση και ότι άρχισε αναζήτηση χρηματοδοτών — ξεκινώντας από την ΕΕ — για τις εργασίες εντός της νεκρής ζώνης, αλλά είναι πρόωρο να δοθεί χρονοδιάγραμμα ανοίγματος.",
+            "tr": "Politis, üzerinde anlaşılan dört geçişin siyasi anlaşmadan uygulamaya geçişinde altyapı, finansman ve takvim konuları hâlâ açıkken, Lympia, Haspolat/Mia Milia, Kampos ve Athienou yerel yönetim başkanlarının taleplerini, kaygılarını ve beklentilerini aktardı. Lympia, Louroujina geçişi için çevre yolunu tartışılmaz ön koşul olarak koyuyor; Haspolat/Mia Milia muhtarı, geçiş yakınına ilişkin kayıp subay Tasos Markou'nun olası gömü yerine dair bilgilerin araştırılmasını, kilisenin yeniden açılmasını ve köy mezarlığına erişimi istiyor; yalnızca yaklaşık 160 sakini olan Kampos açılışı topluluğun hayatta kalma meselesi olarak görüyor; Athienou ise 52 yıl sonra Lefkoşa ile karayolu bağlantısını yeniden kuracak özel bir hızlı geçiş şeridi bekliyor. Teknik Komite eşbaşkanı Giorgos Kasoulides, ayrıntılı planlama, mülkiyet soruları ve maliyetlendirmenin sürdüğünü ve ara bölge içindeki işler için AB'den başlayarak fon arayışının başladığını, ancak açılış takvimi vermenin erken olduğunu söyledi."
+          },
+          "tags": [
+            "crossings",
+            "Lympia",
+            "Louroujina",
+            "Mia Milia",
+            "Kampos",
+            "Athienou",
+            "missing persons"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Demetriades challenges Archbishop Georgios on property sales: Church and state should offer land/compensation instead of lecturing refugees; Varosha payment undermines Evkaf claims",
+          "date": "2026-12-28",
+          "source": "Cyprus Mail (28 December 2026 at 14:08), reporting statements to Alpha; also reported by SigmaLive per press review — original article URL not retrievable in this run (see coverage_notes), summary URLs listed",
+          "category": "Statement",
+          "actor": "Lawyer Achilleas Demetriades; Archbishop Georgios (criticised)",
+          "headline": "Demetriades calls out church for lecturing refugees on property compensation",
+          "urls": [
+            "https://hermesnews.app/en/article/cmy78jfxv01ixvf45i8jvqt5l/demetriades-calls-out-church-for-lecturing-refugees-on-property-compensation",
+            "https://guneyde.com/haber/demetriades-kilisenin-multecilere-mulk-tazminati-konusunda-ders-vermesini-elestirdi"
+          ],
+          "summary": {
+            "en": "Lawyer Achilleas Demetriades, speaking to Alpha on Monday in remarks reported by Cyprus Mail, criticised Archbishop Georgios's Christmas-message warnings against selling Greek Cypriot property in the north, saying refugees in financial difficulty should not be made to feel guilty over inherited assets and that neither Church nor state can expect owners to hold on without financial support. He called on the government to create a compensation scheme, possibly allowing exchange of properties in the north for land in government-controlled areas, and challenged the Church to make its own extensive land available to refugees. He also argued that Turkey's €14 million settlement with a Greek Cypriot company over a Varosha building, rather than recognition of Evkaf's ownership claim, undermines Evkaf's property claims in Varosha and now Akrotiri, and said Varosha's owners should organise to demand restitution.",
+            "el": "Ο δικηγόρος Αχιλλέας Δημητριάδης, μιλώντας τη Δευτέρα στον Alpha σε δηλώσεις που μετέδωσε η Cyprus Mail, επέκρινε τις προειδοποιήσεις του Αρχιεπισκόπου Γεωργίου στο χριστουγεννιάτικο μήνυμά του κατά της πώλησης ελληνοκυπριακών περιουσιών στα κατεχόμενα, λέγοντας ότι οι πρόσφυγες με οικονομικές δυσκολίες δεν πρέπει να νιώθουν ενοχές για κληρονομημένα περιουσιακά στοιχεία και ότι ούτε η Εκκλησία ούτε το κράτος μπορούν να αναμένουν από τους ιδιοκτήτες να τα κρατήσουν χωρίς οικονομική στήριξη. Κάλεσε την κυβέρνηση να δημιουργήσει σχέδιο αποζημίωσης, ενδεχομένως με ανταλλαγή περιουσιών στα κατεχόμενα με γη στις ελεύθερες περιοχές, και προκάλεσε την Εκκλησία να διαθέσει τη δική της εκτεταμένη γη στους πρόσφυγες. Υποστήριξε επίσης ότι ο διακανονισμός της Τουρκίας ύψους €14 εκατ. με ελληνοκυπριακή εταιρεία για κτίριο στα Βαρώσια, αντί αναγνώρισης του ιδιοκτησιακού ισχυρισμού του Εβκάφ, υπονομεύει τους περιουσιακούς ισχυρισμούς του Εβκάφ στα Βαρώσια και πλέον στο Ακρωτήρι, και είπε ότι οι ιδιοκτήτες των Βαρωσίων πρέπει να οργανωθούν για να απαιτήσουν επιστροφή.",
+            "tr": "Avukat Achilleas Demetriades, Cyprus Mail'in aktardığına göre pazartesi günü Alpha'ya yaptığı açıklamada, Başpiskopos Georgios'un Noel mesajındaki kuzeydeki Kıbrıslı Rum mülklerinin satışına karşı uyarılarını eleştirdi; mali sıkıntı içindeki mültecilerin miras kalan mallar nedeniyle suçluluk duymaya zorlanmaması gerektiğini, ne Kilise'nin ne de devletin mali destek olmadan sahiplerden mülklerini ellerinde tutmalarını bekleyemeyeceğini söyledi. Hükümeti, kuzeydeki mülklerin hükümet kontrolündeki bölgelerdeki arazilerle takasına da olanak verebilecek bir tazminat düzeni kurmaya çağırdı ve Kilise'ye kendi geniş arazilerini mültecilere sunması çağrısında bulundu. Türkiye'nin Maraş/Varosha'daki bir bina için Kıbrıslı Rum bir şirketle yaptığı 14 milyon avroluk uzlaşmanın, Evkaf'ın mülkiyet iddiasının tanınması yerine, Evkaf'ın Maraş/Varosha'daki ve artık Ağrotur/Akrotiri'deki mülkiyet iddialarını zayıflattığını savundu ve Maraş/Varosha sahiplerinin iade talep etmek için örgütlenmesi gerektiğini söyledi."
+          },
+          "tags": [
+            "property",
+            "Varosha",
+            "Evkaf",
+            "Akrotiri",
+            "Church",
+            "Archbishop Georgios"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "CTP–TDP cabinet to be presented to Erhürman on 29 December; outgoing 'prime minister' Üstel to miss handover, programme vote set for 9 January",
+          "date": "2026-12-28",
+          "source": "Cyprus Mail and Politis — original article URLs not retrievable in this run (see coverage_notes), summary URL listed; 'prime minister/cabinet/parliament' are the Turkish Cypriot side's terms, no recognition implied",
+          "category": "News",
+          "actor": "Sıla Usar İncirli (CTP leader); Ünal Üstel (outgoing); Oğuzhan Hasipoğlu; Zeki Çeler (TDP leader); Tufan Erhürman",
+          "headline": "Ustel to miss handover ceremony to incoming Turkish Cypriot 'prime minister' Incirli (Cyprus Mail)",
+          "urls": [
+            "https://cyprusnewsdigest.com/cluster/43661/new-turkish-cypriot-cabinet-formation-and-handover-scheduled"
+          ],
+          "summary": {
+            "en": "Cyprus Mail and Politis reported that CTP leader Sıla Usar İncirli will present her CTP–TDP 'cabinet' list to Turkish Cypriot leader Tufan Erhürman on Tuesday 29 December, with the handover ceremony the same day, the 'government programme' to be presented on 4 January, debated on 7 January and put to a confidence vote on 9 January. Outgoing 'prime minister' Ünal Üstel will miss the handover because he will be abroad, with outgoing 'labour minister' Oğuzhan Hasipoğlu receiving İncirli in his place. CTP will hold the 'premiership' and eight 'ministries' and TDP two, with TDP leader Zeki Çeler the only publicly confirmed appointment so far, as 'deputy prime minister' and 'labour minister', following CTP's 25 of 50 seats in the 6 December vote.",
+            "el": "Η Cyprus Mail και ο Πολίτης ανέφεραν ότι η ηγέτιδα του CTP Σιλά Ουσάρ Ιντζιρλί θα παρουσιάσει τη λίστα του «υπουργικού συμβουλίου» CTP–TDP στον Τουρκοκύπριο ηγέτη Τουφάν Ερχιουρμάν την Τρίτη 29 Δεκεμβρίου, με τελετή παράδοσης την ίδια μέρα, το «κυβερνητικό πρόγραμμα» να παρουσιάζεται στις 4 Ιανουαρίου, να συζητείται στις 7 Ιανουαρίου και να τίθεται σε ψήφο εμπιστοσύνης στις 9 Ιανουαρίου. Ο απερχόμενος «πρωθυπουργός» Ουνάλ Ουστέλ θα απουσιάσει από την παράδοση επειδή θα βρίσκεται στο εξωτερικό, με τον απερχόμενο «υπουργό Εργασίας» Ογούζχαν Χασίπογλου να υποδέχεται την Ιντζιρλί στη θέση του. Το CTP θα έχει την «πρωθυπουργία» και οκτώ «υπουργεία» και το TDP δύο, με τον ηγέτη του TDP Ζεκί Τσελέρ να είναι ο μόνος δημόσια επιβεβαιωμένος διορισμός μέχρι στιγμής, ως «αντιπρόεδρος» και «υπουργός Εργασίας», μετά τις 25 από τις 50 έδρες του CTP στην ψηφοφορία της 6ης Δεκεμβρίου.",
+            "tr": "Cyprus Mail ve Politis, CTP lideri Sıla Usar İncirli'nin CTP–TDP 'bakanlar kurulu' listesini 29 Aralık Salı günü Kıbrıs Türk lideri Tufan Erhürman'a sunacağını, devir teslim töreninin aynı gün yapılacağını, 'hükümet programı'nın 4 Ocak'ta sunulup 7 Ocak'ta görüşüleceğini ve 9 Ocak'ta güvenoyuna gidileceğini yazdı. Görevi bırakan 'başbakan' Ünal Üstel yurt dışında olacağı için devir teslimde bulunmayacak, İncirli'yi onun yerine görevi bırakan 'çalışma bakanı' Oğuzhan Hasipoğlu karşılayacak. CTP 'başbakanlık' ve sekiz 'bakanlık', TDP iki 'bakanlık' alacak; TDP lideri Zeki Çeler, CTP'nin 6 Aralık oylamasında 50 sandalyenin 25'ini kazanmasının ardından, şu ana kadar kamuoyuna doğrulanan tek atama olarak 'başbakan yardımcısı' ve 'çalışma bakanı' olacak."
+          },
+          "tags": [
+            "CTP",
+            "TDP",
+            "coalition",
+            "Erhürman",
+            "İncirli"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "CTP leader İncirli to present CTP–TDP cabinet to Erhürman on 29 December",
+          "date": "2026-12-28",
+          "source": "TAK; Kıbrıs (via Yorum Kıbrıs mirror, 28.12.2026 19:26); also carried by BRT, Halkın Sesi and Kıbrıs Postası (per press digest, no direct URLs surfaced)",
+          "category": "news",
+          "actor": "Sıla Usar İncirli (CTP leader); Tufan Erhürman",
+          "headline": "CTP Genel Başkanı İncirli, yarın saat 10.00'da kabineyi Erhürman'a sunacak",
+          "urls": [
+            "https://tak.gov.ct.tr/haber-detay/ctp-genel-baskani-incirli-yarin-saat-10-00da-kabineyi-erhurmana-sunacak-28-12-2026",
+            "https://yorumkibris.com/haber/ustel-yerine-hasipoglu-basbakanligi-incirliye-devredecek-19711?utm_source=dlvr.it&utm_medium=facebook"
+          ],
+          "summary": {
+            "en": "TAK and Kıbrıs reported that CTP leader Sıla Usar İncirli would present the CTP–TDP coalition cabinet list to Turkish Cypriot leader Tufan Erhürman at 10:00 on Tuesday 29 December, after which ministers would take office and handover ceremonies would follow, with Oğuzhan Hasipoğlu handing over the premiership in Ünal Üstel's absence abroad. The government programme is to be read in the Turkish Cypriot legislature on 4 January, debated on 7 January and put to a confidence vote on 9 January. The formation of a government led by the two parties that favour a negotiated settlement is relevant to the Cyprus issue insofar as it sets the Turkish Cypriot side's governing stance; titles used for Turkish Cypriot institutions are attributed and imply no recognition.",
+            "el": "Το TAK και η Kıbrıs μετέδωσαν ότι η ηγέτιδα του CTP Sıla Usar İncirli θα παρουσιάσει τον κατάλογο του υπουργικού συμβουλίου του συνασπισμού CTP–TDP στον Τουρκοκύπριο ηγέτη Tufan Erhürman στις 10:00 την Τρίτη 29 Δεκεμβρίου, μετά την οποία οι υπουργοί θα αναλάβουν καθήκοντα, με τον Oğuzhan Hasipoğlu να παραδίδει την πρωθυπουργία λόγω απουσίας του Ünal Üstel στο εξωτερικό. Το κυβερνητικό πρόγραμμα θα αναγνωστεί στο τουρκοκυπριακό νομοθετικό σώμα στις 4 Ιανουαρίου, θα συζητηθεί στις 7 Ιανουαρίου και θα τεθεί σε ψήφο εμπιστοσύνης στις 9 Ιανουαρίου. Ο σχηματισμός κυβέρνησης από τα δύο κόμματα που τάσσονται υπέρ διαπραγματευτικής διευθέτησης αφορά το Κυπριακό στον βαθμό που καθορίζει τη στάση διακυβέρνησης της τουρκοκυπριακής πλευράς· οι τίτλοι για τους τουρκοκυπριακούς θεσμούς αποδίδονται ως ισχυρισμοί και δεν συνεπάγονται αναγνώριση.",
+            "tr": "TAK ve Kıbrıs, CTP Genel Başkanı Sıla Usar İncirli'nin CTP–TDP koalisyon kabinesini 29 Aralık Salı saat 10.00'da Kıbrıs Türk lideri Tufan Erhürman'a sunacağını, ardından bakanların göreve başlayacağını ve Ünal Üstel'in yurt dışında olması nedeniyle Başbakanlığı Oğuzhan Hasipoğlu'nun devredeceğini aktardı. Hükümet programının 4 Ocak'ta Cumhuriyet Meclisi'nde okunması, 7 Ocak'ta görüşülmesi ve 9 Ocak'ta güvenoyuna sunulması öngörülüyor. Müzakere yoluyla çözümü savunan iki partinin hükümet kurması, Kıbrıs Türk tarafının yönetim tutumunu belirlediği ölçüde Kıbrıs sorunuyla ilgilidir; Kıbrıs Türk kurumları için kullanılan unvanlar atfedilen ifadelerdir ve tanıma anlamına gelmez."
+          },
+          "tags": [
+            "CTP-TDP coalition",
+            "cabinet formation",
+            "Erhürman",
+            "İncirli",
+            "governance stance"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "UN helicopter dispute near Tymbou (Ercan): Turkish Cypriot protest, UNFICYP says it stayed in buffer zone",
+          "date": "2026-12-28",
+          "source": "TAK; Yenidüzen and Kıbrıs Postası (reported via secondary summaries; no direct URLs surfaced)",
+          "category": "news",
+          "actor": "UNFICYP; Turkish Cypriot 'ministries' of transport and foreign affairs (attributed titles); Kürşad Hüdaverdioğlu",
+          "headline": "UNFICYP: “BM helikopteri uçuş boyunca BM tampon bölgesi sınırları içinde kaldı”",
+          "urls": [
+            "https://tak.gov.ct.tr/haber-detay/unficyp-bm-helikopteri-ucus-boyunca-bm-tampon-bolgesi-sinirlari-icinde-kaldi-1"
+          ],
+          "summary": {
+            "en": "Turkish Cypriot authorities said a UNFICYP helicopter on buffer-zone patrol west of the Tymbou (Ercan) runway violated their claimed airspace on the morning of 28 December, did not answer radio calls and forced flight TKJ870 to Antalya, scheduled for 08:10, to depart at 10:20; the Turkish Cypriot 'foreign ministry' protested to UNFICYP, rejected its denial and published what it said were flight coordinates and visual records. UNFICYP said the helicopter remained within the UN buffer zone throughout its flight and did not enter northern Cyprus, calling contrary reports inaccurate. Yenidüzen, citing military sources, and Kıbrıs Postası, citing air-traffic controllers' union head Kürşad Hüdaverdioğlu, reported that two Turkish F-16 take-offs that morning were routine/training and unrelated, contrary to Turkish media reports linking them to the helicopter; the two Turkish Cypriot ministries also gave differing times (about 08:00 and about 09:00).",
+            "el": "Οι τουρκοκυπριακές αρχές ανέφεραν ότι ελικόπτερο της UNFICYP σε περιπολία στη νεκρή ζώνη δυτικά του διαδρόμου της Τύμπου (Ercan) παραβίασε τον διεκδικούμενο εναέριο χώρο τους το πρωί της 28ης Δεκεμβρίου, δεν απάντησε σε κλήσεις ασυρμάτου και ανάγκασε την πτήση TKJ870 προς Αττάλεια, προγραμματισμένη για τις 08:10, να απογειωθεί στις 10:20· το τουρκοκυπριακό «υπουργείο εξωτερικών» διαμαρτυρήθηκε στην UNFICYP, απέρριψε τη διάψευσή της και δημοσίευσε ό,τι παρουσίασε ως συντεταγμένες πτήσης και οπτικό υλικό. Η UNFICYP ανέφερε ότι το ελικόπτερο παρέμεινε εντός της νεκρής ζώνης του ΟΗΕ καθ' όλη τη διάρκεια της πτήσης και δεν εισήλθε στη βόρεια Κύπρο, χαρακτηρίζοντας ανακριβείς τις αντίθετες αναφορές. Η Yenidüzen, επικαλούμενη στρατιωτικές πηγές, και η Kıbrıs Postası, επικαλούμενη τον πρόεδρο του συνδικάτου ελεγκτών εναέριας κυκλοφορίας Kürşad Hüdaverdioğlu, μετέδωσαν ότι δύο απογειώσεις τουρκικών F-16 εκείνο το πρωί ήταν ρουτίνας/εκπαίδευσης και άσχετες, αντίθετα με τουρκικές αναφορές που τις συνέδεαν με το ελικόπτερο· τα δύο τουρκοκυπριακά υπουργεία έδωσαν επίσης διαφορετικές ώρες (περίπου 08:00 και περίπου 09:00).",
+            "tr": "Kıbrıs Türk makamları, 28 Aralık sabahı Ercan pistinin batısında tampon bölgede devriye yapan bir UNFICYP helikopterinin iddia ettikleri hava sahasını ihlal ettiğini, telsiz çağrılarına yanıt vermediğini ve 08.10'da kalkması planlanan TKJ870 Antalya seferinin 10.20'de kalkmasına yol açtığını söyledi; Kıbrıs Türk 'dışişleri bakanlığı' UNFICYP nezdinde protestoda bulundu, reddi kabul etmedi ve uçuş koordinatları ile görsel kayıtlar olduğunu belirttiği verileri yayımladı. UNFICYP, helikopterin uçuş boyunca BM tampon bölgesi sınırları içinde kaldığını ve Kuzey Kıbrıs'a girmediğini, aksi yöndeki haberlerin doğru olmadığını açıkladı. Yenidüzen askerî kaynaklara, Kıbrıs Postası ise hava trafik kontrolörleri sendikası başkanı Kürşad Hüdaverdioğlu'na dayanarak o sabah iki Türk F-16'sının kalkışının rutin/eğitim amaçlı ve olayla ilgisiz olduğunu aktardı; bu, kalkışları helikopterle ilişkilendiren Türk medyası haberleriyle çelişiyor, iki Kıbrıs Türk bakanlığı da farklı saatler verdi (yaklaşık 08.00 ve yaklaşık 09.00)."
+          },
+          "tags": [
+            "UNFICYP",
+            "buffer zone",
+            "Tymbou/Ercan",
+            "airspace claim",
+            "F-16",
+            "protest"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Press review (Rum Basını): next stop in Cyprus issue is UN reports",
+          "date": "2026-12-28",
+          "source": "TAK (Rum Basını / Greek Cypriot press review)",
+          "category": "news",
+          "actor": "António Guterres; UN Security Council",
+          "headline": "Rum Basını Kıbrıs sorununda sonraki durak BM raporları",
+          "urls": [
+            "https://tak.gov.ct.tr/haber-detay/kibris-sorununda-sonraki-durak-bm-raporlari-1"
+          ],
+          "summary": {
+            "en": "In its Greek Cypriot press review, TAK relayed reporting that the next step in the Cyprus issue will be UN Secretary-General António Guterres's final two reports, on his good-offices mission and on UNFICYP, ahead of his term ending on 31 December. The reports are expected to form the basis of Security Council discussions on extending UNFICYP's mandate, and the timetable for further Christodoulides–Erhürman meetings and work on the agreed crossing points is to be set in the new year. This is a press-review item: the framing is attributed to the Greek Cypriot press as relayed by TAK.",
+            "el": "Στην επισκόπηση ελληνοκυπριακού Τύπου, το TAK μετέφερε δημοσιεύματα σύμφωνα με τα οποία το επόμενο βήμα στο Κυπριακό θα είναι οι δύο τελευταίες εκθέσεις του Γενικού Γραμματέα του ΟΗΕ António Guterres, για την αποστολή καλών υπηρεσιών και για την UNFICYP, πριν από τη λήξη της θητείας του στις 31 Δεκεμβρίου. Οι εκθέσεις αναμένεται να αποτελέσουν τη βάση των συζητήσεων του Συμβουλίου Ασφαλείας για την παράταση της εντολής της UNFICYP, ενώ το χρονοδιάγραμμα για νέες συναντήσεις Χριστοδουλίδη–Erhürman και για τις εργασίες στα συμφωνημένα σημεία διέλευσης θα καθοριστεί το νέο έτος. Πρόκειται για θέμα επισκόπησης Τύπου: η πλαισίωση αποδίδεται στον ελληνοκυπριακό Τύπο όπως μεταφέρθηκε από το TAK.",
+            "tr": "TAK, Rum basını özetinde, Kıbrıs sorununda sonraki adımın BM Genel Sekreteri António Guterres'in 31 Aralık'ta görev süresi dolmadan önce sunacağı iyi niyet misyonu ve UNFICYP hakkındaki son iki raporu olacağını aktaran haberlere yer verdi. Raporların, UNFICYP'nin görev süresinin uzatılmasına ilişkin Güvenlik Konseyi görüşmelerinin temelini oluşturması, Hristodulidis–Erhürman görüşmelerinin ve üzerinde uzlaşılan geçiş noktalarındaki çalışmaların takviminin ise yeni yılda belirlenmesi bekleniyor. Bu bir basın özeti haberidir; çerçeve, TAK'ın aktardığı şekliyle Rum basınına atfedilmektedir."
+          },
+          "tags": [
+            "press review",
+            "Rum Basını",
+            "UN reports",
+            "Guterres",
+            "UNFICYP mandate",
+            "crossings"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Press review (Rum Basını): 'step-by-step solution' opinion relayed from Politis",
+          "date": "2026-12-28",
+          "source": "TAK (Rum Basını / Greek Cypriot press review, relaying Politis)",
+          "category": "opinion",
+          "actor": "Dionysis Dionysiou (Politis); María Ángela Holguín",
+          "headline": "Rum Basını “Kıbrıs sorunu: Belki de adım adım bir çözüm bulma zamanı gelmiştir?”",
+          "urls": [
+            "https://tak.gov.ct.tr/haber-detay/kibris-sorunu-belki-de-adim-adim-bir-cozum-bulma-zamani-gelmistir-1"
+          ],
+          "summary": {
+            "en": "TAK's Greek Cypriot press review relayed a Politis opinion piece by Dionysis Dionysiou arguing that the time may have come for a step-by-step approach to the Cyprus issue, building on UN personal envoy María Ángela Holguín's suggestion that some irreversible partial agreements could be implemented before a comprehensive settlement is completed. As relayed, the piece questions the 'nothing is agreed until everything is agreed' principle and proposes combining Erhürman's direct-trade/port proposal with Christodoulides's Varosha proposal in a phased settlement, starting with economic steps. This is attributed opinion via press review, not TAK's own editorial line.",
+            "el": "Η επισκόπηση ελληνοκυπριακού Τύπου του TAK μετέφερε άρθρο γνώμης του Διονύση Διονυσίου στην Politis, σύμφωνα με το οποίο ίσως ήρθε η ώρα για μια βήμα προς βήμα προσέγγιση στο Κυπριακό, με βάση την εισήγηση της προσωπικής απεσταλμένης του ΟΗΕ María Ángela Holguín ότι ορισμένες μη αναστρέψιμες μερικές συμφωνίες θα μπορούσαν να εφαρμοστούν πριν ολοκληρωθεί συνολική διευθέτηση. Όπως μεταφέρθηκε, το άρθρο αμφισβητεί την αρχή «τίποτε δεν έχει συμφωνηθεί μέχρι να συμφωνηθούν όλα» και προτείνει συνδυασμό της πρότασης Erhürman για απευθείας εμπόριο/λιμάνι με την πρόταση Χριστοδουλίδη για τα Βαρώσια σε σταδιακή διευθέτηση, ξεκινώντας από οικονομικά βήματα. Πρόκειται για αποδιδόμενη γνώμη μέσω επισκόπησης Τύπου, όχι για συντακτική γραμμή του TAK.",
+            "tr": "TAK'ın Rum basını özeti, Politis'ten Dionisis Dionisiu'nun, BM kişisel temsilcisi María Ángela Holguín'in kapsamlı çözüm tamamlanmadan bazı geri dönüşü olmayan kısmi anlaşmaların uygulanabileceği önerisine dayanarak Kıbrıs sorununda adım adım yaklaşımın zamanının gelmiş olabileceğini savunan köşe yazısını aktardı. Aktarıldığı şekliyle yazı, 'her konuda anlaşılmadan hiçbir konuda anlaşılmış sayılmaz' ilkesini tartışmaya açıyor ve Erhürman'ın doğrudan ticaret/liman önerisi ile Hristodulidis'in Maraş/Varosha önerisinin, ekonomik adımlarla başlayan aşamalı bir çözümde birleştirilmesini öneriyor. Bu, TAK'ın kendi yayın çizgisi değil, basın özeti yoluyla aktarılan atfedilmiş bir görüştür."
+          },
+          "tags": [
+            "press review",
+            "Rum Basını",
+            "opinion",
+            "Holguín",
+            "direct trade",
+            "Varosha",
+            "phased settlement"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Press review (Rum Basını): Christodoulides letter of requests to Guterres",
+          "date": "2026-12-28",
+          "source": "TAK (Rum Basını / Greek Cypriot press review, relaying Phileleftheros reporting)",
+          "category": "news",
+          "actor": "Nikos Christodoulides; António Guterres",
+          "headline": "Rum Basını Hristodulidis'ten Guterres'e talep mektubu...",
+          "urls": [
+            "https://tak.gov.ct.tr/haber-detay/hristodulidisten-guterrese-talep-mektubu-1"
+          ],
+          "summary": {
+            "en": "TAK's Greek Cypriot press review relayed Phileleftheros reporting of a 23 November letter from President Nikos Christodoulides to UN Secretary-General António Guterres, made public on 27 December, asking that his final good-offices report record the bizonal, bicommunal federation with political equality as the framework and the convergences reached up to Crans-Montana, together with the 4 July 2017 six-point framework, as a single body and the sole basis for future efforts. As relayed, the letter also sought a trilateral meeting followed by an expanded meeting with the guarantor powers and the EU as observer, and no Turkish Cypriot response had been reported. This is a press-review item with attributed framing.",
+            "el": "Η επισκόπηση ελληνοκυπριακού Τύπου του TAK μετέφερε δημοσιεύματα του Φιλελευθέρου για επιστολή του Προέδρου Νίκου Χριστοδουλίδη, ημερομηνίας 23 Νοεμβρίου, προς τον Γενικό Γραμματέα του ΟΗΕ António Guterres, που έγινε γνωστή στις 27 Δεκεμβρίου, με αίτημα η τελευταία έκθεση καλών υπηρεσιών να καταγράψει τη διζωνική, δικοινοτική ομοσπονδία με πολιτική ισότητα ως πλαίσιο και τις συγκλίσεις έως το Κραν Μοντανά, μαζί με το πλαίσιο έξι σημείων της 4ης Ιουλίου 2017, ως ενιαίο σύνολο και μοναδική βάση για μελλοντικές προσπάθειες. Όπως μεταφέρθηκε, η επιστολή ζητούσε επίσης τριμερή συνάντηση και στη συνέχεια διευρυμένη συνάντηση με τις εγγυήτριες δυνάμεις και την ΕΕ ως παρατηρήτρια, ενώ δεν είχε αναφερθεί τουρκοκυπριακή απάντηση. Πρόκειται για θέμα επισκόπησης Τύπου με αποδιδόμενη πλαισίωση.",
+            "tr": "TAK'ın Rum basını özeti, Fileleftheros'un, Cumhurbaşkanı Nikos Hristodulidis'in 23 Kasım tarihli ve 27 Aralık'ta kamuoyuna yansıyan, BM Genel Sekreteri António Guterres'e yazdığı mektuba ilişkin haberini aktardı; mektupta son iyi niyet raporunda siyasi eşitliğe dayalı iki bölgeli, iki toplumlu federasyon çerçevesinin ve Crans-Montana'ya kadar varılan yakınlaşmaların, 4 Temmuz 2017 tarihli altı maddelik çerçeveyle birlikte tek bir bütün ve gelecekteki çabaların tek temeli olarak kaydedilmesi isteniyor. Aktarıldığı şekliyle mektupta ayrıca üçlü bir toplantı ve ardından garantör ülkeler ile gözlemci olarak AB'nin katılacağı genişletilmiş bir toplantı talep ediliyor ve Kıbrıs Türk tarafından bir yanıt bildirilmiyordu. Bu, atfedilmiş çerçeveyle bir basın özeti haberidir."
+          },
+          "tags": [
+            "press review",
+            "Rum Basını",
+            "Christodoulides letter",
+            "Guterres",
+            "convergences",
+            "federation"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Turkish Cypriot reporting frames Archbishop Georgios crossing-point remarks as an 'attack' message",
+          "date": "2026-12-28",
+          "source": "TAK wire as carried in English mirror TRNC News, 28 Dec 2026 (original Turkish headline/URL not surfaced; mirror labelled)",
+          "category": "news",
+          "actor": "Archbishop Georgios; Tufan Erhürman; Nikos Christodoulides",
+          "headline": "“‘Attack’ message” (English mirror headline; original Turkish headline not verified)",
+          "urls": [
+            "https://www.trncnews.com/2026/12/28/attack-message/"
+          ],
+          "summary": {
+            "en": "Turkish Cypriot reporting on 28 December framed Archbishop Georgios's remarks, from a Phileleftheros interview published on 27 December, as an 'attack' message: he opposed the opening of four new crossing points, saying it served the aim of gradually persuading people that the present situation was the final solution, and particularly opposed the Athienou crossing, saying he would not use it and that it served Turkish interests. The report also relayed his New Year message urging Greek Cypriots to raise their children with a determination for 'liberation' and his call to treat the Cyprus issue as one of invasion and occupation. Terms such as 'occupation' and 'liberation' are attributed to the Archbishop as reported; the Athienou route is the Kiracıköy–Gaziler–Eğlence/Athienou–Pyroi–Aglantzia crossing (place-name approval pending).",
+            "el": "Τουρκοκυπριακά δημοσιεύματα στις 28 Δεκεμβρίου πλαισίωσαν τις δηλώσεις του Αρχιεπισκόπου Γεωργίου, από συνέντευξη στον Φιλελεύθερο που δημοσιεύθηκε στις 27 Δεκεμβρίου, ως μήνυμα «επίθεσης»: τάχθηκε κατά της διάνοιξης τεσσάρων νέων σημείων διέλευσης, λέγοντας ότι εξυπηρετεί τον στόχο να πειστεί σταδιακά ο κόσμος ότι η σημερινή κατάσταση είναι η τελική λύση, και ιδιαίτερα κατά του οδοφράγματος της Αθηένου, λέγοντας ότι δεν θα το χρησιμοποιήσει και ότι εξυπηρετεί τουρκικά συμφέροντα. Το δημοσίευμα μετέφερε επίσης το πρωτοχρονιάτικο μήνυμά του που καλεί τους Ελληνοκύπριους να μεγαλώνουν τα παιδιά τους με αποφασιστικότητα για «απελευθέρωση» και την έκκλησή του να αντιμετωπίζεται το Κυπριακό ως θέμα εισβολής και κατοχής. Όροι όπως «κατοχή» και «απελευθέρωση» αποδίδονται στον Αρχιεπίσκοπο όπως μεταφέρθηκαν· η διαδρομή Αθηένου είναι το σημείο διέλευσης Αθηένου–Πυρόι–Αγλαντζιά (Kiracıköy–Gaziler–Eğlence/Athienou–Pyroi–Aglantzia, έγκριση τοπωνυμίου σε εκκρεμότητα).",
+            "tr": "28 Aralık tarihli Kıbrıs Türk haberleri, Başpiskopos Yeorgios'un 27 Aralık'ta Fileleftheros'ta yayımlanan söyleşisindeki sözlerini bir 'saldırı' mesajı olarak çerçeveledi: Yeorgios, dört yeni geçiş noktasının açılmasına, bunun halkı mevcut durumun nihai çözüm olduğuna adım adım ikna etme amacına hizmet ettiğini söyleyerek karşı çıktı; özellikle Kiracıköy–Gaziler–Eğlence/Athienou–Pyroi–Aglantzia geçişine karşı olduğunu, bu noktayı kullanmayacağını ve Türk çıkarlarına hizmet ettiğini belirtti. Haberde ayrıca Rumlara çocuklarını 'kurtuluş' kararlılığıyla yetiştirme çağrısı yaptığı yeni yıl mesajı ve Kıbrıs sorununun istila ve işgal sorunu olarak ele alınması çağrısı aktarıldı. 'İşgal' ve 'kurtuluş' gibi ifadeler, aktarıldığı şekliyle Başpiskopos'a atfedilmektedir; yer adı onayı beklemektedir."
+          },
+          "tags": [
+            "Archbishop Georgios",
+            "crossing points",
+            "Athienou",
+            "press framing"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "label": "Sunday 27 December 2026",
