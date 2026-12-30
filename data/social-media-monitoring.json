@@ -1,6 +1,435 @@
 {
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "days": [
+    {
+      "date": "2026-12-29",
+      "label": "Tuesday 29 December 2026",
+      "context": "Social media was dominated by the cabinet formation on the Turkish Cypriot side — the presentation to Erhürman and approval (presidency and CTP accounts, Facebook+Instagram), Erhürman's congratulations stressing merit, presentation to the assembly and first meeting with the programme set for 4 January, and Şahali taking over the foreign-affairs portfolio from Ertuğruloğlu — and by the Sabahattin İsmail detention in Ankara: Yenidüzen reporting it, journalists' unions condemning it, Erhürman saying he is in contact with İsmail's lawyer, and Özdağ backing İsmail by citing his two-state/sovereign-equality belief, with aggregator echo clusters on both stories. Greek Cypriot core posts centred on crossings: Politis to the point warned the Archbishop's opposition to new crossings risks undermining Greek Cypriot diplomacy, while Philenews English and Dialogos carried the tightened checkpoint rules on minors, vehicles and products, echoed by a CyprusFlash aggregator reel and a Zirve Kıbrıs graphic on the Turkish Cypriot side; an ELAM reel argued the 1959 framework no longer exists (machine summary, speaker not asserted). AHDR posted two Imagine peace-education reels. Policypress was active but posted nothing on the Cyprus issue on 29 December (court-backlog carousel judged out); Neophytos Loizides did not surface as a poster; Charis's own Page posted nothing (paused). Counts: 18 entries (5 GC, 12 TC, 1 INTL; core 14, aggregator 4), Facebook/Instagram only.",
+      "counts": {
+        "GC": 5,
+        "TC": 12,
+        "INTL": 1,
+        "total": 18
+      },
+      "items": [
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook+Instagram",
+          "account": "Politis to the point (@politistothepoint)",
+          "time": "2026-12-29 15:03 IG; 15:08 FB",
+          "title": "Politis to the point: Archbishop's opposition to new crossings risks undermining GC diplomacy",
+          "summary": {
+            "en": "Caption: opposition to new crossing points raises questions about efforts to encourage contact and cooperation between the two communities. Graphic headline: 'Archbishop's Cyprus Stance Risks Undermining Greek Cypriot Diplomacy'.",
+            "el": "Politis to the point: η αντίθεση του Αρχιεπισκόπου στα νέα οδοφράγματα κινδυνεύει να υπονομεύσει την ε/κ διπλωματία.",
+            "tr": "Politis to the point: Başpiskopos'un yeni geçişlere karşı çıkışı Kıbrıs Rum diplomasisini zayıflatabilir."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhiI8O-DwMk/",
+            "https://www.facebook.com/politistothepoint/posts/pfbid02oPjtrtm5BiZDh5g6JyQhtrEDJ14gNcAKhg5DyRuY7m2YELFBBmV3qQVAaq9vFU2zl"
+          ],
+          "engagement": "IG 12 likes/2 comments; FB 3 likes/5 comments (search), 2 comments post-read",
+          "tags": [
+            "crossing points",
+            "Archbishop",
+            "bicommunal contact",
+            "diplomacy"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@en.philenews",
+          "time": "2026-12-29 13:51",
+          "title": "Philenews English: police tighten checkpoint rules on minors, migration, smuggling",
+          "summary": {
+            "en": "Caption: Cyprus police updated checkpoint rules to the areas it terms occupied, focusing on child abduction, irregular migration and smuggling; unaccompanied minors need certified written parental/guardian consent confirmed by phone, vehicles suspected of carrying irregular migrants to be searched thoroughly, plate recognition for wanted people/vehicles; checks also an issue in Cyprus's Schengen bid.",
+            "el": "Philenews English: αυστηρότεροι έλεγχοι στα οδοφράγματα για ανήλικους, μετανάστευση, λαθρεμπόριο.",
+            "tr": "Philenews English: geçiş noktalarında küçükler, göç ve kaçakçılık kontrolleri sıkılaştırıldı."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhiAzssjEh2/"
+          ],
+          "engagement": "30 likes/0 comments",
+          "tags": [
+            "crossing points",
+            "checkpoints",
+            "police protocol",
+            "Schengen"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Dialogos (facebook.com/dialogoscy)",
+          "time": "2026-12-29 10:34",
+          "title": "Dialogos: stricter crossing-point controls for minors, vehicles and products",
+          "summary": {
+            "en": "Caption (Greek): stricter controls at the crossing points — what changes for minors, vehicles and products, with link to Dialogos article.",
+            "el": "Dialogos: αυστηρότεροι έλεγχοι στα οδοφράγματα για ανήλικους, οχήματα και προϊόντα.",
+            "tr": "Dialogos: geçiş noktalarında küçükler, araçlar ve ürünler için daha sıkı kontroller."
+          },
+          "urls": [
+            "https://www.facebook.com/dialogoscy/posts/pfbid023qi99x6rA8KBWuwmb3mGiiJE5hw313gKfr967jomTK58NTg8grKT8iv1qUUBxHdGl"
+          ],
+          "engagement": "3 likes/1 comment (search and post-read)",
+          "tags": [
+            "crossing points",
+            "checkpoints",
+            "police protocol"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@elam.2008cy",
+          "time": "2026-12-29 16:44",
+          "title": "ELAM reel: 1959 framework no longer exists, Cyprus must prepare for scenarios",
+          "summary": {
+            "en": "Reel caption: 'You cannot invoke international law when you close your eyes to its violations.' Machine summary: televised interview clip discussing the 1959 Cyprus declaration/framework, Cuba and international law, arguing the Republic of Cyprus no longer believes the 1959 framework exists and must prepare for different scenarios.",
+            "el": "ELAM (βίντεο, μηχανική περίληψη): το πλαίσιο του 1959 δεν υπάρχει πλέον.",
+            "tr": "ELAM (video, makine özeti): 1959 çerçevesi artık yok."
+          },
+          "urls": [
+            "https://www.instagram.com/reel/DhiUbiOihLq/"
+          ],
+          "engagement": "147 likes/6 comments, 28,073 views (play_count)",
+          "tags": [
+            "ELAM",
+            "1959 framework",
+            "guarantees",
+            "international law"
+          ]
+        },
+        {
+          "community": "INTL",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "AHDR (@ahdrcy)",
+          "time": "2026-12-29 13:00 and 19:00",
+          "title": "AHDR peace-education reels: Dionysiou on coexistence, Saşmacıoğlu on Imagine",
+          "summary": {
+            "en": "13:00: Nasia Dionysiou, author/human-rights expert, on peace education fostering peaceful coexistence among Cyprus's communities. 19:00: teacher Emre Saşmacıoğlu on challenging prejudice from an early age and the 'Imagine' programme.",
+            "el": "AHDR Imagine: βίντεο εκπαίδευσης ειρήνης, Dionysiou και Saşmacıoğlu.",
+            "tr": "AHDR Imagine barış eğitimi videoları: Dionysiou ve Saşmacıoğlu."
+          },
+          "urls": [
+            "https://www.instagram.com/reel/Dhh67KLhJxN/",
+            "https://www.instagram.com/reel/DhikIaShOXm/"
+          ],
+          "engagement": "13:00 reel 15 likes/0 comments, 1,092 views; 19:00 reel 130 likes/3 comments, 5,553 views",
+          "tags": [
+            "AHDR",
+            "peace education",
+            "Imagine programme",
+            "bicommunal"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Facebook+Instagram",
+          "account": "@kktccb + Cumhuriyetçi Türk Partisi (CTP)",
+          "time": "2026-12-29 12:05 IG @kktccb; 11:55 FB; 13:32 IG CTP; 13:32 FB CTP",
+          "title": "İncirli presents CTP–TDP cabinet to Erhürman; approved, 'new period' announced",
+          "summary": {
+            "en": "Sıla Usar İncirli presented the CTP–TDP coalition cabinet to Tufan Erhürman, who approved it; İncirli said 'we are starting a new period for our country' and announced the Council of Ministers. Yenidüzen noted 5 women in the 11-member cabinet; BRT called it the first left coalition and highest women's representation (its claims, attributed).",
+            "el": "Ιντζιρλί παρουσιάζει υπουργικό CTP–TDP στον Ερχιουρμάν· εγκρίθηκε, «νέα περίοδος».",
+            "tr": "İncirli CTP–TDP kabinesini Erhürman'a sundu; onaylandı, 'yeni dönem' duyuruldu."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dhh0rMpJZEz/",
+            "https://www.facebook.com/kktccb/posts/pfbid022bjutPjNMoy36FEFMzFZJ91Yk6FARFnu4o1oKbXZ4Di4rf4wGbwTLV9afoYvtJSel",
+            "https://www.instagram.com/p/Dhh-mD6inaq/",
+            "https://www.facebook.com/CTPKurumsal/posts/pfbid024JU3NqejSrcSkcQz7JD9CPPmWdk5ZwAxe5L9cdXsS1HX1DdxmJLcBcgvJDQHyjjXl"
+          ],
+          "engagement": "IG @kktccb 211 likes/1 comment; FB KKTC Cumhurbaşkanlığı 310 likes/32 comments; IG CTP 182 likes/2 comments; FB CTP 150 likes/6 comments (search), 7 comments post-read",
+          "tags": [
+            "CTP-TDP coalition",
+            "cabinet presentation",
+            "Sıla Usar İncirli",
+            "Tufan Erhürman"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@erhurman",
+          "time": "2026-12-29 14:07",
+          "title": "Erhürman congratulates new cabinet, stresses merit in senior appointments",
+          "summary": {
+            "en": "Erhürman congratulated İncirli and all ministers, welcomed the number of women in the Council of Ministers, said differing views aside everyone must help in a difficult period, stressed merit in senior bureaucratic appointments, and wished the government success.",
+            "el": "Ερχιουρμάν συγχαίρει νέο υπουργικό, τονίζει αξιοκρατία σε ανώτερους διορισμούς.",
+            "tr": "Erhürman yeni kabineyi kutladı, üst düzey atamalarda liyakati vurguladı."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhiCjX8qXub/"
+          ],
+          "engagement": "1,155 likes/11 comments",
+          "tags": [
+            "Tufan Erhürman",
+            "cabinet",
+            "merit appointments"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@yeniduzen + @brt_haber + @cumhuriyetciturkpartisi",
+          "time": "2026-12-29 13:26-20:38",
+          "title": "New cabinet presented to assembly, first meeting held; programme 4 January, budget by end-January",
+          "summary": {
+            "en": "Extraordinary assembly session was informed of the Council of Ministers list appointed by Erhürman; government programme to be read 4 January (BRT: 10:00). New cabinet held its first Council of Ministers meeting under İncirli (16:00 start, 2.5 hours per Havadis); İncirli targeted enactment of the 2027 budget by end-January and said Sabahattin İsmail's detention in Türkiye is being closely followed (BRT 20:38).",
+            "el": "Υπουργικό στη βουλή και πρώτη συνεδρίαση· πρόγραμμα 4 Ιανουαρίου.",
+            "tr": "Kabine meclise sunuldu, ilk toplantı yapıldı; program 4 Ocak'ta."
+          },
+          "urls": [
+            "https://www.instagram.com/reel/Dhh9zGBk-r5/",
+            "https://www.instagram.com/reel/DhiQKxMie3e/",
+            "https://www.instagram.com/p/Dhh_9tKipFw/",
+            "https://www.instagram.com/p/DhivVajlrfr/"
+          ],
+          "engagement": "Yenidüzen assembly reel 208 likes/3 comments, 29,056 views; first-meeting reel 213 likes/10 comments, 72,993 views; BRT programme post 0 likes/1 comment, 246 views; CTP assembly carousel 237 likes/5 comments",
+          "tags": [
+            "cabinet",
+            "assembly",
+            "government programme",
+            "2027 budget"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@havadiskibris",
+          "time": "2026-12-29 18:49",
+          "title": "Şahali takes over foreign-affairs portfolio from Ertuğruloğlu",
+          "summary": {
+            "en": "Caption: Erkut Şahali (CTP Famagusta MP, source form Gazimağusa) took over the foreign-affairs portfolio from Tahsin Ertuğruloğlu in a ceremony at the ministry; Şahali previously served as agriculture minister in two governments, Ertuğruloğlu had held the post since March 2022.",
+            "el": "Şahali αναλαμβάνει χαρτοφυλάκιο εξωτερικών από Ertuğruloğlu.",
+            "tr": "Şahali dışişleri portföyünü Ertuğruloğlu'ndan devraldı."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhiizyWlsE-/"
+          ],
+          "engagement": "1 like/0 comments",
+          "tags": [
+            "Erkut Şahali",
+            "Tahsin Ertuğruloğlu",
+            "foreign affairs handover"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@yeniduzen",
+          "time": "2026-12-29 12:29 and 14:30",
+          "title": "Yenidüzen: journalist Sabahattin İsmail detained in Ankara after Üstel complaint",
+          "summary": {
+            "en": "Yenidüzen: journalist Sabahattin İsmail was detained in Ankara on a 'spreading false news' accusation following a complaint by UBP leader Ünal Üstel; later post: court ordered his detention after referral by prosecutors with a detention request.",
+            "el": "Yenidüzen: ο δημοσιογράφος Sabahattin İsmail κρατείται στην Άγκυρα μετά καταγγελία Üstel (αποδιδόμενος ισχυρισμός).",
+            "tr": "Yenidüzen: gazeteci Sabahattin İsmail, Üstel'in şikâyeti sonrası Ankara'da gözaltında (iddia atfedilmiştir)."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dhh3XcwKP_L/",
+            "https://www.instagram.com/p/DhiFPJVqDbL/"
+          ],
+          "engagement": "12:29 post 94 likes/14 comments; 14:30 post 48 likes/2 comments",
+          "tags": [
+            "Sabahattin İsmail",
+            "Ünal Üstel",
+            "press freedom",
+            "Ankara detention"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@havadiskibris",
+          "time": "2026-12-29 19:13",
+          "title": "Journalists' unions condemn İsmail detention, urge intervention",
+          "summary": {
+            "en": "KTGB and Basın-Sen reacted to İsmail being sent to prison in Türkiye pending trial in an investigation said to stem from Üstel's complaint: KTGB demanded an end to detention, warned of pressure/self-censorship risk; Basın-Sen called the decision unacceptable and a serious freedom-of-expression violation, urging the authorities it terms KKTC makamları to intervene immediately.",
+            "el": "Ενώσεις δημοσιογράφων καταδικάζουν κράτηση İsmail, ζητούν παρέμβαση.",
+            "tr": "Gazeteciler birlikleri İsmail'in gözaltını kınadı, müdahale istedi."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhiljGvF09i/"
+          ],
+          "engagement": "0 likes/0 comments",
+          "tags": [
+            "Sabahattin İsmail",
+            "KTGB",
+            "Basın-Sen",
+            "freedom of expression"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@havadiskibris",
+          "time": "2026-12-29 19:46",
+          "title": "Erhürman: following İsmail detention closely, in contact with his lawyer",
+          "summary": {
+            "en": "Havadis reported Erhürman's social-media statement: developments on İsmail's detention in Türkiye have been followed closely at every level from the first moment, they are in contact with his lawyer, and will keep following.",
+            "el": "Ερχιουρμάν: παρακολουθώ στενά υπόθεση İsmail, σε επαφή με δικηγόρο του.",
+            "tr": "Erhürman: İsmail davasını yakından takip ediyorum, avukatıyla temas hâlindeyim."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhipUzAlmaR/"
+          ],
+          "engagement": "1 like/0 comments",
+          "tags": [
+            "Tufan Erhürman",
+            "Sabahattin İsmail"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@havadiskibris",
+          "time": "2026-12-29 22:19",
+          "title": "Özdağ backs İsmail, cites his two-state/sovereign-equality belief",
+          "summary": {
+            "en": "Havadis reported Zafer Partisi leader Ümit Özdağ's statement after İsmail was sent to Sincan Prison: Özdağ said İsmail believed wholeheartedly in Türkiye–'KKTC' unity and a two-state solution based on sovereign equality in the Cyprus issue, called him a 'cengaver/mücahit', and wished his speedy release.",
+            "el": "Özdağ στηρίζει İsmail επικαλούμενος πίστη σε δύο κράτη/κυρίαρχη ισότητα.",
+            "tr": "Özdağ, iki devlet/egemen eşitlik inancına atıfla İsmail'e destek verdi."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dhi626RluSJ/"
+          ],
+          "engagement": "0 likes/1 comment",
+          "tags": [
+            "Ümit Özdağ",
+            "two-state solution",
+            "sovereign equality",
+            "Sabahattin İsmail"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@diyalog_gazetesi",
+          "time": "2026-12-29 11:24",
+          "title": "Diyalog front page: quiet market, F-16s, new government period",
+          "summary": {
+            "en": "29 December Diyalog front page (machine summary): main headline 'Çarşı durgun' (market quiet, merchants complain despite 13th salaries flowing south); other stories include F-16 jets taking off (helicopter-dispute follow-up), new government period beginning, merchants' tax-cut demands, US strikes on Cuba, and crime reports.",
+            "el": "Πρωτοσέλιδο Diyalog (μηχανική περίληψη): ήσυχη αγορά, F-16, νέα κυβέρνηση.",
+            "tr": "Diyalog manşeti (makine özeti): sakin piyasa, F-16'lar, yeni hükümet dönemi."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dhhv-w9SWhW/"
+          ],
+          "engagement": "6 likes/0 comments",
+          "tags": [
+            "Diyalog front page",
+            "F-16",
+            "new government"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "TC aggregator/graphic pages (Zirve Kıbrıs, Medyatör Kıbrıs, Kanal T Kıbrıs, Ada Raporu, Ahbap Gazetesi, Kıbrıs Cep Haber et al.)",
+          "time": "2026-12-29 09:08-12:34",
+          "title": "Aggregator echo: cabinet-presentation graphics across TC Facebook",
+          "summary": {
+            "en": "Numerous TC graphic/aggregator pages echoed the İncirli–Erhürman cabinet presentation through the morning (folder-exchange photos, 'new cabinet presented' headlines), amplifying the core story without new verified detail.",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ τ/κ: γραφικά παρουσίασης υπουργικού συμβουλίου.",
+            "tr": "DERLEYİCİ Kıbrıs Türk: kabine sunumu grafikleri."
+          },
+          "urls": [
+            "https://www.facebook.com/zirvekibris/posts/pfbid0iQuSMuTTVMMVrTVNyBJyGsMpcYaVr8WEriQhSMHN5D3nnn9oBF72X7pMLTSkhBLl",
+            "https://www.facebook.com/medyatorkibris/posts/pfbid02xycsuEipkDuE6vtGEat9CjMb3hj19rTXM2A4oWq4CdGS2ym79Na7UK2smvBfamrhl",
+            "https://www.facebook.com/kanalttelevizyonu/posts/pfbid0mUM5sPq7gS3NUgfnKZTo9M6qXbuABuNz41Dw43tMXodk9y1RH9zEnTK2KsUtumzpl",
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid0BSoymkNjGphZMkU6YtiAzgEQhbad2S6GmUKsDubL2cbgqGdEvD5pfxJcEwvfXuB6l&id=61572359821641"
+          ],
+          "engagement": "Zirve 19 likes; Kanal T 4 likes/1 comment; Ada Raporu 1 like; Ahbap 7 likes (search figures)",
+          "tags": [
+            "cabinet presentation",
+            "aggregator echo"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "TC aggregator/graphic pages (Kanal T Kıbrıs, Ahbap Gazetesi, Vatan Gazetesi, KaraKulak et al.)",
+          "time": "2026-12-29 11:22-16:41",
+          "title": "Aggregator echo: İsmail detention graphics across TC Facebook",
+          "summary": {
+            "en": "TC graphic pages amplified the Sabahattin İsmail detention all day: Kanal T/Bağımsız Gazete graphic on his referral to court after detention in Ankara on Üstel's complaint, Ahbap/Vatan/KaraKulak 'Sabahattin İsmail tutuklandı' graphics with handcuffed photos.",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ τ/κ: γραφικά για κράτηση İsmail.",
+            "tr": "DERLEYİCİ Kıbrıs Türk: İsmail gözaltı grafikleri."
+          },
+          "urls": [
+            "https://www.facebook.com/kanalttelevizyonu/posts/pfbid02ftfuKJy4xtFvLwHHqyGhuEzrK1Kd9m54ffgcd6wBx27bgQgFPi2zqmrL5K3UC1gl",
+            "https://www.facebook.com/VatanGazetesi/posts/pfbid034UJ2vd3BjBi5GbCc1MQshxiV71f1GBxkicgeBXDcUZa4uQC9neamuzFDxZVSFJovl"
+          ],
+          "engagement": "Kanal T 10 likes/2 comments; Ahbap 31 likes/31 comments; Vatan 0 likes (search figures)",
+          "tags": [
+            "Sabahattin İsmail",
+            "aggregator echo",
+            "press freedom"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Zirve Kıbrıs",
+          "time": "2026-12-29 22:45",
+          "title": "Zirve Kıbrıs graphic: tightened inspections at crossing points",
+          "summary": {
+            "en": "Graphic: 'New protocol at crossing points: inspections tightened'; caption says the police it terms 'Rum polisi' updated security/inspection protocols at crossing points, citing Phileleftheros reporting — TC-side echo of GC checkpoint-rules story.",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ Zirve Kıbrıs: αυστηρότεροι έλεγχοι στα οδοφράγματα.",
+            "tr": "DERLEYİCİ Zirve Kıbrıs: geçiş noktalarında sıkılaştırılmış denetimler."
+          },
+          "urls": [
+            "https://www.facebook.com/zirvekibris/posts/pfbid0PHxhpAonQwwvskWywWYi94bNQ9FhJHaxWKn82NsWW8g9EnepRD3G4Wt7fFxv1gV6l"
+          ],
+          "engagement": "7 likes (search); 0 comments post-read",
+          "tags": [
+            "crossing points",
+            "checkpoint protocol",
+            "aggregator"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "CyprusFlash",
+          "time": "2026-12-29 07:15",
+          "title": "CyprusFlash reel: no crossing will be a simple procedure any more",
+          "summary": {
+            "en": "Reel: stricter controls at crossing points from now on; new police protocol changes everything for minors, vehicles and products; 'no crossing will be a simple procedure any more'.",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ ε/κ CyprusFlash: κανένα οδόφραγμα δεν θα είναι απλή διαδικασία πλέον.",
+            "tr": "DERLEYİCİ Kıbrıs Rum CyprusFlash: artık hiçbir geçiş basit bir işlem olmayacak."
+          },
+          "urls": [
+            "https://www.facebook.com/reel/1204464938613766/"
+          ],
+          "engagement": "30 likes/3 comments (search and post-read)",
+          "tags": [
+            "crossing points",
+            "checkpoints",
+            "aggregator"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "label": "Monday 28 December 2026",

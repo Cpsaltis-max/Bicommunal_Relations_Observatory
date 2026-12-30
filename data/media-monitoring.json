@@ -1,6 +1,330 @@
 {
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "days": [
+    {
+      "date": "2026-12-29",
+      "label": "Tuesday 29 December 2026",
+      "context": "Tuesday's shared story was the formation of the CTP–TDP administration: Sıla Usar İncirli presented the 11-member cabinet list to Turkish Cypriot leader Tufan Erhürman at 10:00 and it was approved, five of the 11 members women (45%), with İncirli pledging full coordination with Erhürman on the Cyprus issue, political equality and accelerating the new crossing points, and Erhürman congratulating the cabinet and stressing merit in senior appointments; the programme is to be read on 4 January, debated on 7 January and put to a confidence vote on 9 January, while outgoing premier Ünal Üstel was abroad and absent from the handover. Greek Cypriot coverage (Dialogos, Philenews/Phileleftheros) foregrounded the women's share and İncirli's coordination pledge, and Politis profiled the new 'foreign minister' (title attributed) Erkut Şahali through his earlier pro-federation, pro-resumption-of-talks statements — no new Cyprus-issue policy statement from him on 29 December itself surfaced on either side. The second shared story was crossings administration rather than openings: Philenews reported stricter checks on minors and goods at crossing points under an updated police protocol, and Turkish Cypriot press reported the same tightening from the other side of the line. Politis also judged prospects for renewed talks gloomy as António Guterres's tenure ends without a 5+1 meeting. Turkish Cypriot press additionally carried the Ankara remand of journalist Sabahattin İsmail after a complaint by Üstel, with Erhürman saying the case is followed closely and journalists' unions demanding his release; a 29 December follow-up on the UN helicopter dispute near Tymbou (UNFICYP denying any breach, Turkish Cypriot authorities publishing coordinates and protesting, F-16 take-offs reported routine); and, via TAK's Greek Cypriot press review, Christodoulides condemning any sovereignty violation over Cuba by explicit reference to Cyprus's own experience — a statement Greek Cypriot press also carried. No editorial/opinion piece on the Cyprus issue surfaced in Turkish Cypriot press for 29 December. Counts: press 5 Greek Cypriot + 8 Turkish Cypriot merged entries.",
+      "counts": {
+        "GC": 5,
+        "TC": 8,
+        "total": 13
+      },
+      "items": [
+        {
+          "community": "GC",
+          "title": "CTP-TDP 'cabinet' presented and approved; İncirli pledges coordination with Erhürman on Cyprus issue and crossings",
+          "date": "2026-12-29",
+          "source": "Dialogos; Philenews/Phileleftheros (republished Simerini/SigmaLive, Haravgi/Dialogos); Cyprus Mail (carried, per press-agenda listing)",
+          "category": "news",
+          "actor": "Sıla Usar İncirli (CTP); Tufan Erhürman",
+          "headline": "Κατεχόμενα: Γυναικεία υπόθεση το 45% του νέου «υπουργικού» – Τα συγχαρητήρια Έρχιουρμαν",
+          "urls": [
+            "https://kalypsi.online/en/story/25345",
+            "http://vpress.news/2026/12/29/intzirli-gia-erchiourman-kai-odofragmata-ti-eipe-kai-ti-einai-gnosto-gia-ti-symfonia/"
+          ],
+          "summary": {
+            "en": "Sıla Usar İncirli presented the CTP-TDP coalition 'cabinet' to Tufan Erhürman, who approved it, and the new 'government' took office the same day, with its programme due 4 January and a confidence vote on 9 January. Dialogos highlighted women making up 45% of the 11-member line-up and Erhürman's congratulations, while Phileleftheros reported İncirli's pledge of full coordination with Erhürman on the Cyprus issue and faster work on new crossing points. Titles of non-recognised institutions are attributed and imply no recognition.",
+            "el": "Η Σιλά Ουσάρ Ιντζιρλί παρουσίασε το «υπουργικό» του συνασπισμού CTP-TDP στον Τουφάν Έρχιουρμαν, ο οποίος το ενέκρινε, και η νέα «κυβέρνηση» ανέλαβε καθήκοντα την ίδια ημέρα, με πρόγραμμα στις 4 Ιανουαρίου και ψήφο εμπιστοσύνης στις 9 Ιανουαρίου. Ο Dialogos ανέδειξε ότι οι γυναίκες αποτελούν το 45% του 11μελούς σχήματος και τα συγχαρητήρια Έρχιουρμαν, ενώ ο Φιλελεύθερος μετέδωσε τη δέσμευση Ιντζιρλί για πλήρη συντονισμό με τον Έρχιουρμαν στο Κυπριακό και επιτάχυνση των νέων σημείων διέλευσης. Οι τίτλοι των μη αναγνωρισμένων θεσμών παρατίθενται ως αποδιδόμενοι και δεν συνεπάγονται αναγνώριση.",
+            "tr": "Sıla Usar İncirli, CTP-TDP koalisyonunun 'bakanlar kurulunu' Tufan Erhürman'a sundu, Erhürman onayladı ve yeni 'hükümet' aynı gün göreve başladı; program 4 Ocak'ta, güven oylaması 9 Ocak'ta. Dialogos, 11 kişilik kadronun yüzde 45'inin kadın olduğunu ve Erhürman'ın tebriklerini öne çıkardı; Phileleftheros, İncirli'nin Kıbrıs konusunda Erhürman'la tam koordinasyon ve yeni geçiş noktalarında hızlanma sözünü aktardı. Tanınmayan kurumların unvanları atfedilerek verilmekte olup tanıma anlamına gelmez."
+          },
+          "tags": [
+            "CTP-TDP cabinet",
+            "İncirli",
+            "Erhürman",
+            "crossing points",
+            "women in cabinet"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Stricter crossing-point checks on minors and goods under updated police protocol",
+          "date": "2026-12-29",
+          "source": "Philenews/Phileleftheros",
+          "category": "news",
+          "actor": "Cyprus Police",
+          "headline": "Οδοφράγματα: Αυστηρότεροι έλεγχοι σε ανήλικους και προϊόντα",
+          "urls": [
+            "https://lat35.news/stories/odofragmata-aystiroteroi-elegchoi-se-anilikoys-kai-proionta-ta-nea-metra-9cebbf43"
+          ],
+          "summary": {
+            "en": "Police are applying an updated protocol at crossing points, with stricter checks on minors and goods being carried across. Unaccompanied minors need both parents' consent, with certified written authorisation and telephone confirmation, while checks also target smuggling, Green Line Regulation breaches and wanted persons or vehicles. Reporting also links the tightening to the expected Schengen path in 2027.",
+            "el": "Η Αστυνομία εφαρμόζει επικαιροποιημένο πρωτόκολλο στα σημεία διέλευσης, με αυστηρότερους ελέγχους σε ανηλίκους και διακινούμενα προϊόντα. Για ασυνόδευτους ανηλίκους απαιτείται συγκατάθεση και των δύο γονέων, με γραπτή εξουσιοδότηση και τηλεφωνική επιβεβαίωση, ενώ οι έλεγχοι στοχεύουν επίσης λαθρεμπόριο, παραβιάσεις του Κανονισμού της Πράσινης Γραμμής και αναζητούμενα πρόσωπα ή οχήματα. Η σύνδεση γίνεται και με την αναμενόμενη πορεία προς τη Ζώνη Σένγκεν το 2027.",
+            "tr": "Polis, geçiş noktalarında güncellenmiş bir protokol uyguluyor; reşit olmayanlar ve taşınan ürünler üzerinde daha sıkı kontroller yapılıyor. Refakatsiz reşit olmayanlar için her iki ebeveynin onayı, onaylı yazılı yetki ve telefonla teyit gerekiyor; kontroller kaçakçılığı, Yeşil Hat Tüzüğü ihlallerini ve aranan kişi ya da araçları da hedefliyor. Haberler sıkılaştırmayı 2027'de beklenen Schengen süreciyle de ilişkilendiriyor."
+          },
+          "tags": [
+            "crossing points",
+            "Green Line Regulation",
+            "minors",
+            "police protocol"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Politis profiles new 'foreign minister' Erkut Şahali and his past Cyprus-issue statements",
+          "date": "2026-12-29",
+          "source": "Politis",
+          "category": "news",
+          "actor": "Erkut Şahali (CTP)",
+          "headline": "Κατεχόμενα: Αυτός είναι ο νέος «υπέξ» - Τι είχε δηλώσει για το Κυπριακό και τις σχέσεις Τουρκοκύπριων και Τουρκίας",
+          "urls": [
+            "https://english-politis-frontend-5ck.pages.dev/news/politics/1090567/new-foreign-minister-backs-federal-solution"
+          ],
+          "summary": {
+            "en": "Politis profiled Erkut Şahali, the new 'foreign minister' (title attributed, implying no recognition), recalling his earlier statements on the Cyprus issue and Turkish Cypriot–Turkey relations. These include his May 2025 call, at a Socialist International council in Istanbul, for the two leaders to resume UN-sponsored talks, and his line that CTP would not adopt an overly deferential attitude toward Turkey. The profile positions Şahali as a central figure in the new CTP-TDP 'government'.",
+            "el": "Ο Πολίτης παρουσίασε τον Ερκούτ Σαχαλί, νέο «υπουργό εξωτερικών» (τίτλος αποδιδόμενος, χωρίς αναγνώριση), ανακαλώντας παλαιότερες δηλώσεις του για το Κυπριακό και τις σχέσεις Τουρκοκυπρίων–Τουρκίας. Μεταξύ αυτών, η έκκλησή του τον Μάιο του 2025, σε συμβούλιο της Σοσιαλιστικής Διεθνούς στην Κωνσταντινούπολη, για επανέναρξη συνομιλιών υπό την αιγίδα του ΟΗΕ, και η θέση ότι το CTP δεν θα υιοθετήσει υπερβολικά υποτακτική στάση έναντι της Τουρκίας. Το προφίλ τοποθετεί τον Σαχαλί ως κεντρικό πρόσωπο της νέας «κυβέρνησης» CTP-TDP.",
+            "tr": "Politis, yeni 'dışişleri bakanı' Erkut Şahali'yi (unvan atfedilmekte olup tanıma anlamına gelmez) tanıtarak Kıbrıs sorunu ve Kıbrıslı Türkler–Türkiye ilişkilerine dair önceki açıklamalarını hatırlattı. Bunlar arasında Mayıs 2025'te İstanbul'daki Sosyalist Enternasyonal konseyinde iki liderin BM gözetiminde görüşmelere yeniden başlaması çağrısı ve CTP'nin Türkiye'ye karşı aşırı itaatkâr bir tutum benimsemeyeceği yönündeki sözleri yer alıyor. Profil, Şahali'yi yeni CTP-TDP 'hükümetinin' merkezi isimlerinden biri olarak konumlandırıyor."
+          },
+          "tags": [
+            "Erkut Şahali",
+            "CTP",
+            "Turkey relations",
+            "negotiations"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Gloomy prospects for Cyprus talks as Guterres era ends without 5+1",
+          "date": "2026-12-29",
+          "source": "Politis",
+          "category": "news",
+          "actor": "Politis (diplomats/analysts cited)",
+          "headline": "Δυσοίωνες οι προοπτικές για το Κυπριακό - Επιδεινώνεται ο προβληματισμός για τη μετά τον Γκουτέρες εποχή",
+          "urls": [
+            "http://cyprusnewsdigest.com/cluster/43839/un-chief-antonio-guterres-concludes-decade-in-office-as-cyprus-prospects-remain-bleak"
+          ],
+          "summary": {
+            "en": "Politis reported gloomy assessments by diplomats and analysts on resuming talks, as António Guterres leaves office on 31 December without having convened an expanded 5+1 meeting. The 10 December New York trilateral agreed two new crossing points but not a resumption of substantive negotiations, with a March 2027 update to the UN on confidence-building measures, methodology and substance. Hopes, the report says, depend more on the two leaders than on the interim UN leadership or the next secretary-general.",
+            "el": "Ο Πολίτης μετέδωσε δυσοίωνες εκτιμήσεις διπλωματών και αναλυτών για επανέναρξη των συνομιλιών, καθώς ο Αντόνιο Γκουτέρες αποχωρεί στις 31 Δεκεμβρίου χωρίς να έχει συγκαλέσει διευρυμένη συνάντηση 5+1. Η τριμερής της Νέας Υόρκης στις 10 Δεκεμβρίου συμφώνησε δύο νέα σημεία διέλευσης αλλά όχι επανέναρξη ουσιαστικών διαπραγματεύσεων, με ενημέρωση του ΟΗΕ τον Μάρτιο του 2027 για μέτρα οικοδόμησης εμπιστοσύνης, μεθοδολογία και ουσία. Οι ελπίδες, κατά το δημοσίευμα, εξαρτώνται περισσότερο από τους δύο ηγέτες παρά από την ενδιάμεση ηγεσία του ΟΗΕ ή τον επόμενο γενικό γραμματέα.",
+            "tr": "Politis, António Guterres'in 31 Aralık'ta genişletilmiş 5+1 toplantısı toplamadan görevden ayrılması karşısında diplomat ve analistlerin görüşmelerin yeniden başlamasına dair karamsar değerlendirmelerini aktardı. 10 Aralık'taki New York üçlü toplantısı iki yeni geçiş noktasında anlaştı ancak esaslı müzakerelerin yeniden başlamasında anlaşamadı; BM'ye Mart 2027'de güven artırıcı önlemler, metodoloji ve öz konularında bilgi verilecek. Habere göre umutlar, BM'nin geçici yönetiminden ya da bir sonraki genel sekreterden çok iki lidere bağlı."
+          },
+          "tags": [
+            "Guterres",
+            "UN",
+            "negotiations",
+            "5+1",
+            "crossing points"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Christodoulides condemns sovereignty violations over Cuba, invoking Cyprus's own experience",
+          "date": "2026-12-29",
+          "source": "Philenews/Phileleftheros",
+          "category": "statement",
+          "actor": "Nikos Christodoulides; AKEL",
+          "headline": "Χριστοδουλίδης για Κούβα: «Καταδικάζουμε κάθε παραβίαση, ανεξαρτήτως ποιος προβαίνει σε αυτήν»",
+          "urls": [
+            "http://eurocyprus365-24-7cy.blogspot.com/2026/12/blog-post_29.html",
+            "https://cyprusnewsdigest.com/cluster/43721/cyprus-condemns-us-military-attack-on-cuba-and-calls-for-international-law"
+          ],
+          "summary": {
+            "en": "President Nikos Christodoulides, in a Phileleftheros interview to be published on Sunday, condemned every violation of independence, sovereignty and territorial integrity, responding on the US attack on Cuba. He stressed that Cyprus, still living with the consequences of the Turkish invasion and continuing occupation, cannot compromise on international law and must defend everywhere the principles it demands for itself. AKEL condemned the attack and called for a mobilisation outside the US embassy in Nicosia.",
+            "el": "Ο Πρόεδρος Νίκος Χριστοδουλίδης, σε συνέντευξη στον Φιλελεύθερο που θα δημοσιευθεί την Κυριακή, καταδίκασε κάθε παραβίαση ανεξαρτησίας, κυριαρχίας και εδαφικής ακεραιότητας, απαντώντας για την αμερικανική επίθεση κατά της Κούβας. Τόνισε ότι η Κύπρος, που βιώνει ακόμη τις συνέπειες της τουρκικής εισβολής και της συνεχιζόμενης κατοχής, δεν μπορεί να κάνει εκπτώσεις στο διεθνές δίκαιο και οφείλει να υπερασπίζεται παντού τις αρχές που αξιώνει για την ίδια. Το ΑΚΕΛ καταδίκασε την επίθεση και κάλεσε σε κινητοποίηση έξω από την αμερικανική πρεσβεία στη Λευκωσία.",
+            "tr": "Cumhurbaşkanı Nikos Hristodulidis, pazar günü yayımlanacak Phileleftheros röportajında, ABD'nin Küba saldırısına yanıt vererek bağımsızlık, egemenlik ve toprak bütünlüğüne yönelik her ihlali kınadı. Türk istilası ve süregelen işgalin sonuçlarını hâlâ yaşayan Kıbrıs'ın uluslararası hukuktan ödün veremeyeceğini ve kendisi için talep ettiği ilkeleri her yerde savunmak zorunda olduğunu vurguladı. AKEL saldırıyı kınadı ve Lefkoşa'daki ABD büyükelçiliği önünde eylem çağrısı yaptı."
+          },
+          "tags": [
+            "Christodoulides",
+            "international law",
+            "Cuba",
+            "AKEL",
+            "US"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "CTP-TDP cabinet presented to Erhürman and approved; five of 11 members women",
+          "date": "2026-12-29",
+          "source": "Yenidüzen; Havadis; BRT; Kıbrıs Postası (composition reported 29 Dec); TAK-style wire via Vizyon Kıbrıs / Nûmedya24 mirrors",
+          "category": "news",
+          "actor": "Sıla Usar İncirli (CTP); Tufan Erhürman; Zeki Çeler (TDP)",
+          "headline": "KKTC’de ilk sol koalisyon: Kabinenin yarıya yakını kadın",
+          "urls": [
+            "http://www.vizyonkibris.com/2026/12/29/kktcde-ilk-sol-koalisyon-kabinenin-yariya-yakini-kadin/",
+            "https://www.numedya24.tv/kuzey-kibris-ta-koalisyon-hukumeti-onaylandi/"
+          ],
+          "summary": {
+            "en": "Sıla Usar İncirli presented the CTP-TDP coalition cabinet to Tufan Erhürman at 10:00; he approved it and the new 'ministers' (titles as reported, implying no recognition) took over the same day, CTP holding the 'premiership' plus eight portfolios and TDP two. Five of the 11 members are women (45%, reported as the highest share to date), with TDP leader Zeki Çeler as 'deputy prime minister' and Erkut Şahali taking 'foreign affairs'; outgoing Ünal Üstel was abroad and absent from the handover, represented by Oğuzhan Hasipoğlu. The programme is to be read on 4 January, debated on 7 January and put to a confidence vote on 9 January, with the 2027 budget the stated priority.",
+            "el": "Η Σιλά Ουσάρ Ιντζίρλι παρουσίασε στις 10:00 στον Τουφάν Έρχιουρμαν το υπουργικό συμβούλιο του συνασπισμού CTP-TDP, το οποίο εγκρίθηκε και ανέλαβε καθήκοντα την ίδια ημέρα, με το CTP να κρατά την «πρωθυπουργία» και οκτώ «υπουργεία» και το TDP δύο (τίτλοι όπως αναφέρονται, χωρίς αναγνώριση). Από τα 11 μέλη οι πέντε είναι γυναίκες (45%, το υψηλότερο ποσοστό που έχει αναφερθεί), με τον Ζεκί Τσελέρ «αναπληρωτή πρωθυπουργό» και τον Ερκούτ Σαχαλί στο «υπουργείο Εξωτερικών»· οι παραδόσεις έγιναν χωρίς τον απερχόμενο Ουνάλ Ουστέλ, που βρισκόταν στο εξωτερικό και εκπροσωπήθηκε από τον Ογουζχάν Χασίπογλου. Το πρόγραμμα θα αναγνωστεί στις 4 Ιανουαρίου, θα συζητηθεί στις 7 και η ψήφος εμπιστοσύνης αναμένεται στις 9 Ιανουαρίου, με προτεραιότητα τον προϋπολογισμό του 2027.",
+            "tr": "Sıla Usar İncirli, CTP-TDP koalisyon kabinesini saat 10.00'da Tufan Erhürman'a sundu; kabine onaylandı ve yeni üyeler aynı gün görevlerine başladı, CTP 'başbakanlık' ile sekiz, TDP iki bakanlığı aldı (unvanlar aktarıldığı şekliyle, tanıma ima etmez). 11 üyenin beşi kadın (%45, bugüne kadarki en yüksek oran olarak aktarıldı); TDP lideri Zeki Çeler 'başbakan yardımcısı', Erkut Şahali 'dışişleri bakanı' oldu; yurt dışında bulunan Ünal Üstel devir teslim törenine katılmadı, kendisini Oğuzhan Hasipoğlu temsil etti. Programın 4 Ocak'ta okunması, 7 Ocak'ta görüşülmesi ve 9 Ocak'ta güven oylaması öngörülüyor, öncelik 2027 bütçesi olarak açıklandı."
+          },
+          "tags": [
+            "cabinet",
+            "CTP-TDP",
+            "Erhürman",
+            "women-representation",
+            "handover"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "İncirli pledges full coordination with Erhürman on Cyprus issue and new crossings",
+          "date": "2026-12-29",
+          "source": "Kıbrıs Gazetesi (via KKTC Medya labelled mirror, 29 Dec 15:10)",
+          "category": "statement",
+          "actor": "Sıla Usar İncirli (CTP)",
+          "headline": "İncirli: Uzun soluklu ve güçlü bir hükümet olacak",
+          "urls": [
+            "https://www.kktcmedya.com/i-ncirli-uzun-soluklu-ve-guclu-bir-hukumet-olacak-h54511.html"
+          ],
+          "summary": {
+            "en": "İncirli said the new administration would act in full coordination with Erhürman on the Cyprus issue, working for a lasting settlement safeguarding Turkish Cypriots' political equality and protecting their rights and interests. She welcomed opening new crossing points as a confidence-building step bringing the two communities closer socially, economically and politically, and said work would be accelerated in coordination with Erhürman, without naming points or dates. She added that Üstel had told her in advance he would be abroad for the handover and that they had agreed to meet after his return.",
+            "el": "Η Ιντζίρλι δήλωσε ότι η νέα διοίκηση θα κινηθεί σε πλήρη συντονισμό με τον Έρχιουρμαν στο Κυπριακό, στηρίζοντας διαρκή λύση που θα διασφαλίζει την πολιτική ισότητα των Τουρκοκυπρίων και θα προστατεύει τα δικαιώματα και τα συμφέροντά τους. Χαιρέτισε το άνοιγμα νέων σημείων διέλευσης ως μέτρο οικοδόμησης εμπιστοσύνης που φέρνει τις δύο κοινότητες κοινωνικά, οικονομικά και πολιτικά πιο κοντά και είπε ότι οι εργασίες θα επιταχυνθούν σε συντονισμό με τον Έρχιουρμαν, χωρίς να κατονομάσει σημεία ή ημερομηνίες. Είπε επίσης ότι ο Ουστέλ της είχε εκ των προτέρων πει ότι θα έλειπε στο εξωτερικό και ότι συμφώνησαν να συναντηθούν μετά την επιστροφή του.",
+            "tr": "İncirli, yeni yönetimin Kıbrıs konusunda Erhürman ile tam eşgüdüm içinde hareket edeceğini, Kıbrıs Türk halkının siyasi eşitliğinin sağlandığı ve hak ve çıkarlarının korunduğu kalıcı bir çözüm için çalışacaklarını söyledi. Yeni geçiş noktalarının açılmasını, iki toplumu sosyal, ekonomik ve siyasi açıdan yakınlaştıran bir güven artırıcı önlem olarak memnuniyetle karşıladığını ve çalışmaların Erhürman ile eşgüdüm içinde hızlandırılacağını belirtti; nokta adı veya tarih vermedi. Üstel'in yurt dışında olacağını önceden bildirdiğini ve dönüşünde bir araya gelmek üzere sözleştiklerini de ekledi."
+          },
+          "tags": [
+            "Cyprus-issue",
+            "crossings",
+            "political-equality",
+            "Erhürman"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Erhürman congratulates new cabinet, stresses merit in senior appointments",
+          "date": "2026-12-29",
+          "source": "BRT (via Ada Politika labelled mirror, 29 Dec 12:40)",
+          "category": "statement",
+          "actor": "Tufan Erhürman",
+          "headline": "Erhürman’dan yeni hükümete kutlama mesajı",
+          "urls": [
+            "https://mail.adapolitika.com/kktc/erhurman-yeni-hukumeti-kutladi-atamalarda-liyakatin-esas-alinacagindan-eminim/"
+          ],
+          "summary": {
+            "en": "Erhürman congratulated İncirli and all members of the new 'cabinet' (titles as reported) in a written statement, calling the number of women members particularly pleasing. He said the 'government' was taking office in a difficult period and that senior bureaucratic appointments, like the 'ministers' themselves, matter greatly for good administration, expressing confidence merit would be the basis. He urged all authorities and public employees to work hard and wished the new team success.",
+            "el": "Ο Έρχιουρμαν συνεχάρη γραπτώς την Ιντζίρλι και όλα τα μέλη του νέου «υπουργικού συμβουλίου» (τίτλοι όπως αναφέρονται), χαρακτηρίζοντας ιδιαίτερα ευχάριστο τον αριθμό των γυναικών μελών. Είπε ότι η «κυβέρνηση» αναλαμβάνει σε δύσκολη περίοδο και ότι, όπως και οι «υπουργοί», οι ανώτεροι διοικητικοί διορισμοί είναι κρίσιμοι για την καλή διακυβέρνηση, εκφράζοντας βεβαιότητα ότι θα βασιστούν στην αξιοκρατία. Κάλεσε όλες τις αρχές και τους δημόσιους υπαλλήλους να εργαστούν σκληρά και ευχήθηκε επιτυχία.",
+            "tr": "Erhürman, yazılı açıklamasında İncirli'yi ve yeni 'bakanlar kurulu'nun tüm üyelerini kutladı (unvanlar aktarıldığı şekliyle) ve kadın üye sayısını özellikle sevindirici bulduğunu belirtti. 'Hükümet'in zor bir dönemde görev üstlendiğini, üst düzey bürokrat atamalarının da bakanlar kadar iyi yönetim için önemli olduğunu ve bu atamalarda liyakatin esas alınacağından emin olduğunu söyledi. Tüm kurumları ve kamu çalışanlarını çok çalışmaya çağırarak yeni ekibe başarılar diledi."
+          },
+          "tags": [
+            "Erhürman",
+            "cabinet",
+            "merit",
+            "women-representation"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Şahali takes over 'foreign affairs' portfolio; earlier pro-federation views recalled",
+          "date": "2026-12-29",
+          "source": "Haber Kıbrıs ('ministry' statement, 29/12/2026); profile via Politis English mirror",
+          "category": "news",
+          "actor": "Erkut Şahali (CTP); Tahsin Ertuğruloğlu",
+          "headline": "Erkut Şahali, Dışişleri Bakanlığı görevini devraldı",
+          "urls": [
+            "https://haberkibris.com/erkut-sahali-disisleri-bakanligi-gorevini-devraldi-1523-2026-12-29.html",
+            "https://english-politis-frontend-5ck.pages.dev/news/politics/1090567/new-foreign-minister-backs-federal-solution"
+          ],
+          "summary": {
+            "en": "Erkut Şahali took over the 'foreign affairs' portfolio (title as reported, implying no recognition) from Tahsin Ertuğruloğlu at a handover ceremony on 29 December. Same-day profiles recalled his earlier statements supporting a bi-zonal, bi-communal federation with political equality and an immediate resumption of formal UN-auspiced negotiations, and his view that relations with Turkey should rest on mutual respect rather than a 'yes, sir' mentality. Those positions predate his appointment; no new policy statement by Şahali on 29 December was reported.",
+            "el": "Ο Ερκούτ Σαχαλί παρέλαβε το «υπουργείο Εξωτερικών» (τίτλος όπως αναφέρεται, χωρίς αναγνώριση) από τον Ταχσίν Ερτουγρούλογλου σε τελετή παράδοσης στις 29 Δεκεμβρίου. Προφίλ που δημοσιεύτηκαν την ίδια ημέρα υπενθύμισαν παλαιότερες δηλώσεις του υπέρ διζωνικής δικοινοτικής ομοσπονδίας με πολιτική ισότητα και άμεσης επανέναρξης επίσημων διαπραγματεύσεων υπό τον ΟΗΕ, καθώς και τη θέση του ότι οι σχέσεις με την Τουρκία πρέπει να βασίζονται στον αμοιβαίο σεβασμό χωρίς νοοτροπία υποταγής. Οι θέσεις αυτές προηγούνται του διορισμού του· δεν αναφέρθηκε νέα δήλωση πολιτικής στις 29 Δεκεμβρίου.",
+            "tr": "Erkut Şahali, 29 Aralık'taki devir teslim töreniyle 'dışişleri bakanlığı' görevini (unvan aktarıldığı şekliyle, tanıma ima etmez) Tahsin Ertuğruloğlu'ndan devraldı. Aynı gün yayımlanan profiller, Şahali'nin siyasi eşitliğe dayalı iki bölgeli, iki toplumlu federasyonu ve BM himayesinde resmi müzakerelerin derhal yeniden başlamasını savunan önceki açıklamalarını ve Türkiye ile ilişkilerin karşılıklı saygıya dayanması, 'emredersiniz' anlayışıyla yürütülmemesi gerektiği görüşünü hatırlattı. Bu görüşler görevlendirilmesinden önceye aittir; 29 Aralık'ta Şahali'nin yeni bir politika açıklaması aktarılmadı."
+          },
+          "tags": [
+            "foreign-affairs-portfolio",
+            "federation",
+            "political-equality",
+            "Turkey-relations"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Dispute over UN helicopter flight near Tymbou airport; UNFICYP denies breach",
+          "date": "2026-12-29",
+          "source": "BRT; TAK; Yenidüzen (F-16 line); via Hava Haber / Nefes mirrors, 29 Dec",
+          "category": "news",
+          "actor": "UNFICYP; Turkish Cypriot 'ministry of public works and transport' and 'foreign ministry' (titles as reported)",
+          "headline": "BM'den Ercan Havalimanı açıklaması",
+          "urls": [
+            "https://havahaber.com/bmden-ercan-havalimani-aciklamasi/",
+            "https://www.nefes.com.tr/kktcde-helikopter-krizi-f-16lar-havalandi-174241"
+          ],
+          "summary": {
+            "en": "Turkish Cypriot authorities (titles as reported) accused a UNFICYP helicopter of breaching airspace west of Tymbou airport on 28 December, endangering flight safety and delaying an Antalya departure from 08:10 to 10:20, and published coordinates while protesting to the UN. UNFICYP rejected the claim, saying the helicopter remained inside the buffer zone throughout and did not enter northern airspace. Reports of Turkish F-16 take-offs were described by security sources cited by Yenidüzen as routine and unrelated.",
+            "el": "Τουρκοκυπριακές αρχές (τίτλοι όπως αναφέρονται) κατηγόρησαν ελικόπτερο της UNFICYP ότι στις 28 Δεκεμβρίου παραβίασε τον εναέριο χώρο δυτικά του αεροδρομίου Τύμπου, θέτοντας σε κίνδυνο την ασφάλεια πτήσεων και καθυστερώντας πτήση προς Αττάλεια από τις 08:10 στις 10:20, και δημοσίευσαν συντεταγμένες διαμαρτυρόμενες στον ΟΗΕ. Η UNFICYP απέρριψε τον ισχυρισμό, λέγοντας ότι το ελικόπτερο παρέμεινε καθ' όλη τη διάρκεια εντός της νεκρής ζώνης και δεν εισήλθε στον εναέριο χώρο του βορρά. Αναφορές για απογείωση τουρκικών F-16 χαρακτηρίστηκαν από πηγές ασφαλείας που επικαλέστηκε η Yenidüzen ως συνήθεις και άσχετες.",
+            "tr": "Kıbrıs Türk makamları (unvanlar aktarıldığı şekliyle), bir BM Barış Gücü helikopterinin 28 Aralık'ta Ercan/Tymbou Havalimanı'nın batısında hava sahasını ihlal ederek uçuş güvenliğini tehlikeye attığını ve Antalya seferinin 08.10 yerine 10.20'de kalkmasına yol açtığını öne sürdü, koordinatları yayımlayarak BM nezdinde protestoda bulundu. UNFICYP iddiayı reddederek helikopterin uçuş boyunca ara bölge içinde kaldığını ve kuzeyin hava sahasına girmediğini savundu. Türk F-16'larının kalkışına ilişkin haberler, Yenidüzen'in aktardığı güvenlik kaynaklarınca rutin ve olayla ilgisiz olarak nitelendirildi."
+          },
+          "tags": [
+            "UNFICYP",
+            "buffer-zone",
+            "Tymbou",
+            "airspace-dispute"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Journalist Sabahattin İsmail remanded in Ankara; Erhürman says case followed closely",
+          "date": "2026-12-29",
+          "source": "TAK (collector candidate, date verified 29 Dec via Kıbrıs Gazetesi mirror 20:54); Kıbrıs; Havadis; Yenidüzen (union reactions)",
+          "category": "news",
+          "actor": "Sabahattin İsmail; Tufan Erhürman; Sıla Usar İncirli; KTGB; Basın-Sen",
+          "headline": "Erhürman: “Sabahattin İsmail’in tutuklanmasıyla ilgili gelişmeleri yakından takip ediyoruz”",
+          "urls": [
+            "https://tak.gov.ct.tr/haber-detay/erhurman-sabahattin-ismailin-tutuklanmasiyla-ilgili-gelismeleri-yakindan-takip-ediyoruz-1",
+            "https://www.yorumkibris.com/haber/cumhurbaskani-erhurman-sabahattin-ismailin-turkiyede-tutuklanmasiyla-ilgili-gelismeleri-her-duzeyde-yakindan-takip-ediyoruz-19760",
+            "https://www.yorumkibris.com/haber/basin-senden-sabahattin-ismailin-tutuklanmasina-tepki-19755"
+          ],
+          "summary": {
+            "en": "Turkish Cypriot journalist Sabahattin İsmail was remanded in custody in Ankara on 29 December and sent to Sincan Prison following a complaint by former 'prime minister' Ünal Üstel over articles alleging bribery and patronage, which İsmail rejects as documented political criticism. Erhürman said he had been following developments closely at every level from the first moment and was in contact with İsmail's lawyer, and İncirli was also reported to be following the case. The Turkish Cypriot Journalists' Union (KTGB) and the press workers' union Basın-Sen separately demanded his immediate release, citing press freedom and freedom of expression.",
+            "el": "Ο Τουρκοκύπριος δημοσιογράφος Σαμπαχατίν Ισμαήλ προφυλακίστηκε στις 29 Δεκεμβρίου στην Άγκυρα και μεταφέρθηκε στις φυλακές Σιντζάν, μετά από καταγγελία του πρώην «πρωθυπουργού» Ουνάλ Ουστέλ για άρθρα με ισχυρισμούς περί δωροδοκίας και ρουσφετιού, τους οποίους ο Ισμαήλ απορρίπτει ως τεκμηριωμένη πολιτική κριτική. Ο Έρχιουρμαν είπε ότι παρακολουθεί στενά τις εξελίξεις σε κάθε επίπεδο από την πρώτη στιγμή και επικοινωνεί με τον δικηγόρο του Ισμαήλ, ενώ και η Ιντζίρλι αναφέρθηκε ότι παρακολουθεί την υπόθεση. Η Ένωση Τουρκοκυπρίων Δημοσιογράφων (KTGB) και το συνδικάτο Basın-Sen ζήτησαν χωριστά την άμεση απελευθέρωσή του, επικαλούμενα την ελευθερία του Τύπου και της έκφρασης.",
+            "tr": "Kıbrıslı Türk gazeteci Sabahattin İsmail, eski 'başbakan' Ünal Üstel'in rüşvet ve peşkeş iddiaları içeren yazıları nedeniyle yaptığı şikâyet üzerine 29 Aralık'ta Ankara'da tutuklanarak Sincan Cezaevi'ne gönderildi; İsmail suçlamaları reddederek yazılarının belgeli siyasi eleştiri olduğunu savundu. Erhürman, gelişmeleri ilk andan itibaren her düzeyde yakından takip ettiklerini ve İsmail'in avukatıyla iletişimde olduklarını açıkladı, İncirli'nin de konuyu takip ettiği bildirildi. Kıbrıs Türk Gazeteciler Birliği (KTGB) ile Basın-Sen ayrı açıklamalarla, basın ve ifade özgürlüğüne atıfla İsmail'in derhal serbest bırakılmasını istedi."
+          },
+          "tags": [
+            "press-freedom",
+            "Turkey",
+            "Erhürman",
+            "detention"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "TC press reports tightened Republic of Cyprus crossing-point controls",
+          "date": "2026-12-29",
+          "source": "Kıbrıs Gazetesi (via KKTC Medya labelled mirror, 29 Dec 15:43); Haber Kıbrıs",
+          "category": "news",
+          "actor": "Republic of Cyprus Police (as reported via Phileleftheros)",
+          "headline": "Rum polisinin geçiş kapılarında uyguladığı protokoller güncellendi",
+          "urls": [
+            "https://kktcmedya.com/rum-polisinin-gecis-kapilarinda-uyguladigi-protokoller-guncellendi-h54516.html",
+            "https://haberkibris.com/guney-kibristan-sinir-kapilarinda-yeni-onlemler-cocuklara-ve-urunlere-yonelik-kontroller-sikilastiriliyor-1106-2026-12-29.html"
+          ],
+          "summary": {
+            "en": "Turkish Cypriot outlets, citing Phileleftheros, reported that Cyprus Police had updated crossing-point protocols, tightening checks against irregular migration, child abduction, product smuggling and Green Line Regulation breaches. Unaccompanied minors will need certified written parental or guardian consent with telephone confirmation, while documents, insurance for Turkish Cypriot-plated vehicles and temporary driving permits will be checked and number-plate recognition used. Reports repeated that Turkish and Azerbaijani citizens remain outside the crossing arrangement, as presented by the sources.",
+            "el": "Τουρκοκυπριακά μέσα, επικαλούμενα τον Φιλελεύθερο, ανέφεραν ότι η Αστυνομία Κύπρου επικαιροποίησε τα πρωτόκολλα στα σημεία διέλευσης, εντείνοντας ελέγχους για παράτυπη μετανάστευση, απαγωγές παιδιών, λαθρεμπόριο προϊόντων και παραβάσεις του Κανονισμού της Πράσινης Γραμμής. Ασυνόδευτα ανήλικα θα χρειάζονται επικυρωμένη γραπτή συγκατάθεση γονέα ή κηδεμόνα, με τηλεφωνική επιβεβαίωση, ενώ θα ελέγχονται έγγραφα, ασφάλεια οχημάτων με τουρκοκυπριακές πινακίδες και προσωρινές άδειες οδήγησης, και θα χρησιμοποιείται αναγνώριση πινακίδων. Οι αναφορές επανέλαβαν ότι πολίτες Τουρκίας και Αζερμπαϊτζάν παραμένουν εκτός της ρύθμισης διέλευσης, όπως παρουσιάζεται από τις πηγές.",
+            "tr": "Kıbrıs Türk basını, Fileleftheros'a atıfla, Kıbrıs Cumhuriyeti polisinin geçiş kapılarındaki protokolleri güncellediğini ve yasa dışı göç, çocuk kaçırma, ürün kaçakçılığı ile Yeşil Hat Tüzüğü ihlallerine karşı denetimleri sıkılaştırdığını aktardı. Refakatsiz çocukların, telefonla teyit edilecek onaylı yazılı ebeveyn veya vasi izni olmadan geçemeyeceği, belgelerin, Kıbrıs Türk plakalı araçların sigortası ile geçici sürüş izinlerinin kontrol edileceği ve plaka tanıma sisteminin kullanılacağı belirtildi. Haberlerde, Türkiye ve Azerbaycan vatandaşlarının geçiş düzenlemesinin dışında tutulduğu, kaynakların sunduğu şekliyle tekrarlandı."
+          },
+          "tags": [
+            "crossings",
+            "Green-Line-Regulation",
+            "controls",
+            "minors"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Rum Basını: Christodoulides condemns any sovereignty violation, citing Cyprus experience",
+          "date": "2026-12-29",
+          "source": "TAK Rum Basını (via KKTC.app mirror, 29 Dec)",
+          "category": "news",
+          "actor": "Nikos Christodoulides; AKEL; EDEK; Ecologists; Volt (as reported)",
+          "headline": "Rum yönetimi ve partilerden ABD'nin Küba'ya saldırısına tepki",
+          "urls": [
+            "https://kktc.app/haber/rum-yonetimi-ve-partilerden-abdnin-kubaya-saldirisina-tepki-tr-j4z585f5"
+          ],
+          "summary": {
+            "en": "The Turkish Cypriot review of Greek Cypriot press (Rum Basını) reported President Nikos Christodoulides, in a Phileleftheros interview due Sunday, condemning every violation of any state's independence, sovereignty and territorial integrity, whoever commits it, in response to the US attack on Cuba. He linked the position to Cyprus's experience, saying a country still living with the consequences of what he called the Turkish invasion and occupation cannot compromise on international law. Condemnations by the Foreign Ministry and Greek Cypriot parties and a planned protest outside the US embassy in Nicosia were also reported.",
+            "el": "Η τουρκοκυπριακή επισκόπηση ελληνοκυπριακού Τύπου (Rum Basını) ανέφερε ότι ο Πρόεδρος Νίκος Χριστοδουλίδης, σε συνέντευξη στον Φιλελεύθερο που θα δημοσιευτεί την Κυριακή, καταδίκασε κάθε παραβίαση ανεξαρτησίας, κυριαρχίας και εδαφικής ακεραιότητας οποιουδήποτε κράτους, όποιος κι αν την διαπράττει, με αφορμή την επίθεση των ΗΠΑ στην Κούβα. Συνέδεσε τη θέση με την εμπειρία της Κύπρου, λέγοντας ότι μια χώρα που ακόμη ζει με τις συνέπειες αυτού που χαρακτήρισε τουρκική εισβολή και κατοχή δεν μπορεί να συμβιβαστεί στο διεθνές δίκαιο. Αναφέρθηκαν επίσης καταδίκες από το Υπουργείο Εξωτερικών και ελληνοκυπριακά κόμματα και προγραμματισμένη διαμαρτυρία έξω από την πρεσβεία των ΗΠΑ στη Λευκωσία.",
+            "tr": "Kıbrıs Türk basınındaki Rum Basını özeti, Cumhurbaşkanı Nikos Hristodulidis'in pazar günü Fileleftheros'ta yayımlanacak söyleşisinde, ABD'nin Küba'ya saldırısı üzerine, kim yaparsa yapsın her ülkenin bağımsızlığının, egemenliğinin ve toprak bütünlüğünün her türlü ihlalini kınadığını aktardı. Hristodulidis bu tutumu Kıbrıs'ın deneyimiyle ilişkilendirerek, 'Türk istila ve işgalinin' sonuçlarını yaşamaya devam eden bir ülkenin uluslararası hukuk ilkelerinden taviz veremeyeceğini söyledi. Dışişleri Bakanlığı ile Rum partilerinin kınamaları ve Lefkoşa'daki ABD Büyükelçiliği önünde planlanan eylem de aktarıldı."
+          },
+          "tags": [
+            "Rum-Basini",
+            "Christodoulides",
+            "international-law",
+            "US",
+            "Cuba"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "label": "Monday 28 December 2026",
