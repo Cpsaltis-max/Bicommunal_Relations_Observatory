@@ -1,6 +1,365 @@
 {
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "days": [
+    {
+      "date": "2026-12-30",
+      "label": "Wednesday 30 December 2026",
+      "context": "Wednesday was a handover day, read very differently on the two sides. Greek Cypriot press led on António Guterres's final Good Offices report: an unofficial copy circulated to Security Council members records the convergences reached in the Cyprus negotiations three times — no longer only in a Greek Cypriot annex — to be shared at the appropriate time with the parties' consent, urges the two leaders to use the next three months to define procedural steps alongside substantive discussion, and calls the agreement on new crossing points a significant achievement; the Security Council is meanwhile scheduled to adopt the UNFICYP resolution on 27 January 2027, and European Council President António Costa praised Guterres including for his Cyprus contribution. Turkish Cypriot press read the same departure as failure: TAK's retrospective noted Guterres handing the Cyprus file to his successor without a settlement after working with three Turkish Cypriot and two Greek Cypriot leaders, recalling the 2017 Crans-Montana framework (territory, political equality, property, security and guarantees) and the December leaders' understanding on political equality as defined in Security Council resolutions. The second shared story was Washington: both sides reported President Trump signing the Eastern Mediterranean Gateway Act naming Cyprus, Greece, Israel and Egypt as key US partners with Turkey outside the list — Greek Cypriot press carrying Christodoulides and Kombos welcoming it as a third US framework law and a vote of confidence, Turkish Cypriot press reporting the signing and the welcome with no Turkish Cypriot official reaction surfacing in a listed source the same day. Crossings moved from agreement to engineering on the Greek Cypriot side: Philenews reported the government leaning to a single lane with traffic lights at Kampos–Karavostasi so it can open in 2027 rather than after some five years of works. Security framing also diverged: Greek Cypriot press carried Cyprus's UN complaint over 994 Turkish air and 33 naval violations in August–October 2026 and a reported Turkish patrol-aircraft flight south of Cyprus near EEZ drilling, while no corresponding Turkish Cypriot item surfaced. Domestically, AKEL's Stefanou said 2027 must be the year of a settlement and Presidential Commissioner Hartsiotis pledged continued efforts on missing persons; on the Turkish Cypriot side the CTP–TDP cabinet held its first meeting (programme 4 January, 2027 budget by end-January) and fresh reactions to journalist Sabahattin İsmail's Ankara remand came from Tatar, the National Struggle Foundation and İncirli, all calling for his release or saying the case is followed closely. Cyprus Mail marked 63 years since the Green Line was drawn in Nicosia. No editorial/opinion piece on the Cyprus issue surfaced in Turkish Cypriot press for 30 December. Counts: press 10 Greek Cypriot + 4 Turkish Cypriot merged entries.",
+      "counts": {
+        "GC": 10,
+        "TC": 4,
+        "total": 14
+      },
+      "items": [
+        {
+          "community": "GC",
+          "title": "Guterres final report records Cyprus talks convergences; leaders given three months on next steps",
+          "date": "2026-12-30 18:43-20:57",
+          "source": "Politis; Philenews/Phileleftheros; Dialogos/Haravgi (republished Phileleftheros text); Simerini/SigmaLive (republished); Cyprus Mail; CNA; Kathimerini Cyprus (carried CNA, per secondary listing) — mirror/summary URLs except CNA original",
+          "category": "news",
+          "actor": "António Guterres; María Ángela Holguín",
+          "headline": "Ο Γκουτέρες παραδίδει το χαρτοφυλάκιο του: Τι γράφει για τις συγκλίσεις στο Κυπριακό",
+          "urls": [
+            "https://cna.org.cy/en/article/11414359/guterres-final-report-refers-to-recorded-convergences-on-the-cyprus-issue",
+            "https://kalypsi.online/en/story/25879",
+            "https://hermesnews.app/en/article/cmyae4o5e00un5pjx6qiwwus3/guterres-final-report-safeguards-cyprus-talks-convergences"
+          ],
+          "summary": {
+            "en": "António Guterres's final Good Offices report, an unofficial copy of which circulated to Security Council members, makes three references to the convergences reached in the Cyprus negotiations as recorded by the UN under María Ángela Holguín's guidance. The convergences will be shared 'at the appropriate time, with the consent of the parties' so they can be taken into account in negotiations — a change from the July report, where they appeared only in a Greek Cypriot annex. Guterres urges the two leaders to use the next three months to define procedural steps alongside substantive discussion, and calls the agreement on new crossing points a significant achievement.",
+            "el": "Η τελευταία έκθεση Καλών Υπηρεσιών του Αντόνιο Γκουτέρες, ανεπίσημο αντίγραφο της οποίας κυκλοφόρησε στα μέλη του Συμβουλίου Ασφαλείας, καταγράφει σε τρεις αναφορές τις συγκλίσεις που επιτεύχθηκαν στις διαπραγματεύσεις για το Κυπριακό, όπως καταγράφηκαν από τον ΟΗΕ υπό την καθοδήγηση της Μαρίας Άνχελα Ολγκίν. Οι συγκλίσεις θα κοινοποιηθούν «την κατάλληλη στιγμή, με τη συναίνεση των μερών», ώστε να ληφθούν υπόψη στις διαπραγματεύσεις — αλλαγή σε σχέση με την έκθεση Ιουλίου, όπου αναφορά υπήρχε μόνο σε παράρτημα της ελληνοκυπριακής πλευράς. Ο Γκουτέρες καλεί τους δύο ηγέτες να αξιοποιήσουν το επόμενο τρίμηνο για τον καθορισμό διαδικαστικών βημάτων και συζήτηση της ουσίας, και χαρακτηρίζει «σημαντικό επίτευγμα» τη συμφωνία για νέα σημεία διέλευσης.",
+            "tr": "António Guterres'in son İyi Niyet Misyonu raporu, gayriresmi bir kopyası Güvenlik Konseyi üyelerine dağıtılan metinde, BM tarafından María Ángela Holguín'in rehberliğinde kaydedilen Kıbrıs müzakerelerindeki yakınlaşmalara üç kez atıfta bulunuyor. Yakınlaşmalar, müzakerelerde dikkate alınabilmeleri için 'uygun zamanda, tarafların rızasıyla' paylaşılacak; bu, atfın yalnızca Kıbrıslı Rum tarafının ekinde yer aldığı Temmuz raporundan bir değişikliğe işaret ediyor. Guterres iki lideri, önümüzdeki üç ayı usul adımlarını tanımlamak ve öz konuları tartışmak için kullanmaya çağırıyor ve yeni geçiş noktaları anlaşmasını önemli bir başarı olarak nitelendiriyor."
+          },
+          "tags": [
+            "Guterres final report",
+            "convergences",
+            "Holguin",
+            "negotiations",
+            "crossing points",
+            "UN"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Security Council to adopt UNFICYP resolution on 27 January 2027",
+          "date": "2026-12-30 19:20-21:09",
+          "source": "Cyprus Mail; CNA; Philenews/Phileleftheros (per aggregator listing) — CNA original verified; Cyprus Mail URL copied from search excerpt, unverifiable from this VM",
+          "category": "news",
+          "actor": "UN Security Council",
+          "headline": "UN Security Council to adopt Unficyp resolution on January 27",
+          "urls": [
+            "https://cna.org.cy/en/article/11414430/un-security-council-resolution-on-unficyp-scheduled-for-adoption-on-27-january",
+            "https://cyprus-mail.com/2026/12/30/un-security-council-to-adopt-unficyp-resolution-on-january-27",
+            "https://daility.com/post/2229735-un-security-council-to-adopt-unficyp-resolution-on-january-27"
+          ],
+          "summary": {
+            "en": "The UN Security Council is scheduled to adopt a resolution on UNFICYP on 27 January 2027, according to its provisional January work programme. Reports on Cyprus are expected on 4 January, followed by a meeting with troop-contributing countries on 12 January and closed-door consultations on 13 January. Adoption is scheduled four days before the current mandate expires.",
+            "el": "Το Συμβούλιο Ασφαλείας του ΟΗΕ προγραμματίζει την υιοθέτηση ψηφίσματος για την ΟΥΝΦΙΚΥΠ στις 27 Ιανουαρίου 2027, σύμφωνα με το προσωρινό πρόγραμμα εργασίας του για τον Ιανουάριο. Οι εκθέσεις για την Κύπρο αναμένονται στις 4 Ιανουαρίου, ακολουθεί συνάντηση με τις χώρες που συνεισφέρουν στρατεύματα στις 12 Ιανουαρίου και κλειστές διαβουλεύσεις στις 13 Ιανουαρίου. Η υιοθέτηση προγραμματίζεται τέσσερις ημέρες πριν από τη λήξη της τρέχουσας εντολής.",
+            "tr": "BM Güvenlik Konseyi, ocak ayı geçici çalışma programına göre UNFICYP'ye ilişkin kararı 27 Ocak 2027'de kabul etmeyi planlıyor. Kıbrıs raporlarının 4 Ocak'ta gelmesi, ardından 12 Ocak'ta asker katkısında bulunan ülkelerle toplantı ve 13 Ocak'ta kapalı istişareler yapılması bekleniyor. Kabulün, mevcut yetkinin sona ermesinden dört gün önce gerçekleşmesi planlanıyor."
+          },
+          "tags": [
+            "UNFICYP",
+            "Security Council",
+            "mandate renewal",
+            "UN"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Costa praises Guterres, citing his contribution on Cyprus issue",
+          "date": "2026-12-30",
+          "source": "CNA (carried by SigmaLive, per aggregator listing) — mirror URL only; original not retrievable",
+          "category": "statement",
+          "actor": "António Costa; António Guterres",
+          "headline": "Ο Αντόνιο Κόστα εξαίρει το ρόλο και την προσφορά του Γκουτέρες, αναφορά και στο Κυπριακό",
+          "urls": [
+            "http://letsgo.cy/ru/news/costa-thanks-guterres-for-efforts-on-cyprus-problem-6766"
+          ],
+          "summary": {
+            "en": "European Council President António Costa praised António Guterres, whose term is ending, including his contribution to efforts to resolve the Cyprus issue. Costa also thanked him for his UN leadership amid global challenges, noting his consistent defence of peace and diplomacy based on the UN Charter and international law.",
+            "el": "Ο Πρόεδρος του Ευρωπαϊκού Συμβουλίου Αντόνιο Κόστα εξήρε τον ρόλο και την προσφορά του Αντόνιο Γκουτέρες, του οποίου η θητεία λήγει, αναφερόμενος και στη συμβολή του στις προσπάθειες επίλυσης του Κυπριακού. Ο Κόστα τον ευχαρίστησε επίσης για την ηγεσία του στον ΟΗΕ εν μέσω παγκόσμιων προκλήσεων, σημειώνοντας τη συνεπή υπεράσπιση της ειρήνης και της διπλωματίας βάσει του Χάρτη του ΟΗΕ και του διεθνούς δικαίου.",
+            "tr": "Avrupa Konseyi Başkanı António Costa, görev süresi sona eren António Guterres'i, Kıbrıs sorununun çözümüne yönelik çabalara katkısı da dahil olmak üzere övdü. Costa ayrıca küresel zorluklar karşısında BM'deki liderliği için teşekkür ederek, BM Şartı ve uluslararası hukuka dayalı barış ve diplomasiyi tutarlı biçimde savunduğunu belirtti."
+          },
+          "tags": [
+            "Costa",
+            "Guterres",
+            "EU",
+            "UN"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Stefanou: 2027 must be the year of a Cyprus settlement",
+          "date": "2026-12-30 14:03-14:54",
+          "source": "Haravgi/Dialogos; Simerini/SigmaLive; CNA (AKEL press release, original verified)",
+          "category": "statement",
+          "actor": "Stefanos Stefanou (AKEL)",
+          "headline": "ΑΚΕΛ: Στόχος το 2027 να φέρει λύση στο Κυπριακό – Πυρά Στεφάνου κατά των ΗΠΑ",
+          "urls": [
+            "https://cna.org.cy/press-release/article/11413260/anakoinosi-typoy-dilosi-gg-akel-se-protochroniatiki-synaxi-ks-edon",
+            "https://kalypsi.online/en/story/26078"
+          ],
+          "summary": {
+            "en": "AKEL Secretary-General Stefanos Stefanou, at the New Year gathering of EDON's Central Council, said 2027 must finally be the year a Cyprus settlement is achieved, so Greek Cypriots and Turkish Cypriots can live freely in conditions of permanent security and determine their own future. He also condemned US actions against Venezuela and Cuba as violations of international law, saying Cyprus, in his words a victim of invasion and occupation, must oppose such actions. Haravgi/Dialogos highlighted the criticism of the US; Simerini/Sigma led on the 2027 pledge.",
+            "el": "Ο Γενικός Γραμματέας του ΑΚΕΛ Στέφανος Στεφάνου, στην πρωτοχρονιάτικη σύναξη του Κεντρικού Συμβουλίου της ΕΔΟΝ, είπε ότι το 2027 πρέπει επιτέλους να αποτελέσει τη χρονιά επίτευξης λύσης στο Κυπριακό, ώστε Ελληνοκύπριοι και Τουρκοκύπριοι να ζουν ελεύθεροι σε συνθήκες μόνιμης ασφάλειας και να καθορίζουν το μέλλον τους. Καταδίκασε επίσης τις ενέργειες των ΗΠΑ κατά της Βενεζουέλας και της Κούβας ως παραβιάσεις του διεθνούς δικαίου, λέγοντας ότι η Κύπρος, ως θύμα εισβολής και κατοχής κατά την έκφρασή του, οφείλει να αντιτίθεται σε τέτοιες ενέργειες. Η Χαραυγή/Dialogos ανέδειξε τις αιχμές κατά των ΗΠΑ, η Σημερινή/Sigma τη δήλωση για το 2027.",
+            "tr": "AKEL Genel Sekreteri Stefanos Stefanou, EDON Merkez Konseyi'nin yeni yıl toplantısında, 2027'nin nihayet Kıbrıs'ta çözüme ulaşılan yıl olması gerektiğini, böylece Kıbrıslı Rumlar ve Kıbrıslı Türklerin kalıcı güvenlik koşullarında özgürce yaşayıp kendi geleceklerini belirleyebileceklerini söyledi. ABD'nin Venezuela ve Küba'ya yönelik eylemlerini de uluslararası hukuk ihlali olarak kınadı ve kendi ifadesiyle istila ve işgal mağduru olan Kıbrıs'ın bu tür eylemlere karşı çıkması gerektiğini belirtti. Haravgi/Dialogos ABD eleştirisini, Simerini/Sigma ise 2027 sözünü öne çıkardı."
+          },
+          "tags": [
+            "AKEL",
+            "Stefanou",
+            "settlement 2027",
+            "international law",
+            "US"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Hartsiotis pledges continued search for missing persons in New Year message",
+          "date": "2026-12-30 13:57",
+          "source": "CNA (original verified)",
+          "category": "statement",
+          "actor": "Marios Hartsiotis (Presidential Commissioner)",
+          "headline": "Efforts to determine fate of missing persons continue, Presidential Commissioner says",
+          "urls": [
+            "https://cna.org.cy/en/local-news/article/11413125/efforts-to-determine-fate-of-missing-persons-continue-presidential-commissioner-says"
+          ],
+          "summary": {
+            "en": "The Republic of Cyprus will persistently continue efforts to determine the fate of missing persons and stand by their families and enclaved Greek Cypriots, Presidential Commissioner Marios Hartsiotis said in his New Year message. He expressed hope that 2027 will bring answers to the many families still waiting to learn what happened to their loved ones, calling the struggle to establish the missing persons' fate unceasing. The message reaffirms, in his wording, freedom, return and reunification of Cyprus as an unchanged goal.",
+            "el": "Η Κυπριακή Δημοκρατία θα συνεχίσει επίμονα τις προσπάθειες διακρίβωσης της τύχης των αγνοουμένων και θα σταθεί δίπλα στις οικογένειές τους και στους εγκλωβισμένους Ελληνοκύπριους, δήλωσε ο Προεδρικός Επίτροπος Μάριος Χαρτσιώτης στο πρωτοχρονιάτικο μήνυμά του. Εξέφρασε την ελπίδα ότι το 2027 θα φέρει απαντήσεις στις πολλές οικογένειες που ακόμη περιμένουν να μάθουν τι απέγιναν οι αγαπημένοι τους, λέγοντας ότι ο αγώνας για τη διακρίβωση της τύχης των αγνοουμένων είναι αδιάκοπος. Το μήνυμα επαναβεβαιώνει ως αμετάβλητο στόχο την ελευθερία, την επιστροφή και την επανένωση της Κύπρου, κατά τη διατύπωσή του.",
+            "tr": "Cumhurbaşkanlığı Komiseri Marios Hartsiotis, yeni yıl mesajında Kıbrıs Cumhuriyeti'nin kayıp kişilerin akıbetini belirleme çabalarını ısrarla sürdüreceğini ve ailelerinin ile kuşatılmış Kıbrıslı Rumların yanında duracağını söyledi. 2027'nin, sevdiklerine ne olduğunu öğrenmeyi hâlâ bekleyen çok sayıda aileye yanıt getirmesi umudunu dile getirerek kayıpların akıbetini belirleme mücadelesinin aralıksız olduğunu belirtti. Mesaj, kendi ifadesiyle Kıbrıs'ın özgürlüğü, geri dönüş ve yeniden birleşmesini değişmeyen hedef olarak teyit ediyor."
+          },
+          "tags": [
+            "missing persons",
+            "Hartsiotis",
+            "enclaved"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Kampos–Karavostasi crossing may open in 2027 as single lane with traffic lights",
+          "date": "2026-12-30",
+          "source": "Philenews/Phileleftheros (Angelos Nikolaou) — mirror/summary URLs only; original not retrievable",
+          "category": "news",
+          "actor": "Government sources (reported)",
+          "headline": "Έτσι θα ανοίξει το οδόφραγμα Κάμπος – Καραβοστάσι",
+          "urls": [
+            "https://xplore.cy/news/kampos-crossing-could-open-with-single-lane-and-traffic-lights-11cy02",
+            "http://talanews.blogspot.com/2026/12/kampos-karavostasi-checkpoint-one-lane.html"
+          ],
+          "summary": {
+            "en": "The government is leaning towards keeping a single traffic lane controlled by traffic lights at the planned Kampos–Karavostasi crossing point so it can open within 2027 without years of construction, Phileleftheros understands. The existing lane would be resurfaced and vehicles would pass alternately in each direction, avoiding lengthy expropriations, large-scale works and environmental studies. A second lane through the forest area would require extensive earthworks and is estimated to take about five years.",
+            "el": "Η κυβέρνηση κλίνει προς διατήρηση μίας λωρίδας κυκλοφορίας με φανάρια ρύθμισης στο σχεδιαζόμενο σημείο διέλευσης Κάμπος–Καραβοστάσι, ώστε να ανοίξει εντός του 2027 χωρίς πολυετή κατασκευή, σύμφωνα με πληροφορίες του Φιλελευθέρου. Η υφιστάμενη λωρίδα θα ασφαλτοστρωθεί εκ νέου και τα οχήματα θα κινούνται εναλλάξ ανά κατεύθυνση, αποφεύγοντας χρονοβόρες απαλλοτριώσεις, μεγάλα έργα και περιβαλλοντικές μελέτες. Δεύτερη λωρίδα στη δασική περιοχή θα απαιτούσε εκτεταμένες χωματουργικές εργασίες και εκτιμάται ότι θα ολοκληρωνόταν σε περίπου πέντε χρόνια.",
+            "tr": "Phileleftheros'un edindiği bilgilere göre hükümet, planlanan Kampos–Gemikonağı/Karavostasi geçiş noktasının yıllar sürecek inşaat olmadan 2027 içinde açılabilmesi için trafik ışıklarıyla kontrol edilen tek şeritli yolu korumaya eğilimli. Mevcut şerit yeniden asfaltlanacak ve araçlar her yönde dönüşümlü geçecek; böylece uzun istimlaklardan, büyük ölçekli işlerden ve çevre çalışmalarından kaçınılacak. Ormanlık alandan ikinci bir şerit kapsamlı hafriyat gerektirecek ve yaklaşık beş yıl süreceği tahmin ediliyor."
+          },
+          "tags": [
+            "crossing points",
+            "Kampos",
+            "Karavostasi",
+            "Gemikonağı/Karavostasi"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Turkish patrol aircraft tracked south of Cyprus near EEZ drilling",
+          "date": "2026-12-30",
+          "source": "SigmaLive — mirror/summary URLs only; original not retrievable",
+          "category": "news",
+          "actor": "Turkish Navy (reported flight)",
+          "headline": "Εναέριες περιπολίες Τούρκων πάνω από τις έρευνες-γεωτρήσεις στην ΑΟΖ Κύπρου",
+          "urls": [
+            "http://www.diakonima.gr/2026/12/30/enaeries-peripolies-tourkon-pano-apo-tis-erevnes-geotrisis-stin-aoz-kiprou/",
+            "https://letsgo.cy/en/news/turkish-patrol-aircraft-flies-over-cyprus-eez-drilling-area-6675"
+          ],
+          "summary": {
+            "en": "A Turkish Navy ATR P-72 maritime patrol aircraft, registration TCB-754 and callsign TURNA01, was recorded south of Cyprus on Tuesday 29 December by the military flight-tracking website itamilradar, SigmaLive reported. The aircraft took off from Dalaman air base and made repeated course changes over the Levantine Sea. The report notes the flight may be connected to drilling by the Stena IceMAX rig at the Pegasus target in block 10 of Cyprus's EEZ, operated by the ExxonMobil–QatarEnergy consortium.",
+            "el": "Τουρκικό αεροσκάφος ναυτικής περιπολίας ATR P-72, με αριθμό TCB-754 και διακριτικό TURNA01, καταγράφηκε την Τρίτη 29 Δεκεμβρίου νότια της Κύπρου από την ιστοσελίδα παρακολούθησης στρατιωτικών πτήσεων itamilradar, σύμφωνα με το SigmaLive. Το αεροσκάφος απογειώθηκε από την αεροπορική βάση Νταλαμάν και πραγματοποίησε επανειλημμένες αλλαγές πορείας πάνω από τη Θάλασσα της Λεβαντίνης. Το δημοσίευμα σημειώνει ότι η πτήση ενδέχεται να συνδέεται με τις γεωτρητικές εργασίες του Stena IceMAX στον στόχο «Pegasus», στο τεμάχιο 10 της κυπριακής ΑΟΖ, από την κοινοπραξία ExxonMobil–QatarEnergy.",
+            "tr": "SigmaLive'ın haberine göre, TCB-754 kuyruk numaralı ve TURNA01 çağrı işaretli bir Türk Deniz Kuvvetleri ATR P-72 deniz devriye uçağı, 29 Aralık Salı günü askeri uçuş takip sitesi itamilradar tarafından Kıbrıs'ın güneyinde kaydedildi. Uçak Dalaman hava üssünden kalkarak Levant Denizi üzerinde tekrarlanan rota değişiklikleri yaptı. Haber, uçuşun ExxonMobil–QatarEnergy konsorsiyumunun Kıbrıs MEB'inin 10. parselindeki Pegasus hedefinde Stena IceMAX sondaj gemisiyle yürüttüğü sondajla bağlantılı olabileceğini belirtiyor."
+          },
+          "tags": [
+            "EEZ",
+            "hydrocarbons",
+            "drilling",
+            "Turkish patrol aircraft",
+            "block 10"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Cyprus reports 994 Turkish air and 33 naval violations to UN",
+          "date": "2026-12-30",
+          "source": "Cyprus Mail; Philenews/Phileleftheros; CNA; SigmaLive — mirror/summary URLs only; originals not retrievable",
+          "category": "news",
+          "actor": "Maria Michael (Cyprus UN envoy)",
+          "headline": "Cyprus reports 994 Turkish air violations to UN over three months",
+          "urls": [
+            "https://daility.com/post/2233858-cyprus-reports-994-turkish-air-violations-to-un-over-three-months",
+            "https://xplore.cy/news/cyprus-reports-994-turkish-air-violations-to-un-over-three-months-13kwg5",
+            "https://cyprusnewsdigest.com/cluster/44205/cyprus-lodges-un-complaint-over-turkish-military-violations"
+          ],
+          "summary": {
+            "en": "Cyprus lodged a formal UN complaint over 994 air and 33 naval violations by Turkish armed forces between August and October 2026, warning that Turkey's military posture undermines efforts to resume substantive Cyprus negotiations. The 15 December letter from permanent representative Maria Michael to António Guterres circulated as an official General Assembly and Security Council document (A/81/532–S/2026/996) with six annexes. According to the annexes, 355 violations involved military drones and 200 armed fighter jets, with unauthorised exercises and use of the closed ports of Famagusta and Kyrenia also alleged; the reports carried no response from Ankara.",
+            "el": "Η Κύπρος υπέβαλε επίσημη καταγγελία στον ΟΗΕ για 994 εναέριες και 33 ναυτικές παραβιάσεις από τις τουρκικές ένοπλες δυνάμεις μεταξύ Αυγούστου και Οκτωβρίου 2026, προειδοποιώντας ότι η στρατιωτική στάση της Τουρκίας υπονομεύει τις προσπάθειες επανέναρξης ουσιαστικών διαπραγματεύσεων για το Κυπριακό. Η επιστολή, με ημερομηνία 15 Δεκεμβρίου, της μόνιμης αντιπροσώπου Μαρίας Μιχαήλ προς τον Αντόνιο Γκουτέρες κυκλοφόρησε ως επίσημο έγγραφο Γενικής Συνέλευσης και Συμβουλίου Ασφαλείας (A/81/532–S/2026/996), με έξι παραρτήματα. Σύμφωνα με τα παραρτήματα, 355 παραβιάσεις αφορούσαν μη επανδρωμένα αεροσκάφη και 200 οπλισμένα μαχητικά, ενώ καταγγέλλονται επίσης μη εξουσιοδοτημένες ασκήσεις και χρήση των κλειστών λιμανιών Αμμοχώστου και Κερύνειας· τα δημοσιεύματα δεν περιείχαν απάντηση της Άγκυρας.",
+            "tr": "Kıbrıs, Ağustos–Ekim 2026 arasında Türk silahlı kuvvetlerince gerçekleştirilen 994 hava ve 33 deniz ihlali konusunda BM'ye resmi şikâyette bulunarak Türkiye'nin askeri duruşunun Kıbrıs'ta esaslı müzakerelerin yeniden başlaması çabalarını baltaladığı uyarısında bulundu. Daimi temsilci Maria Michael'in António Guterres'e 15 Aralık tarihli mektubu, altı ekiyle birlikte Genel Kurul ve Güvenlik Konseyi'nin resmi belgesi (A/81/532–S/2026/996) olarak dağıtıldı. Eklere göre ihlallerin 355'i askeri insansız hava araçlarını, 200'ü silahlı savaş uçaklarını içeriyor; yetkisiz tatbikatlar ve kapalı limanların kullanımı da iddia ediliyor; haberlerde Ankara'dan yanıt yer almadı."
+          },
+          "tags": [
+            "UN complaint",
+            "air violations",
+            "naval violations",
+            "security",
+            "negotiations"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Christodoulides and Kombos welcome US Eastern Mediterranean Gateway Act",
+          "date": "2026-12-30",
+          "source": "Cyprus Mail; Philenews/Phileleftheros; Politis — mirror/summary URL only; originals not retrievable",
+          "category": "statement",
+          "actor": "Nikos Christodoulides; Constantinos Kombos; Donald Trump",
+          "headline": "Christodoulides welcomes signing of Eastern Mediterranean Gateway Act",
+          "urls": [
+            "https://cyprusnewsdigest.com/cluster/44170/us-president-trump-signs-the-eastern-mediterranean-gateway-act"
+          ],
+          "summary": {
+            "en": "President Nikos Christodoulides welcomed the signing of the Eastern Mediterranean Gateway Act into US law, calling it the third framework law in seven years defining US Eastern Mediterranean policy and making Cyprus a strategic partner, while Foreign Minister Constantinos Kombos called it a vote of confidence in the Republic of Cyprus. The act, which became law on 28 December, names Cyprus, Greece, Israel and Egypt as core partners, backs reviving the 3+1 format and gives political recognition to the Great Sea Interconnector without automatic funding. Turkey is not on the act's list of Eastern Mediterranean countries, the reports note.",
+            "el": "Ο Πρόεδρος Νίκος Χριστοδουλίδης χαιρέτισε την υπογραφή του Eastern Mediterranean Gateway Act σε νόμο των ΗΠΑ, λέγοντας ότι πρόκειται για το τρίτο νομοθέτημα-πλαίσιο σε επτά χρόνια που καθορίζει την πολιτική των ΗΠΑ στην Ανατολική Μεσόγειο και καθιστά την Κύπρο στρατηγικό εταίρο, ενώ ο Υπουργός Εξωτερικών Κωνσταντίνος Κόμπος το χαρακτήρισε ψήφο εμπιστοσύνης στην Κυπριακή Δημοκρατία. Ο νόμος, που τέθηκε σε ισχύ στις 28 Δεκεμβρίου, ονομάζει Κύπρο, Ελλάδα, Ισραήλ και Αίγυπτο ως βασικούς εταίρους, στηρίζει την επανεκκίνηση του σχήματος 3+1 και αναγνωρίζει πολιτικά τον Great Sea Interconnector, χωρίς αυτόματη χρηματοδότηση. Η Τουρκία δεν περιλαμβάνεται στον κατάλογο των χωρών της Ανατολικής Μεσογείου του νόμου, όπως σημειώνουν τα δημοσιεύματα.",
+            "tr": "Cumhurbaşkanı Nikos Hristodulidis, Eastern Mediterranean Gateway Act'in ABD'de yasalaşmasını memnuniyetle karşılayarak bunun yedi yılda ABD'nin Doğu Akdeniz politikasını tanımlayan ve Kıbrıs'ı stratejik ortak yapan üçüncü çerçeve yasa olduğunu söyledi; Dışişleri Bakanı Constantinos Kombos ise bunu Kıbrıs Cumhuriyeti'ne güven oyu olarak nitelendirdi. 28 Aralık'ta yürürlüğe giren yasa, Kıbrıs, Yunanistan, İsrail ve Mısır'ı temel ortaklar olarak adlandırıyor, 3+1 formatının yeniden canlandırılmasını destekliyor ve Great Sea Interconnector'a otomatik finansman olmadan siyasi tanınma veriyor. Haberlerin belirttiğine göre Türkiye, yasanın Doğu Akdeniz ülkeleri listesinde yer almıyor."
+          },
+          "tags": [
+            "US",
+            "Eastern Mediterranean Gateway Act",
+            "Christodoulides",
+            "Kombos",
+            "energy",
+            "defence cooperation"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Cyprus Mail marks 63 years since Green Line drawn in Nicosia",
+          "date": "2026-12-30 12:34",
+          "source": "Cyprus Mail — mirror/summary URLs only; original not retrievable",
+          "category": "news",
+          "actor": "Cyprus Mail (history feature)",
+          "headline": "Nicosia divided by the Green Line on December 30, 1963",
+          "urls": [
+            "https://hermesnews.app/en/article/cmya0765100035pjxbstn0bre/nicosia-divided-by-the-green-line-on-december-30-1963",
+            "https://xplore.cy/news/nicosia-divided-by-the-green-line-on-december-30-1963-8wpdhe"
+          ],
+          "summary": {
+            "en": "Cyprus Mail looks back at the drawing of the Green Line in Nicosia on 30 December 1963, when Major General Peter Young, commander of the British peacekeeping force, marked the ceasefire line across a map of the old city after all-night talks chaired by Duncan Sandys. The green pencil was chosen as the least controversial colour, blue and red carrying Greek and Turkish associations respectively, the report says. The agreement was intended to stop the bloodshed between Greek Cypriots and Turkish Cypriots in the capital.",
+            "el": "Η Cyprus Mail ανατρέχει στη χάραξη της Πράσινης Γραμμής στη Λευκωσία στις 30 Δεκεμβρίου 1963, όταν ο υποστράτηγος Πίτερ Γιανγκ, διοικητής της βρετανικής ειρηνευτικής δύναμης, σημείωσε τη γραμμή κατάπαυσης του πυρός σε χάρτη της παλιάς πόλης έπειτα από ολονύκτιες συνομιλίες υπό τον Ντάνκαν Σάντις. Το πράσινο μολύβι επιλέχθηκε ως το λιγότερο αμφιλεγόμενο χρώμα, καθώς το μπλε και το κόκκινο συνδέονταν με Έλληνες και Τούρκους αντίστοιχα, σύμφωνα με το δημοσίευμα. Η συμφωνία αποσκοπούσε στον τερματισμό της αιματοχυσίας μεταξύ Ελληνοκυπρίων και Τουρκοκυπρίων στην πρωτεύουσα.",
+            "tr": "Cyprus Mail, 30 Aralık 1963'te Lefkoşa'da Yeşil Hat'ın çizilmesine geri dönüyor; İngiliz barış gücünün komutanı Tümgeneral Peter Young, Duncan Sandys başkanlığındaki gece boyu süren görüşmelerin ardından eski şehrin haritası üzerinde ateşkes hattını işaretlemişti. Habere göre yeşil kalem, mavi ve kırmızının sırasıyla Yunan ve Türk çağrışımları taşıması nedeniyle en az tartışmalı renk olarak seçilmişti. Anlaşma, başkentte Kıbrıslı Rumlar ile Kıbrıslı Türkler arasındaki kan dökülmesini durdurmayı amaçlıyordu."
+          },
+          "tags": [
+            "Green Line",
+            "Nicosia",
+            "1963",
+            "history"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "First CTP-TDP cabinet meeting: programme and 2027 budget priorities, İsmail case followed",
+          "date": "2026-12-30",
+          "source": "BRT; TAK; Kıbrıs (carried 30 Dec, per press digest); Haber Kıbrıs wire mirror, 30 Dec 09:50",
+          "category": "news",
+          "actor": "Sıla Usar İncirli (CTP)",
+          "headline": "İncirli: Devraldığımız mali tabloyu halkla paylaşacağız",
+          "urls": [
+            "https://haberkibris.com/incirli-devraldigimiz-mali-tabloyu-halkla-paylasacagiz-0952-2026-12-30.html"
+          ],
+          "summary": {
+            "en": "The CTP-TDP coalition cabinet held its first meeting under Sıla Usar İncirli, lasting about three hours, focused on drafting the government programme to be read on 4 January and the 2027 budget, targeted for enactment by the end of January (titles as reported, implying no recognition). İncirli said decisions would be shared with the public after each meeting and the inherited financial position would be disclosed. She also addressed journalist Sabahattin İsmail's detention in Turkey, saying they were following the case closely and had become involved in the process.",
+            "el": "Το υπουργικό συμβούλιο του συνασπισμού CTP-TDP συνεδρίασε για πρώτη φορά υπό τη Σιλά Ουσάρ Ιντζίρλι για περίπου τρεις ώρες, με κύρια θέματα τη συγγραφή του κυβερνητικού προγράμματος, που θα αναγνωστεί στις 4 Ιανουαρίου, και τον προϋπολογισμό του 2027, που στοχεύεται να ψηφιστεί έως το τέλος Ιανουαρίου (τίτλοι όπως αναφέρονται, χωρίς αναγνώριση). Η Ιντζίρλι δήλωσε ότι οι αποφάσεις θα δημοσιοποιούνται μετά από κάθε συνεδρίαση και ότι η οικονομική κατάσταση που παρέλαβαν θα παρουσιαστεί στο κοινό. Αναφέρθηκε επίσης στην κράτηση του δημοσιογράφου Σαμπαχατίν Ισμαήλ στην Τουρκία, λέγοντας ότι παρακολουθούν στενά την υπόθεση και έχουν εμπλακεί στη διαδικασία.",
+            "tr": "CTP-TDP koalisyon kabinesi, Sıla Usar İncirli başkanlığında yaklaşık üç saat süren ilk toplantısını yaptı; ana gündem 4 Ocak'ta okunacak hükümet programının yazılması ve ocak ayı sonunda yasalaştırılması hedeflenen 2027 bütçesiydi (unvanlar aktarıldığı şekliyle, tanıma ima etmez). İncirli, her toplantı sonrası kararların kamuoyuyla paylaşılacağını ve devraldıkları mali tablonun açıklanacağını söyledi. Gazeteci Sabahattin İsmail'in Türkiye'de tutuklanmasına da değinen İncirli, konuyu yakından takip ettiklerini ve sürece dâhil olduklarını belirtti."
+          },
+          "tags": [
+            "cabinet",
+            "CTP-TDP",
+            "İncirli",
+            "2027-budget",
+            "Sabahattin-İsmail"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Tatar and National Struggle Foundation call for Sabahattin İsmail's release; İncirli says case followed",
+          "date": "2026-12-30",
+          "source": "TAK (Tatar statement, collector candidate); Kıbrıs via Yorum Kıbrıs labelled mirror, 30.12.2026 12:38 (Milli Mücadele Vakfı); Haber Kıbrıs wire mirror (İncirli)",
+          "category": "statement",
+          "actor": "Ersin Tatar; Milli Mücadele Vakfı; Sıla Usar İncirli",
+          "headline": "Tatar: “Sabahattin İsmail bir an önce özgürlüğüne kavuşmalıdır” / Milli Mücadele Vakfı: “Sabahattin İsmail’in tutuklanması kaygı verici”",
+          "urls": [
+            "https://tak.gov.ct.tr/haber-detay/tatar-sabahattin-ismail-bir-an-once-ozgurlugune-kavusmalidir-1",
+            "https://yorumkibris.com/haber/milli-mucadele-vakfi-sabahattin-ismailin-tutuklanmasi-kaygi-verici-19776?utm_source=dlvr.it&utm_medium=facebook",
+            "https://haberkibris.com/incirli-devraldigimiz-mali-tabloyu-halkla-paylasacagiz-0952-2026-12-30.html"
+          ],
+          "summary": {
+            "en": "Fresh reactions on 30 December followed the Ankara remand of Turkish Cypriot journalist Sabahattin İsmail after a complaint by former 'prime minister' Ünal Üstel (title as reported, implying no recognition): Ersin Tatar said İsmail should regain his freedom as soon as possible, and the National Struggle Foundation called the detention worrying, urging review and a fair process. İncirli said after the first cabinet meeting that the administration was following the case closely and had become involved. İsmail is held on a charge of publicly spreading misleading information under Article 217/A of the Turkish Penal Code, which he disputes, maintaining his articles were documented.",
+            "el": "Νέες αντιδράσεις σημειώθηκαν στις 30 Δεκεμβρίου για την κράτηση στην Άγκυρα του Τουρκοκύπριου δημοσιογράφου Σαμπαχατίν Ισμαήλ, μετά από καταγγελία του πρώην «πρωθυπουργού» Ουνάλ Ουστέλ (τίτλος όπως αναφέρεται, χωρίς αναγνώριση): ο Ερσίν Τατάρ δήλωσε ότι ο Ισμαήλ πρέπει να αφεθεί ελεύθερος το συντομότερο, και το Ίδρυμα Εθνικού Αγώνα χαρακτήρισε την κράτηση ανησυχητική, ζητώντας επανεξέταση και δίκαιη διαδικασία. Η Ιντζίρλι δήλωσε μετά την πρώτη συνεδρίαση του υπουργικού συμβουλίου ότι η διοίκηση παρακολουθεί στενά την υπόθεση και έχει εμπλακεί. Ο Ισμαήλ κρατείται με την κατηγορία της δημόσιας διάδοσης παραπλανητικών πληροφοριών βάσει του άρθρου 217/A του τουρκικού ποινικού κώδικα, την οποία αμφισβητεί, υποστηρίζοντας ότι τα άρθρα του τεκμηριώνονταν.",
+            "tr": "Eski 'başbakan' Ünal Üstel'in şikâyeti üzerine Ankara'da tutuklanan Kıbrıslı Türk gazeteci Sabahattin İsmail'e 30 Aralık'ta yeni tepkiler geldi (unvan aktarıldığı şekliyle, tanıma ima etmez): Ersin Tatar, İsmail'in bir an önce özgürlüğüne kavuşması gerektiğini söyledi; Milli Mücadele Vakfı tutuklamayı kaygı verici olarak niteleyerek yeniden değerlendirme ve adil yargılanma talep etti. İncirli, ilk Bakanlar Kurulu toplantısının ardından konuyu yakından takip ettiklerini ve sürece dâhil olduklarını belirtti. İsmail, TCK 217/A kapsamında halkı yanıltıcı bilgiyi alenen yayma suçlamasıyla tutuklu bulunuyor; yazılarının belgeli olduğunu savunarak suçlamayı reddediyor."
+          },
+          "tags": [
+            "Sabahattin-İsmail",
+            "press-freedom",
+            "Tatar",
+            "İncirli",
+            "Turkey"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "TAK retrospective: Guterres hands Cyprus file to successor without settlement",
+          "date": "2026-12-30",
+          "source": "TAK (collector candidate, 30-12-2026 in URL); Haber Kıbrıs / Kıbrıs Net Haber wire mirrors",
+          "category": "news",
+          "actor": "António Guterres (UN Secretary-General)",
+          "headline": "“Good Luck” Antonio Guterres…",
+          "urls": [
+            "https://tak.gov.ct.tr/haber-detay/good-luck-antonio-guterres-30-12-2026-1",
+            "https://haberkibris.com/58-yillik-cozum-arayisinda-7nci-bm-genel-sekreteri-guterres-de-sonuca-ulasamadi-2003-2026-12-30.html",
+            "https://www.kibrisnethaber.com/good-luck-antonio-guterres"
+          ],
+          "summary": {
+            "en": "A TAK retrospective on 30 December noted that UN Secretary-General António Guterres, whose second term ends on 31 December, is handing the Cyprus file to his successor without a settlement, having worked with three Turkish Cypriot leaders (Akıncı, Tatar, Erhürman) and two Greek Cypriot leaders. It recalled the 2017 Guterres Framework at Crans-Montana covering territory, political equality, property, security and guarantees, and the 'good luck' farewell as that conference closed without agreement. It also cited the December Erhürman–Christodoulides understanding that the goal is a settlement based on political equality as defined in Security Council resolutions.",
+            "el": "Ανασκόπηση του TAK στις 30 Δεκεμβρίου σημειώνει ότι ο Γενικός Γραμματέας του ΟΗΕ Αντόνιο Γκουτέρες, του οποίου η δεύτερη θητεία λήγει στις 31 Δεκεμβρίου, παραδίδει το Κυπριακό στον διάδοχό του χωρίς διευθέτηση, έχοντας συνεργαστεί με τρεις Τουρκοκύπριους ηγέτες (Ακιντζί, Τατάρ, Έρχιουρμαν) και δύο Ελληνοκύπριους ηγέτες. Υπενθυμίζει το Πλαίσιο Γκουτέρες στο Κραν Μοντανά το 2017 για εδαφικό, πολιτική ισότητα, περιουσιακό, ασφάλεια και εγγυήσεις, και το «good luck» με το οποίο έκλεισε η διάσκεψη χωρίς συμφωνία. Αναφέρεται επίσης στη συμφωνία Έρχιουρμαν–Χριστοδουλίδη τον Δεκέμβριο ότι ο στόχος είναι λύση βασισμένη στην πολιτική ισότητα όπως ορίζεται στα ψηφίσματα του Συμβουλίου Ασφαλείας.",
+            "tr": "TAK'ın 30 Aralık tarihli değerlendirmesinde, ikinci görev süresi 31 Aralık'ta dolacak BM Genel Sekreteri Antonio Guterres'in Kıbrıs dosyasını, üç Kıbrıslı Türk lider (Akıncı, Tatar, Erhürman) ve iki Kıbrıslı Rum liderle çalıştıktan sonra çözüm olmadan halefine devrettiği belirtildi. Yazıda, toprak, siyasi eşitlik, mülkiyet, güvenlik ve garantileri kapsayan 2017 Crans-Montana Guterres Çerçevesi ile konferansın anlaşmasız kapanışındaki 'good luck' vedası hatırlatıldı. Aralık ayında Erhürman ile Hristodulidis'in, hedefin Güvenlik Konseyi kararlarında tanımlanan siyasi eşitliğe dayalı çözüm olduğu yönündeki uzlaşısına da yer verildi."
+          },
+          "tags": [
+            "Guterres",
+            "UN",
+            "Crans-Montana",
+            "political-equality",
+            "handover"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "TC press reports US Eastern Mediterranean Gateway Act signed; Christodoulides welcomes it",
+          "date": "2026-12-30",
+          "source": "Haber Kıbrıs wire mirror, 30 Dec 19:36 and 30/12/2026 (no listed TC source original surfaced; see coverage notes)",
+          "category": "news",
+          "actor": "Donald Trump (US President); Nikos Christodoulides",
+          "headline": "Trump, Doğu Akdeniz ile ilgili tartışmalı yasayı onayladı / Hristodulidis’ten ABD’ye jet hızıyla teşekkür",
+          "urls": [
+            "https://haberkibris.com/trump-dogu-akdeniz-ile-ilgili-tartismali-yasayi-onayladi-1944-2026-12-30.html",
+            "https://haberkibris.com/hristodulidisten-abdye-jet-hiziyla-tesekkur-2037-2026-12-30.html"
+          ],
+          "summary": {
+            "en": "Turkish Cypriot press reported on 30 December that US President Donald Trump signed the Eastern Mediterranean Gateway Act, defining the Republic of Cyprus, Greece, Israel and Egypt as key US partners in the Eastern Mediterranean, with references to the Cyprus–Greece electricity interconnector, defence cooperation and the CYCLOPS centre in Larnaca; Turkey is not in the special-partners list. Nikos Christodoulides welcomed the signing, calling it a third framework making Cyprus a US strategic partner. No Turkish Cypriot official reaction surfaced in a listed source the same day.",
+            "el": "Ο τουρκοκυπριακός Τύπος ανέφερε στις 30 Δεκεμβρίου ότι ο πρόεδρος των ΗΠΑ Ντόναλντ Τραμπ υπέγραψε τον Eastern Mediterranean Gateway Act, που ορίζει την Κυπριακή Δημοκρατία, την Ελλάδα, το Ισραήλ και την Αίγυπτο ως βασικούς εταίρους των ΗΠΑ στην Ανατολική Μεσόγειο, με αναφορές στη διασύνδεση Κύπρου–Ελλάδας, στη συνεργασία άμυνας και στο κέντρο CYCLOPS στη Λάρνακα· η Τουρκία δεν περιλαμβάνεται στον κατάλογο ειδικών εταίρων. Ο Νίκος Χριστοδουλίδης χαιρέτισε την υπογραφή, χαρακτηρίζοντάς την τρίτο πλαίσιο που καθιστά την Κύπρο στρατηγικό εταίρο των ΗΠΑ. Δεν εντοπίστηκε αντίδραση Τουρκοκύπριου αξιωματούχου σε καταγεγραμμένη πηγή την ίδια ημέρα.",
+            "tr": "Kıbrıs Türk basını 30 Aralık'ta, ABD Başkanı Donald Trump'ın Doğu Akdeniz Geçidi Yasası'nı imzaladığını aktardı; yasa Kıbrıs Cumhuriyeti, Yunanistan, İsrail ve Mısır'ı ABD'nin Doğu Akdeniz'deki temel ortakları olarak tanımlıyor, Kıbrıs-Yunanistan elektrik bağlantısına, savunma iş birliğine ve Larnaka'daki CYCLOPS merkezine atıf yapıyor; Türkiye özel ortaklar listesinde yer almıyor. Nikos Hristodulidis imzayı memnuniyetle karşılayarak düzenlemeyi Kıbrıs'ı ABD'nin stratejik ortağı haline getiren üçüncü çerçeve olarak niteledi. Aynı gün listelenen bir kaynakta Kıbrıslı Türk yetkili tepkisi yüzeye çıkmadı."
+          },
+          "tags": [
+            "US",
+            "Eastern-Mediterranean",
+            "hydrocarbons-energy",
+            "Christodoulides",
+            "Turkey"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "label": "Tuesday 29 December 2026",

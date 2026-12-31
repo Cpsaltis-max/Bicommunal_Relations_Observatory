@@ -1,6 +1,333 @@
 {
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "days": [
+    {
+      "date": "2026-12-30",
+      "label": "Wednesday 30 December 2026",
+      "context": "Social media echoed the press agenda with a crossings-and-detention centre of gravity. Greek Cypriot core posts were Philenews English on the single-lane Kampos–Karavostasi plan for 2027 and Christodoulides presenting National Guard upgrading and deterrence as a top priority with EU SAFE funding; international/bicommunal posts were AHDR Imagine/Peace Camp reels (a parent's perspective and Menelaos Menelaou on peace education) and Literature for Peace's UNFICYP-supported Mystery Book Exchange. Turkish Cypriot core posts carried Yenidüzen and Diyalog front pages hailing a 'new era' as the CTP–TDP government formed and met, Havadis on Tatar saying trying Sabahattin İsmail in Turkey for writings in Cyprus is not right, Havadis's Guterres retrospective (58-year process, four crossings agreed in the final stretch, three months left for progress), Havadis and Kıbrıs on the Eastern Mediterranean Gateway Act with Turkey outside the partner list, and İncirli's meeting with the police chief where preparations for the planned new crossing points were discussed. Aggregator echo amplified the single-lane crossing formula, Tatar's İsmail statement and Bahçeli's two-state/sovereign-equality message (statement itself 29 December), plus a Kıbrıs Pusula graphic on Christodoulides discussing the EU budget, the Cyprus issue and Turkey's role with Commissioner Kadis. Policypress and Neophytos Loizides did not surface on 30 December; Charis's own Page posted nothing (paused). Counts: 13 entries (2 GC, 8 TC, 3 INTL; core 9, aggregator 4), Facebook/Instagram only.",
+      "counts": {
+        "GC": 2,
+        "TC": 8,
+        "INTL": 3,
+        "total": 13
+      },
+      "items": [
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@en.philenews",
+          "time": "2026-12-30 12:30",
+          "title": "Philenews English: Kampos-Karavostasi crossing could open in 2027 with one lane",
+          "summary": {
+            "en": "Caption, citing Phileleftheros sources: the Kampos-Karavostasi crossing could open in 2027 with one lane and traffic lights, using the existing road to cut costs and environmental damage; a second lane would mean felling trees and cutting slopes in protected forest (Cyprus mouflon, Bonelli's eagle) and take about five years.",
+            "el": "Philenews English: το οδόφραγμα Κάμπου–Καραβοστασίου μπορεί να ανοίξει το 2027 με μία λωρίδα.",
+            "tr": "Philenews English: Kampos–Gemikonağı/Karavostasi geçişi 2027'de tek şeritle açılabilir."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhkcPVkCV5V/"
+          ],
+          "engagement": "27 likes/0 comments",
+          "tags": [
+            "crossing points",
+            "Kampos",
+            "Karavostasi",
+            "confidence-building measures"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@nikoschristodoulides",
+          "time": "2026-12-30 19:23",
+          "title": "Christodoulides: National Guard upgrading and deterrence a top priority, EU SAFE €1.2bn",
+          "summary": {
+            "en": "Caption: pride in the National Guard and continuous upgrading/enhancing deterrent power as a top government priority, citing the EU SAFE instrument (€1.2 billion for the Republic of Cyprus), over €395m upgrading Andreas Papandreou air base and Evangelos Florakis naval base, US equipment programmes joined since January 2025, Cyprus defence industry, and improved terms for contract soldiers and 571 women NCOs.",
+            "el": "Χριστοδουλίδης: αναβάθμιση Εθνικής Φρουράς και αποτροπή κορυφαία προτεραιότητα, SAFE €1,2 δισ.",
+            "tr": "Hristodulidis: Ulusal Muhafızların güçlendirilmesi ve caydırıcılık öncelik, AB SAFE 1,2 milyar avro."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhlLjIMEWtE/"
+          ],
+          "engagement": "340 likes/8 comments",
+          "tags": [
+            "security",
+            "National Guard",
+            "deterrence",
+            "EU SAFE",
+            "defence"
+          ]
+        },
+        {
+          "community": "INTL",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "AHDR (@ahdrcy)",
+          "time": "2026-12-30 13:00 and 18:00",
+          "title": "AHDR: Imagine/Peace Camp parent perspective and Menelaos Menelaou on peace education",
+          "summary": {
+            "en": "13:00 reel: actress and parent Eleni Sidera on the impact of the 'Imagine' programme and AHDR Peace Camp from a parent's perspective. 18:00 reel: Menelaos Menelaou on how peace education can build trust and mutual understanding between communities in Cyprus.",
+            "el": "AHDR Imagine: γονική οπτική και Μενέλαος Μενελάου για εκπαίδευση ειρήνης.",
+            "tr": "AHDR Imagine: ebeveyn bakışı ve Menelaos Menelaou'dan barış eğitimi."
+          },
+          "urls": [
+            "https://www.instagram.com/reel/Dhkfre5B8QP/",
+            "https://www.instagram.com/reel/DhlCDQYhbCV/"
+          ],
+          "engagement": "13:00 reel 26 likes/0 comments, 5,809 views; 18:00 reel 12 likes/0 comments, 898 views",
+          "tags": [
+            "bicommunal",
+            "peace education",
+            "AHDR",
+            "Imagine programme"
+          ]
+        },
+        {
+          "community": "INTL",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "Literature for Peace (@literatureforpeace)",
+          "time": "2026-12-30 11:16",
+          "title": "Literature for Peace: second Mystery Book Exchange, UNFICYP-supported",
+          "summary": {
+            "en": "Caption (EN/TR/EL): look back at the second Mystery Book Exchange in December, thanking Rüstem Bookshop for hosting and UNFICYP for support; strangers choosing a book for each other and finding common ground through conversation.",
+            "el": "Literature for Peace: δεύτερη ανταλλαγή βιβλίων-μυστηρίου με στήριξη ΟΥΝΦΙΚΥΠ.",
+            "tr": "Literature for Peace: UNFICYP destekli ikinci Gizemli Kitap Değişimi."
+          },
+          "urls": [
+            "https://www.instagram.com/reel/DhkTfiWOAp2/"
+          ],
+          "engagement": "38 likes/0 comments, 1,826 views",
+          "tags": [
+            "bicommunal event",
+            "UNFICYP",
+            "culture",
+            "contact"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@yeniduzen + @diyalog_gazetesi",
+          "time": "2026-12-30 07:00 (Yenidüzen); 10:07 (Diyalog)",
+          "title": "Yenidüzen/Diyalog front pages: 'new era' as CTP-TDP government formed, first meeting held",
+          "summary": {
+            "en": "Yenidüzen front page (30 Dec) headline 'Yeni dönem yeni umutlar' (New era, new hopes): CTP-TDP government officially formed the previous day and held its first meeting; six new cabinet faces, 11-member cabinet (6 men, 5 women), sport elevated under education, economy merged into finance, new environment/climate/culture ministry. Diyalog front page headline 'Yeni dönem başladı' (New era has begun): government approved by Erhürman (title as in source), ministers read in assembly, first cabinet meeting; same page carries Sabahattin İsmail's arrest in Ankara and transfer to Sincan Prison (see Tatar item).",
+            "el": "Πρωτοσέλιδα Yenidüzen/Diyalog: «νέα εποχή» με σχηματισμό κυβέρνησης CTP–TDP, πρώτη συνεδρίαση.",
+            "tr": "Yenidüzen/Diyalog manşetleri: CTP–TDP hükümeti kuruldu, 'yeni dönem', ilk toplantı yapıldı."
+          },
+          "urls": [
+            "https://www.instagram.com/p/Dhj2dshsVnV/",
+            "https://www.instagram.com/p/DhkL8S4y-6a/"
+          ],
+          "engagement": "Yenidüzen 21 likes/1 comment; Diyalog 3 likes/0 comments",
+          "tags": [
+            "CTP-TDP government",
+            "cabinet",
+            "front pages",
+            "Sabahattin İsmail"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@havadiskibris",
+          "time": "2026-12-30 18:36",
+          "title": "Havadis: Tatar says trying İsmail in Turkey for writings in Cyprus is not right, calls for release",
+          "summary": {
+            "en": "Caption summarising Tatar's written statement: deep sorrow at journalist Sabahattin İsmail's detention in Turkey over writings penned in Cyprus; he argues the entity he terms KKTC has its own constitution, laws and independent judiciary, so trial/detention in Turkey is not right; defends press freedom despite İsmail's heavy criticism of him, and hopes the objection to detention succeeds so İsmail is tried without detention.",
+            "el": "Havadis: ο Τατάρ λέει ότι δεν είναι σωστό να δικάζεται ο İsmail στην Τουρκία για κείμενα στην Κύπρο.",
+            "tr": "Havadis: Tatar, İsmail'in Kıbrıs'taki yazıları için Türkiye'de yargılanmasının doğru olmadığını söyledi."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhlGJPUF3tE/"
+          ],
+          "engagement": "0 likes/0 comments",
+          "tags": [
+            "Sabahattin İsmail",
+            "press freedom",
+            "Turkey",
+            "judiciary"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@havadiskibris",
+          "time": "2026-12-30 21:11",
+          "title": "Havadis: Guterres leaves Cyprus file after 58-year process, four crossings agreed in final stretch",
+          "summary": {
+            "en": "Caption: UN Secretary-General António Guterres completes his term 31 December, the seventh Secretary-General to hand over the Cyprus file since 1968; retrospective from Denktaş-Klerides Beirut 1968 through Annan 2004, Crans-Montana 2017 ('historic opportunity missed'), Geneva 5+1 2021 two-state proposal finding no common ground, Holguín appointment 2024 and confidence-building measures 2025, to leaders agreeing four crossing points in November (including Kampos-Karavostasi) and December in New York (including Mia Milia), with three months left for progress; Catherine Pollard interim 1 Jan-28 Feb 2027 per caption, Guterres leaving a 'live process'.",
+            "el": "Havadis: ο Γκουτέρες παραδίδει το Κυπριακό μετά 58 χρόνια, τέσσερα οδοφράγματα στο τέλος.",
+            "tr": "Havadis: Guterres 58 yıllık sürecin ardından Kıbrıs dosyasını devrediyor, son dönemde dört geçiş kararlaştırıldı."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhlX8lGFlkX/"
+          ],
+          "engagement": "1 like/0 comments",
+          "tags": [
+            "UN",
+            "Guterres",
+            "negotiations",
+            "crossing points",
+            "Holguín"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@havadiskibris + @kibris.gazetesi",
+          "time": "2026-12-30 21:31 (Havadis); 23:40 (Kıbrıs)",
+          "title": "Havadis/Kıbrıs: Trump signs Eastern Mediterranean Gateway Act, Cyprus named key US partner, Turkey outside list",
+          "summary": {
+            "en": "Captions: US President Trump signed the 'Eastern Mediterranean Gateway Act' setting US Eastern Mediterranean priorities; Cyprus (termed 'Güney Kıbrıs' by outlets), Greece, Israel and Egypt defined as key partners; Great Sea Interconnector Cyprus-Crete link listed as strategic without direct funding commitment; Larnaca CYCLOPS centre as possible model, 3+1 mechanism (Cyprus-Greece-Israel-US) to be revived, energy/maritime/cyber security cooperation; Turkey not in the list, with a possible future IMEC inclusion route; Christodoulides welcomed it as strengthening Cyprus's strategic-partner position (third US framework law in seven years, per Havadis).",
+            "el": "Havadis/Kıbrıs: ο Τραμπ υπέγραψε τον νόμο Eastern Mediterranean Gateway, Τουρκία εκτός λίστας.",
+            "tr": "Havadis/Kıbrıs: Trump Doğu Akdeniz Geçidi Yasası'nı imzaladı, Türkiye listenin dışında."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhlaNVVFf_Y/",
+            "https://www.instagram.com/p/Dhlo53bEbXB/"
+          ],
+          "engagement": "Havadis 1 like/0 comments; Kıbrıs 19 likes/1 comment",
+          "tags": [
+            "US",
+            "Eastern Mediterranean",
+            "energy",
+            "GSI",
+            "3+1",
+            "Turkey"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@havadiskibris + @kktcbasbakanlik + @brt_haber",
+          "time": "2026-12-30 18:05 (@kktcbasbakanlik); 18:44 (Havadis); 20:06 (BRT)",
+          "title": "İncirli meets police chief: preparations for planned new crossing points discussed",
+          "summary": {
+            "en": "Captions: Sıla Usar İncirli (title as in sources) received Police Director General Ali Adalıer; Havadis lists agenda as public order/security, anti-corruption, organised crime and drugs, traffic safety, preparations for the planned opening of new crossing points, and police institutional capacity/cooperation and legal-administrative arrangements.",
+            "el": "İncirli συναντά αρχηγό αστυνομίας: συζητήθηκαν προετοιμασίες για νέα οδοφράγματα.",
+            "tr": "İncirli polis müdürüyle görüştü: planlanan yeni geçiş noktalarına hazırlıklar ele alındı."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhlHFr9Fk4h/",
+            "https://www.instagram.com/p/DhlCrD7l83o/",
+            "https://www.instagram.com/p/DhlQd5cKDXd/"
+          ],
+          "engagement": "Havadis 2 likes/0 comments; @kktcbasbakanlik 28 likes/0 comments; BRT 0 likes/0 comments",
+          "tags": [
+            "crossing points",
+            "police",
+            "CTP-TDP government",
+            "security"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Kıbrıs Press + Kayıt Kıbrıs + Kıbrıs Haberci (Facebook)",
+          "time": "2026-12-30 10:26 (Kıbrıs Press); 10:40 (Kayıt Kıbrıs); 11:23 (Kıbrıs Haberci)",
+          "title": "Aggregator echo: single-lane formula for Kampos-Karavostasi crossing opening",
+          "summary": {
+            "en": "Graphics citing Phileleftheros: Greek Cypriot authorities (termed 'Rum makamları') plan to keep the existing road single-lane, renewing asphalt only, so the Kampos-Karavostasi crossing can open earlier, in 2027. Echo of the Philenews English core item.",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ τ/κ: φόρμουλα μίας λωρίδας για Κάμπο–Καραβοστάσι.",
+            "tr": "DERLEYİCİ Kıbrıs Türk: Kampos–Gemikonağı/Karavostasi için tek şerit formülü."
+          },
+          "urls": [
+            "https://facebook.com/61584870323829/posts/pfbid0jJeThMmcxruZ4uzzXymZuzzqsTHZp7htq679j2rhh7mGXrvHD7PH14FWG2ThzVQWl/",
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid02brMcHfWQ9k1TdJcVsYCJoqqFZbYB2KCL9pgSnYKgknLr9kbRKv8tFiV1ExpT9P8l&id=100054539855703",
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid02sMdMfWUfQQ1ASbzKq64HwsHiH5u4DN67HHgUYHBh9bjeGPteUG3TpNTDM4aKBUeDl&id=61580067691417"
+          ],
+          "engagement": "Kıbrıs Press 0 comments (post-read); Kayıt Kıbrıs 7 likes/2 comments; Kıbrıs Haberci 1 like/0 comments",
+          "tags": [
+            "crossing points",
+            "Kampos",
+            "Karavostasi",
+            "aggregator"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Zirve Kıbrıs + Kayıt Kıbrıs + Ahbap Gazetesi (Facebook)",
+          "time": "2026-12-30 17:52 (Zirve); 18:01 (Kayıt Kıbrıs); 18:46 (Ahbap)",
+          "title": "Aggregator echo: Tatar reaction to İsmail detention widely amplified",
+          "summary": {
+            "en": "Graphics reproducing Tatar's statement reacting to Sabahattin İsmail's detention in Turkey and wishing his release/trial without detention; Zirve headline quotes him that trial in Turkey for writings in Cyprus is not right (terms as in source). Echo of the Havadis core item.",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ τ/κ: αντίδραση Τατάρ για κράτηση İsmail ευρέως διαδομένη.",
+            "tr": "DERLEYİCİ Kıbrıs Türk: Tatar'ın İsmail tepkisi geniş yankı buldu."
+          },
+          "urls": [
+            "https://facebook.com/100055884440447/posts/pfbid02tLqr8GaRcKvN99qKCyfCHEyCuDNqnGgJev6YT9oHF6RCMWi73sg48n79TCiqFtrl/",
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid0Pg8ZxYf8iBdkLak2jk45tggCU2utUuAEDxSLaFzVWw49SyzvhvggnqYoiCNnPJvWl&id=100054539855703",
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid0MceyApyh5MARFofF5xnuBKEF3ErRMjtJzdCMWsJADKEjudesoH6HT1biYfoFVNwXl&id=61572216063742"
+          ],
+          "engagement": "Zirve 90 likes/39 comments (search), 23 comments (post-read); Kayıt Kıbrıs 8 likes; Ahbap 13 likes/8 comments",
+          "tags": [
+            "Sabahattin İsmail",
+            "press freedom",
+            "aggregator"
+          ]
+        },
+        {
+          "community": "INTL",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "TV X + Dünden Yarına (Facebook)",
+          "time": "2026-12-30 08:21 (Dünden Yarına); 08:22 (TV X)",
+          "title": "Aggregator echo: Bahçeli Eastern Mediterranean message, two-state/sovereign-equality emphasis on Cyprus",
+          "summary": {
+            "en": "Graphics: MHP leader Devlet Bahçeli assessed Eastern Mediterranean energy/security competition, emphasised Turkish Cypriot sovereign equality and a two-state solution for Cyprus, criticised Greece/France/Israel regional policies, and said isolations on the entity he terms KKTC should be lifted (terms attributed).",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ: μήνυμα Bahçeli για Ανατολική Μεσόγειο, έμφαση σε δύο κράτη/κυρίαρχη ισότητα.",
+            "tr": "DERLEYİCİ: Bahçeli'den Doğu Akdeniz mesajı, iki devlet/egemen eşitlik vurgusu."
+          },
+          "urls": [
+            "https://facebook.com/100078441121957/posts/pfbid0coesgz4i5JftTjiwyTg7ENxsFpkYhho8DTx1VeqH2PVEjmhvuwzvvLfnFNegZhbel/",
+            "https://www.facebook.com/dundenyarinakanala/posts/pfbid0bMtXeJYUB1MwZYLZUfV7KbFL11eV5W4CPm3jLyxqQBPrTnbECgm5YaCn32E3QKc5l"
+          ],
+          "engagement": "TV X 0 comments (post-read); Dünden Yarına 1 like",
+          "tags": [
+            "Turkey",
+            "MHP",
+            "two-state",
+            "sovereign equality",
+            "Eastern Mediterranean",
+            "aggregator"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Kıbrıs Pusula Haber (Facebook)",
+          "time": "2026-12-30 15:43",
+          "title": "Aggregator: Christodoulides discussed EU budget, Cyprus issue and Turkey's role with Commissioner Kadis",
+          "summary": {
+            "en": "Caption: Christodoulides discussed the EU budget, the Cyprus issue and Turkey's role with EU Commissioner Kadis, with link to outlet article.",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ Kıbrıs Pusula: Χριστοδουλίδης–Kadis για προϋπολογισμό ΕΕ, Κυπριακό, ρόλο Τουρκίας.",
+            "tr": "DERLEYİCİ Kıbrıs Pusula: Hristodulidis–Kadis görüşmesinde AB bütçesi, Kıbrıs sorunu ve Türkiye'nin rolü."
+          },
+          "urls": [
+            "https://facebook.com/61598242527639/posts/pfbid0wvTsJftVoysbZDoDP3SozvsiVP5gS3VyhBFTn1RQbsebW2qW5pDwc9Tf6T7usF5fl/"
+          ],
+          "engagement": "0 comments (post-read); no likes shown in search",
+          "tags": [
+            "EU",
+            "Turkey",
+            "Christodoulides",
+            "aggregator"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "label": "Tuesday 29 December 2026",
