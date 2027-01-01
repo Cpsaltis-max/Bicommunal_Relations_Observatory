@@ -1,6 +1,311 @@
 {
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "days": [
+    {
+      "date": "2026-12-31",
+      "label": "Thursday 31 December 2026",
+      "context": "Social media carried the same New Year-message contest in sharper form. Greek Cypriot core posts were Christodoulides's own reel aiming to resume talks from 2017, Papadopoulos and Philenews English on the US Eastern Mediterranean Gateway Act and the Great Sea Interconnector, and DISY/DIKO/DIPA liberation-and-reunification messages. Turkish Cypriot core posts were Tatar's two-state New Year message, the release of Sabahattin İsmail, and a Yeniçağ interview in which Ümit İnatçı proposed Varosha as a bicommunal pilot city under EU norms; an AHDR Imagine teacher-parent reel was the international/bicommunal item. Aggregators amplified Güler on guarantees and two states, Şahali's political-equality pledge, Tatar's message, Christodoulides's appreciation of Guterres, and an unconfirmed claim of 994 airspace violations. Policypress posted only a New Year/reporting-plans carousel; Neophytos Loizides did not surface; Charis's own Page posted nothing (paused). Counts: 12 entries (5 GC, 6 TC, 1 INTL; core 7, aggregator 5), Facebook/Instagram only.",
+      "counts": {
+        "GC": 5,
+        "TC": 6,
+        "INTL": 1,
+        "total": 12
+      },
+      "items": [
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram+Facebook",
+          "account": "@nikoschristodoulides + Politis to the point (@politistothepoint / FB) + ink.com (FB)",
+          "time": "2026-12-31 19:38 (Politis FB); 19:46 (ink FB); 19:52 (Politis IG); 20:15 (own reel)",
+          "title": "Christodoulides New Year message: resume Cyprus talks from 2017, €3.5bn projects pledged",
+          "summary": {
+            "en": "President Christodoulides' New Year message: Politis to the point and ink.com report he vowed to keep pursuing Cyprus talks, aiming to resume them from where they left off in 2017, announced €3.5 billion in development projects for 2027 and said Schengen entry now rests on a unanimous EU decision. His own reel caption stresses security, prosperity and social justice and closes wishing 'Καλή Λευτεριά' (good liberation).",
+            "el": "Χριστοδουλίδης: επανέναρξη συνομιλιών από το σημείο του 2017, έργα €3,5 δισ.",
+            "tr": "Hristodulidis: müzakerelere 2017 noktasından devam, 3,5 milyar avroluk projeler."
+          },
+          "urls": [
+            "https://www.instagram.com/reel/Dhn2VAkBAr3/",
+            "https://www.instagram.com/p/DhnzrXaJS7V/",
+            "https://www.facebook.com/politistothepoint/posts/pfbid02LY5SniFmXXhHKjAPFSLuxvNARM7tGLmcuoujnjnAUedxkqqzmyRfHYHDg93U2kCcl",
+            "https://www.facebook.com/ink.com.english/posts/pfbid02dkaumhoBcTPAe2LEG1H1tREJMpkKwa2dQi7oGDePrZyetyKDDi2SvebdVap2wus9l"
+          ],
+          "engagement": "own reel 861 likes/64 comments, 13,800 views; Politis IG 4 likes, FB 1 like/1 comment; ink.com FB 21 likes/3 comments",
+          "tags": [
+            "negotiations",
+            "New Year message",
+            "Christodoulides",
+            "Schengen",
+            "EU"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@papadopoulosnicholas + @en.philenews",
+          "time": "2026-12-31 12:26 (Papadopoulos); 16:35 (Philenews EN)",
+          "title": "Papadopoulos and Philenews English on US Eastern Mediterranean Gateway Act and GSI",
+          "summary": {
+            "en": "DIKO leader Nikolas Papadopoulos welcomed the signing of the Eastern Mediterranean Gateway Act, saying it puts the Eastern Mediterranean at the top of US foreign-policy priorities, names projects such as the Great Sea Interconnector (GSI) for Europe's energy security, and urging the Republic of Cyprus to do everything possible to advance the GSI. Philenews English reported the new US law names Cyprus one of Washington's four key Eastern Mediterranean partners, backs closer energy and defence ties and mentions the GSI without funding it.",
+            "el": "Παπαδόπουλος/Philenews English: νόμος Eastern Mediterranean Gateway και GSI.",
+            "tr": "Papadopulos/Philenews English: Doğu Akdeniz Geçidi Yasası ve GSI."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhnAnZxJXAV/",
+            "https://www.instagram.com/p/DhndENmgeF9/"
+          ],
+          "engagement": "Papadopoulos 10 likes/0 comments; Philenews EN 78 likes/9 comments",
+          "tags": [
+            "Eastern Mediterranean Gateway Act",
+            "GSI",
+            "energy",
+            "United States",
+            "hydrocarbons"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@annita.cy + @diko1976 + @depacyprus",
+          "time": "2026-12-31 12:40 (DIKO); 12:43 (Annita); 15:01 (DIPA)",
+          "title": "GC party New Year messages: liberation/reunification wishes (DISY leader, DIKO, DIPA)",
+          "summary": {
+            "en": "GC party New Year messages with Cyprus-issue content: DISY leader Annita Demetriou, after New Year carols at the House from Police, ELDYK and the National Guard, wished the homeland 'justification, redemption, liberation and reunification' in 2027. DIKO said another year with the homeland under Turkish occupation (its term) renews the historic duty to struggle for liberation. DIPA said the homeland remains divided, refugees expect return, the enclaved are tested and families of the missing seek vindication, calling liberation and reunification a historic duty and a just, viable solution on the basis of international law, UN resolutions and the agreed framework.",
+            "el": "Μηνύματα ΔΗΣΥ/ΔΗΚΟ/ΔΗΠΑ: απελευθέρωση και επανένωση το 2027.",
+            "tr": "DISY/DIKO/DIPA mesajları: 2027'de kurtuluş ve yeniden birleşme."
+          },
+          "urls": [
+            "https://www.instagram.com/reel/DhnCXHqu4pJ/",
+            "https://www.instagram.com/p/DhnCMvHJfOS/",
+            "https://www.instagram.com/reel/DhnSRvIkfhh/"
+          ],
+          "engagement": "Annita Demetriou reel 558 likes/16 comments, 31,435 views; DIKO 29 likes/0 comments; DIPA reel 17 likes/0 comments, 238 views",
+          "tags": [
+            "New Year message",
+            "reunification",
+            "refugees",
+            "missing persons",
+            "UN resolutions"
+          ]
+        },
+        {
+          "community": "INTL",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "AHDR (@ahdrcy)",
+          "time": "2026-12-31 13:00",
+          "title": "AHDR: teacher-parent on the Imagine programme",
+          "summary": {
+            "en": "AHDR reel: teacher and parent Eleni Mina Mattheou shares her experience with the 'Imagine' programme.",
+            "el": "AHDR Imagine: γονέας-εκπαιδευτικός για το πρόγραμμα.",
+            "tr": "AHDR Imagine: öğretmen-ebeveyn programı anlatıyor."
+          },
+          "urls": [
+            "https://www.instagram.com/reel/DhnEedJhhuO/"
+          ],
+          "engagement": "46 likes/0 comments, 1,704 views",
+          "tags": [
+            "bicommunal",
+            "peace education",
+            "AHDR",
+            "Imagine programme"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Facebook+Instagram",
+          "account": "Ersin Tatar (FB) + @kibrisdetayhaber",
+          "time": "2026-12-31 12:43 (Tatar FB); 17:14 (Detay IG)",
+          "title": "Tatar New Year message: two-state solution the only realistic path",
+          "summary": {
+            "en": "Former TC leader Ersin Tatar's New Year message said 2026 had again shown a two-state solution based on sovereign equality and equal international status is the only realistic path, that no lasting and fair agreement is possible unless the Greek Cypriot side's mindset (his term: 'Rum tarafı') changes, and that the Turkish Cypriot people's future lies under their own sovereign state (his term) with Turkey's strong support; he wished 2027 bring new gains in the 'national cause'. Detay Kıbrıs carried the headline 'let us achieve new gains in our national cause in 2027'.",
+            "el": "Τατάρ: λύση δύο κρατών η μόνη ρεαλιστική οδός.",
+            "tr": "Tatar: iki devletli çözüm tek gerçekçi yol."
+          },
+          "urls": [
+            "https://www.facebook.com/ersinrtatar/posts/pfbid0WfC7eiFRiSKhDJ8BYLH2LKDdjNVy7XtxBFiQbDb85ojCggPjQbR5kQbvTdtsAE2Rl",
+            "https://www.instagram.com/p/Dhnhi1Eilu1/"
+          ],
+          "engagement": "Tatar FB 180 likes/20 comments; Detay Kıbrıs IG 0 likes/0 comments",
+          "tags": [
+            "two-state solution",
+            "sovereign equality",
+            "New Year message",
+            "Tatar",
+            "Turkey"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Instagram",
+          "account": "@kktcbasbakanlik + @havadiskibris",
+          "time": "2026-12-31 17:50 (prime ministry account); 18:13 (Havadis)",
+          "title": "Sabahattin İsmail released after Ankara detention",
+          "summary": {
+            "en": "Journalist and writer Sabahattin İsmail was released on the afternoon of 31 December after detention in Ankara and transfer to Sincan Prison. The TC prime ministry account (its title attributed) said diplomatic and administrative contacts had been pursued through its foreign ministry and Ankara embassy and welcomed the outcome. Havadis reported his lawyer Mehmet Evren Batur said the objection to the arrest decision was accepted, thanked those who showed solidarity, and noted Tatar and Zafer Party leader Ümit Özdağ had called for his freedom.",
+            "el": "Αφέθηκε ελεύθερος ο Σαμπαχατίν Ισμαήλ μετά την κράτηση στην Άγκυρα.",
+            "tr": "Sabahattin İsmail Ankara'daki gözaltının ardından serbest bırakıldı."
+          },
+          "urls": [
+            "https://www.instagram.com/p/DhnlsG4sGdz/",
+            "https://www.instagram.com/p/DhnoTw2KuCJ/"
+          ],
+          "engagement": "Prime ministry account 7 likes/0 comments; Havadis 9 likes/0 comments",
+          "tags": [
+            "Sabahattin İsmail",
+            "press freedom",
+            "Turkey",
+            "detention"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "core",
+          "platform": "Facebook",
+          "account": "Yeniçağ Gazetesi (FB)",
+          "time": "2026-12-31 17:54",
+          "title": "Yeniçağ: Ümit İnatçı proposes Varosha as bicommunal pilot city under EU norms",
+          "summary": {
+            "en": "Yeniçağ Gazetesi reel from an interview with Ümit İnatçı asking whether Varosha could be a pilot city where the two communities live together: he argued for returning Varosha under control as a city under EU norms, a pilot for coexistence and an EU port, calling it a facilitating step towards a solution and criticising rejection of the proposal.",
+            "el": "Yeniçağ: ο Ümit İnatçı προτείνει τα Βαρώσια ως δικοινοτική πιλοτική πόλη.",
+            "tr": "Yeniçağ: Ümit İnatçı Maraş/Varosha'yı iki toplumlu pilot kent önerdi."
+          },
+          "urls": [
+            "https://www.facebook.com/reel/1224985853378244/"
+          ],
+          "engagement": "2 comments (likes not returned)",
+          "tags": [
+            "Varosha",
+            "bicommunal",
+            "EU",
+            "property",
+            "pilot city"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Cyprus News Hub (FB)",
+          "time": "2026-12-31 13:00",
+          "title": "Aggregator: Christodoulides appreciation for Guterres commitment to just Cyprus solution",
+          "summary": {
+            "en": "Aggregator graphic: 'Christodoulides on Guterres: appreciation for commitment to a just solution of the Cyprus issue' (bilingual caption), linking to cyprusnewshub.com.",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ: Χριστοδουλίδης ευχαριστεί Γκουτέρες για δίκαιη λύση.",
+            "tr": "DERLEYİCİ: Hristodulidis Guterres'e adil çözüm taahhüdü için teşekkür etti."
+          },
+          "urls": [
+            "https://www.facebook.com/CyprusNewsHub/posts/pfbid02SVQ9DYj92qV5U6MZ3gqTHLP26G3h7H244zVf9RYLbpkDTecxJeWhBBmmkfB7yzqzl"
+          ],
+          "engagement": "not returned",
+          "tags": [
+            "Guterres",
+            "UN",
+            "solution",
+            "aggregator"
+          ]
+        },
+        {
+          "community": "GC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Σταυροδρόμι (FB)",
+          "time": "2026-12-31 08:20",
+          "title": "Aggregator: claimed 994 airspace violations over Cyprus (unconfirmed)",
+          "summary": {
+            "en": "Aggregator reel captioned '994 violations in Cyprus's sky: the price for trust', presenting a claimed figure for airspace violations (unconfirmed allegation in this scan).",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ Σταυροδρόμι: ισχυρισμός για 994 παραβιάσεις εναέριου χώρου (ανεπιβεβαίωτος).",
+            "tr": "DERLEYİCİ Stavrodromi: 994 hava sahası ihlali iddiası (doğrulanmadı)."
+          },
+          "urls": [
+            "https://www.facebook.com/reel/1213578571206891/"
+          ],
+          "engagement": "4 likes/1 comment",
+          "tags": [
+            "airspace violations",
+            "Turkey",
+            "security",
+            "aggregator",
+            "unconfirmed"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Gözcü Gazetesi + Kıbrıs Haberci (FB)",
+          "time": "2026-12-31 10:07 (Gözcü); 11:24 (Kıbrıs Haberci)",
+          "title": "Aggregator echo: Güler pledges guarantees and two-state support in New Year message",
+          "summary": {
+            "en": "Aggregator graphics report Turkey's Defence Minister Yaşar Güler's New Year message: Turkish Cypriots' security, sovereign equality and legitimate rights are a fundamental priority, support for a two-state solution will continue, and obligations under the Guarantee and Alliance Treaties will keep being fulfilled, alongside dialogue/cooperation in the Aegean and Eastern Mediterranean.",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ τ/κ: Güler για εγγυήσεις και δύο κράτη.",
+            "tr": "DERLEYİCİ Kıbrıs Türk: Güler garantiler ve iki devlet dedi."
+          },
+          "urls": [
+            "https://www.facebook.com/gozcugazetesikibris/posts/pfbid0oosroNjdTzTSsfMHEm8e5ZortyAErAKThJhXgVN2WmGZsASxwtqAArcL4ho2BVP4l",
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid02xJCLT1paxgsWpSPtE1cFACJTRsZUpGEfXb9ST1By5qduCE7dVyFBYKccggmmKJ3Nl&id=61580067691417"
+          ],
+          "engagement": "Kıbrıs Haberci 1 like/0 comments; Gözcü not returned",
+          "tags": [
+            "Turkey",
+            "guarantees",
+            "two-state solution",
+            "sovereign equality",
+            "aggregator"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Kayıt Kıbrıs (FB)",
+          "time": "2026-12-31 15:11",
+          "title": "Aggregator: Şahali pledges political-equality-based solution will in 2027",
+          "summary": {
+            "en": "Aggregator graphic reports TC foreign minister Erkut Şahali (title attributed) saying in his New Year message they will maintain in 2027 the will for a lasting, mutually acceptable solution in Cyprus based on political equality.",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ: Şahali υπόσχεται λύση πολιτικής ισότητας το 2027.",
+            "tr": "DERLEYİCİ: Şahali 2027'de siyasi eşitlik temelinde çözüm sözü verdi."
+          },
+          "urls": [
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid02a4kaEt2Ts828FTsF3WS34r8DgRnqbEfchC6VJCY9tCXHZxo2gS5VGjFTTcnaQUdxl&id=100054539855703"
+          ],
+          "engagement": "67 likes; comments 27 in search / 15 on post read",
+          "tags": [
+            "political equality",
+            "solution",
+            "New Year message",
+            "aggregator"
+          ]
+        },
+        {
+          "community": "TC",
+          "tier": "aggregator",
+          "platform": "Facebook",
+          "account": "Ada Raporu + Beşparmak Haber (FB)",
+          "time": "2026-12-31 15:11 (Ada Raporu); 17:23 (Beşparmak)",
+          "title": "Aggregator echo: Tatar two-state New Year message amplified",
+          "summary": {
+            "en": "Aggregator echo of Tatar's New Year message: Ada Raporu headlined sovereignty and prosperity, quoting his two-state/only-realistic-path line; Beşparmak Haber animated explainer repeated that a lasting fair agreement is impossible unless the Greek Cypriot side's approach changes (attributed).",
+            "el": "ΣΥΓΚΕΝΤΡΩΤΗΣ τ/κ: ενίσχυση μηνύματος Τατάρ για δύο κράτη.",
+            "tr": "DERLEYİCİ Kıbrıs Türk: Tatar'ın iki devlet mesajı yankılandı."
+          },
+          "urls": [
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid029f4WwhPyQaHs97a2Da7kimjGNx2mxHgEzLvRPTob2zkN6AJ5Te2977okcGeUMGKFl&id=61572359821641",
+            "https://www.facebook.com/reel/1164089033082532/"
+          ],
+          "engagement": "Ada Raporu 0 comments; Beşparmak not returned",
+          "tags": [
+            "two-state solution",
+            "Tatar",
+            "aggregator echo"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "label": "Wednesday 30 December 2026",

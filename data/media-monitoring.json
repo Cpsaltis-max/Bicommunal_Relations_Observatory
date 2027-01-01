@@ -1,6 +1,350 @@
 {
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "days": [
+    {
+      "date": "2026-12-31",
+      "label": "Thursday 31 December 2026",
+      "context": "New Year's Eve was a day of competing 2027 scripts, delivered almost entirely through New Year messages. Greek Cypriot press led on President Christodoulides making a Cyprus solution his top priority and aiming to resume talks from the point reached in 2017, with government spokesman Letymbiotis welcoming the safeguarding of the convergences in António Guterres's final reports and citing the Varosha resolutions 550 and 789, and Christodoulides thanking the outgoing Secretary-General for his commitment to a just solution; DISY likewise put a solution first for 2027. Turkish Cypriot press carried a different vocabulary: Erhürman wished 2027 to be the start of a Turkish Cypriot 'renaissance' with the stones of peace laid, while Tatar insisted a two-state settlement is the only realistic path and Üstel called Turkey's guarantee vital. Ankara's messages, reported on both sides, hardened the security frame: President Erdoğan warned Turkey will not ignore moves against Turkish Cypriot interests in the Eastern Mediterranean, and Defence Minister Güler restated support for a two-state solution and the guarantee treaties. TAK's Greek Cypriot press review noted the reference to convergences in Guterres's final report, with no Turkish Cypriot reaction surfacing the same day — the convergences were thus celebrated in Greek Cypriot reporting and merely registered in Turkish Cypriot reporting. Two practical stories cut across the rhetoric: journalist Sabahattin İsmail was released in Ankara after his detention over writings in Cyprus, welcomed by İncirli's office, and Politis reported new crossing points and organised crime on İncirli's agenda in her police meeting. No editorial or opinion piece on the Cyprus issue surfaced on either side for 31 December. Counts: press 8 Greek Cypriot + 6 Turkish Cypriot merged entries.",
+      "counts": {
+        "GC": 8,
+        "TC": 6,
+        "total": 14
+      },
+      "items": [
+        {
+          "community": "GC",
+          "title": "Christodoulides New Year message: Cyprus solution top priority, talks to resume from 2017 point",
+          "date": "2026-12-31 19:06",
+          "source": "CNA; also Politis, Kathimerini Cyprus (collector candidates; originals not retrievable)",
+          "category": "statement",
+          "actor": "Nikos Christodoulides",
+          "headline": "Cyprus issue solution remains my top priority, President says in New Year's message",
+          "urls": [
+            "https://cna.org.cy/en/article/11417228/cyprus-issue-solution-remains-my-top-priority-president-says-in-new-year-s-message"
+          ],
+          "summary": {
+            "en": "In his New Year message President Nikos Christodoulides said resolving the Cyprus issue remains his top priority, that 'we will never accept half a homeland' and that he does not compromise with occupation and the status quo, attributing the lack of progress in 2026 to the Turkish side's insistence on what he called unacceptable claims. He set as the goal resuming talks from where they were interrupted in summer 2017, on the basis of the agreed framework, Security Council resolutions, the negotiating acquis and EU law, citing the EU's more active involvement and its Cyprus envoy. Addressing Turkish Cypriots, he said the future of all Cypriots is common, without occupying troops and anachronistic guarantees.",
+            "el": "Στο πρωτοχρονιάτικο μήνυμά του ο Πρόεδρος Νίκος Χριστοδουλίδης δήλωσε ότι η επίλυση του Κυπριακού παραμένει η ύψιστη προτεραιότητά του, ότι «μισή πατρίδα δεν θα αποδεχθούμε ποτέ» και ότι δεν συμβιβάζεται με την κατοχή και το status quo, αποδίδοντας την απουσία προόδου το 2026 στην επιμονή της τουρκικής πλευράς σε, όπως είπε, απαράδεκτες αξιώσεις. Έθεσε ως στόχο την επανέναρξη των συνομιλιών από εκεί που διακόπηκαν το καλοκαίρι του 2017, στη βάση του συμφωνημένου πλαισίου, των ψηφισμάτων του Συμβουλίου Ασφαλείας, του διαπραγματευτικού κεκτημένου και του δικαίου της ΕΕ, επικαλούμενος την ενεργότερη εμπλοκή της ΕΕ και τον διορισμό απεσταλμένου της για το Κυπριακό. Απευθυνόμενος στους Τουρκοκύπριους, είπε ότι το μέλλον όλων των Κυπρίων είναι κοινό, χωρίς κατοχικά στρατεύματα και αναχρονιστικές εγγυήσεις.",
+            "tr": "Cumhurbaşkanı Nikos Hristodulidis yeni yıl mesajında Kıbrıs sorununun çözümünün en üst önceliği olmaya devam ettiğini, 'yarım vatanı asla kabul etmeyeceğiz' dediğini ve işgal ile statükoyla uzlaşmadığını söyledi; 2026'da ilerleme olmamasını Türk tarafının, kendi ifadesiyle kabul edilemez taleplerdeki ısrarına bağladı. Hedef olarak görüşmelerin 2017 yazında kesildiği noktadan, üzerinde uzlaşılan çerçeve, Güvenlik Konseyi kararları, müzakere birikimi ve AB hukuku temelinde yeniden başlamasını gösterdi; AB'nin daha aktif katılımına ve Kıbrıs temsilcisine atıf yaptı. Kıbrıslı Türklere seslenerek bütün Kıbrıslıların geleceğinin ortak olduğunu, işgal kuvvetleri ve anakronik garantiler olmadan bir gelecek gerektiğini söyledi."
+          },
+          "tags": [
+            "Christodoulides",
+            "New Year message",
+            "negotiations",
+            "EU envoy",
+            "guarantees"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Letymbiotis welcomes Guterres final reports' safeguarding of convergences; cites Varosha resolutions",
+          "date": "2026-12-31",
+          "source": "Politis (collector candidate; original not retrievable — mirror/summary URL); Cyprus Mail also reported the remarks per aggregator summary (original not verified)",
+          "category": "statement",
+          "actor": "Konstantinos Letymbiotis",
+          "headline": "Λετυμπιώτης: Θετική διαφοροποίηση στις εκθέσεις Γκουτέρες για το Κυπριακό– Έμφαση στις συγκλίσεις",
+          "urls": [
+            "https://verginatv.com.cy/2026/12/31/%ce%ba%cf%85%cf%80%cf%81%ce%b9%ce%b1%ce%ba%cf%8c-%ce%b7-%cf%84%ce%b5%ce%bb%ce%b5%cf%85%cf%84%ce%b1%ce%af%ce%b1-%cf%80%ce%b1%cf%81%ce%b1%ce%ba%ce%b1%cf%84%ce%b1%ce%b8%ce%ae%ce%ba%ce%b7-%ce%b3%ce%ba/"
+          ],
+          "summary": {
+            "en": "Government spokesman Konstantinos Letymbiotis said the government is broadly satisfied with António Guterres's final Good Offices and UNFICYP reports, speaking of a 'substantial positive differentiation' on recording, safeguarding and using the convergences already achieved — an issue the President had raised in his 23 November letter. On UNFICYP he stressed full implementation of its mandate, adding that Turkey remains responsible for reversing its actions in Varosha and complying with resolutions 550 and 789. A comprehensive government position will follow the reports' official publication next week.",
+            "el": "Ο Κυβερνητικός Εκπρόσωπος Κωνσταντίνος Λετυμπιώτης δήλωσε ότι η κυβέρνηση είναι σε μεγάλο βαθμό ικανοποιημένη από τις τελευταίες εκθέσεις του Αντόνιο Γκουτέρες για τις Καλές Υπηρεσίες και την ΟΥΝΦΙΚΥΠ, κάνοντας λόγο για «ουσιαστική θετική διαφοροποίηση» ως προς την καταγραφή, διαφύλαξη και αξιοποίηση των ήδη επιτευχθεισών συγκλίσεων — ζήτημα που ο Πρόεδρος είχε θέσει με επιστολή του στις 23 Νοεμβρίου. Για την ΟΥΝΦΙΚΥΠ τόνισε την ανάγκη πλήρους εφαρμογής της εντολής της, προσθέτοντας ότι η Τουρκία παραμένει υπεύθυνη για την αναστροφή των ενεργειών της στα Βαρώσια και τη συμμόρφωση με τα ψηφίσματα 550 και 789. Ολοκληρωμένη κυβερνητική θέση θα διατυπωθεί μετά την επίσημη δημοσίευση των εκθέσεων την επόμενη εβδομάδα.",
+            "tr": "Hükümet Sözcüsü Konstantinos Letymbiotis, hükümetin António Guterres'in son İyi Niyet ve UNFICYP raporlarından büyük ölçüde memnun olduğunu söyledi ve daha önce sağlanan yakınlaşmaların kaydedilmesi, korunması ve kullanılması konusunda 'önemli olumlu farklılaşma' ifadesini kullandı; Cumhurbaşkanı bu konuyu 23 Kasım tarihli mektubunda gündeme getirmişti. UNFICYP konusunda görev tanımının tam uygulanması gerektiğini vurguladı ve Türkiye'nin Maraş/Varosha'daki eylemlerini geri almaktan ve 550 ile 789 sayılı kararlara uymaktan sorumlu olmaya devam ettiğini ekledi. Kapsamlı hükümet tutumu, raporların gelecek hafta resmen yayımlanmasının ardından açıklanacak."
+          },
+          "tags": [
+            "Letymbiotis",
+            "Guterres reports",
+            "convergences",
+            "UNFICYP",
+            "Varosha"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Christodoulides thanks outgoing Guterres for commitment to just Cyprus solution",
+          "date": "2026-12-31 13:15",
+          "source": "CNA; also Politis (per aggregator listing; original not retrievable)",
+          "category": "statement",
+          "actor": "Nikos Christodoulides; António Guterres",
+          "headline": "President thanks Guterres for commitment to Cyprus issue resolution",
+          "urls": [
+            "https://cna.org.cy/en/politics/article/11416479/president-thanks-guterres-for-commitment-to-cyprus-issue-resolution"
+          ],
+          "summary": {
+            "en": "President Nikos Christodoulides publicly thanked outgoing UN Secretary-General António Guterres, as his ten-year tenure ended, for his commitment to a just and viable solution of the Cyprus issue, which he said is highly appreciated by all Cypriots. He praised Guterres's efforts to safeguard the UN Charter, peace, international law and human rights, saying Cyprus will remain a strong supporter of multilateralism and stands ready to contribute positively to the new UN leadership's efforts.",
+            "el": "Ο Πρόεδρος Νίκος Χριστοδουλίδης ευχαρίστησε δημόσια τον απερχόμενο Γενικό Γραμματέα του ΟΗΕ Αντόνιο Γκουτέρες, με την ολοκλήρωση της δεκαετούς θητείας του, για τη δέσμευσή του σε μια δίκαιη και βιώσιμη λύση του Κυπριακού, την οποία χαρακτήρισε ιδιαίτερα εκτιμώμενη από όλους τους Κύπριους. Επαίνεσε τις προσπάθειές του για τη διαφύλαξη του Χάρτη του ΟΗΕ, της ειρήνης, του διεθνούς δικαίου και των ανθρωπίνων δικαιωμάτων, δηλώνοντας ότι η Κύπρος θα συνεχίσει να στηρίζει την πολυμέρεια και είναι έτοιμη να συμβάλει θετικά στις προσπάθειες της νέας ηγεσίας του ΟΗΕ.",
+            "tr": "Cumhurbaşkanı Nikos Hristodulidis, on yıllık görev süresi sona eren BM Genel Sekreteri António Guterres'e, Kıbrıs sorununa adil ve yaşayabilir bir çözüm bulunması yönündeki kararlılığı için kamuoyu önünde teşekkür etti ve bu kararlılığın bütün Kıbrıslılar tarafından takdir edildiğini söyledi. Guterres'in BM Şartı'nı, barışı, uluslararası hukuku ve insan haklarını koruma çabalarını övdü; Kıbrıs'ın çok taraflılığın güçlü destekçisi olmaya devam edeceğini ve yeni BM yönetiminin çabalarına olumlu katkı sunmaya hazır olduğunu belirtti."
+          },
+          "tags": [
+            "Christodoulides",
+            "Guterres",
+            "UN",
+            "New Year"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "GC press reports Erhürman New Year wish for Turkish Cypriot 'renaissance' and peace in 2027",
+          "date": "2026-12-31",
+          "source": "Dialogos; also Philenews/Phileleftheros, Politis (collector candidates; originals not retrievable — mirror/summary URL)",
+          "category": "news",
+          "actor": "Tufan Erhürman",
+          "headline": "Αφετηρία «αναγέννησης» για τους Τουρκοκυπρίους εύχεται να αποτελέσει το 2027 ο Έρχιουρμαν",
+          "urls": [
+            "https://cyprus-digest.com/erhiurman-wishes-2027-to-be-the-starting-point-of-a-rebirth-for-the-turkish-cypriots/"
+          ],
+          "summary": {
+            "en": "The Greek Cypriot press reported Turkish Cypriot leader Tufan Erhürman's New Year message, in which he wished 2027 to be the starting point of a 'renaissance' for Turkish Cypriots in every field, with major steps for young people to meet the world, discussion of solutions rather than problems, and a road to peace rather than conflict. He called for leaving behind the 'we cannot do it' mindset and stressed that wishes alone are not enough, pledging more collective work in 2027.",
+            "el": "Ο ελληνοκυπριακός Τύπος μετέδωσε το πρωτοχρονιάτικο μήνυμα του Τουρκοκύπριου ηγέτη Τουφάν Έρχιουρμαν, ο οποίος ευχήθηκε το 2027 να αποτελέσει αφετηρία «αναγέννησης» των Τουρκοκυπρίων σε κάθε τομέα, με μεγάλα βήματα για τη συνάντηση των νέων με τον κόσμο, συζήτηση για λύσεις αντί για προβλήματα και δρόμο προς την ειρήνη αντί για τη σύγκρουση. Κάλεσε να αφεθεί πίσω η αντίληψη «δεν μπορούμε» και τόνισε ότι οι ευχές δεν αρκούν, υποσχόμενος περισσότερη συλλογική δουλειά το 2027.",
+            "tr": "Kıbrıs Rum basını, Kıbrıslı Türk lider Tufan Erhürman'ın yeni yıl mesajını aktardı; Erhürman 2027'nin Kıbrıslı Türkler için her alanda bir 'rönesansın' başlangıcı olmasını, gençlerin dünyayla buluşmasında büyük adımlar atılmasını, sorunlar yerine çözümlerin konuşulmasını ve çatışma yerine barışın yolunun açılmasını diledi. 'Yapamayız' anlayışının geride bırakılması çağrısında bulundu ve dileklerin tek başına yeterli olmadığını vurgulayarak 2027'de daha fazla ortak çalışma sözü verdi."
+          },
+          "tags": [
+            "Erhürman",
+            "New Year message",
+            "Turkish Cypriots"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "GC press reports Erdoğan warning Turkey will not ignore moves against Turkish Cypriot interests",
+          "date": "2026-12-31",
+          "source": "Dialogos; also Politis (collector candidates; originals not retrievable — mirror/summary URL)",
+          "category": "news",
+          "actor": "Recep Tayyip Erdoğan",
+          "headline": "Προειδοποιήσεις Ερντογάν για την Ανατολική Μεσόγειο και τα συμφέροντα των Τουρκοκυπρίων",
+          "urls": [
+            "https://www.kiprinform.com/el/news/erntogan-i-toyrkia-den-tha-adiaforisei-gia-kiniseis-eis-varos-tis-kai-ton-toyrkokyprion/"
+          ],
+          "summary": {
+            "en": "The Greek Cypriot press reported Turkish President Recep Tayyip Erdoğan's New Year message, in which he repeated that Turkey will not remain indifferent to any initiative harming its own and Turkish Cypriots' interests in the Eastern Mediterranean, maintaining the same stance in 2027. The message presented 2026 as a year of diplomatic successes for Ankara, without direct reference to the US Eastern Mediterranean Gateway Act that had entered into force the previous day.",
+            "el": "Ο ελληνοκυπριακός Τύπος μετέδωσε το πρωτοχρονιάτικο μήνυμα του Τούρκου Προέδρου Ρετζέπ Ταγίπ Ερντογάν, στο οποίο επανέλαβε ότι η Τουρκία δεν θα μείνει αδιάφορη σε οποιαδήποτε πρωτοβουλία βλάπτει τα συμφέροντα της ίδιας και των Τουρκοκυπρίων στην Ανατολική Μεσόγειο, διατηρώντας την ίδια στάση και το 2027. Το μήνυμα παρουσίασε το 2026 ως έτος διπλωματικών επιτυχιών για την Άγκυρα, χωρίς άμεση αναφορά στον αμερικανικό νόμο Eastern Mediterranean Gateway Act που τέθηκε σε ισχύ την προηγούμενη ημέρα.",
+            "tr": "Kıbrıs Rum basını, Türkiye Cumhurbaşkanı Recep Tayyip Erdoğan'ın yeni yıl mesajını aktardı; Erdoğan, Türkiye'nin Doğu Akdeniz'de kendi ve Kıbrıslı Türklerin çıkarlarına zarar veren hiçbir girişime kayıtsız kalmayacağını yineledi ve 2027'de de aynı tutumu sürdüreceğini söyledi. Mesajda 2026 Ankara için diplomatik başarılar yılı olarak sunuldu; bir gün önce yürürlüğe giren ABD Doğu Akdeniz Geçit Yasası'na doğrudan atıf yapılmadı."
+          },
+          "tags": [
+            "Erdoğan",
+            "New Year message",
+            "Eastern Mediterranean",
+            "Turkey"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "SigmaLive reports Güler restating Turkish support for two-state solution and guarantee treaties",
+          "date": "2026-12-31",
+          "source": "SigmaLive (via aggregator listing; original not retrievable — mirror/summary URL)",
+          "category": "news",
+          "actor": "Yaşar Güler",
+          "headline": "Ο Τούρκος υπουργός Άμυνας επανέλαβε τη στήριξη στη λύση δύο κρατών (aggregator headline for SigmaLive item)",
+          "urls": [
+            "https://meselekibrishaber.com/en/2026/12/31/gulerin-yeni-yil-mesajinda-kibris-iki-devletli-cozume-destek-surecek/"
+          ],
+          "summary": {
+            "en": "SigmaLive reported Turkish Defence Minister Yaşar Güler's New Year message, in which he said the security, sovereign equality and legitimate rights of Turkish Cypriots are a core priority for Ankara. He said Turkey will continue to support a two-state solution in Cyprus and fulfil its obligations under the Treaties of Guarantee and Alliance, while speaking of dialogue in the Aegean and Eastern Mediterranean without compromising national interests.",
+            "el": "Το SigmaLive μετέδωσε το πρωτοχρονιάτικο μήνυμα του Τούρκου υπουργού Άμυνας Γιασάρ Γκιουλέρ, ο οποίος δήλωσε ότι η ασφάλεια, η κυρίαρχη ισότητα και τα νόμιμα δικαιώματα των Τουρκοκυπρίων αποτελούν βασική προτεραιότητα της Άγκυρας. Είπε ότι η Τουρκία θα συνεχίσει να στηρίζει τη λύση δύο κρατών στην Κύπρο και να εκπληρώνει τις υποχρεώσεις της από τις Συνθήκες Εγγυήσεως και Συμμαχίας, ενώ για το Αιγαίο και την Ανατολική Μεσόγειο μίλησε για διάλογο χωρίς υποχωρήσεις στα εθνικά συμφέροντα.",
+            "tr": "SigmaLive, Türkiye Milli Savunma Bakanı Yaşar Güler'in yeni yıl mesajını aktardı; Güler, Kıbrıslı Türklerin güvenliğinin, egemen eşitliğinin ve meşru haklarının Ankara için temel öncelik olduğunu söyledi. Türkiye'nin Kıbrıs'ta iki devletli çözümü desteklemeyi ve Garanti ile İttifak Antlaşmalarından doğan yükümlülüklerini yerine getirmeyi sürdüreceğini belirtti; Ege ve Doğu Akdeniz'de milli çıkarlardan taviz vermeden diyalogdan söz etti."
+          },
+          "tags": [
+            "Güler",
+            "two-state solution",
+            "guarantees",
+            "Turkey",
+            "New Year message"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "DISY New Year message: Cyprus solution remains top priority for 2027",
+          "date": "2026-12-31",
+          "source": "SigmaLive (via aggregator listing; original not retrievable — mirror/summary URL); Philenews also listed by aggregator",
+          "category": "statement",
+          "actor": "DISY",
+          "headline": "Ο ΔΗΣΥ θέτει την επίλυση του Κυπριακού ως κορυφαία προτεραιότητα για το 2027 (aggregator headline for SigmaLive item)",
+          "urls": [
+            "https://cyprusnewsdigest.com/cluster/44254/cyprus-political-parties-issue-new-year-messages-focusing-on-economy-and-the-cyprus-proble"
+          ],
+          "summary": {
+            "en": "In its New Year message the Democratic Rally (DISY) said resolving the Cyprus issue remains its highest priority for 2027, calling for collective work beyond petty political disputes. The party said it will support any substantive effort toward a fair, viable and functional solution, leveraging Cyprus's position in the EU, its international alliances and Greece's support.",
+            "el": "Στο πρωτοχρονιάτικο μήνυμά του ο Δημοκρατικός Συναγερμός δήλωσε ότι η επίλυση του Κυπριακού παραμένει η ύψιστη προτεραιότητά του για το 2027, καλώντας σε συλλογική δουλειά πέρα από μικροπολιτικές αντιπαραθέσεις. Το κόμμα ανέφερε ότι θα στηρίξει κάθε ουσιαστική προσπάθεια για δίκαιη, βιώσιμη και λειτουργική λύση, αξιοποιώντας τη θέση της Κύπρου στην ΕΕ, τις διεθνείς συμμαχίες της και τη στήριξη της Ελλάδας.",
+            "tr": "Demokratik Seferberlik (DISY) yeni yıl mesajında Kıbrıs sorununun çözümünün 2027 için en üst önceliği olmaya devam ettiğini söyledi ve küçük siyasi çekişmelerin ötesinde ortak çalışma çağrısında bulundu. Parti, Kıbrıs'ın AB'deki konumundan, uluslararası ittifaklarından ve Yunanistan'ın desteğinden yararlanarak adil, yaşayabilir ve işlevsel bir çözüme yönelik her esaslı çabayı destekleyeceğini belirtti."
+          },
+          "tags": [
+            "DISY",
+            "New Year message",
+            "Cyprus issue"
+          ]
+        },
+        {
+          "community": "GC",
+          "title": "Politis: new crossings and organised crime on İncirli agenda in police meeting",
+          "date": "2026-12-31 (meeting 2026-12-30)",
+          "source": "Politis (collector candidate; original not retrievable — mirror/summary URL)",
+          "category": "news",
+          "actor": "Sıla Usar İncirli",
+          "headline": "Κατεχόμενα: Νέα οδοφράγματα και αντιμετώπιση του οργανωμένου εγκλήματος στην ατζέντα της Ιντζιρλί",
+          "urls": [
+            "https://www.kiprinform.com/en/news/incirli-self-styled-pm-in-occupied-north-meets-police-chief-on-safety-and-new-crossings/"
+          ],
+          "summary": {
+            "en": "Politis reported that Sıla Usar İncirli met the police chief in the north on 30 December, with preparations for new crossing points, tackling organised crime and drug trafficking, corruption and road safety on the agenda. The meeting was presented as part of the new Turkish Cypriot administration's review of public order and security.",
+            "el": "Ο Πολίτης μετέδωσε ότι η Σιλά Ουσάρ Ιντζιρλί συναντήθηκε στις 30 Δεκεμβρίου με τον επικεφαλής της αστυνομίας στα κατεχόμενα, με στην ατζέντα τις προετοιμασίες για νέα σημεία διέλευσης, την αντιμετώπιση του οργανωμένου εγκλήματος και της διακίνησης ναρκωτικών, τη διαφθορά και την οδική ασφάλεια. Η συνάντηση παρουσιάστηκε ως μέρος της εξέτασης της δημόσιας τάξης και ασφάλειας από τη νέα τουρκοκυπριακή διοίκηση.",
+            "tr": "Politis, Sıla Usar İncirli'nin 30 Aralık'ta kuzeydeki polis şefiyle görüştüğünü, gündemde yeni geçiş noktalarına hazırlıkların, organize suç ve uyuşturucu kaçakçılığıyla mücadelenin, yolsuzluğun ve trafik güvenliğinin yer aldığını aktardı. Görüşme, yeni Kıbrıslı Türk yönetiminin kamu düzeni ve güvenliğini gözden geçirmesinin bir parçası olarak sunuldu."
+          },
+          "tags": [
+            "İncirli",
+            "crossing points",
+            "organised crime"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Erhürman New Year message: 2027 as start of Turkish Cypriot 'renaissance', stones of peace laid",
+          "date": "2026-12-31",
+          "source": "TAK (collector candidate, 31 Dec); Kıbrıs Pusula Haber wire mirror, 31 Dec 2026",
+          "category": "statement",
+          "actor": "Tufan Erhürman",
+          "headline": "Erhürman: “2027, Kıbrıs Türk halkının rönesansının başladığı, barışın taşlarının döşendiği bir yıl olsun”",
+          "urls": [
+            "https://tak.gov.ct.tr/haber-detay/erhurman-2027-kibris-turk-halkinin-ronesansinin-basladigi-barisin-taslarinin-dosendigi-bir-yil-olsun-1",
+            "https://kibrispusulahaber.com/2026/12/31/erhurmandan-yeni-yil-mesaji-2027-ronesansin-basladigi-yil-olsun/"
+          ],
+          "summary": {
+            "en": "In his New Year message on 31 December, Turkish Cypriot leader Tufan Erhürman wished for 2027 to be the year a 'renaissance' of the Turkish Cypriot people begins in every field — science, culture, art, sport and the economy — with major steps for young people to meet the world. He called for leaving behind with 2026 the phrases 'we cannot do it' and 'nothing will come of this country', saying solutions rather than problems should be discussed and the stones of peace laid rather than conflict. He stressed that wishes alone are not enough and that 2027 will require harder collective work, with patience, solidarity and determination.",
+            "el": "Στο πρωτοχρονιάτικο μήνυμά του στις 31 Δεκεμβρίου, ο Τουρκοκύπριος ηγέτης Τουφάν Έρχιουρμαν ευχήθηκε το 2027 να είναι η χρονιά που θα αρχίσει μια «αναγέννηση» των Τουρκοκυπρίων σε κάθε τομέα — επιστήμη, πολιτισμό, τέχνη, αθλητισμό και οικονομία — με μεγάλα βήματα για τη συνάντηση των νέων με τον κόσμο. Κάλεσε να αφεθούν πίσω με το 2026 οι φράσεις «δεν μπορούμε» και «τίποτα δεν γίνεται σε αυτή τη χώρα», λέγοντας ότι πρέπει να συζητούνται λύσεις αντί για προβλήματα και να στρώνονται οι πέτρες της ειρήνης αντί για τη σύγκρουση. Τόνισε ότι οι ευχές δεν αρκούν και ότι το 2027 θα απαιτήσει περισσότερη συλλογική δουλειά, με υπομονή, αλληλεγγύη και αποφασιστικότητα.",
+            "tr": "Kıbrıslı Türk lider Tufan Erhürman, 31 Aralık'taki yeni yıl mesajında 2027'nin bilim, kültür, sanat, spor ve ekonomi başta her alanda Kıbrıs Türk halkının 'rönesansının' başladığı, gençlerin dünyayla buluşmasında büyük adımların atıldığı bir yıl olmasını diledi. 'Biz yapamayız' ve 'bu ülkeden bir şey olmaz' söylemlerinin 2026'yla geride bırakılması çağrısında bulunan Erhürman, sorunlar yerine çözümlerin konuşulmasını ve kavga yerine barışın taşlarının döşenmesini istedi. Dileklerin tek başına yetmeyeceğini vurgulayan Erhürman, 2027'de sabır, dayanışma ve kararlılıkla hep birlikte daha çok çalışılacağını söyledi."
+          },
+          "tags": [
+            "Erhürman",
+            "new-year-message",
+            "peace",
+            "youth"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Tatar New Year message: two-state settlement only realistic path, future under 'TRNC' roof",
+          "date": "2026-12-31",
+          "source": "TAK (collector candidate, 31-12-2026 in URL); Haber Kıbrıs wire mirror, 31 Dec 2026 12:48",
+          "category": "statement",
+          "actor": "Ersin Tatar",
+          "headline": "KKTC Beşinci Cumhurbaşkanı Tatar: 2027 yılı millî davamızda yeni kazanımların, birlik ve beraberliğimizin, huzur ve refahımızın daha da güçlendiği bir yıl olsun",
+          "urls": [
+            "https://tak.gov.ct.tr/haber-detay/besinci-cumhurbaskani-tatar-2027-yili-milli-davamizda-yeni-kazanimlarin-birlik-ve-beraberligimizin-huzur-ve-refahimizin-daha-da-guclendigi-bir-yil-olsun-31-12-2026",
+            "https://haberkibris.com/tatardan-2027-mesaji-kibris-turk-halkinin-gelecegi-kktc-catisi-altindadir-1249-2026-12-31.html"
+          ],
+          "summary": {
+            "en": "Ersin Tatar, in his New Year message for 2027 on 31 December, reiterated that a two-state settlement based on sovereign equality and equal international status is, in his view, the only realistic path on the Cyprus issue. He argued that the Greek Cypriot side has not changed its approach rejecting Turkish Cypriot sovereignty and equality, so a lasting and just agreement is not possible under those conditions. He said the future of the Turkish Cypriot people lies under the roof of the entity he calls the 'TRNC' (term as reported, implying no recognition), with Turkey's support, and wished for new gains in the 'national cause' in 2027.",
+            "el": "Ο Ερσίν Τατάρ, στο πρωτοχρονιάτικο μήνυμά του για το 2027 στις 31 Δεκεμβρίου, επανέλαβε ότι λύση δύο κρατών στη βάση της κυρίαρχης ισότητας και του ίσου διεθνούς καθεστώτος είναι, κατά την άποψή του, η μόνη ρεαλιστική οδός για το Κυπριακό. Υποστήριξε ότι η ελληνοκυπριακή πλευρά δεν έχει αλλάξει την προσέγγισή της που απορρίπτει την κυριαρχία και ισότητα των Τουρκοκυπρίων, οπότε μόνιμη και δίκαιη συμφωνία δεν είναι δυνατή υπό αυτές τις συνθήκες. Είπε ότι το μέλλον των Τουρκοκυπρίων βρίσκεται υπό τη στέγη της οντότητας που αποκαλεί «ΤΔΒΚ» (όρος όπως αναφέρεται, χωρίς αναγνώριση), με τη στήριξη της Τουρκίας, και ευχήθηκε νέες κατακτήσεις στον «εθνικό αγώνα» το 2027.",
+            "tr": "Ersin Tatar, 31 Aralık'ta yayımladığı 2027 yeni yıl mesajında, egemen eşitlik ve eşit uluslararası statü temelinde iki devletli çözümün Kıbrıs meselesinde tek gerçekçi yol olduğunu yineledi. Kıbrıs Rum tarafının Kıbrıs Türk halkının egemenliğini ve eşitliğini kabul etmeyen yaklaşımının değişmediğini savunan Tatar, bu koşullarda kalıcı ve adil bir anlaşmaya ulaşılamayacağını ifade etti. Kıbrıs Türk halkının geleceğinin, kendisinin 'KKTC' olarak adlandırdığı yapının çatısı altında olduğunu (terim aktarıldığı şekliyle, tanıma ima etmez) ve Türkiye'nin desteğiyle devletin önünün açık olduğunu belirten Tatar, 2027'de 'millî davada' yeni kazanımlar diledi."
+          },
+          "tags": [
+            "Tatar",
+            "new-year-message",
+            "two-state",
+            "sovereign-equality",
+            "Turkey"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "TAK Greek Cypriot press review: reference to convergences in Guterres final report",
+          "date": "2026-12-31",
+          "source": "TAK Rum Basını (collector candidate, 31 Dec); carried 31 Dec also by Halkın Sesi, Kıbrıs Postası and Yenidüzen per press digest (originals not surfaced)",
+          "category": "news",
+          "actor": "António Guterres (UN Secretary-General); TAK Rum Basını press review",
+          "headline": "Rum Basını Guterres’in raporunda “uzlaşılara” atıf",
+          "urls": [
+            "https://tak.gov.ct.tr/haber-detay/guterresin-raporunda-uzlasilara-atif"
+          ],
+          "summary": {
+            "en": "TAK's Greek Cypriot press review on 31 December was headlined on the reference to 'convergences' in the Guterres report, relaying Greek Cypriot coverage of the outgoing UN Secretary-General's final good offices report. According to that coverage, the unofficial report circulated to Security Council members refers three times to the convergences recorded in the negotiations and says they will be shared at the appropriate time with the parties' consent, while the agreement on new crossing points is called a significant achievement. TAK's full text could not be read from this VM, so this summary is limited to its headline and the coverage it reviews; no Turkish Cypriot reaction surfaced the same day.",
+            "el": "Η ανασκόπηση ελληνοκυπριακού Τύπου του TAK στις 31 Δεκεμβρίου είχε τίτλο για αναφορά στις «συγκλίσεις» στην έκθεση Γκουτέρες, μεταφέροντας την ελληνοκυπριακή κάλυψη της τελικής έκθεσης καλών υπηρεσιών του απερχόμενου Γενικού Γραμματέα του ΟΗΕ. Σύμφωνα με εκείνη την κάλυψη, η ανεπίσημη έκθεση που κυκλοφόρησε στα μέλη του Συμβουλίου Ασφαλείας αναφέρεται τρεις φορές στις συγκλίσεις που καταγράφηκαν στις διαπραγματεύσεις και λέει ότι θα κοινοποιηθούν την κατάλληλη στιγμή με τη συγκατάθεση των μερών, ενώ η συμφωνία για νέα σημεία διέλευσης χαρακτηρίζεται σημαντικό επίτευγμα. Το πλήρες κείμενο του TAK δεν μπόρεσε να διαβαστεί από εδώ, οπότε η περίληψη περιορίζεται στον τίτλο και στην κάλυψη που ανασκοπεί· τουρκοκυπριακή αντίδραση δεν εντοπίστηκε την ίδια ημέρα.",
+            "tr": "TAK'ın 31 Aralık tarihli Rum Basını özeti, görevden ayrılan BM Genel Sekreteri'nin son iyi niyet misyonu raporuna ilişkin Kıbrıs Rum basını haberlerini aktararak Guterres'in raporunda 'uzlaşılara' atıf başlığını taşıdı. Aktarılan haberlere göre Güvenlik Konseyi üyelerine dağıtılan gayriresmî rapor, müzakerelerde kaydedilen yakınlaşmalara üç ayrı noktada değiniyor ve bunların uygun zamanda tarafların onayıyla paylaşılacağını belirtiyor; yeni geçiş noktalarına ilişkin anlaşma ise önemli bir başarı olarak niteleniyor. TAK metninin tamamı buradan okunamadığı için özet, başlık ve aktarılan haberlerle sınırlıdır; aynı gün Kıbrıslı Türk tepkisi yüzeye çıkmadı."
+          },
+          "tags": [
+            "Guterres",
+            "UN",
+            "convergences",
+            "crossings",
+            "press-review"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Journalist Sabahattin İsmail released in Ankara; İncirli office welcomes decision",
+          "date": "2026-12-31",
+          "source": "Kıbrıs Pusula Haber and News KKTC wire mirrors, 31 Dec 2026 (İncirli office statement 18:24); no listed TC source original surfaced — see coverage notes",
+          "category": "news",
+          "actor": "Sabahattin İsmail; Sıla Usar İncirli office",
+          "headline": "Gazeteci Sabahattin İsmail tahliye edildi: Mahkeme itirazı kabul etti",
+          "urls": [
+            "https://kibrispusulahaber.com/2026/12/31/gazeteci-sabahattin-ismail-tahliye-edildi-mahkeme-itirazi-kabul-etti/",
+            "https://www.newskktc.com/2026/12/31/sabahattin-ismail-released-prime-ministry-announces-satisfaction/"
+          ],
+          "summary": {
+            "en": "Turkish Cypriot journalist Sabahattin İsmail was released on the afternoon of 31 December in Ankara, two days after his remand following a complaint by former 'prime minister' Ünal Üstel (title as reported, implying no recognition), after the objection to his detention was accepted. Sıla Usar İncirli's office said it was pleased at the release and that diplomatic and administrative contacts had been maintained throughout via her office, the 'foreign ministry' and the 'embassy' in Ankara (titles as reported). İsmail had been held on a charge of publicly spreading misleading information over his articles in Cyprus, which he disputes.",
+            "el": "Ο Τουρκοκύπριος δημοσιογράφος Σαμπαχατίν Ισμαήλ αφέθηκε ελεύθερος το απόγευμα της 31ης Δεκεμβρίου στην Άγκυρα, δύο ημέρες μετά την προφυλάκισή του έπειτα από καταγγελία του πρώην «πρωθυπουργού» Ουνάλ Ουστέλ (τίτλος όπως αναφέρεται, χωρίς αναγνώριση), αφού έγινε δεκτή η ένσταση κατά της κράτησης. Το γραφείο της Σιλά Ουσάρ Ιντζίρλι δήλωσε ικανοποίηση για την αποφυλάκιση και είπε ότι καθ' όλη τη διαδικασία διατηρήθηκαν διπλωματικές και διοικητικές επαφές μέσω του γραφείου της, του «υπουργείου εξωτερικών» και της «πρεσβείας» στην Άγκυρα (τίτλοι όπως αναφέρονται). Ο Ισμαήλ κρατούνταν με κατηγορία δημόσιας διάδοσης παραπλανητικών πληροφοριών για άρθρα του στην Κύπρο, την οποία αμφισβητεί.",
+            "tr": "Kıbrıslı Türk gazeteci Sabahattin İsmail, eski 'başbakan' Ünal Üstel'in şikâyeti üzerine tutuklanmasından iki gün sonra, tutukluluğa itirazın kabul edilmesiyle 31 Aralık öğleden sonra Ankara'da tahliye edildi (unvan aktarıldığı şekliyle, tanıma ima etmez). Sıla Usar İncirli'nin ofisi tahliyeden memnuniyet duyduklarını belirterek süreç boyunca ofisi, 'dışişleri bakanlığı' ve Ankara'daki 'büyükelçilik' aracılığıyla diplomatik ve idari temasların sürdürüldüğünü açıkladı (unvanlar aktarıldığı şekliyle). İsmail, Kıbrıs'taki yazıları nedeniyle halkı yanıltıcı bilgiyi alenen yayma suçlamasıyla tutuklu bulunuyordu; suçlamayı reddediyor."
+          },
+          "tags": [
+            "Sabahattin-İsmail",
+            "press-freedom",
+            "İncirli",
+            "Turkey",
+            "release"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Ankara New Year messages: Erdoğan warns on Eastern Mediterranean, Güler restates two-state and guarantee support",
+          "date": "2026-12-31",
+          "source": "Haber Kıbrıs wire mirror for Güler, 31 Dec 2026 09:50; Erdoğan message via Turkey Presidency Communications Directorate release, 31 Dec 2026 (no listed TC original surfaced; carried in TC press per same-day reporting)",
+          "category": "statement",
+          "actor": "Recep Tayyip Erdoğan (President of Turkey); Yaşar Güler (Turkey Defence Minister)",
+          "headline": "Cumhurbaşkanı Erdoğan’dan yeni yıl mesajı / Güler'den yeni yıl mesajı: “Kıbrıs Türk halkının güvenliği ve hakları önceliğimiz”",
+          "urls": [
+            "https://haberkibris.com/guler-kibris-turk-halkinin-guvenligi-ve-haklari-onceligimiz-0951-2026-12-31.html",
+            "https://www.iletisim.gov.tr/turkce/haberler/detay/cumhurbaskani-erdogandan-yeni-yil-mesaji-31-12-26"
+          ],
+          "summary": {
+            "en": "In New Year messages from Ankara on 31 December, Turkish President Recep Tayyip Erdoğan said Turkey would not remain indifferent to any initiative casting a shadow over its interests and those of the Turkish Cypriots in the Eastern Mediterranean, without naming a country or initiative. Defence Minister Yaşar Güler said the security, sovereign equality and legitimate rights of the Turkish Cypriot people are a core priority, and that Turkey will continue supporting a two-state solution and fulfilling its obligations under the Treaties of Guarantee and Alliance. Both messages were carried by Turkish Cypriot outlets the same day.",
+            "el": "Στα πρωτοχρονιάτικα μηνύματα από την Άγκυρα στις 31 Δεκεμβρίου, ο πρόεδρος της Τουρκίας Ρετζέπ Ταγίπ Ερντογάν είπε ότι η Τουρκία δεν θα μείνει αδιάφορη σε καμία πρωτοβουλία που θα ρίξει σκιά στα συμφέροντά της και των Τουρκοκυπρίων στην Ανατολική Μεσόγειο, χωρίς να κατονομάσει χώρα ή πρωτοβουλία. Ο υπουργός Άμυνας Γιασάρ Γκιουλέρ είπε ότι η ασφάλεια, η κυρίαρχη ισότητα και τα νόμιμα δικαιώματα των Τουρκοκυπρίων είναι βασική προτεραιότητα, ότι η Τουρκία θα συνεχίσει να στηρίζει λύση δύο κρατών και να εκπληρώνει τις υποχρεώσεις της από τις Συνθήκες Εγγύησης και Συμμαχίας. Και τα δύο μηνύματα μεταφέρθηκαν από τουρκοκυπριακά μέσα την ίδια ημέρα.",
+            "tr": "Ankara'dan 31 Aralık'ta yayımlanan yeni yıl mesajlarında Cumhurbaşkanı Recep Tayyip Erdoğan, Doğu Akdeniz'de Türkiye'nin ve Kıbrıs Türklerinin çıkarlarına gölge düşürecek hiçbir girişime kayıtsız kalmayacaklarını, ülke ya da girişim adı vermeden söyledi. Millî Savunma Bakanı Yaşar Güler, Kıbrıs Türk halkının güvenliği, egemen eşitliği ve meşru haklarının temel öncelik olduğunu, Türkiye'nin iki devletli çözüm yaklaşımını desteklemeyi ve Garanti ile İttifak Antlaşmaları kapsamındaki yükümlülüklerini yerine getirmeyi sürdüreceğini belirtti. Her iki mesaj da aynı gün Kıbrıs Türk basınında yer aldı."
+          },
+          "tags": [
+            "Erdoğan",
+            "Güler",
+            "Turkey",
+            "guarantees",
+            "two-state",
+            "Eastern-Mediterranean"
+          ]
+        },
+        {
+          "community": "TC",
+          "title": "Üstel New Year message: Turkey's guarantee vital for Turkish Cypriot security and future",
+          "date": "2026-12-31",
+          "source": "Haber Kıbrıs wire mirror, 31 Dec 2026 08:58 (no listed TC source original surfaced)",
+          "category": "statement",
+          "actor": "Ünal Üstel (UBP leader)",
+          "headline": "Üstel: 2026 acı ve karanlık bir yıl olarak hafızalarda kalacak",
+          "urls": [
+            "https://haberkibris.com/ustel-2026-aci-ve-karanlik-bir-yil-olarak-hafizalarda-kalacak-0905-2026-12-31.html"
+          ],
+          "summary": {
+            "en": "UBP leader Ünal Üstel, in his New Year message on 31 December, wished success to the new government under Sıla Usar İncirli, saying his party would support correct steps and oppose mistakes, and called 2026 a dark year because of the 28 deaths in the Filo Jet disaster. In the Cyprus-issue passage, he underlined that Turkey's guarantee is of vital importance for the security and future of the Turkish Cypriot people. The reference was brief within a mainly domestic message.",
+            "el": "Ο ηγέτης του UBP Ουνάλ Ουστέλ, στο πρωτοχρονιάτικο μήνυμά του στις 31 Δεκεμβρίου, ευχήθηκε επιτυχία στη νέα κυβέρνηση υπό τη Σιλά Ουσάρ Ιντζίρλι, λέγοντας ότι το κόμμα του θα στηρίξει σωστά βήματα και θα αντιταχθεί σε λάθη, και χαρακτήρισε το 2026 σκοτεινή χρονιά λόγω των 28 θανάτων στην καταστροφή της Filo Jet. Στο τμήμα για το Κυπριακό, υπογράμμισε ότι η εγγύηση της Τουρκίας έχει ζωτική σημασία για την ασφάλεια και το μέλλον των Τουρκοκυπρίων. Η αναφορά ήταν σύντομη μέσα σε κυρίως εσωτερικό μήνυμα.",
+            "tr": "UBP Genel Başkanı Ünal Üstel, 31 Aralık'taki yeni yıl mesajında Sıla Usar İncirli başkanlığındaki yeni hükümete başarı dileyerek doğru adımlarda yanlarında olacaklarını, yanlışların karşısında duracaklarını söyledi ve 2026'yı Filo Jet faciasında kaybedilen 28 can nedeniyle acı ve karanlık bir yıl olarak niteledi. Mesajın Kıbrıs'a ilişkin bölümünde Üstel, Türkiye Cumhuriyeti'nin garantörlüğünün Kıbrıs Türk halkının güvenliği ve geleceği açısından hayati önem taşıdığını vurguladı. Bu vurgu, ağırlıklı olarak iç siyasete dair mesaj içinde kısa bir bölümdü."
+          },
+          "tags": [
+            "Üstel",
+            "UBP",
+            "new-year-message",
+            "guarantees",
+            "Turkey"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "label": "Wednesday 30 December 2026",
